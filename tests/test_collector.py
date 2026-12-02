@@ -337,8 +337,9 @@ class TestPostIssue(TempState):
         def f(s, seen):
             if fail and s["slug"] == "b": raise ConnectionError("down")
             atl = [J("Data Science Intern", jid=500, loc="Alpharetta, GA"), J("Software Engineer I", jid=501, loc="Savannah, GA")]
-            return [J(f"Junior Data Analyst {i:02d}", jid=i) for i in range(12)] + atl + \
+            jobs = [J(f"Junior Data Analyst {i:02d}", jid=i) for i in range(12)] + atl + \
                    [J("Business Analyst", jid=99)]                                     # no level stated -> review
+            return [dict(j, url=j["url"] + ("" if s["slug"] == "s" else "/b")) for j in jobs]   # each board its own links
         r = c.run(src, self.now, fetch=f)
         c.write_report(r)
         return r
@@ -1270,3 +1271,33 @@ class TestWorkdayRateLimit(TempState):
         r2 = c.run([self.WD, self.GH], later, fetch=lambda s, seen: [job] if s["ats"] == "workday" else [])
         self.assertEqual([n["title"] for n in r2["new"]], ["Data Analyst I"])
         self.assertGreaterEqual(r2["window_hours"], 40)
+
+
+class TestSameLinkNotResent(TempState):
+    """2026-12-02: 7 roles were sent twice - company feed first, then the SimplifyJobs list under another name."""
+    GH = dict(company="Samsung Semiconductor (US)", ats="greenhouse", slug="samsungsemiconductor")
+    NG = dict(company="SimplifyJobs Internship list", ats="simplify", slug="Summer2027-Internships")
+
+    def test_url_key_normalises_feeds(self):
+        self.assertEqual(c.url_key("https://job-boards.greenhouse.io/formlabs/jobs/8434896"),
+                         c.url_key("https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896"))
+        self.assertEqual(c.url_key("https://x.wd5.myworkdayjobs.com/en-US/Site/job/A/B_R1?utm=1"),
+                         c.url_key("https://x.wd5.myworkdayjobs.com/Site/job/A/B_R1"))
+        self.assertNotEqual(c.url_key("https://boards.greenhouse.io/a/jobs/1"), c.url_key("https://boards.greenhouse.io/a/jobs/2"))
+        self.assertEqual(c.url_key(""), "")
+
+    def test_list_entry_with_same_link_but_other_name_is_not_resent(self):
+        c.run([self.GH], self.now, fetch=lambda s, seen: [])
+        url = "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003"
+        t1 = self.now + dt.timedelta(hours=1)
+        direct = [dict(J("Intern, LLM Inference Acceleration Architecture (MoE)", jid=8216717003), url=url,
+                       posted_ts=(t1 - dt.timedelta(hours=1)).isoformat())]
+        r1 = c.run([self.GH, self.NG], t1, fetch=lambda s, seen: direct if s["ats"] == "greenhouse" else [])
+        self.assertEqual(len(r1["new"]), 1)
+        t2 = t1 + dt.timedelta(hours=12)
+        listed = [dict(id="s1", company="Samsung", title="LLM Inference Acceleration Architecture Intern - MoE", url=url,
+                       location="San Jose, CA", country="", posted="", posted_ts=(t2 - dt.timedelta(hours=2)).isoformat(),
+                       meta={}, desc="", level_hint="Internship", aggregator=True)]
+        r2 = c.run([self.GH, self.NG], t2, fetch=lambda s, seen: listed if s["ats"] == "simplify" else direct)
+        self.assertEqual(r2["new"] + r2["review"] + r2["other_swe"], [])
+        self.assertEqual(r2["excluded"].get("already reported in an earlier alert"), 1)
