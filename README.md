@@ -84,6 +84,13 @@ Each entry shows the title, company, location, employment type, category, career
 
 GitHub pauses scheduled workflows in repos with no activity for 60 days. The daily history commit counts as activity, so this won't happen as long as runs keep succeeding.
 
+## Job postings log with descriptions (`job_postings.csv` / `job_postings.xlsx`)
+- **One row per role ever sent to you** (alert sections 1-5), in the repo's main folder, newest first. Columns: date sent, alert section, company, title, location(s), region, employment type, level, category, experience, education, work authorization, **posted date**, apply link, why it matches, review reason, **JD status**, date the JD was fetched, **full job description**.
+- **From 2026-12-02 on,** each check adds the roles it sends, with the description it already read. SimplifyJobs entries have no description, so theirs is fetched from the apply link (Greenhouse, Lever, Ashby, SmartRecruiters and Workday links).
+- **Earlier roles** (from 2026-11-15) were rebuilt from the alert reports. Their descriptions are fetched a batch per check (up to 150 or 6 minutes), newest first. A posting that has been taken down is marked `expired` and keeps what the alert showed. Links on sites with no public feed (iCIMS, company career pages) are marked `not available`.
+- **Updates:** `job_postings.csv` is updated by every check and opens directly in Excel. `job_postings.xlsx` (filters, frozen header, clickable links) is rebuilt by the 8 PM check, so the repo doesn't grow five times a day. Run `python job_log.py xlsx` to rebuild it any time.
+- Logging never fails a check: a problem shows up as a warning in the run log.
+
 ## Workday rate limiting (2026-12-02)
 - From the evening of 2026-12-01, Workday answered **429 Too Many Requests** to every request from GitHub's runners, so about 90 Workday companies could not be checked. Because more than 25% of sources "failed", each check was marked failed: GitHub emailed "run failed" and re-ran the slot.
 - Workday requests now: browser-like headers, at most `WORKDAY_CONCURRENCY` (2) at a time, at least `WORKDAY_MIN_INTERVAL` (0.5 s) apart, `Retry-After` honoured.

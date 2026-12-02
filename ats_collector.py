@@ -684,7 +684,8 @@ def run(sources, now=None, fetch=None):
                        employment=employment_type(j, typ), experience=("Not stated" if yrs is None else f"{yrs}+ yrs required" if yrs else "0 yrs / no minimum"),
                        education=education, work_auth=auth_note, match=a["why"] + (" (via SimplifyJobs list)" if aggregator else ""),
                        posted=(j.get("posted", "") or "(no date)"), age_hours="" if age is None else round(age, 1),
-                       detected=today, url=j.get("url", ""))
+                       detected=today, url=j.get("url", ""),
+                       jd="" if aggregator else (j.get("desc") or ""))   # full description -> job_postings.csv
             if status != "UNCLASSIFIED" and not first_time:
                 seen.setdefault(fp, f"{today}|{k}|{res['stamp']}")   # first report wins; re-posts are not re-sent
                 if uk:
@@ -1126,6 +1127,12 @@ def main(argv=None):
         return 0
     res = run(load_sources(a.sources))
     md = write_report(res)
+    try:                                   # job_postings.csv / .xlsx: every role sent, with its description
+        import job_log
+        added, filled = job_log.record_run(res)
+        print(f"job log: {added} role(s) added, {filled} older description(s) fetched")
+    except Exception as e:                 # never let the log break a check
+        print(f"::warning::job log not updated: {e}")
     print(md)
     summ = os.environ.get("GITHUB_STEP_SUMMARY")
     if summ:
