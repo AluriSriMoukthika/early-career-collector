@@ -514,6 +514,20 @@ FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch
             "simplify": fetch_simplify}
 FP_RETENTION_DAYS = 14             # same company+title already reported in an earlier alert -> not reported twice
 
+def url_key(url):
+    """Same posting, same key, whichever feed it came from (company board or SimplifyJobs list)."""
+    u = (url or "").strip().lower()
+    if not u:
+        return ""
+    m = re.search(r"[?&]gh_jid=(\d+)", u) or re.search(r"greenhouse\.io/[^/]+/jobs/(\d+)", u)
+    if m:
+        return "url|gh:" + m.group(1)
+    m = re.search(r"jobs\.lever\.co/[^/]+/([0-9a-f-]{36})", u) or re.search(r"jobs\.ashbyhq\.com/[^/]+/([0-9a-f-]{36})", u)
+    if m:
+        return "url|id:" + m.group(1)
+    u = re.sub(r"^https?://(www\.)?", "", u.split("#")[0].split("?")[0]).replace("/en-us/", "/")
+    return "url|" + re.sub(r"/(apply/?)?$", "", u)
+
 def fingerprint(company, title):
     return "fp|" + core_name(company) + "|" + re.sub(r"[^a-z0-9]+", " ", (title or "").lower()).strip()
 
@@ -652,7 +666,8 @@ def run(sources, now=None, fetch=None):
             yrs = min_years(j.get("desc", ""))
             company = j.get("company") or s["company"]
             fp = fingerprint(company, j["title"])
-            prev_fp = seen.get(fp, "")
+            uk = url_key(j.get("url"))
+            prev_fp = seen.get(fp, "") or (seen.get(uk, "") if uk else "")
             if prev_fp and status != "UNCLASSIFIED" and (prev_fp.split("|")[1:2] != [k] or prev_fp.split("|")[2:3] != [res["stamp"]]):
                 res["excluded"]["already reported in an earlier alert"] = res["excluded"].get("already reported in an earlier alert", 0) + 1
                 continue
@@ -672,6 +687,8 @@ def run(sources, now=None, fetch=None):
                        detected=today, url=j.get("url", ""))
             if status != "UNCLASSIFIED" and not first_time:
                 seen.setdefault(fp, f"{today}|{k}|{res['stamp']}")   # first report wins; re-posts are not re-sent
+                if uk:
+                    seen.setdefault(uk, f"{today}|{k}|{res['stamp']}")   # same apply link under another name
             if status == "UNCLASSIFIED":
                 res["unclassified"].append(row)
             elif first_time:
@@ -696,7 +713,7 @@ def run(sources, now=None, fetch=None):
     res["warnings"] = sorted(set(res["warnings"]))
     cutoff = (now.date() - dt.timedelta(days=SEEN_RETENTION_DAYS)).isoformat()
     fp_cutoff = (now.date() - dt.timedelta(days=FP_RETENTION_DAYS)).isoformat()
-    seen = {k: v for k, v in seen.items() if v[:10] >= (fp_cutoff if k.startswith("fp|") else cutoff)}
+    seen = {k: v for k, v in seen.items() if v[:10] >= (fp_cutoff if k.startswith(("fp|", "url|")) else cutoff)}
     save_json(SEEN, seen)
     save_json(SRC_STATE, sstate)
     return res

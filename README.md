@@ -96,6 +96,7 @@ GitHub pauses scheduled workflows in repos with no activity for 60 days. The dai
 - **Seniority:** titles with *Leader*, *Advisor* or *Officer* are excluded (e.g. Citi and State Street "Officer" roles, "Chapter Leader").
 - **Clearance:** titles with *TS/SCI*, *clearance*, *secret* or *polygraph* are excluded, as are cleared-only contractors (Wyetech, Red Alpha, ...). More defense names go to Needs review.
 - **Fit:** fab-process, lab-science, actuarial, UX design, go-to-market and similar titles are treated as outside the profile. A title that names none of the target role families goes to Needs review instead of confirmed.
+- **Same apply link (2026-12-02):** a role is also not sent again when its apply link was already sent in the last 14 days, even under a different company name or title wording (e.g. "Samsung" on the SimplifyJobs list vs "Samsung Semiconductor (US)" from the company board). This caught all 10 repeats found in the Nov 23 - Dec 2 reports.
 - **Repeats:** a company re-posting the same title within 14 days is not sent again (several cities in the same check are still merged into one entry).
 
 ## Software roles: AI/ML ones up top, the rest in section 5 (2026-11-23)
