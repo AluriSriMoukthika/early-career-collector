@@ -158,6 +158,11 @@ class TempState(unittest.TestCase):
         os.environ.pop("GITHUB_STEP_SUMMARY", None)
         # most behaviour tests predate the 'software roles only with AI/ML' rule (2026-11-23); it is tested on its own below
         p = mock.patch.object(rel, "SWE_REQUIRE_AI", False); p.start(); self.addCleanup(p.stop)
+        import job_log
+        for name, val in (("REPORTS", self.tmp / "reports"), ("LOG_CSV", self.tmp / "job_postings.csv"),
+                          ("LOG_XLSX", self.tmp / "job_postings.xlsx")):
+            p = mock.patch.object(job_log, name, val); p.start(); self.addCleanup(p.stop)
+        p = mock.patch.object(job_log, "FETCH_PER_RUN", 0); p.start(); self.addCleanup(p.stop)   # tests never fetch real pages
         for name, val in (("SEEN", self.tmp / "state/seen.json"), ("SRC_STATE", self.tmp / "state/src.json"), ("REPORTS", self.tmp / "reports")):
             p = mock.patch.object(c, name, val); p.start(); self.addCleanup(p.stop)
         self.now = dt.datetime(2026, 11, 10, 8, 0, tzinfo=NY)
@@ -1301,3 +1306,92 @@ class TestSameLinkNotResent(TempState):
         r2 = c.run([self.GH, self.NG], t2, fetch=lambda s, seen: listed if s["ats"] == "simplify" else direct)
         self.assertEqual(r2["new"] + r2["review"] + r2["other_swe"], [])
         self.assertEqual(r2["excluded"].get("already reported in an earlier alert"), 1)
+
+
+import job_log as jl
+
+
+class TestJobLog(TempState):
+    """job_postings.csv / .xlsx: every role sent, with its job description."""
+    def setUp(self):
+        super().setUp()
+        for name, val in (("REPORTS", self.tmp / "reports"), ("LOG_CSV", self.tmp / "job_postings.csv"),
+                          ("LOG_XLSX", self.tmp / "job_postings.xlsx")):
+            p = mock.patch.object(jl, name, val); p.start(); self.addCleanup(p.stop)
+        p = mock.patch.object(c, "REPORTS", self.tmp / "reports"); p.start(); self.addCleanup(p.stop)
+
+    def _run(self, jobs, at):
+        src = [dict(company="Acme", ats="greenhouse", slug="acme")]
+        return c.run(src, at, fetch=lambda s, seen: jobs)
+
+    def test_run_records_sent_roles_with_description_once(self):
+        self._run([], self.now)
+        jobs = [dict(J("Data Analyst I", jid=1, loc="Atlanta, GA"), url="https://boards.greenhouse.io/acme/jobs/1"),
+                dict(J("Data Analyst I", jid=2, loc="Austin, TX"), url="https://boards.greenhouse.io/acme/jobs/1"),
+                J("Senior Data Scientist", jid=3)]
+        r = self._run(jobs, self.now + dt.timedelta(hours=1)); c.write_report(r)
+        with mock.patch.object(jl, "fetch_missing", return_value=0):
+            self.assertEqual(jl.record_run(r)[0], 1)
+        rows = jl.load()
+        self.assertEqual(len(rows), 1)                                        # two cities, one posting; senior not sent
+        row = rows[0]
+        self.assertEqual((row["company"], row["title"], row["alert_section"], row["jd_status"]), ("Acme", "Data Analyst I", "Confirmed", "saved"))
+        self.assertIn("Atlanta, GA", row["location"]); self.assertIn("Austin, TX", row["location"])
+        self.assertIn("Python", row["job_description"]); self.assertEqual(row["posted_date"], "2026-11-09")
+        self.assertTrue(row["date_sent"].startswith(r["stamp"][:10]))
+        with mock.patch.object(jl, "fetch_missing", return_value=0):
+            self.assertEqual(jl.record_run(r)[0], 0)                          # recording twice adds nothing
+        self.assertTrue(jl.LOG_XLSX.exists())
+
+    def test_rebuild_from_old_reports_keeps_saved_descriptions(self):
+        (self.tmp / "reports").mkdir(parents=True, exist_ok=True)
+        with open(self.tmp / "reports/2026-11-20_1400.csv", "w", newline="") as f:
+            w = csv.writer(f); w.writerow(["company", "title", "type", "status", "reason", "location", "posted", "url"])
+            w.writerow(["OldCo", "Data Intern", "Internship", "CONFIRMED", "", "Atlanta, GA", "2026-11-20", "https://jobs.lever.co/old/" + "a" * 8 + "-1111-2222-3333-" + "b" * 12])
+            w.writerow(["OldCo", "Analyst", "Entry-Level", "OLDER_THAN_WINDOW", "", "Atlanta, GA", "2026-11-01", "https://x/2"])
+        self.assertEqual(jl.rebuild(), (1, 1))
+        rows = jl.load(); self.assertEqual((rows[0]["date_sent"], rows[0]["jd_status"]), ("2026-11-20 14:00", "pending"))
+        rows[0].update(jd_status="saved", job_description="kept text"); jl.save(rows)
+        self.assertEqual(jl.rebuild(), (0, 1)); self.assertEqual(jl.load()[0]["job_description"], "kept text")
+
+    def test_fetch_jd_per_site_and_expired(self):
+        def hj(url, **k):
+            if "boards-api.greenhouse.io" in url and "/gone/" not in url: return {"content": "&lt;p&gt;Build &lt;b&gt;models&lt;/b&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;SQL&lt;/li&gt;&lt;/ul&gt;"}
+            if "api.lever.co" in url: return {"descriptionPlain": "Lever intro", "lists": [{"text": "Requirements", "content": "<li>Python</li>"}]}
+            if "myworkdayjobs.com/wday/cxs/acme/Ext/job/" in url: return {"jobPostingInfo": {"jobDescription": "<p>Workday JD</p>"}}
+            if "smartrecruiters" in url: return {"jobAd": {"sections": {"jobDescription": {"text": "<p>SR JD</p>"}}}}
+            import io
+            raise urllib.error.HTTPError(url, 404, "gone", {}, io.BytesIO(b""))
+        st, t = jl.fetch_jd("https://job-boards.greenhouse.io/acme/jobs/123", hj)
+        self.assertEqual(st, "saved"); self.assertIn("Build models", t); self.assertIn("• SQL", t)
+        st, t = jl.fetch_jd("https://jobs.lever.co/acme/12345678-1234-1234-1234-123456789012", hj)
+        self.assertIn("Requirements", t); self.assertIn("Python", t)
+        self.assertEqual(jl.fetch_jd("https://acme.wd5.myworkdayjobs.com/en-US/Ext/job/Atlanta-GA/Analyst_R1", hj), ("saved", "Workday JD"))
+        self.assertEqual(jl.fetch_jd("https://jobs.smartrecruiters.com/Acme/7440", hj)[1], "SR JD")
+        self.assertEqual(jl.fetch_jd("https://job-boards.greenhouse.io/gone/jobs/9", hj), ("expired", ""))
+        self.assertEqual(jl.fetch_jd("https://careers.example.icims.com/jobs/1/job", hj), ("not available", ""))
+
+    def test_fetch_missing_fills_newest_first_and_survives_errors(self):
+        rows = [jl.row_from(dict(company=f"C{i}", title="Data Analyst", status="CONFIRMED", url=f"https://job-boards.greenhouse.io/c/jobs/{i}"),
+                            f"2026-11-2{i} 08:00") for i in range(3)]
+        jl.save(rows)
+        def hj(url, **k):
+            if url.endswith("/1"): raise ConnectionError("blip")
+            return {"content": "JD " + url[-1]}
+        with mock.patch.object(c, "http_json", side_effect=hj):
+            self.assertEqual(jl.fetch_missing(limit=10), 2)
+        got = {r["company"]: (r["jd_status"], r["job_description"]) for r in jl.load()}
+        self.assertEqual(got, {"C0": ("saved", "JD 0"), "C1": ("pending", ""), "C2": ("saved", "JD 2")})
+
+    def test_xlsx_is_a_valid_workbook(self):
+        import zipfile, xml.dom.minidom
+        rows = [jl.row_from(dict(company="A&B <Co>", title="Data \x07Analyst", status="REVIEW", url="https://x.com/?a=1&b=2"),
+                            "2026-12-01 08:00", "x" * 40000)]
+        self.assertEqual(jl.write_xlsx(rows, self.tmp / "t.xlsx"), 1)
+        with zipfile.ZipFile(self.tmp / "t.xlsx") as z:
+            for n in z.namelist():
+                xml.dom.minidom.parseString(z.read(n))                       # every part is well-formed XML
+            sheet = z.read("xl/worksheets/sheet1.xml").decode()
+        self.assertIn("A&amp;B &lt;Co&gt;", sheet); self.assertNotIn("\x07", sheet)
+        self.assertIn('<pane ySplit="1"', sheet); self.assertIn("<autoFilter", sheet)
+        self.assertLess(len(sheet), 40000 + 5000)                            # long description capped for Excel
