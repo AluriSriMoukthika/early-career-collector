@@ -88,6 +88,7 @@ GitHub pauses scheduled workflows in repos with no activity for 60 days. The dai
 - From the evening of 2026-12-01, Workday answered **429 Too Many Requests** to every request from GitHub's runners, so about 90 Workday companies could not be checked. Because more than 25% of sources "failed", each check was marked failed: GitHub emailed "run failed" and re-ran the slot.
 - Workday requests now: browser-like headers, at most `WORKDAY_CONCURRENCY` (2) at a time, at least `WORKDAY_MIN_INTERVAL` (0.5 s) apart, `Retry-After` honoured.
 - A 429 that persists after retries counts as **rate-limited**, not failed. After `WORKDAY_429_BREAKER` (4) Workday companies are refused in one run, the rest are skipped for that run.
+- First run with this (2026-12-02 08:49): 10 smaller Workday sites answered; the 4 largest (Truist, Genuine Parts, Home Depot, Capital One) were refused, which tripped the breaker. So now the breaker counts only refusals **in a row** (a success resets it), and sites with more than 500 openings (was 2,000) are read through their tech/data/business/early-career job families only, which needs far fewer requests.
 - Rate-limited companies are listed in their own report section and tagged in the issue title. They don't count toward the failure threshold, so the run stays green and isn't repeated. Their last successful check time is kept, so when Workday answers again the window covers everything posted in between.
 
 ## Fixes after reviewing the first week of reports (2026-11-23)

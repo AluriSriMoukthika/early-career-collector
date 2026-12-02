@@ -36,7 +36,7 @@ MAX_AGE_HOURS = float(os.environ.get("MAX_AGE_HOURS", "24"))             # email
 EMAIL_CAP_PER_COMPANY = int(os.environ.get("EMAIL_CAP_PER_COMPANY", "10"))  # rows per company in the email
 SEEN_RETENTION_DAYS = int(os.environ.get("SEEN_RETENTION_DAYS", "120"))
 FETCH_WORKERS = int(os.environ.get("FETCH_WORKERS", "8"))                 # companies read in parallel (one request at a time each)
-WORKDAY_FOCUS_THRESHOLD = int(os.environ.get("WORKDAY_FOCUS_THRESHOLD", "2000"))  # bigger sites: relevant job families only
+WORKDAY_FOCUS_THRESHOLD = int(os.environ.get("WORKDAY_FOCUS_THRESHOLD", "500"))  # bigger sites: relevant job families only
 FOCUS_FAMILY = re.compile(r"information technology|\bit\b|technolog|\btech\b|data|analytic|engineer|software|digital|research|"
                           r"scien|cyber|security|product|finance|financial|corporate|business|strategy|innovation|automation|"
                           r"artificial|machine|quantitative|actuar|risk|intern|student|graduate|early|university|campus|"
@@ -215,7 +215,9 @@ def is_us(location, country=""):
 # ---- Workday politeness (2026-12-02: Workday started answering 429 Too Many Requests to GitHub's runners).
 # At most WORKDAY_CONCURRENCY Workday requests at once, at least WORKDAY_MIN_INTERVAL seconds apart,
 # browser-like headers, Retry-After honoured, and a circuit breaker: after WORKDAY_429_BREAKER companies are
-# refused in one run, the remaining Workday companies are not asked at all this run (no point hammering).
+# refused IN A ROW (no Workday success in between), the remaining Workday companies are not asked this run.
+# 2026-12-02: small Workday sites were still answered while the largest ones were refused, so a single success
+# resets the count, and sites over WORKDAY_FOCUS_THRESHOLD (500) openings are read through their focus families.
 WORKDAY_CONCURRENCY = int(os.environ.get("WORKDAY_CONCURRENCY", "2"))
 WORKDAY_MIN_INTERVAL = float(os.environ.get("WORKDAY_MIN_INTERVAL", "0.5"))
 WORKDAY_429_BREAKER = int(os.environ.get("WORKDAY_429_BREAKER", "4"))
@@ -254,7 +256,10 @@ def http_json(url, payload=None, timeout=40, retries=2):
                             time.sleep(wait)
                         _wd_state["last"] = time.monotonic()
                     with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hdr), timeout=timeout) as r:
-                        return json.load(r)
+                        out = json.load(r)
+                    with _wd_lock:
+                        _wd_state["refused"] = 0         # breaker counts refusals IN A ROW: a success resets it
+                    return out
             with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hdr), timeout=timeout) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
