@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-01",
+ "status": "INCOMPLETE - 92 of 245 sources failed. 'No new' applies only to the 153 sources that succeeded.",
+ "ok": 153,
+ "total": 245,
+ "failed": 92,
+ "new": 44,
+ "review": 0,
+ "other_software": 18,
+ "older": 1,
+ "baseline": 0,
+ "unclassified": 1,
+ "window_hours": 24.0,
+ "zero_job_warnings": 0,
+ "stamp": "2026-12-01_2000"
+}
