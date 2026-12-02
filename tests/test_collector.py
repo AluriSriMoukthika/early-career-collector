@@ -1124,9 +1124,11 @@ class TestWeekOneReviewFixes(TempState):
                   "UX/UI Design Intern", "MSAT Upstream Scientist", "Canada Indigenous Technology Apprenticeship Program"):
             self.assertEqual(rel.assess(dict(title=t, desc=TECH))["relevance"], "UNRELATED", t)
         self.assertEqual(rel.assess(dict(title="Data Intern", desc=TECH))["family"], "Analytics")
+        self.assertEqual(rel.assess(dict(title="Specialist Underwriter, Brokerage Management Liability (Cyber)",
+                                         desc="Underwrite cyber liability policies for brokerage clients."))["relevance"], "UNRELATED")
         for t in ("Software Engineer, Data Tooling", "Software Engineer, Data Warehouse Analytics"):
             self.assertEqual(rel.assess(dict(title=t, desc=TECH))["family"], "Data Engineering", t)
-        for t in ("Associate Engineer, Industrial Engineering", "Credit Policy & Governance Associate"):
+        for t in ("Associate Engineer, Industrial Engineering", "Credit Policy & Governance Associate", "Design Intern"):
             self.assertEqual(rel.assess(dict(title=t, desc=TECH))["relevance"], "UNRELATED", t)
         self.assertNotEqual(rel.assess(dict(title="Data Center Technician", desc=TECH))["family"], "Analytics")
 
@@ -1218,7 +1220,14 @@ class TestWorkdayRateLimit(TempState):
                 with self.assertRaises(c.RateLimited):
                     c.http_json("https://x.wd1.myworkdayjobs.com/wday/cxs/x/Site/jobs", {"limit": 1})
             calls = uo.call_count
-            with self.assertRaises(c.RateLimited):                  # breaker open: no request sent at all
+            with self.assertRaises(c.RateLimited):                  # breaker: one cool-down pause, then asks again
+                c.http_json("https://y.wd5.myworkdayjobs.com/wday/cxs/y/Site/jobs", {"limit": 1})
+            self.assertTrue(c._wd_state["cooled"]); self.assertGreater(uo.call_count, calls)
+            for _ in range(c.WORKDAY_429_BREAKER - 1):
+                with self.assertRaises(c.RateLimited):
+                    c.http_json("https://x.wd1.myworkdayjobs.com/wday/cxs/x/Site/jobs", {"limit": 1})
+            calls = uo.call_count
+            with self.assertRaises(c.RateLimited):                  # still refused after the pause: stop asking
                 c.http_json("https://y.wd5.myworkdayjobs.com/wday/cxs/y/Site/jobs", {"limit": 1})
             self.assertEqual(uo.call_count, calls)
             req = uo.call_args_list[0][0][0]
