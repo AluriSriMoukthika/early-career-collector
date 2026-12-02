@@ -9,7 +9,7 @@ Usage (inside GitHub Actions):
   python scripts/post_issue.py sample            # test issue for checking notifications
 Env: GITHUB_TOKEN, GITHUB_REPOSITORY, GITHUB_REPOSITORY_OWNER, GITHUB_SERVER_URL, GITHUB_RUN_ID
 """
-import datetime as dt, json, os, sys, urllib.request
+import datetime as dt, json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -26,9 +26,20 @@ def api(method, path, payload=None, token=None):
         "Authorization": f"Bearer {token or os.environ['GITHUB_TOKEN']}",
         "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
         "User-Agent": "early-career-collector"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        body = r.read()
-        return json.loads(body) if body else {}
+    for attempt in range(4):              # GitHub sometimes answers 5xx / secondary rate limit: retry, then give up
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                body = r.read()
+                return json.loads(body) if body else {}
+        except urllib.error.HTTPError as e:
+            if e.code not in (403, 429, 500, 502, 503, 504) or attempt == 3:
+                print(f"GitHub API {method} {path} failed: HTTP {e.code} {e.read()[:300]!r}")
+                raise
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt == 3:
+                print(f"GitHub API {method} {path} failed: {e}")
+                raise
+        time.sleep(10 * (attempt + 1))
 
 def truncate(body, link):
     if len(body) <= MAX_BODY:
@@ -56,6 +67,8 @@ def build_report_issue(date, repo, owner, run_url, server="https://github.com"):
         tag = " [RUN FAILED]"
     elif sm["failed"]:
         tag = f" [{sm['failed']} sources failed]"
+    if sm.get("rate_limited"):
+        tag += f" [{sm['rate_limited']} rate-limited]"
     title = f"{TITLE_PREFIX} {date} {stamp[-4:-2]}:{stamp[-2:]} - {sm['new']} new, {sm['review']} to review" + \
             (f", {sm['other_software']} other software" if sm.get("other_software") else "") + tag
     links = [f"Full list (CSV): {blob}/{stamp}.csv"]
@@ -122,7 +135,10 @@ def main(argv):
     issue = api("POST", f"/repos/{repo}/issues", {"title": title, "body": body, "assignees": [owner]})
     print(f"Created issue #{issue['number']}: {issue.get('html_url')}")
     if mode != "sample":
-        print(f"Closed {close_previous(repo, issue['number'])} earlier report issue(s)")
+        try:                                  # tidying old issues must never mark the run as failed
+            print(f"Closed {close_previous(repo, issue['number'])} earlier report issue(s)")
+        except Exception as e:
+            print(f"Could not close earlier report issues (will retry next run): {e}")
     return 0
 
 if __name__ == "__main__":
