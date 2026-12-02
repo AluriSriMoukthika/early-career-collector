@@ -5,7 +5,7 @@ set -uo pipefail
 cd "$(dirname "$0")/.."
 git config user.name  >/dev/null || git config user.name  "collector-bot"
 git config user.email >/dev/null || git config user.email "collector-bot@users.noreply.github.com"
-for p in state reports source_status.csv discovered_sources.csv US_Early_Careers_300_Companies.csv; do [ -e "$p" ] && git add "$p"; done
+for p in state reports source_status.csv discovered_sources.csv US_Early_Careers_300_Companies.csv job_postings.csv job_postings.xlsx; do [ -e "$p" ] && git add "$p"; done
 if git diff --cached --quiet; then
   echo "save_history: nothing to commit"; exit 0
 fi
