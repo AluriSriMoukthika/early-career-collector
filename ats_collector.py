@@ -13,7 +13,7 @@ Modes:
   verify    call every source once and write source_status.csv (OK / FAIL / UNTESTED)
   discover  probe Greenhouse/Lever/Ashby board names for companies not yet configured
 """
-import argparse, csv, datetime as dt, html, json, os, re, smtplib, sys, time
+import argparse, csv, datetime as dt, html, json, os, re, smtplib, sys, threading, time
 import urllib.error, urllib.parse, urllib.request
 from email.mime.text import MIMEText
 from pathlib import Path
@@ -27,6 +27,7 @@ SEEN = STATE / "seen_jobs.json"
 SRC_STATE = STATE / "sources_state.json"
 REPORTS = HERE / "reports"
 NY = ZoneInfo("America/New_York")
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 UA = {"User-Agent": "early-career-collector/2.0 (personal job search; contact via repo owner)",
       "Accept": "application/json"}
 WORKDAY_DETAIL_CAP = int(os.environ.get("WORKDAY_DETAIL_CAP", "150"))   # detail calls per source per run
@@ -48,7 +49,7 @@ COOP = re.compile(r"\bco-?op\b|\bcooperative education\b|\bco-operative\b", re.I
 SENIOR_TITLE = re.compile(
     r"\bsenior\b|\bsr\.?\b|\bstaff\b|\bprincipal\b|\blead\b|(?<!associate product )(?<!rotational product )\bmanager\b|\bdirector\b|\bhead of\b|\bvp\b|"
     r"\bvice president\b|\bchief\b|\barchitect\b|\bexpert\b|\bdistinguished\b|\bfellow\b(?!ship)|"
-    r"\bleader\b|\badvisor\b|\bsmts\b|\b(svp|avp|evp)\b|(?<!security )\bofficer\b(?! (development|leadership|training|candidate) program)|"
+    r"\bleader\b|\badvisor\b|\bsmts\b|\bmanaging\b|\bsupervisor\b|\bsupervising\b|\b(svp|avp|evp)\b|(?<!security )\bofficer\b(?! (development|leadership|training|candidate) program)|"
     r"\b(ii|iii|iv|v|2|3|4|5)\s*$|\b(engineer|developer|analyst|scientist|specialist|consultant)\s+(ii|iii|iv|ll|2|3|4)\b", re.I)
 # Strong early signals in titles
 TITLE_RULES = [
@@ -211,18 +212,67 @@ def is_us(location, country=""):
     return False
 
 # ============================================================== HTTP + fetchers
+# ---- Workday politeness (2026-12-02: Workday started answering 429 Too Many Requests to GitHub's runners).
+# At most WORKDAY_CONCURRENCY Workday requests at once, at least WORKDAY_MIN_INTERVAL seconds apart,
+# browser-like headers, Retry-After honoured, and a circuit breaker: after WORKDAY_429_BREAKER companies are
+# refused in one run, the remaining Workday companies are not asked at all this run (no point hammering).
+WORKDAY_CONCURRENCY = int(os.environ.get("WORKDAY_CONCURRENCY", "2"))
+WORKDAY_MIN_INTERVAL = float(os.environ.get("WORKDAY_MIN_INTERVAL", "0.5"))
+WORKDAY_429_BREAKER = int(os.environ.get("WORKDAY_429_BREAKER", "4"))
+_wd_sem = threading.BoundedSemaphore(max(1, WORKDAY_CONCURRENCY))
+_wd_lock = threading.Lock()
+_wd_state = {"last": 0.0, "refused": 0}
+
+class RateLimited(Exception):
+    """The site refused with 429 even after waiting; the source is skipped this run, not counted as failed."""
+
+def _is_workday(url):
+    return ".myworkdayjobs.com/" in url
+
+def _wd_reset():
+    _wd_state.update(last=0.0, refused=0)
+
 def http_json(url, payload=None, timeout=40, retries=2):
     data = json.dumps(payload).encode() if payload is not None else None
     hdr = dict(UA, **({"Content-Type": "application/json"} if data else {}))
+    wd = _is_workday(url)
+    if wd:
+        host = url.split("/")[2]
+        site = url.split("/wday/cxs/")[-1].split("/")[1] if "/wday/cxs/" in url else ""
+        hdr.update({"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9",
+                    "Origin": f"https://{host}", "Referer": f"https://{host}/{site}"})
+        if _wd_state["refused"] >= WORKDAY_429_BREAKER:
+            raise RateLimited("Workday is refusing requests (429) - skipped this run")
     last = None
     for attempt in range(retries + 1):
         try:
+            if wd:
+                with _wd_sem:
+                    with _wd_lock:
+                        wait = _wd_state["last"] + WORKDAY_MIN_INTERVAL - time.monotonic()
+                        if wait > 0:
+                            time.sleep(wait)
+                        _wd_state["last"] = time.monotonic()
+                    with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hdr), timeout=timeout) as r:
+                        return json.load(r)
             with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hdr), timeout=timeout) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code in (400, 401, 403, 404, 410):
                 raise
             last = e
+            if e.code == 429:
+                if attempt < retries:
+                    try:
+                        ra = float(e.headers.get("Retry-After") or 0)
+                    except (TypeError, ValueError):
+                        ra = 0
+                    time.sleep(min(30, max(ra, 8 * (attempt + 1))))
+                    continue
+                if wd:
+                    with _wd_lock:
+                        _wd_state["refused"] += 1
+                raise RateLimited(f"HTTP 429 Too Many Requests after {retries + 1} tries")
         except Exception as e:  # network error / timeout / bad JSON
             last = e
         if attempt < retries:              # pause only before an actual retry
@@ -480,7 +530,7 @@ def run(sources, now=None, fetch=None):
     today = now.date().isoformat()
     seen = load_json(SEEN, {})
     sstate = load_json(SRC_STATE, {})
-    res = dict(date=today, stamp=now.strftime("%Y-%m-%d_%H%M"), new=[], baseline=[], review=[], other_swe=[], unclassified=[], older=[], errors=[], warnings=[],
+    res = dict(date=today, stamp=now.strftime("%Y-%m-%d_%H%M"), new=[], baseline=[], review=[], other_swe=[], unclassified=[], older=[], errors=[], rate_limited=[], warnings=[],
                ok=0, total=len(sources), excluded={}, window_hours=MAX_AGE_HOURS)
     FOCUSED_SITES.clear()
     import concurrent.futures as cf
@@ -496,11 +546,18 @@ def run(sources, now=None, fetch=None):
         if s["ats"].lower() == "workday":
             return list(fetch_workday(s, seen_ids, now.date(), baseline=not st["baselined"]))
         return list(FETCHERS[s["ats"].lower()](s))
+    _wd_reset()
     with cf.ThreadPoolExecutor(max_workers=max(1, FETCH_WORKERS)) as ex:      # network in parallel ...
         futures = [ex.submit(get, it) for it in prepared]
     for (s, k, st, seen_ids), fut in zip(prepared, futures):                  # ... results processed in order
         try:
             jobs = fut.result()
+        except RateLimited as e:
+            # Not a broken source: the site asked us to slow down. last_ok_ts is kept, so when access returns
+            # the window widens to cover the gap and nothing posted in between is lost.
+            st["rate_limited_runs"] = st.get("rate_limited_runs", 0) + 1
+            res["rate_limited"].append(f"{s['company']} ({k})")
+            continue
         except Exception as e:
             st["consecutive_failures"] += 1
             st["last_error"] = f"{today}: {type(e).__name__}: {str(e)[:200]}"
@@ -519,6 +576,7 @@ def run(sources, now=None, fetch=None):
         res["window_hours"] = max(res["window_hours"], window)
         st.update(last_ok=today, last_ok_ts=now.isoformat(timespec="seconds"), consecutive_failures=0, last_job_count=len(jobs))
         st.pop("last_error", None)
+        st.pop("rate_limited_runs", None)
         res["ok"] += 1
         aggregator = s["ats"].lower() in AGGREGATORS
         first_time = not st["baselined"] and not aggregator     # lists are filtered by posting date instead
@@ -634,6 +692,10 @@ def run(sources, now=None, fetch=None):
 # ============================================================== reporting
 def status_line(res):
     failed = len(res["errors"])
+    rl = len(res.get("rate_limited", []))
+    if rl and not failed and res["ok"]:
+        return (f"PARTIAL - {rl} of {res['total']} sources were rate-limited (asked us to slow down) and will be "
+                f"caught up automatically; the other {res['ok']} were checked.")
     if res["ok"] == 0:
         return "RUN FAILED - no source could be checked. Results below are NOT a statement that nothing is open."
     if failed:
@@ -741,6 +803,10 @@ def write_report(res):
              [f"- +{v} more {k} roles in today's CSV" for k, v in sorted(hidden.items(), key=lambda x: -x[1])]
     if res["errors"]:
         L += ["", "## Sources that FAILED (not checked this run)", ""] + [f"- {e}" for e in res["errors"]]
+    if res.get("rate_limited"):
+        L += ["", f"## Rate-limited this run ({len(res['rate_limited'])}) - not failed",
+              "These sites answered 'Too Many Requests'. They are retried next run, and once they answer again the check "
+              "covers everything posted while they were unavailable.", ""] + [f"- {e}" for e in res["rate_limited"]]
     if res["warnings"]:
         L += ["", "## Warnings", ""] + [f"- {w}" for w in res["warnings"]]
     if res["unclassified"]:
@@ -774,7 +840,7 @@ def write_report(res):
         (REPORTS / f"baseline-{st}.md").write_text("\n".join(B) + "\n")
     # machine-readable summary used by scripts/post_issue.py
     (REPORTS / f"{st}-summary.json").write_text(json.dumps(dict(
-        date=d, status=status_line(res), ok=res["ok"], total=res["total"], failed=len(res["errors"]),
+        date=d, status=status_line(res), ok=res["ok"], total=res["total"], failed=len(res["errors"]), rate_limited=len(res.get("rate_limited", [])),
         new=len(res["new"]), review=len(res["review"]), other_software=len(res.get("other_swe", [])), older=len(res.get("older", [])),
         baseline=len(res["baseline"]), unclassified=len(res["unclassified"]), window_hours=win,
         zero_job_warnings=sum(1 for w in res["warnings"] if "returned 0 jobs" in w), stamp=st), indent=1))

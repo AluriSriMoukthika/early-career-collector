@@ -16,7 +16,7 @@ FAMILIES = [  # (family, title regex) - first match wins
     ("Computer Vision", r"computer vision|\bcv engineer|perception|imaging (engineer|scientist)|vision (engineer|scientist|research)"),
     ("Machine Learning / AI", r"machine learning|\bml\b|mlops|\bai\b|a\.i\.|artificial intelligence|generative|gen ?ai|\bllm|agentic|deep learning|\bnlp\b|natural language"),
     ("Data Science", r"data scien|applied scien|decision scien|quantitative (researcher|analyst)|statistician"),
-    ("Data Engineering", r"data engineer|analytics engineer|data platform|\betl\b|big data|database (engineer|developer|administrator)|data (architect|infrastructure)"),
+    ("Data Engineering", r"data engineer|(software|backend|platform) engineer.{0,25}\bdata\b|data (tooling|warehous|pipelines?)|analytics engineer|data platform|\betl\b|big data|database (engineer|developer|administrator)|data (architect|infrastructure)"),
     ("AI Automation", r"intelligent automation|\brpa\b|automation (engineer|developer)|process automation"),
     ("Digital Transformation", r"digital transformation|technology transformation|digital (analyst|engineer|product)"),
     ("Research", r"research (scientist|engineer|associate|assistant|analyst|fellow)"),
@@ -44,7 +44,7 @@ UNRELATED_TITLE = re.compile(
     r"process integration|equipment engineer|\btpm\b|total productive|yield enhancement|tapeout|bio ?process|upstream|downstream|"
     r"\bmsat\b|actuar|marketing campaign|deal pricing|manufacturing facilitator|change consultant|\bux\b|\bui\b|designer|treasury|"
     r"patient safety|forensic|materials (&|and) processes|go-to-market|\bgtm\b|commercial excellence|shareholder|client portfolio|"
-    r"product office|\blms\b|data entry|abuse analyst|trust (&|and) safety|apprenticeship|calibration", re.I)
+    r"product office|\blms\b|data entry|industrial engineer|credit policy|capital engineer|abuse analyst|trust (&|and) safety|apprenticeship|calibration", re.I)
 IT_TECHNICIAN = re.compile(r"\b(it|computer|network|data ?center|software|systems?) technician", re.I)
 
 SKILLS = {

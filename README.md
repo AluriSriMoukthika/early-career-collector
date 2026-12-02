@@ -84,6 +84,12 @@ Each entry shows the title, company, location, employment type, category, career
 
 GitHub pauses scheduled workflows in repos with no activity for 60 days. The daily history commit counts as activity, so this won't happen as long as runs keep succeeding.
 
+## Workday rate limiting (2026-12-02)
+- From the evening of 2026-12-01, Workday answered **429 Too Many Requests** to every request from GitHub's runners, so about 90 Workday companies could not be checked. Because more than 25% of sources "failed", each check was marked failed: GitHub emailed "run failed" and re-ran the slot.
+- Workday requests now: browser-like headers, at most `WORKDAY_CONCURRENCY` (2) at a time, at least `WORKDAY_MIN_INTERVAL` (0.5 s) apart, `Retry-After` honoured.
+- A 429 that persists after retries counts as **rate-limited**, not failed. After `WORKDAY_429_BREAKER` (4) Workday companies are refused in one run, the rest are skipped for that run.
+- Rate-limited companies are listed in their own report section and tagged in the issue title. They don't count toward the failure threshold, so the run stays green and isn't repeated. Their last successful check time is kept, so when Workday answers again the window covers everything posted in between.
+
 ## Fixes after reviewing the first week of reports (2026-11-23)
 - **Location:** a location part naming another country or a foreign city is never US. This fixes "Pune (Mississippi Building)" and "Vancouver, 510 W. Georgia St".
 - **Seniority:** titles with *Leader*, *Advisor* or *Officer* are excluded (e.g. Citi and State Street "Officer" roles, "Chapter Leader").

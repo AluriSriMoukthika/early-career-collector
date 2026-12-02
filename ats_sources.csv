@@ -53,7 +53,7 @@ IXL Learning,greenhouse,ixllearning,,,1,WORKING,117,2026-11-10 (browser),found b
 Uber Freight,greenhouse,uberfreight,,,1,WORKING,92,2026-11-10 (browser),found by name probe; board name matched company
 Plaid,ashby,plaid,,,1,WORKING,142,2026-11-10 (browser),found by name probe; company named in postings
 Snowflake,ashby,snowflake,,,1,WORKING,373,2026-11-10 (browser),found by name probe; company named in postings
-Cursor (Anysphere),ashby,cursor,,,1,WORKING,115,2026-11-10 (browser),found by name probe; company named in postings
+Cursor (Anysphere),ashby,cursor,,,0,FAILED,115,2026-11-10 (browser),Ashby board removed (HTTP 404 on every check since 2026-11-29); disabled 2026-12-02. Cursor roles still arrive via the SimplifyJobs lists.
 Federal Reserve Bank of Atlanta,workday,rb,rb.wd5.myworkdayjobs.com,FRS,1,UNTESTED,,,"URL from search (official FRS careers site, all Reserve Banks); Atlanta roles appear via location"
 Florence Healthcare,greenhouse,florencehealthcare,,,1,UNTESTED,,,Greenhouse board seen in search
 Truist,workday,truist,truist.wd1.myworkdayjobs.com,Careers,1,UNTESTED,1374,2026-11-15 (discover on GitHub),Atlanta-area; tenant = company name
@@ -196,7 +196,7 @@ Miro,ashby,miro,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched 
 ClickUp,ashby,clickup,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched company
 Khan Academy,greenhouse,khanacademy,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched company
 Instructure,ashby,instructure,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched company
-Thoughtworks,greenhouse,thoughtworks,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched company
+Thoughtworks,greenhouse,thoughtworks,,,0,FAILED,,,Greenhouse board removed (HTTP 404 on every check since 2026-11-24); disabled 2026-11-25
 Optiver,greenhouse,optiver,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched company
 Jump Trading,greenhouse,jumptrading,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched company
 Tower Research Capital,greenhouse,towerresearchcapital,,,1,UNTESTED,,,found by discover 2026-11-16; board name matched company
@@ -250,3 +250,50 @@ American Institutes for Research,greenhouse,americaninstitutesforresearch,,,1,UN
 Western Union,greenhouse,westernunion,,,1,UNTESTED,,,found by discover 2026-11-17; board name matched company
 OpenGov,ashby,opengov,,,1,UNTESTED,,,found by discover 2026-11-17; board name matched company
 Pariveda Solutions,ashby,pariveda,,,1,UNTESTED,,,found by discover 2026-11-17; board name matched company
+Reply (Atlanta),lever,reply,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Further,greenhouse,further,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Veeam Software (Alpharetta),greenhouse,veeamsoftware,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Innodata,lever,innodata,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Actian,lever,actian,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+XPENG Motors (US),greenhouse,xpengmotors,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+StepStone Group,greenhouse,stepstone,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+DiDi Global (US),greenhouse,didi,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Beacon AI,ashby,beaconai,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+RoboForce,greenhouse,roboforce,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+OneImaging,greenhouse,oneimaging,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+ID.me,greenhouse,idme,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Meshy,ashby,meshy,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Toshiba Global Commerce Solutions,greenhouse,toshibaglobalcommercesolutions,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Analytic Partners,lever,analyticpartners,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+PMG,greenhouse,pmg,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Aquatic Capital Management,greenhouse,aquaticcapitalmanagement,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+iSpot.tv,greenhouse,ispottv,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+CarGurus,greenhouse,cargurus,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+The Trade Desk,greenhouse,thetradedesk,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Figure,greenhouse,figure,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+NewsBreak,greenhouse,newsbreak,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Walleye Capital,greenhouse,walleyecapital,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+WebFX,ashby,webfx,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+RF-SMART,greenhouse,rfsmart,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Quora,ashby,quora,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Perpay,greenhouse,perpay,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Xaira Therapeutics,greenhouse,xairatherapeutics,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Tenstorrent,greenhouse,tenstorrent,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+SentiLink,ashby,sentilink,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Major League Baseball,greenhouse,majorleaguebaseball,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Allegiant Air,lever,allegiantair,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Fervo Energy,greenhouse,fervoenergy,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Capco,greenhouse,capco,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Upstart,greenhouse,upstart,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Vestmark,greenhouse,vestmark,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Aledade,lever,aledade,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Commure,ashby,commure,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+SambaNova Systems,greenhouse,sambanovasystems,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+PathAI,greenhouse,pathai,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Abacus Insights,greenhouse,abacusinsights,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Neuralink,greenhouse,neuralink,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+EarnIn,greenhouse,earnin,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+BillionToOne,greenhouse,billiontoone,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Upbound Group,greenhouse,upbound,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+Canonical,greenhouse,canonical,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
+The Nuclear Company,greenhouse,thenuclearcompany,,,1,UNTESTED,,,found by discover 2026-11-23; checked 2026-11-25
