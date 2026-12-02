@@ -1,4 +1,4 @@
-import contextlib, csv, datetime as dt, io, json, re, time, os, subprocess, sys, tempfile, unittest
+import contextlib, csv, datetime as dt, io, json, re, time, os, subprocess, sys, tempfile, unittest, urllib.error
 from pathlib import Path
 from unittest import mock
 from zoneinfo import ZoneInfo
@@ -1114,7 +1114,8 @@ class TestWeekOneReviewFixes(TempState):
     def test_mid_level_corporate_titles_are_excluded(self):
         for t in ("Apps Dev Intmd Programmer Analyst - Officer", "Chapter Leader, Trading",
                   "Data Science Leader, B2B Marketing", "Software Engineering Advisor - Remote",
-                  "Software Engineering SMTS", "Full Stack Java Developer, AVP", "Product Developer, SVP, New York"):
+                  "Software Engineering SMTS", "Full Stack Java Developer, AVP", "Product Developer, SVP, New York",
+                  "Managing Engineer, Web Application Firewall", "Manufacturing Software Integration Supervisor"):
             self.assertEqual(c.classify(J(t))[0], "EXCLUDED", t)
         self.assertNotEqual(c.classify(J("Software Engineer Intern - Leadership Development Program"))[0], "EXCLUDED")
 
@@ -1123,6 +1124,10 @@ class TestWeekOneReviewFixes(TempState):
                   "UX/UI Design Intern", "MSAT Upstream Scientist", "Canada Indigenous Technology Apprenticeship Program"):
             self.assertEqual(rel.assess(dict(title=t, desc=TECH))["relevance"], "UNRELATED", t)
         self.assertEqual(rel.assess(dict(title="Data Intern", desc=TECH))["family"], "Analytics")
+        for t in ("Software Engineer, Data Tooling", "Software Engineer, Data Warehouse Analytics"):
+            self.assertEqual(rel.assess(dict(title=t, desc=TECH))["family"], "Data Engineering", t)
+        for t in ("Associate Engineer, Industrial Engineering", "Credit Policy & Governance Associate"):
+            self.assertEqual(rel.assess(dict(title=t, desc=TECH))["relevance"], "UNRELATED", t)
         self.assertNotEqual(rel.assess(dict(title="Data Center Technician", desc=TECH))["family"], "Analytics")
 
     def test_clearance_titles_and_cleared_only_employers_excluded(self):
@@ -1195,3 +1200,47 @@ class TestSoftwareOnlyWithAI(TempState):
     def test_switch_off_keeps_all_software(self):
         with mock.patch.object(rel, "SWE_REQUIRE_AI", False):
             self.assertEqual(rel.assess(dict(title="Software Engineer I", desc=self.PLAIN))["relevance"], "MATCH")
+
+
+class TestWorkdayRateLimit(TempState):
+    """2026-12-02: Workday answered 429 to every request from GitHub's runners."""
+    WD = dict(company="Truist", ats="workday", slug="truist", wd_host="truist.wd1.myworkdayjobs.com", wd_site="Careers")
+    GH = dict(company="A", ats="greenhouse", slug="a")
+
+    def _429(self, *a, **k):
+        import io
+        raise urllib.error.HTTPError(a[0].full_url, 429, "Too Many Requests", {"Retry-After": "1"}, io.BytesIO(b""))
+
+    def test_429_becomes_rate_limited_after_retries_and_breaker_stops_asking(self):
+        c._wd_reset()
+        with mock.patch.object(c.urllib.request, "urlopen", side_effect=self._429) as uo, mock.patch.object(c.time, "sleep"):
+            for _ in range(c.WORKDAY_429_BREAKER):
+                with self.assertRaises(c.RateLimited):
+                    c.http_json("https://x.wd1.myworkdayjobs.com/wday/cxs/x/Site/jobs", {"limit": 1})
+            calls = uo.call_count
+            with self.assertRaises(c.RateLimited):                  # breaker open: no request sent at all
+                c.http_json("https://y.wd5.myworkdayjobs.com/wday/cxs/y/Site/jobs", {"limit": 1})
+            self.assertEqual(uo.call_count, calls)
+            req = uo.call_args_list[0][0][0]
+            self.assertIn("Mozilla", req.get_header("User-agent")); self.assertEqual(req.get_header("Origin"), "https://x.wd1.myworkdayjobs.com")
+        c._wd_reset()
+
+    def test_rate_limited_source_is_not_failed_and_catches_up_later(self):
+        c.run([self.WD, self.GH], self.now, fetch=lambda s, seen: [])                       # baseline both
+        def flaky(s, seen):
+            if s["ats"] == "workday":
+                raise c.RateLimited("HTTP 429")
+            return []
+        r = c.run([self.WD, self.GH], self.now + dt.timedelta(hours=3), fetch=flaky)
+        self.assertEqual(r["errors"], []); self.assertEqual(r["rate_limited"], ["Truist (workday:truist)"])
+        self.assertTrue(c.status_line(r).startswith("PARTIAL"))
+        md = c.write_report(r)
+        self.assertIn("## Rate-limited this run (1) - not failed", md)
+        sm = json.loads((self.tmp / f"reports/{r['stamp']}-summary.json").read_text())
+        self.assertEqual((sm["failed"], sm["rate_limited"]), (0, 1))
+        # access returns a day later: a job posted while Workday was refusing is still picked up (window widened)
+        later = self.now + dt.timedelta(hours=40)
+        job = dict(J("Data Analyst I", jid=9), posted_ts=(later - dt.timedelta(hours=30)).isoformat())
+        r2 = c.run([self.WD, self.GH], later, fetch=lambda s, seen: [job] if s["ats"] == "workday" else [])
+        self.assertEqual([n["title"] for n in r2["new"]], ["Data Analyst I"])
+        self.assertGreaterEqual(r2["window_hours"], 40)
