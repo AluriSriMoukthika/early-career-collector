@@ -1225,6 +1225,23 @@ class TestWorkdayRateLimit(TempState):
             self.assertIn("Mozilla", req.get_header("User-agent")); self.assertEqual(req.get_header("Origin"), "https://x.wd1.myworkdayjobs.com")
         c._wd_reset()
 
+    def test_breaker_counts_only_refusals_in_a_row(self):
+        c._wd_reset()
+        ok = mock.MagicMock(); ok.__enter__.return_value = io.BytesIO(b'{"total": 0, "jobPostings": []}')
+        seq = [self._429] * 3 * (c.WORKDAY_429_BREAKER - 1)            # 3 tries per refused company
+        calls = iter(seq + [lambda *a, **k: ok] + [self._429] * 3)
+        with mock.patch.object(c.urllib.request, "urlopen", side_effect=lambda *a, **k: next(calls)(*a, **k)), \
+             mock.patch.object(c.time, "sleep"):
+            for _ in range(c.WORKDAY_429_BREAKER - 1):
+                with self.assertRaises(c.RateLimited):
+                    c.http_json("https://x.wd1.myworkdayjobs.com/wday/cxs/x/S/jobs", {})
+            self.assertEqual(c.http_json("https://y.wd1.myworkdayjobs.com/wday/cxs/y/S/jobs", {}), {"total": 0, "jobPostings": []})
+            self.assertEqual(c._wd_state["refused"], 0)                 # success reset the count
+            with self.assertRaises(c.RateLimited):                      # next refusal: asked, not skipped by breaker
+                c.http_json("https://z.wd1.myworkdayjobs.com/wday/cxs/z/S/jobs", {})
+            self.assertEqual(c._wd_state["refused"], 1)
+        c._wd_reset()
+
     def test_rate_limited_source_is_not_failed_and_catches_up_later(self):
         c.run([self.WD, self.GH], self.now, fetch=lambda s, seen: [])                       # baseline both
         def flaky(s, seen):
