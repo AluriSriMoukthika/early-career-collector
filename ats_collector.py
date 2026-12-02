@@ -223,7 +223,8 @@ WORKDAY_MIN_INTERVAL = float(os.environ.get("WORKDAY_MIN_INTERVAL", "0.5"))
 WORKDAY_429_BREAKER = int(os.environ.get("WORKDAY_429_BREAKER", "4"))
 _wd_sem = threading.BoundedSemaphore(max(1, WORKDAY_CONCURRENCY))
 _wd_lock = threading.Lock()
-_wd_state = {"last": 0.0, "refused": 0}
+_wd_state = {"last": 0.0, "refused": 0, "cooled": False}
+WORKDAY_COOLDOWN = float(os.environ.get("WORKDAY_COOLDOWN", "60"))   # one pause per run before giving up on Workday
 
 class RateLimited(Exception):
     """The site refused with 429 even after waiting; the source is skipped this run, not counted as failed."""
@@ -232,7 +233,7 @@ def _is_workday(url):
     return ".myworkdayjobs.com/" in url
 
 def _wd_reset():
-    _wd_state.update(last=0.0, refused=0)
+    _wd_state.update(last=0.0, refused=0, cooled=False)
 
 def http_json(url, payload=None, timeout=40, retries=2):
     data = json.dumps(payload).encode() if payload is not None else None
@@ -244,7 +245,13 @@ def http_json(url, payload=None, timeout=40, retries=2):
         hdr.update({"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9",
                     "Origin": f"https://{host}", "Referer": f"https://{host}/{site}"})
         if _wd_state["refused"] >= WORKDAY_429_BREAKER:
-            raise RateLimited("Workday is refusing requests (429) - skipped this run")
+            with _wd_lock:                       # first time: pause once (all Workday threads wait), then carry on
+                if _wd_state["refused"] >= WORKDAY_429_BREAKER and not _wd_state["cooled"]:
+                    print(f"Workday refused {_wd_state['refused']} sites in a row - pausing {WORKDAY_COOLDOWN:.0f}s")
+                    time.sleep(WORKDAY_COOLDOWN)
+                    _wd_state.update(refused=0, cooled=True, last=time.monotonic())
+            if _wd_state["refused"] >= WORKDAY_429_BREAKER:
+                raise RateLimited("Workday is refusing requests (429) - skipped this run")
     last = None
     for attempt in range(retries + 1):
         try:

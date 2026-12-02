@@ -44,7 +44,7 @@ UNRELATED_TITLE = re.compile(
     r"process integration|equipment engineer|\btpm\b|total productive|yield enhancement|tapeout|bio ?process|upstream|downstream|"
     r"\bmsat\b|actuar|marketing campaign|deal pricing|manufacturing facilitator|change consultant|\bux\b|\bui\b|designer|treasury|"
     r"patient safety|forensic|materials (&|and) processes|go-to-market|\bgtm\b|commercial excellence|shareholder|client portfolio|"
-    r"product office|\blms\b|data entry|industrial engineer|credit policy|capital engineer|abuse analyst|trust (&|and) safety|apprenticeship|calibration", re.I)
+    r"product office|\blms\b|data entry|underwrit|\bdesign (intern|associate|co-?op)\b|graphic design|industrial engineer|credit policy|capital engineer|abuse analyst|trust (&|and) safety|apprenticeship|calibration", re.I)
 IT_TECHNICIAN = re.compile(r"\b(it|computer|network|data ?center|software|systems?) technician", re.I)
 
 SKILLS = {
