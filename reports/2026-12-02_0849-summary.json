@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-02",
+ "status": "PARTIAL - 80 of 290 sources were rate-limited (asked us to slow down) and will be caught up automatically; the other 210 were checked.",
+ "ok": 210,
+ "total": 290,
+ "failed": 0,
+ "rate_limited": 80,
+ "new": 0,
+ "review": 0,
+ "other_software": 0,
+ "older": 0,
+ "baseline": 171,
+ "unclassified": 14,
+ "window_hours": 24.0,
+ "zero_job_warnings": 0,
+ "stamp": "2026-12-02_0849"
+}
