@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-03",
+ "status": "OK - all 290 sources checked.",
+ "ok": 290,
+ "total": 290,
+ "failed": 0,
+ "rate_limited": 0,
+ "new": 4,
+ "review": 6,
+ "other_software": 13,
+ "older": 0,
+ "baseline": 0,
+ "unclassified": 1,
+ "window_hours": 24.0,
+ "zero_job_warnings": 0,
+ "stamp": "2026-12-03_0800"
+}
