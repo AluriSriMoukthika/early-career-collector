@@ -1,4 +1,301 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-03 14:00,Needs review,The Home Depot,Cybersecurity Analyst - PII Compliance (Remote),GEORGIA - VIRTUAL - GA01,Georgia,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-03,https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Cybersecurity-Analyst---PII-Compliance--Remote-_Req199988,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-03,"With a career at The Home Depot, you can be yourself and also be part of something bigger. 
+
+ Position Purpose: 
+ The Home Depot is looking to hire a Cybersecurity Analyst to support cybersecurity compliance, audit readiness, and technical control assessments. This role will partner closely with engineering and system teams to evaluate technical evidence, identify gaps, and help ensure security controls meet regulatory and industry standards.
+
+ Preferred Qualifications: 
+ • Hands-on technical evidence experience: demonstrated ability to collect, interpret, and validate technical evidence (e.g., system configurations, control artifacts, architecture diagrams, security test results) to support compliance/control assessments.
+• Experience working with regulated or compliance-driven environments, including support for frameworks or regulations such as CPRA/CCPA, NIST, ISO, or similar standards.
+• Audit/compliance delivery exposure: experience supporting audit readiness activities that require evidence quality, defensibility, and repeatable documentation (e.g., sample-based testing, evidence availability/retention expectations, walkthrough support).
+• Technical communication with engineers: proven ability to work directly with engineering/system owners to request and clarify technical evidence, reconcile gaps (missing diagrams, missing scan records), and drive follow-ups to completion.
+• Bachelor’s degree in Cybersecurity, Information Technology, Information Systems, Computer Science, or a related field.
+• CompTIA Security+ (or equivalent).
+• Strong proficiency with Microsoft Excel.
+
+ Key Responsibilities: 
+ • 30% Analysis - Perform data gathering, synthesis, and develop solutions; Leverage department standards to achieve results
+• 30% Collaborate - Partner with teams to identify trends and resolve problems
+• 40% Drive Execution - Evaluate information and provide recommendations based on findings
+
+ Direct Manager/Direct Reports: 
+ • This Position typically reports to Manager or Sr. Manager
+• This Position has 0 Direct Reports
+
+ Travel Requirements: 
+ • Typically requires overnight travel less than 10% of the time.
+
+ Physical Requirements: 
+ • Most of the time is spent sitting in a comfortable position and there is frequent opportunity to move about. On rare occasions there may be a need to move or lift light articles.
+
+ Working Conditions: 
+ • Located in a comfortable indoor area. Any unpleasant conditions would be infrequent and not objectionable. 
+
+ Minimum Qualifications: 
+ • Must be eighteen years of age or older.
+• Must be legally permitted to work in the United States.
+
+ Minimum Education: 
+ • The knowledge, skills and abilities typically acquired through the completion of a bachelor's degree program or equivalent degree in a field of study related to the job.
+
+ Minimum Years of Work Experience: 
+ • 0-2
+
+ Competencies: 
+ • Action Oriented
+• Collaborates
+• Communicates Effectively
+• Customer Focus
+• Drives Results
+
+ For California, Colorado, Connecticut, Rhode Island, Nevada, New York City, Ithaca (NY), Westchester County (NY), and Washington residents: 
+
+The pay range for this position is between $80,000.00 - $120,000.00"
+2026-12-03 14:00,Needs review,SpaceX,Network Operations Engineer (Starlink Mobile),"Redmond, WA",United States,Regular,Entry-Level,Other technical,2+ yrs required,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-12-03,https://boards.greenhouse.io/spacex/jobs/8970732002?gh_jid=8970732002,"title not specific, but the work is technical: Python, SQL, agentic AI, statistics, data analysis, data visualization",requires 2 yrs experience; work-authorization wording needs review,saved,2026-12-03,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. NETWORK OPERATIONS ENGINEER (STARLINK MOBILE) Starlink is the world’s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. Starlink Mobile extends that network to unmodified LTE phones through mobile network operator partnerships. We’ve only begun to scratch the surface of Starlink’s potential global impact and are looking for best-in-class engineers and operators to help develop the systems that enable providing service in new markets and even greater system performance and growth potential. As an Operations Development Engineer on the Starlink Mobile partnership team, you will engineer the operational systems and processes used to support LTE partner networks as they scale global operations. You will collaborate with multiple departments while developing and owning the data pipelines, monitoring and alerting.&nbsp; You will drive these processes from proposal to testing to deployment to support. A successful Network Operations Engineer will be able to develop these tools while also engaging with partnerships and triaging network issues – ultimately reducing manual intervention and network downtime to a minimum. Successful engineers will also be able to drive communication and live bridges with partners as needed while assisting technicians with tickets and triage. RESPONSIBILITIES: Build endpoints or other collaborative work dealing with customer facing tools Build ETLs and data pipelines Own alert implementation and telemetry plumbing Own mapping tables and KPI formula versioning Maintain operational procedures Assist technicians with tickets and triage; own structured RCA, operations dashboards, and change-impact analysis Drive communication and live bridges with partners should the need arise Build AI agents that will help the partnership and pre-sales technical team Automate Tier 1: ticket enrichment, end-to-end log analysis, KPI metric diagnosis, and partner notification templates BASIC QUALIFICATIONS: Bachelor’s degree in a STEM discipline; OR 2+ years of professional experience in software development or data analysis in lieu of a degree Experience utilizing SQL for data analysis Experience with Python PREFERRED SKILLS AND EXPERIENCE: 2+ years of experience developing software, analysis, processes, or projects in a rapidly changing, highly demanding environment, with the ability to run these projects independently Experience owning production health of APIs/endpoints, data pipelines, or operational platforms Experience implementing alerts, telemetry, and operational automation Experience building or operating AI agents or similar automation for technical support or pre-sales workflows Strong design and problem-solving skills, with a focus on operations at scale Proficiency with statistics, data analysis, data visualization, and cost-benefit analysis Understand data engineering and the design and implementation of systems used for collecting, storing, and analyzing large volumes of data Experience with operational open-source technologies such as Prometheus, Grafana, PostgreSQL, Spark SQL, PowerBI, Jupyter, Datahub, and AirFlow Ability to work cross-functionally with operations, engineering, partnership, and pre-sales teams Experience creating detailed documentation and procedures from scratch Experience optimizing and automating operational processes and workflows Experience with end-to-end log analysis and KPI metric diagnosis Experience with C# Experience supporting LTE networks at an operator, vendor, or satellite provider Experience working within complex software-defined networking (SDN) and/or network function virtualization (NFV) environments ADDITIONAL REQUIREMENTS: Must be able to participate in on-call rotation to support critical operations as needed COMPENSATION AND BENEFITS: Pay Range: Level 1: $105,000.00 - $145,000.00 Level 2: $120,000.00 - $175,000.00 Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees in Washington State accrue paid sick time in compliance with state and federal law. Company shuttles are offered to employees for roundtrip travel from select Seattle locations to the SpaceX Redmond office Monday to Friday. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;"
+2026-12-03 14:00,Needs review,SentiLink,Fraud Intelligence Analyst,United States,United States,FullTime,Entry-Level,Other technical,2+ yrs required,Not stated,Not stated (unverified),2026-12-03,https://jobs.ashbyhq.com/sentilink/5f0acd76-011e-448a-bd75-ddd48463d83c,"title not specific; some technical skills: Python, SQL, Go/Rust/C#",requires 2 yrs experience; relevance uncertain,saved,2026-12-03,"SentiLink https://www.sentilink.com/ helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details.
+
+At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them.
+
+We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the Forbes Fintech 50 https://www.forbes.com/companies/sentilink/?list=fintech50 and as a 2026 FICO Industry Vanguard Decision Award Winner https://www.businesswire.com/news/home/20260330439998/en/SentiLink-Named-a-2026-FICO-Industry-Vanguard-Decision-Award-Winner-for-Leadership-in-Identity-Theft-Detection. We were also the first company to go live https://resources.sentilink.com/blog/sentilink-makes-history-as-first-ecbsv-provider with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've testified before the U.S. Congress https://resources.sentilink.com/media/dr.-david-maimons-congressional-testimony-on-emerging-fraud-threats-and-the-evolving-fraud-landscape on the future of identity.
+
+We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fully remote to in-office. We are a digital-first company with strong collaboration across the U.S. and India, and we meet in person regularly to build relationships. We have offices in Austin, San Francisco, New York City, Seattle (Bellevue), Los Angeles, and Chicago in the U.S., and in Gurugram (Delhi) and Bengaluru in India.
+
+
+
+
+ROLE:
+
+The Fraud Intelligence Team (FIT) Analyst plays a central role in how SentiLink understands and combats fraud in production.
+
+This role is designed for high-slope individuals who want to build a deep understanding of fraud, product, and how a fraud company actually operates. The pace is high, the exposure is broad, and the expectation is that you actively lean into the work to accelerate your own development.
+
+FIT sits at the intersection of fraud investigation, product development, and revenue. The work directly shapes how our models evolve, how we explain fraud to customers, and how we win and expand deals.
+
+Strong performers use this role to build real operating context and then take on increasing ownership, either within FIT or in adjacent functions such as Product, Data Science, Solutions, or GTM.
+
+
+
+
+RESPONSIBILITIES:
+
+ - Investigate and label fraud cases at scale, developing strong judgment on ambiguous and edge scenarios
+
+ - Translate frontline casework into actionable insights for Product and Data Science (feature gaps, model behavior, new data validation)
+
+ - Identify and quantify emerging fraud patterns, including business impact (e.g., loss avoided, attack vectors)
+
+ - Support revenue workflows by turning fraud analysis into clear narratives for partners
+
+ - Participate in live cross-functional workflows (Product, Data Science, Solutions, GTM) and contribute where useful
+
+ - Build deep domain expertise through high-volume repetition, feedback, and continuous refinement of judgment
+
+ - Own targeted analyses or projects that improve detection, workflows, or insight generation
+
+ - Act as a bridge between frontline fraud signals and business decisions, ensuring insights are translated into action
+
+
+
+
+REQUIREMENTS:
+
+ - 2-3 years of experience in fraud, risk, or a related analytical field
+
+ - Strong analytical judgment and attention to detail
+
+ - Demonstrated willingness to take on high volume, high-ambiguity work and improve quickly through repetition
+
+ - Clear evidence of learning velocity (e.g., taking on new domains, tools, or responsibilities over time)
+
+ - Strong written and verbal communication skills
+
+ - Comfortable operating in an environment with high exposure and few rigid boundaries
+
+ - SQL or Python experience strongly preferred
+
+
+
+
+COMPENSATION:
+
+$110,000-$120,000/year + equity + benefits
+
+
+
+
+PERKS:
+
+ - Employer paid group health insurance for you and your dependents
+
+ - 401(k) plan with employer match (or equivalent for non US-based roles)
+
+ - Flexible paid time off
+
+ - Regular company-wide in-person events
+
+ - Home office stipend, and more!
+
+
+
+
+CORPORATE VALUES:
+
+ - Follow Through
+
+ - Deep Understanding
+
+ - Whatever It Takes
+
+ - Do Something Smart"
+2026-12-03 14:00,Needs review,RTX,HACM Development Systems Engineering (SE) IPTL (Open),US-AZ-TUCSON-807 ~ 1151 E Hermans Rd ~ BLDG 807,United States,Full time,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-03,https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/HACM-Development-Systems-Engineering--SE--IPTL--Open-_01892887,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-03,"Date Posted: 
+2026-12-03
+
+ Country: 
+United States of America
+
+ Location: 
+US-AZ-TUCSON-807 ~ 1151 E Hermans Rd ~ BLDG 807
+
+ Position Role Type: 
+Onsite
+
+ U.S. Citizen, U.S. Person, or Immigration Status Requirements: 
+Active and transferable U.S. government issued security clearance is required prior to start date.​ U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance​
+
+ Security Clearance Type: 
+Secret - Current
+
+ Security Clearance Status: 
+Active and existing security clearance required on day 1 
+
+ At RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world’s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. 
+
+ Raytheon brings the strength of more than 100 years of experience and renowned engineering expertise to meet the needs of today’s mission and stay ahead of tomorrow’s threat. We deliver solutions that help our nation and allies defend freedoms and deter aggression, creating a safer, more secure world. Join us and help shape the future of aerospace and defense.
+
+ The Advanced Technologies (AT) SBU focuses on rapid development of emerging technology. The AT SBU Engineering Execution organization is seeking a Senior Principal Engineer, Systems Engineering - Systems Engineering (SE) Integrated Product Team Lead (IPTL) for the Hypersonic Attack Cruise Missile (HACM) Development program.
+
+ The Systems Engineering (SE) IPTL for HACM Development will support a critical capability development program for the United States Air Force with significant impact to the future performance of the Raytheon business portfolio. The HACM Development SE IPTL role reports directly to the Development Program Director and Development Chief Engineer and is responsible for leadership of a large multi-disciplined team that develops the system requirements, specifications, interfaces, architecture, and supports the design verification, and compliance assessments. This team includes Core Systems Engineering, Logistics, Safety, Reliability, and System Security Engineering aspects of the design, leveraging MBSE methods and tools. 
+
+ The SE IPTL drives a common vision across the teams to allow coordinated design and development. This role will be responsible for the cost, schedule, and technical management of the team. Highly skilled technical and personnel leadership, frequent engagement with the customer, and ability to manage complexities of multiple contracts spanning development, as well as coordinating with other IPTs that manage transition to production, and low-rate production phases. This program role is onsite in Tucson, AZ. 
+
+ What You Will Do 
+ • You will direct a team of multi-disciplined engineers in support of missile development to ensure technical integrity and engineering execution across the IPT, engaging with major subcontractors, partners and other functions to meet cost, schedule, and technical requirements.
+• You will lead execution of Systems Engineering, Life Cycle Engineering, and System Security Engineering scope at the weapon system level.
+• You will provide technical guidance and leadership of System Engineering sub teams working on baseline design improvements and design maturation for transition to production.
+• You will have oversight of the creation and maintenance of the system MBSE model at the system level.
+• You will provide mentoring and guidance to all team members. 
+
+ Qualifications You Must Have 
+ • Typically requires a Degree in Science, Technology, Engineering, or Mathematics (STEM) and 10 years of relevant prior experience.
+• Experience with leading and conducting missile trade studies, missile system development and design, missile systems requirements development and management, missile system integration and test, or missile system verification.
+• Experience in a technical leadership role, developing work plans and leading work execution with multi-disciplined engineering teams
+• Experience in strategic development, customer interface, and/or contract capture in the Defense Industry
+• Experience across the product lifecycle, including concept development, design, integration, verification, and/or production
+• Experience using Program Management tools such as Earned Value Management System (EVMS), Integrated Master Plan (IMP) / Integrated Master Schedule (IMS), and/or Risk and Opportunity Management systems to identify issues and develop recommended courses of action to management.
+• Active and transferable U.S. government issued SECRET security clearance is required prior to start date. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance.
+
+ Qualifications We Prefer 
+ • Experience with Model Based System Engineering (MBSE) or the use of Cameo
+• Experience in Logistics, Safety, Reliability, or System Security Engineering
+• Communication, technical writing, oral presentation, and interpersonal skills
+• Experience leading and executing the design and development of complex system architectures
+• Proven ability to develop effective internal and external customer relationships to ensure customer satisfaction and continued business
+• Active Top Secret Clearance (Department of Defense)
+
+ What We Offer 
+ • Our values drive our actions, behaviors, and performance with a vision for a safer, more connected world. At RTX we value: Safety, Trust, Respect, Accountability, Collaboration, and Innovation.
+• Relocation Eligible – Relocation assistance is available.
+
+ Learn More & Apply Now! 
+ • Please consider the following role type definition as you apply for this role. Onsite: Employees who are working in Onsite roles will work primarily onsite. This includes all production and maintenance employees, as they are essential to the development of our products.
+• This position requires a security clearance. DCSA Consolidated Adjudication Services (DCSA), an agency of the Department of Defense, handles and adjudicates the security clearance process. More information about Security Clearances can be found on the US Department of State government website here: https://www.state.gov/m/ds/clearances/c10978.htm 
+• Tucson, AZ: Raytheon Tucson, AZ Location 
+• We Are RTX 
+
+ As part of our commitment to maintaining a secure hiring process, candidates may be asked to attend select steps of the interview process in-person at one of our office locations, regardless of whether the role is designated as on-site, hybrid or remote. 
+
+The salary range for this role is 132,400 USD - 251,600 USD. The salary range provided is a good faith estimate representative of all experience levels. RTX considers several factors when extending an offer, including but not limited to, the role, function and associated responsibilities, a candidate’s work experience, location, education/training, and key skills. 
+
+Hired applicants may be eligible for benefits, including but not limited to, medical, dental, vision, life insurance, short-term disability, long-term disability, 401(k) match, flexible spending accounts, flexible work schedules, employee assistance program, Employee Scholar Program, parental leave, paid time off, and holidays. Specific benefits are dependent upon the specific business unit as well as whether or not the position is covered by a collective-bargaining agreement. 
+
+Hired applicants may be eligible for annual short-term and/or long-term incentive compensation programs depending on the level of the position and whether or not it is covered by a collective-bargaining agreement. Payments under these annual programs are not guaranteed and are dependent upon a variety of factors including, but not limited to, individual performance, business unit performance, and/or the company’s performance. 
+
+This role is a U.S.-based role. If the successful candidate resides in a U.S. territory, the appropriate pay structure and benefits will apply. 
+
+RTX anticipates the application window closing approximately 40 days from the date the notice was posted. However, factors such as candidate flow and business necessity may require RTX to shorten or extend the application window. 
+
+ RTX is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or veteran status, or any other applicable state or federal protected class. RTX provides affirmative action in employment for qualified Individuals with a Disability and Protected Veterans in compliance with Section 503 of the Rehabilitation Act and the Vietnam Era Veterans’ Readjustment Assistance Act. 
+
+ Privacy Policy and Terms: 
+ Click on this link to read the Policy and Terms"
+2026-12-03 14:00,Needs review,Prudential Financial,"PGIM Credit, Investment Research Analyst","Newark, NJ, USA",United States,Not stated,Level not stated,Research,Not stated,Not stated,Not stated (unverified),2026-12-03,https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/PGIM-Credit--Investment-Research-Analyst_R-125523-1,Research role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-03,"Job Classification:
+Investment Management - Investments 
+
+ A GLOBAL FIRM WITH A DIVERSE & INCLUSIVE CULTURE 
+
+ As the Global Asset Management business of Prudential, we’re always looking for ways to improve financial services. We’re passionate about making a meaningful impact - touching the lives of millions and solving financial challenges in an ever-changing world. 
+ We also believe talent is key to achieving our vision and are intentional about building a culture on respect and collaboration. When you join PGIM, you’ll unlock a motivating and impactful career – all while growing your skills and advancing your profession at one of the world’s leading global asset managers! 
+ If you’re not afraid to think differently and challenge the status quo, come and be a part of a dedicated team that’s investing in your future by shaping tomorrow today. At PGIM, You Can! 
+
+ What you will do: 
+ The Credit Investment Analyst conducts fundamental investment analysis on loan and bond capital structures. The Analyst works closely with a Senior Analyst to evaluate issuer and industry trends, determine relative value within issuer capital structures and industry sectors, and communicate investment recommendations to Portfolio Managers. The fundamental credit investment research conducted by the Analyst is an integral component of the portfolio construction process. The Analyst role involves regular interaction with the management of issuing companies, industry participants & consultants, and other market participants. Analysts benefit from our comprehensive investment capabilities across the Fixed Income universe, including interest rates, currencies, structured products, macroeconomics, and investment strategy. The Analyst role offers increased responsibility as the Analyst’s experience, capability, and confidence grows.
+
+ This role is a hybrid work arrangement requiring working in our Newark, NJ office 3 days a week.
+
+ What you can expect: 
+ • Financial statement analysis, modeling, and forecasting
+• Industry data collection and trend analysis
+• Identify industry initiatives and market trends that impact the business
+• Assess business and financial strategy
+• Monitoring of market movements through daily meetings with portfolio managers, economists, and strategists
+• Formulate and maintain forward looking investment recommendations
+• Determine credit quality by assigning and maintaining independent internal ratings
+
+ What you will bring: 
+ • Bachelor’s Degree Required: Majors include Finance, Accounting, and/or Economics, and a minimum GPA of 3.0
+• Strong analytical, leadership and problem-solving skills
+• Strong written, oral communication, and interpersonal skills
+• Proficient in MS Office applications (Excel, Word, PowerPoint)
+• Leverages AI tools (e.g., Claude Financial, Copilot, etc) to accelerate research, data synthesis, and report drafting. 
+• CFA pursuit preferred
+
+ Note: Prudential is required by state-specific laws to include the salary range for this role when hiring a resident in applicable locations. The salary range for this role is from $90,000 to $100,000. Specific pricing for the role may vary within the above range based on many factors including geographic location, candidate experience, and skills.
+ #LI-Hybrid
+ #LI-CR1
+
+ What we offer you: 
+
+ • Market competitive base salaries, with a yearly bonus potential at every level. 
+• Medical, dental, vision, life insurance, disability insurance, Paid Time Off (PTO), and leave of absences, such as parental and military leave. 
+• 401(k) plan with company match (up to 4%). 
+• Company-funded pension plan. 
+• Wellness Programs including up to $1,600 a year for reimbursement of items purchased to support personal wellbeing needs. 
+• Work/Life Resources to help support topics such as parenting, housing, senior care, finances, pets, legal matters, education, emotional and mental health, and career development. 
+• Education Benefit to help finance traditional college enrollment toward obtaining an approved degree and many accredited certificate programs. 
+• Employee Stock Purchase Plan: Shares can be purchased at 85% of the lower of two prices (Beginning or End of the purchase period).
+
+ Eligibility to participate in a discretionary annual incentive program is subject to the rules governing the program, whereby an award, if any, depends on various factors including, without limitation, individual and organizational performance. To find out more about our Total Rewards package, visit Work Life Balance | Prudential Careers. Some of the above benefits may not apply to part-time employees scheduled to work less than 20 hours per week. 
+
+ Prudential Financial, Inc. of the United States is not affiliated with Prudential plc. which is headquartered in the United Kingdom. 
+
+ Prudential is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, ancestry, sex, sexual orientation, gender identity, national origin, genetics, disability, marital status, age, veteran status, domestic partner status, medical condition or any other characteristic protected by law. 
+
+ To maintain the integrity and security of our hiring process, Prudential may use identity verification technologies. Your consent will be obtained before any verification takes place.
+
+ If you need an accommodation to complete the application process, please email accommodations.hw@prudential.com . 
+
+ If you are experiencing a technical issue with your application or an assessment, please email careers.technicalsupport@prudential.com to request assistance."
+2026-12-03 14:00,Needs review,Nationwide,Summer 2027 Commercial Lines Portfolio Management Intern,"Ohio - Columbus, One Nationwide Plaza",United States,Internship,Internship,Other technical,Not stated,Not stated,Not stated (unverified),(no date),https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-One-Nationwide-Plaza/Summer-2027-Commercial-Lines-Portfolio-Management-Intern_099989,"title not specific; some technical skills: Python, SQL, data visualization",title; relevance uncertain; feed gives no posting date,saved,2026-12-03,"If you’re passionate about helping people protect what matters most to them at a Fortune 100 company with nearly $70 billion in annual sales, as well as innovating and simplifying processes and operations to provide the best customer value, then Nationwide’s Property and Casualty team could be the place for you! At Nationwide®, “on your side” goes beyond just words. Our customers and partners are at the center of everything we do and we’re looking for associates who are passionate about delivering extraordinary care. Job Description Summary Nationwide is a leader in the insurance and financial services industry in America. We are a Fortune 100 company with a mission to protect people, businesses and futures with extraordinary care. The Nationwide summer internship program is designed to empower you, allowing you to forge a strong foundation for your career. Over the course of 12 weeks, Nationwide interns take part in key business assignments that make a difference, all while enhancing their leadership competencies. As a Nationwide intern, you’ll enjoy everything that makes us great. From professional development sessions and networking events to collaborations with company leaders, your internship will take on a meaningful journey through the Nationwide experience. Our award-winning culture will ensure you feel welcomed, challenged and encouraged every step of the way! Job Description Want to see how data and emerging technologies like AI shape real business decisions at a Fortune 100 company? Join Nationwide’s Small Commercial Portfolio Management team and spend your summer solving real problems, working with experienced professionals, and turning data into insights that influence how we grow and manage our business. This is a hands-on internship built for curious, digitally fluent students who like to dig into data, ask good questions, and communicate what they find . You’ll contribute to real business initiatives and develop skills that will serve you throughout your career. Key Responsibilities As an intern, you will: Assist with Data Projects: Help collect, organiz e , and analyz e business data related to pricing, growth, distribution, and performance . Turn Data into Insights : I dentify patterns and trends and join discussions about how d ata informs decisions. Collaborate with Cross-Functional Teams: Work alongside portfolio managers, underwriters, analysts, and sales partners to understand how different roles come together to contribute to business outcomes. Create Visuals & Presentations: Help build simple dashboards or slide decks to communicate findings clearly and professionally. Explore AI in Action : Learn how AI is used in insurance , like pre dictive modeling and automation , and assist with research or analysis involving AI tools. Grow Professionally : Attend team meetings, training sessions, and intern events to build industry knowledge , professional confidence , and a network . Own a Real Project: Take on a project tied to an actual business priority and present your findings and recommendations to Small Commercial leaders. What You’ll Gain Real, resume-worthy experience on projects that matter to the business Mentorship from experienced portfolio managers and leaders Exposure to how a Fortune 100 insurer uses data and AI to make decisions A built-in network of peers, professionals, and executives Skills/Competencies • Strong written and verbal communication • Ability to work well in teams and contribute to group efforts • Time management and organizational skills • Curiosity and willingness to learn • Professional demeanor and accountability • Basic proficiency in Excel and PowerPoint • Familiarity with data tools (e.g., Tableau, SQL, Python, R) is a plus • Interest in AI and its business applications • Ability to think critically and ask thoughtful questions Nationwide does not participate in the Stem OPT Extension program. At its sole discretion, Nationwide determines whether to offer sponsorship for qualifying positions based on business need and budget. However, it is not usually available for entry level roles. Nationwide pays on a geographic-specific salary structure and placement within the actual starting salary range for this position will be determined by a number of factors including the skills, education, training, credentials and experience of the candidate; the scope, complexity and location of the role as well as the cost of labor in the market; and other conditions of employment. The national hourly pay range for Nationwide Internships is: $23 - $50"
+2026-12-03 14:00,Other software,KLA,Software Engineer (HPC),"Milpitas, CA",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-03,https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-engineer_2642695-1,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-03 14:00,Needs review,Global Payments,Network Programs Analyst_Platforms,"CINCINNATI, OHIO",United States,Full time,Level not stated,Other technical,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-03,https://tsys.wd1.myworkdayjobs.com/tsys/job/CINCINNATI-OHIO/Business-Analyst-Specialist_R0078226-1,"title not specific, but the work is technical: SQL, data visualization, Go/Rust/C#, software development","relevant role, experience level not stated",saved,2026-12-03,"Ready to take your career global? Make your mark at one of the biggest names in payments. We’re looking for a Business Analyst Specialist to join our ever-evolving Strategy team and help shape the future of global commerce. What you’ll own Own the management and execution of network releases and compliance initiatives, ensuring business and financial impacts are assessed, priorities are established, and partners receive clear communication about changes affecting their business. Manage network initiative milestones, including enhanced reporting requirements, LOB rollouts, internal and external communications, and timely completion of deliverables to meet network deadlines. Analyze network scheme fees, if applicable, validate fee implementation, identify cost recovery opportunities, and support initiatives that protect revenue and improve margins. Collaborate with Development and cross-functional teams to enhance interchange reporting capabilities, dashboards, and financial insights that track cost savings, financial exposure, compliance progress, and initiative outcomes. Partner with internal stakeholders to define requirements, establish ownership, coordinate deliverables, resolve operational challenges, and drive successful execution of business initiatives. Build strong relationships with line of business leadership and teams, proactively identify emerging issues and opportunities, and present actionable solutions that support business objectives. What you’ll bring Bachelor's degree in Business, Information Systems, Computer Science, or a related field (or equivalent experience). 6+ years of business analysis, systems analysis, or related experience. Experience gathering business requirements, documenting processes, and delivering technology solutions. Strong analytical, problem-solving, and critical-thinking skills. Ability to work with stakeholders across business and technical teams to drive results. Experience managing complex projects, priorities, and competing business needs. Proficiency with Microsoft Office, SQL, project management and process-mapping/documentation systems or tools Strong communication, facilitation, and relationship-building skills. It’s a bonus if you have Experience in payments, fintech, banking, or financial services. Knowledge of scripting, data structures, or systems integrations. CBAP certification (or progress toward certification). Experience leading system implementations or transformation initiatives. Team lead or project management experience. About the team Our inclusive and global teams win together every day. We’re proud to have the best minds in the industry, who you can learn from as you grow your career. The people, the energy, the connections – it’s unmatched. Come and be part of an ever-evolving company and get dynamic opportunities that go beyond borders. What makes a Globalpayer? Globalpayers think like a client, act like an owner and win as one team. We’re curious and innovative – always finding better ways to deliver impact. We empower each other to make decisions, and it’s our passion that drives excellence in everything we set out to do. Does this sound like you? Then you sound like a Globalpayer. Apply now to take your career global. Total Base Pay Range : $80,000.00-120,000.00 USD Salaried The above represents the expected salary range for this job requisition. Ultimately, in determining your pay, we'll consider your location, experience, and other job-related factors Benefits : Global Payments offers a comprehensive benefits package to all of our team members, including medical, dental and vision care, EAP programs, paid time off, recognition programs, retirement and investment options, charitable gift matching programs, and worldwide days of service. To learn more, review our Benefits Page at https://jobs.globalpayments.com/en/whyglobal[1]payments/benefits/ Apply By : Please note that the deadline for applications is 12/14/2026 EEOC Statement Global Payments is an equal opportunity employer. We evaluate qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, marital status, genetic information, national origin, disability, veteran status, and other protected characteristics. The EEO is the Law poster is available here . If you are made a conditional offer of employment and will be working in the United States, you will be required to undergo a drug test. In developing this job description care was taken to include all competencies and requirements needed to successfully perform the position. Reasonable accommodations will be provided for individuals with qualified disabilities both during the hiring process, as well as to allow the individual to perform the essential functions of the job, if hired. Washington Candidates: Click here for information on the Fair Chance Act."
+2026-12-03 14:00,Needs review,DriveWealth,"Product Owner, Execution Services - Options",Office - Chicago,United States,Not stated,Level not stated,Other technical,Not stated,Not stated,Included — No Sponsorship (does not offer visa sponsorship),2026-12-03,https://boards.greenhouse.io/drivewealth/jobs/8221636003?gh_jid=8221636003,"title not specific, but the work is technical: SQL, statistics, data analysis, software development","relevant role, experience level not stated",saved,2026-12-03,"About Us DriveWealth is on a mission to make investing easier. We believe that everyone should have the ability to control their financial future, and that access to financial markets should not be limited by geography, wealth, or legacy systems. We are a global B2B financial technology organization dedicated to democratizing access to financial independence around the world. Our mission is realized through an API-based platform, empowering our partners to offer seamless investing and trading experiences to clients worldwide, all from their mobile devices. Our technology provides partners with a modern, extensible toolkit, enabling traditional investment workflows and innovative techniques like fractional share ownership. DriveWealth has evolved into a global platform offering trading of US equities, mutual funds, ETFs, fixed income, and options. There’s never been a better time to build a category-defining business and there has rarely been a team better positioned for this opportunity. Our culture blends the pace and agility of a fintech start-up with the impact, stability, and discipline of Wall Street. We encourage creativity and experimentation while ensuring institutional-grade execution and regulatory compliance in everything we do. Join us and help build the future of global investing! About the Role Our Product teams help bring our mission to life through the design, build, implementation, and iteration of tools that power financial independence. As a Product Owner on Execution Services, you will support our options trading platform, translating business needs into precise technical requirements and validating that what ships works end to end. You’ll analyze options order flow, execution, and post-trade data, identify gaps and defects, and work with engineering to deliver scalable capabilities while ensuring adherence to regulatory and risk management guidelines. You’ll be the subject matter expert on how options orders, fills, positions, and corporate actions move through our APIs and data stores.&nbsp; What You’ll Do Define and document business and technical requirements for options execution services, including API specifications, order lifecycle flows, and edge cases Test and validate REST API endpoints in Postman, including request and response payloads, error handling, and regression scenarios Write SQL queries to investigate trade, order, and position data, reconcile across systems, and diagnose production issues Partner effectively with your design, compliance, brokerage, operations, and engineering team to build, test, and launch options features Consolidate feedback from internal stakeholders and partners on their experience to continuously improve our offering Own UAT planning and execution, including test cases, test data, and sign-off criteria Identify, track, and create analysis of key metrics that illustrate performance Management of third-party relationships including exchanges, market makers, clearing members, and technology vendors Analyze options execution data (fills, rejects, cancels, exercises, assignments, expirations) to identify defects, inefficiencies, and opportunities Document and maintain data mappings, API contracts, and process flows for internal teams and partners Triage and drive resolution of production and partner-reported issues with clear reproduction steps and root cause analysis You Bring 5+ years in fintech or brokerage technology, with a background in trading, order management, settlement, or clearing Working knowledge of listed options: contract specifications, multi-leg strategies, order types, exercise and assignment, expiration, and OCC clearing processes Hands-on experience with REST APIs, including reading API documentation and JSON payloads and testing and debugging in Postman (collections, environments, test scripts) Proficiency in SQL (joins, aggregations, subqueries, window functions) for data analysis, validation, and reconciliation Familiarity with FIX protocol and order message flows Strong analytical skills and comfort tracing data across multiple systems to find root causes Understanding of options margin and risk concepts and relevant regulations is a plus A track record of successful engagement with external counterparts in the brokerage industry, including partners (broker-dealer, retail or institutional), regulators, exchanges, clearing firms An embodiment of DriveWealth’s Operating Principles includes accountability, teamwork, transparency, urgency, and integrity. Experience writing clear business requirements, user stories, and technical specifications Ability to work across cross-functional teams in a matrixed environment and communicate technical detail to non-technical stakeholders Location This role is open to candidates in the following locations: Chicago, IL - Hybrid&nbsp; This role is expected to come into the office on a cadence set by the Hiring Manager/Team. If you're not based in one of the location listed above, this role is not a fit, and we cannot accommodate remote work outside of this location. Applicants must be authorized to work for any employer in the U.S. DriveWealth does not sponsor or take over sponsorship of an employment visa at this time. Pay Range : $145,000 – $165,000 USD Working at DriveWealth We do our best work when we're in the same room. To maintain the speed our partners expect, our New York, Chicago, and Lithuania teams work in office on a hybrid schedule. We've found that being physically side-by-side is the only way to solve complex problems in real-time and stay truly accountable to the products we ship. When you're here, you're working directly with the people making the decisions. To support that work, we provide competitive compensation, equity, and a 401(k) match. We also offer Medical insurance, Dental insurance, Vision insurance, Disability insurance, and Paid Parental Leave, along with a wellness reimbursement, a company-provided phone, and a personal development allowance. Finally, we value the time you spend away from the office with generous Paid Time Off (PTO) and observed holidays. Work Authorization Applicants must possess the legal right to work in the country where the position is located at the time of application. DriveWealth requires all employees to provide original documentation verifying their work authorization on or before their first day of employment. For US-based roles: Applicants must be currently authorized to work in the United States on a full-time basis without the need for current or future visa sponsorship. DriveWealth does not provide visa sponsorship or support for employment authorization, including transfers, at this time. Offers of employment are strictly contingent upon an individual’s ability to secure and maintain the legal right to work at the Company. How We Think About AI We leverage AI to work smarter and move faster. We seek AI-curious talent who are proactive about using emerging tools to increase signal quality, reduce friction, and improve outcomes to deliver products faster, provide better service to our partners, and to streamline processes. Your ability to leverage our internal tools and technology to drive results is as important to us as your core domain expertise. Compensation Pay is generally based on the level, complexity, responsibility, location, and job duties/requirements of the specific position. We then source candidates with the requisite skills, expertise, education, training, and experience.&nbsp; If you are selected for an interview, please feel welcome to speak to a recruiter about our compensation philosophy and other available benefits. This role is eligible for base, bonus, equity, 401(k) match, and heavily subsidized benefits and perks. Equal Employment Opportunity To build technology and products that are used and loved by people and solve real-world problems, we need to build a team with many different perspectives and experiences. We are an equal opportunity employer. We do not discriminate based on race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. We encourage candidates from all backgrounds to apply.&nbsp; Agency Disclaimer DriveWealth does not accept agency resumes. Do not forward resumes to our jobs alias, employees, or any other organization location. DriveWealth is not responsible for any fees related to unsolicited resumes."
+2026-12-03 14:00,Confirmed,Coinbase,Software Engineer,Remote - USA,United States,Not stated,Entry-Level,Software Engineering,1+ yrs required,Not stated,Not stated (unverified),2026-12-03,https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792,"Software Engineering role; skills in posting: Python, generative AI, agentic AI, Go/Rust/C#",,saved,2026-12-03,"Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions Coinbase stores a large amount of digital currency, which makes us a top tier target on the internet. As a Software Engineer on the Security Platform team, you'll build the software capabilities that protect every blockchain wallet key and every cryptographic secret we hold. The team owns the platforms that safeguard those secrets and our internal and external PKI systems, and you'll shape how they scale as the company grows. Your work directly determines how safely millions of customers hold and move their assets. What you'll do: Build and maintain services in Golang and Python that meet critical security and business requirements across the Security Platform portfolio. Design scalable systems on modern cloud infrastructure that hold up under production load and adversarial pressure. Develop PKI based systems for internal and external use cases, covering certificate issuance, rotation, and revocation. Harden cryptography backed software to preserve the confidentiality, integrity, and availability of sensitive data across our key management stack. Partner with security, product, and infrastructure teams to turn novel security problems into shipped platforms that other engineering teams build on. Required Skills and Experience: 1-3 years of software engineering experience building highly available, distributed systems in production. Proven record designing, building, scaling, and maintaining production services within a service oriented architecture. Demonstrated ability to write well tested code that meets reliability and deliverability requirements for customer facing systems. Working knowledge of cryptographic protocols and key management, applied to wallet or secrets infrastructure at scale. Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality. &nbsp; #P78604 Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period. Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&nbsp;Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . Data Privacy &amp; Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes ."
+2026-12-03 14:00,Confirmed,Coca-Cola Company,Data Engineer I,US - GA - Atlanta,Atlanta metro,Not stated,Entry-Level,Data Engineering,Not stated,Not stated,Not stated (unverified),2026-12-03,https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Data-Engineer-I_R-149380,Data Engineering role; skills in posting: none listed,,pending,,
+2026-12-03 14:00,Needs review,Cloudflare,Zero Day Engineer,Hybrid [US? unverified],United States,Not stated,Level not stated,Other technical,Not stated,Not stated,Included — No Sponsorship (does not offer visa sponsorship); Needs review — work-authorization wording: U.S. person / export control,2026-12-03,https://boards.greenhouse.io/cloudflare/jobs/8435199?gh_jid=8435199,"title not specific, but the work is technical: Python, statistics, Linux, C++, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-03,"About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a ""normalized"" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in. Hiring Locations: Austin, TX, Denver, CO, New York, NY, San Francisco, CA Cloudflare is hiring Zero Day Engineers to turn newly disclosed vulnerabilities into verified remediation and build the systems that make that response faster and more reliable. On the Zero Day Engineering team, you will investigate vulnerabilities, validate findings, develop mitigations and patches, and carry changes through deployment and verification. This is an engineering role: you will write code, investigate unfamiliar systems, and build novel solutions for customers. You will also build and operate the team’s response platform: disclosure intake, provenance, exposure analysis, and AI-assisted workflows. We are building a team with complementary strengths. You should bring depth in a relevant area, strong software engineering skills, and the curiosity to work across boundaries. What you’ll do Investigate and remediate vulnerabilities Analyze public advisories, private disclosures, patches, and exploit reports to understand affected components and exploitation requirements. Reproduce and validate vulnerabilities in isolated environments, distinguishing a component match from actual exploitability. Identify affected services and systems, documenting evidence, uncertainty, and gaps in coverage. Develop mitigations, dependency updates, patches, backports, or configuration changes appropriate to the problem. Build regression tests and carry changes through review, staged rollout, rollback planning, and production verification. Work cross functionally in escalations, supporting investigation and verification that remediation addresses more than the initial disclosure. Construct Novel Solutions Connect CI/CD-generated Software Bills of Materials (SBOMs), build attestations, source revisions, and immutable artifact identities. Build and operate ingestion, validation, storage, and query services for software composition and provenance. Connect artifact records to deployment inventory so the team can answer: What contains this component, where is it running, and what still needs fixing? Improve visibility into transitive dependencies, images, vendored code, runtimes, and trust stores. Treat missing or stale evidence as an unknown not as proof that a system is unaffected. Engineer reliable, AI-assisted response Build disclosure-intake integrations, durable work queues, and workflows that preserve confidentiality and access boundaries. Develop bounded agent tools for research, evidence collection, exposure queries, and remediation support. Use deterministic checks and tests for package identity, version matching, and deployment verification. Evaluate agent outputs against historical cases, track missed exposure, and defend workflows against untrusted inputs. Operate what you build, including monitoring, failure recovery, documentation, and improvements based on real response work. Improve the response, not just the tooling Backtest recent escalations to determine whether the team would have found exposure sooner, patched faster, and improved time to mitigate. Write clear technical updates, handoffs, and retrospective findings. Turn recurring manual work into reusable capabilities while preserving human review and safe-change controls. Participate in the team’s response rotation and collaborate with specialists when additional expertise or approval is required. What you’ll bring Experience building, debugging, and operating production software or infrastructure. Strong programming skills in one or more languages relevant to systems and automation, such as Go, Python, Rust, or C/C++. Technical depth in at least one relevant area: Linux and operating systems, application security, vulnerability research and remediation, CI/CD and software supply chains, distributed systems, or production reliability. The ability to read unfamiliar code, investigate dependencies, form testable hypotheses, and develop a working fix. Practical experience with testing, code review, deployment automation, observability, and rollback. Sound judgment under uncertainty: knowing what the evidence establishes, what remains unknown, and when to escalate. Clear written communication and a collaborative approach to work that crosses team boundaries. Respect for sensitive disclosures, least-privilege access, and accountable use of automation. Experience that would be especially useful SBOM formats such as SPDX or CycloneDX, package identities, signed attestations, or provenance systems such as GUAC. Linux kernel fixes, backports, container images, language runtimes, or certificate trust stores. Exploit reproduction, WAF protections, host forensics, or vulnerability-response operations. Building reliable queues, ingestion pipelines, graph-backed services, or deployment inventories. Developing AI-assisted engineering tools with evaluation, permission controls, and human approval gates. Contributing fixes upstream or handling embargoed security issues. What success looks like The team can quickly identify affected deployments with evidence and explicit coverage limits. You deliver tested fixes through verified remediation, not just recommendations. Response requires fewer ad hoc interruptions to other engineering teams. The systems you build remain reliable during urgent events. Automation measurably improves response without weakening confidentiality, judgment, or production safety. &nbsp; Compensation Compensation may be adjusted depending on work location. For San Francisco Bay Area based hires: Estimated annual salary of $157,000 - $216,000 For New York City based hires: Estimated annual salary of $150,000 - $206,000 For Denver &amp; Austin based hires: Estimated annual salary of $136,000 - $187,000 Applications will be accepted until February 20, 2027. Equity This role is eligible to participate in Cloudflare’s equity plan. Benefits Cloudflare offers a complete package of benefits and programs to support you and your family.&nbsp; Our benefits programs can help you pay health care expenses, support caregiving, build capital for the future and make life a little easier and fun!&nbsp; The below is a description of our benefits for employees in the United States, and benefits may vary for employees based outside the U.S. Health &amp; Welfare Benefits Medical/Rx Insurance Dental Insurance Vision Insurance Flexible Spending Accounts Commuter Spending Accounts Fertility &amp; Family Forming Benefits On-demand mental health support and Employee Assistance Program Global Travel Medical Insurance Financial Benefits Short and Long Term Disability Insurance Life &amp; Accident Insurance 401(k) Retirement Savings Plan Employee Stock Participation Plan Time Off Flexible paid time off covering vacation and sick leave Leave programs, including parental, pregnancy health, medical, and bereavement leave What Makes Cloudflare Special? We’re not just a highly ambitious, large-scale technology company. We’re a highly ambitious, large-scale technology company with a soul. Fundamental to our mission to help build a better Internet is protecting the free and open Internet. Project Galileo : Since 2014, we've equipped more than 2,400 journalism and civil society organizations in 111 countries with powerful tools to defend themselves against attacks that would otherwise censor their work, technology already used by Cloudflare’s enterprise customers--at no cost. Athenian Project : In 2017, we created the Athenian Project to ensure that state and local governments have the highest level of protection and reliability for free, so that their constituents have access to election information and voter registration. Since the project, we've provided services to more than 425 local government election websites in 33 states. 1.1.1.1 : We released 1.1.1.1 to help fix the foundation of the Internet by building a faster, more secure and privacy-centric public DNS resolver. This is available publicly for everyone to use - it is the first consumer-focused service Cloudflare has ever released. Here’s the deal - we don’t store client IP addresses never, ever. We will continue to abide by our privacy commitment and ensure that no user data is sold to advertisers or used to target consumers. Sound like something you’d like to be a part of? We’d love to hear from you! Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&nbsp; More details about this will be available at that stage of the interview process. This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations. Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these U.S. export laws without sponsorship for an export license. Cloudflare is proud to be an equal opportunity employer. &nbsp;We are committed to providing equal employment opportunity for all people and place great value in both diversity and inclusiveness. &nbsp;All qualified applicants will be considered for employment without regard to their, or any other person's, perceived or actual race, color, religion, sex, gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship, age, physical or mental disability, medical condition, family care status, or any other basis protected by law. We are an AA/Veterans/Disabled Employer. Cloudflare provides reasonable accommodations to qualified individuals with disabilities. &nbsp;Please tell us if you require a reasonable accommodation to apply for a job. Examples of reasonable accommodations include, but are not limited to, changing the application process, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment. &nbsp;If you require a reasonable accommodation to apply for a job, please contact us via e-mail at hr@cloudflare.com or via mail at 101 Townsend St. San Francisco, CA 94107."
+2026-12-03 14:00,Needs review,Caterpillar,Control Systems Engineer,"Mossville, Illinois",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-03,https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Control-Systems-Engineer_R0000407998,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-03 14:00,Other software,Booz Allen Hamilton,Cloud DevOps Engineer,"Winchester, VA",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-03,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Winchester-VA/Cloud-DevOps-Engineer_R0254730,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-03 14:00,Confirmed,Boeing,Associate or Mid-Level Technical Analyst (Structural Analysis),"USA - North Charleston, SC",United States,Not stated,Entry-Level,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-03,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---North-Charleston-SC/Associate-or-Mid-Level-Technical-Analyst--Structural-Analysis-_JR2026529577-1,IT / Technical Analyst role; skills in posting: none listed,,pending,,
+2026-12-03 14:00,Needs review,American Electric Power,Data Scientist,"Shreveport, LA",United States,Not stated,Level not stated,Data Science,Not stated,Not stated,Not stated (unverified),2026-12-03,https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Shreveport-LA/Data-Scientist_R19850,Data Science role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
 2026-12-03 11:00,Needs review,Zscaler,Global Escalations Specialist,Remote - USA,United States,Fulltime Employee,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-03,https://job-boards.greenhouse.io/zscaler/jobs/5297249007,"title not specific, but the work is technical: Python, machine learning, cloud, Linux","relevant role, experience level not stated",saved,2026-12-03,"Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world’s largest in-line cloud security platform. We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world’s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler. Role We are looking for a Global Escalation Specialist to join our team. This is a US Remote role, reporting to the Director, Global Escalations in the Support department. In this role, you will specialize in Zscaler Workload Communications—specifically Zero Trust Branch and Zero Trust Cloud—providing top-tier technical escalation support to internal Support Engineers, field teams, and enterprise customers globally. You will diagnose complex networking, virtualization, and cloud infrastructure issues while collaborating directly with Product Management and R&amp;D/Engineering to isolate defects, test fixes, and ensure seamless deployments across AWS, Azure, GCP, and customer data centers. What you’ll do (Role Expectations) Lead advanced troubleshooting and global customer escalations for Zscaler Specialist Products (Zero Trust Branch and Cloud) across hybrid and multi-cloud environments, participating in a 24x7 escalation on-call rotation Debug network tunneling (GRE, IPsec), routing protocols (BGP, OSPF), and traffic redirection mechanisms across virtual and physical appliances (VMware ESXi, KVM, AWS AMI, Azure VM) Debug SaaS Security issues involving API connectivity, authorization and token flows, data visibility, scanning or detection results, posture findings, and remediation workflows Interface directly with Engineering and Product teams to reproduce customer issues, isolate software bugs, validate engineering builds, and drive high-priority hotfix deliveries Author technical root cause analysis (RCA) reports, knowledge base articles, and diagnostic guides while providing product lifecycle feedback on supportability, telemetry, and architectural enhancements Who You Are (Success Profile) You are a problem-solver who seeks out complex technical challenges and is energized by delivering high-impact solutions. You act like an owner with a strong bias for action, navigating seamlessly between high-level strategy and hands-on execution with integrity. You are a high-trust collaborator who embraces candor, clarity, and respect to elevate the team and build lasting partnerships. You are customer-obsessed, building deep empathy for both internal and external stakeholders to champion their needs from start to finish. You operate with urgency, balancing speed and quality in a fast-paced environment to drive rapid, reliable outcomes for customers. What We’re Looking for (Minimum Qualifications) Foundational understanding of AI/ML technologies and experience leveraging AI tools for incident analysis and troubleshooting automation Proven background in technical support, escalation engineering, or network architecture supporting enterprise networking and cybersecurity, with deep hands-on expertise in Zscaler Specialist products (Cloud Connector, Branch Connector, SaaS Security, traffic forwarding, and control/data plane architecture) Strong proficiency in network tunneling technologies (GRE, IPsec), dynamic routing protocols (BGP, OSPF), SD-WAN integrations, and packet capture analysis (Wireshark, tcpdump) Demonstrated experience managing virtual appliances across hyperscalers (AWS EC2/VPC, Azure VNet, GCP) and on-premises hypervisors (VMware ESXi, KVM, Nutanix) Solid background in Linux operating systems (Ubuntu/RHEL), system administration, network namespaces, CLI troubleshooting tools, and supporting endpoint security across Windows, macOS, Android, iOS, or Linux What Will Make You Stand Out (Preferred Qualifications) Zscaler certifications (ZCAP-IA, ZCAP-PA, or Specialist Product accreditation), cloud platform certifications (AWS Certified Solutions Architect, Azure Network Engineer Associate), or CCIE-level networking certifications Hands-on experience with automation tools and infrastructure as code (Terraform, Ansible, Python, Bash) for deploying virtual appliances in cloud environments Demonstrated ability to use AI tools and automated workflows to accelerate escalation resolution, diagnostic analysis, and knowledge creation #LI-Remote #LI-IA1 Zscaler’s salary ranges are benchmarked and are determined by role and level. The range displayed on each job posting reflects the minimum and maximum target for new hire salaries for the position across all US locations and could be higher or lower based on a multitude of factors, including job-related skills, experience, and relevant education or training. The base salary range listed for this full-time position excludes commission/ bonus/ equity (if applicable) + benefits. Base Pay Range $145,600 &mdash; $182,000 USD At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure. Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including: Various health plans Time off plans for vacation and sick time Parental leave options Retirement options Education reimbursement In-office perks, and more! Learn more about Zscaler's hybrid working model and benefits&nbsp; here . By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines. Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. See more information by clicking on the Know Your Rights: Workplace Discrimination is Illegal link. Pay Transparency Zscaler complies with all applicable federal, state, and local pay transparency rules. Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support."
 2026-12-03 11:00,Confirmed,The Home Depot,Associate Data Scientist - Pro Intelligence,GEORGIA - VIRTUAL - GA01,Georgia,Not stated,Entry-Level,Data Science,Not stated,Not stated,Not stated (unverified),2026-12-03,https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Associate-Data-Scientist---Pro-Intelligence_Req200350,Data Science role; skills in posting: none listed,,saved,2026-12-03,"With a career at The Home Depot, you can be yourself and also be part of something bigger. 
 
@@ -5743,16 +6040,242 @@ Fullstory is proud to be an equal-opportunity workplace dedicated to fostering a
 2026-12-01 17:00,Needs review,Bank of America,Commercial Associate - Middle Market (Chicago),Chicago,United States,Full time,Entry-Level,Other technical,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-01,https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Chicago/Commercial-Associate---Middle-Market--Chicago-_26044307,"title not specific; some technical skills: data analysis, data visualization",title; relevance uncertain,pending,,
 2026-12-01 17:00,Other software,Applied Materials,Optical Test Engineer,"Santa Clara,CA",United States,Not stated,Early-Career Full-Time,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-01,https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Optical-Test-Engineer_R2634579,software role without AI/ML focus,description has early-career wording,pending,,
 2026-12-01 17:00,Confirmed,Adobe,"2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",San Jose; San Francisco,United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-01,https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408,"Machine Learning / AI role; skills in posting: statistics, data analysis",,pending,,
-2026-12-01 14:00,Other software,Verkada,Embedded Software Engineer - University Graduate 2027,"San Mateo, CA United States",United States,Full-Time,Early-Career Full-Time,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-01,https://job-boards.greenhouse.io/verkada/jobs/5298961007,software role without AI/ML focus,metadata Department=Software - Early Careers,pending,,
+2026-12-01 14:00,Other software,Verkada,Embedded Software Engineer - University Graduate 2027,"San Mateo, CA United States",United States,Full-Time,Early-Career Full-Time,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-01,https://job-boards.greenhouse.io/verkada/jobs/5298961007,software role without AI/ML focus,metadata Department=Software - Early Careers,saved,2026-12-03,"Who We Are 
+
+ Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management. 
+
+ We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation , more than $1 billion in annualized bookings, and backing from CapitalG, Sequoia Capital, General Catalyst, Felicis Ventures, Next47 and more. Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it.
+
+ You can look at all kinds of communities to see our platform’s impact in the world. It's the retailer that uses our agentic AI to deter theft before it happens. The warehouse that uses AI-powered alerts to make sure its team is protected on the floor with proper PPE. The school that’s alerted to a threat in real-time and triggers a lockdown in seconds, not minutes. We’re rapidly scaling this impact: today, more than 2 million Verkada devices are deployed across 170+ countries. 
+
+ About the Role 
+
+ We are looking for software engineers who thrive in a high growth environment working alongside teammates to launch products and features that will be utilized by customers across the globe. As part of the Software Engineering team, you’ll have ownership of one or more projects on various product or platform facing teams. You will work across the full software stack and collaborate cross functionally to build the latest iterations of Verkada’s flagship software, enabling our best-in-class security systems.
+
+ We are committed to a thriving in-office culture. This role requires that you be on-site at our HQ in San Mateo, CA. 
+
+ What You'll Do 
+
+• Design, develop, test, deploy, maintain, and improve the embedded and server-side software for our fleet of devices
+
+• Effectively manage priorities, deadlines, and deliverables on all projects
+
+• Work cross-functionally with the hardware team to develop features in C, C++, Go and Python to build the embedded software and firmware that goes onto the devices we ship to our customers
+
+• Design, develop and verify embedded software, firmware and drivers for our systems
+
+• Work with product management and cross functional teams to build and ship features that delight users and customers.
+
+• Experiment/test with new development boards
+
+• Make regular contributions to existing code base to push new features OTA on a frequent basis
+
+• Collaborate with senior engineers to define new specs for future products
+
+ What You Bring 
+
+• BS/MS in Computer Science or similar technical field of study
+
+• Graduating in Summer of 2027 or earlier
+
+• Internship experience developing and launching products
+
+• Work experience with Embedded Linux, C, USB, I2C, and Yocto
+
+• Familiar with Linux servers, Linux device drivers, Linux kernel patches, multithreading, secure operating systems and security focused programming
+
+• Comfortable working in an agile team software development environment
+
+• Must be willing and able to work onsite five days per week
+
+ US Employee Benefits 
+
+ Verkada is committed to fostering a workplace environment that prioritizes the holistic health and wellbeing of our employees and their families by offering comprehensive wellness perks, benefits, and resources. Our benefits and perks programs include, but are not limited to:
+
+• Healthcare programs that can be tailored to meet the personal health and financial well-being needs - Premiums are 100% covered for the employee under at least one plan and 80% for family premiums under all plans
+
+• Nationwide medical, vision and dental coverage
+
+• Starting January 2027, Verkada will match a portion of an employee’s 401(k) contributions based on eligible earnings. Match vests on 2 year anniversary
+
+• Health Saving Account (HSA) with annual employer contributions and Flexible Spending Account (FSA) with tax saving options
+
+• Expanded mental health support
+
+• Paid parental leave policy & fertility benefits
+
+• Time off to relax and recharge through our paid holidays, firmwide extended holidays, flexible PTO and personal sick time
+
+• Professional development stipend
+
+• Wellness/fitness benefits
+
+• Healthy lunches provided daily
+
+• Commuter benefits
+
+ Additional Information 
+
+• We do sponsor and take over sponsorship of employment visas for this role. If we make you an offer, we will make every reasonable effort to get you a visa.
+
+ Annual Pay Range 
+
+ At Verkada, we want to attract and retain the best employees, and compensate them in a way that appropriately and fairly values their individual contribution to the company. With that in mind, we carefully consider a number of factors to determine the appropriate starting pay for an employee, including their primary work location and an assessment of a candidate's skills and experience, as well as market demands and internal parity. A Verkada employee may be eligible for additional forms of compensation, depending on their role, including sales incentives, discretionary bonuses, and/or equity in the company in the form of restricted stock units (RSUs)
+
+ Below is the annual on-target earnings (OTE) range for full-time employees for this position, comprised of base compensation and commissions (if applicable).
+
+ Estimated Annual Pay Range
+ $120,000 — $140,000 USD 
+
+ Verkada Is An Equal Opportunity Employer 
+
+ As an equal opportunity employer, Verkada is committed to providing employment opportunities to all individuals. All applicants for positions at Verkada will be treated without regard to race, color, ethnicity, religion, sex, gender, gender identity and expression, sexual orientation, national origin, disability, age, marital status, veteran status, pregnancy, or any other basis prohibited by applicable law.
+
+ Your application will be handled in accordance with our Candidate Privacy Policy ."
 2026-12-01 14:00,Confirmed,University of Virginia,Undergraduate / Graduate Research Assistant Intern - VR/AR Developer,"Charlottesville, VA",United States,Internship,Internship,Research,Not stated,Bachelor's accepted,Not stated in the list entry - check the posting,2026-12-01,https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451,Research role; skills in posting: none listed (via SimplifyJobs list),,pending,,
 2026-12-01 14:00,Other software,Thermo Fisher Scientific,webMethods Developer,"Pittsburgh, Pennsylvania, USA",United States,Full time,Entry-Level,Software Engineering,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-01,https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Pittsburgh-Pennsylvania-USA/webMethods-Developer_R-01375953,software role without AI/ML focus,requires 2 yrs experience,pending,,
 2026-12-01 14:00,Needs review,Ryder,Routing Specialist,USA - Dallas TX 75247,United States,Not stated,Entry-Level,Other technical,0 yrs / no minimum,Bachelor's accepted,Not stated (unverified),2026-12-01,https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Dallas-TX-75247/Routing-Specialist_R190634,"title not specific; some technical skills: SQL, data visualization, databases",requires 0 yrs experience; relevance uncertain,pending,,
-2026-12-01 14:00,Needs review,Plaid,Integrations Operations Engineer,San Francisco HQ; Seattle Office,United States,FullTime,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-01,https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07,"title not specific, but the work is technical: SQL, statistics, JavaScript/TypeScript, Go/Rust/C#","relevant role, experience level not stated",pending,,
+2026-12-01 14:00,Needs review,Plaid,Integrations Operations Engineer,San Francisco HQ; Seattle Office,United States,FullTime,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-01,https://jobs.ashbyhq.com/plaid/7afacfa6-14ac-4c37-ab68-461accd29d07,"title not specific, but the work is technical: SQL, statistics, JavaScript/TypeScript, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-03,"We believe that the way people interact with their finances will drastically improve in the next few years. We’re dedicated to empowering this transformation by building the tools and experiences that thousands of developers use to create their own products. Plaid powers the tools millions of people rely on to live a healthier financial life. We work with thousands of companies like Venmo, SoFi, several of the Fortune 500, and many of the largest banks to make it easy for people to connect their financial accounts to the apps and services they want to use. Plaid’s network covers 12,000 financial institutions across the US, Canada, UK and Europe. Founded in 2013, the company is headquartered in San Francisco with offices in New York, Seattle, Washington D.C., Raleigh, London, and Amsterdam.
+
+The Integrations Operations Engineering (IOE) team strengthens Plaid's network with financial institutions by directly resolving integration issues to increase the reliability and quality of data, and by building new integrations to grow our financial network. 
+
+We sit at the nexus of engineering, a deep understanding of Plaid's products and customers, and direct financial-institution relationships: we write and ship the code that keeps connectivity healthy, we use data to focus on the issues with the greatest customer impact, and we work directly with data partners (the financial institutions and platforms themselves) to resolve the problems that can't be fixed from our side alone. 
+
+The team plays a mission-critical role in ensuring industry-leading connectivity so our customers can meet ever-expanding financial-services use cases and reach as many users as possible.
+
+
+
+
+WHAT YOU'LL DO
+
+ - Investigate and resolve the highest-impact integration issues by writing maintainable, tested code and deploying it to production, then monitor for regression or degradation after your changes ship.
+
+ - Prioritize by customer impact. The team runs a business-value-based prioritization model that automatically scores and ranks incoming issues by their impact on Plaid's clients and users. You'll understand how that prioritization works, be able to dig in and scope an individual issue's impact more granularly when needed (which clients, users, and items are affected), and help improve the prioritization model over time.
+
+ - Escalate to and work directly with Data Partners when the source of the issue is with the financial institution or platform by diagnosing, packaging a clear reproducible case, and driving the issue to resolution, oftentimes working alongside our internal Data Partner Relationships (DPR) team.
+
+ - Apply mitigation techniques to keep integration traffic flowing, spanning internal tooling and configuration changes and external outreach.
+
+ - Give and receive code review, acting as owners of the integrations codebase .
+
+ - Handle escalations from other internal teams with appropriate prioritization, and provide expert insight into how Plaid integrations work.
+
+ - Meet a best-effort SLA on Business-Critical issues, where speed and clear communication matter most.
+
+ - Maintain the integrations issue backlog through triage and periodic auditing, and continually improve the team's processes and tooling.
+
+ - Occasionally build new integrations with a new financial institution or platform when the impact justifies it.
+
+ - Rotate through the team's own integrations on-call to maintain uptime of Plaid's integrations.
+
+ - Support team members by sharing technical context, and helping teammates strengthen their debugging, troubleshooting, and engineering skills.
+
+
+
+WHAT EXCITES US
+
+ - 2+ years in a highly technical role, e.g. software engineering, technical support engineering, or a similar hands-on technical function.
+
+ - Experience developing web services and APIs, or clients/integrations that interface with them.
+
+ - Strong troubleshooting/debugging instincts - you enjoy investigating complex issues you've never seen before and driving them to root cause.
+
+ - A customer-first attitude and strong sense of empathy - you instinctively ask ""how many customers does this affect and how badly?"" before deciding what to do.
+
+ - An analytical, data-oriented approach to problem-solving - comfort slicing data (SQL or similar) to scope impact and prioritize.
+
+ - Excellent written and verbal communication - you can explain a technical problem clearly to a highly technical eng team and to an external data partner, and advocate for a fix.
+
+ - A proven ability to identify and improve processes and increase efficiency.
+
+ - A track record of resolving a high volume of technical issues with both quality and speed.
+
+ - Familiarity or experience with TypeScript, NodeJS, SQL, and/or Golang.
+
+Our mission at Plaid is to unlock financial freedom for everyone. To support that mission, we seek to build a diverse team of driven individuals who care deeply about making the financial ecosystem more equitable. We recognize that strong qualifications can come from both prior work experiences and lived experiences. We encourage you to apply to a role even if your experience doesn't fully match the job description. We are always looking for team members that will bring something unique to Plaid!
+
+
+
+Plaid is proud to be an equal opportunity employer and values diversity at our company. We do not discriminate based on race, color, national origin, ethnicity, religion or religious belief, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, military or veteran status, disability, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state, and local laws. Plaid is committed to providing reasonable accommodations for candidates with disabilities in our recruiting process. If you need any assistance with your application or interviews due to a disability, please let us know at accommodations@plaid.com.
+
+
+
+Please review our Candidate Privacy Notice here https://plaid.com/legal/#candidate-privacy-notice.
+
+
+Additional compensation in the form(s) of equity and/or commission are dependent on the position offered. Plaid provides a comprehensive benefit plan, including medical, dental, vision, and 401(k). Pay is based on factors such as (but not limited to) scope and responsibilities of the position, candidate's work experience and skillset, and location. Pay and benefits are subject to change at any time, consistent with the terms of any applicable compensation or benefit plans."
 2026-12-01 14:00,Needs review,Micron Technology,Intern - ASIC Validation,"Minneapolis, MN",United States,Full time,Internship,Other technical,0 yrs / no minimum,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-01,https://micron.wd1.myworkdayjobs.com/External/job/Minneapolis-MN/Intern---ASIC-Validation_JR111823,"title not specific, but the work is technical: Python, machine learning, LLMs, generative AI, agentic AI, data analysis",metadata facet=Intern - Regular (Fixed Term); title does not name a data/AI/software role,pending,,
 2026-12-01 14:00,Other software,Medtronic,Software Engineer,"Fridley, Minnesota, United States of America",United States,Not stated,Entry-Level,Software Engineering,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-01,https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Fridley-Minnesota-United-States-of-America/Software-Engineer_R83165-1,software role without AI/ML focus,requires 2 yrs experience,pending,,
 2026-12-01 14:00,Other software,Medtronic,Quality Engineer I - Software (Surgical),"Lafayette, Colorado, United States of America",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-01,https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Lafayette-Colorado-United-States-of-America/Quality-Engineer-I---Software--Surgical-_R82359-1,software role without AI/ML focus,title,pending,,
-2026-12-01 14:00,Needs review,Lucid Motors,"Intern, IT Infrastructure, Summer 2027","Newark, CA",United States,Internship,Internship,Other technical,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-01,https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007,"title not specific; some technical skills: Python, cloud",title; relevance uncertain,pending,,
-2026-12-01 14:00,Needs review,Lila Sciences,"Machine Learning Scientist, Protein Design","San Francisco, CA USA",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-01,https://job-boards.greenhouse.io/lilasciences/jobs/4505107009,"Machine Learning / AI role; skills in posting: machine learning, LLMs, agentic AI, statistics","relevant role, experience level not stated",pending,,
+2026-12-01 14:00,Needs review,Lucid Motors,"Intern, IT Infrastructure, Summer 2027","Newark, CA",United States,Internship,Internship,Other technical,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-01,https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007,"title not specific; some technical skills: Python, cloud",title; relevance uncertain,not available,2026-12-03,
+2026-12-01 14:00,Needs review,Lila Sciences,"Machine Learning Scientist, Protein Design","San Francisco, CA USA",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-01,https://job-boards.greenhouse.io/lilasciences/jobs/4505107009,"Machine Learning / AI role; skills in posting: machine learning, LLMs, agentic AI, statistics","relevant role, experience level not stated",saved,2026-12-03,"Your Impact at LILA 
+
+ Lila is building a platform where AI and automation co-evolve to solve the hardest problems in medicine. Within Life Sciences AI, the AI for Protein Design team builds models and systems that take a biologic from design specification to wet-lab validated lead.
+
+ We're hiring a machine learning scientist to distill expert design judgment into data, evaluations and reward structures that automated systems can learn from. You will work with domain scientists, platform teams and AI researchers to connect specialist protein design models to Lila's autonomous science platform.
+
+ What You'll Be Building 
+
+• Build datasets and benchmarks that measure whether workflows make correct decisions that generalize across programs.
+
+• Work with domain scientists to translate their judgment into documented reward functions, tested against lab data.
+
+• Define structured records for designs, assays and decisions, with provenance, versioning and validation.
+
+• Build error analysis systems for LLM failures on these benchmarks.
+
+• Turn each failure class into a new capability through data, tools or rewards, and test for regressions.
+
+• Join biologics design campaigns to learn how experts decide and where automation falls short.
+
+ What You'll Need to Succeed 
+
+• MS or PhD in computer science, machine learning, computational biology, biophysics, bioengineering or a similar quantitative field, or equivalent industry experience.
+
+• Hands-on experience designing evaluations, datasets or reward functions, including error analysis and leakage control.
+
+• Production-quality software engineering experience, including modular design and testing.
+
+• Domain expertise in protein sequence, structure and function.
+
+ Bonus Points For 
+
+• Experience building or evaluating LLM-based reasoning or agentic systems over specialist models.
+
+• Experience in design-test-learn campaigns for antibodies, nanobodies, enzymes, peptides or other therapeutic proteins, including selection decisions.
+
+• Experience improving LLMs on scientific tasks through fine-tuning, RL or targeted data curation.
+
+• Publications or open-source contributions in AI for Science.
+
+ Compensation 
+
+ We offer competitive base compensation with bonus potential and generous early-stage equity. Your final offer will reflect your background, expertise, and expected impact.
+
+ U.S. Benefits. Full-time U.S. employees receive a comprehensive benefits program including medical, dental, and vision coverage; employer-paid life and disability insurance; flexible time off with generous company wide holidays; paid parental leave; an educational assistance program; commuter benefits, including bike share memberships for office based employees; and a company subsidized lunch program.
+
+ International Benefits. Full-time employees outside the U.S. receive a comprehensive benefits program tailored to their region. USD salary ranges apply only to U.S.-based positions; international salaries are set to local market.
+
+ Expected Base Salary Range
+ $176,000 — $304,000 USD 
+
+ About LILA 
+
+ Lila Sciences is building Scientific Superintelligence™ to solve humankind's greatest challenges. We believe science is the most inspiring frontier for AI. Rather than hard-coding expert knowledge into tools, LILA builds systems that can learn for themselves.
+
+ LILA combines advanced AI models with proprietary AI Science Factory™ instruments into an operating system for science that executes the entire scientific method autonomously, accelerating discovery at unprecedented speed, scale, and impact across medicine, materials, and energy. Learn more at www.lila.ai.
+
+ Guided by our core values of truth, trust, curiosity, grit, and velocity, we move with startup speed while tackling problems of historic importance. If this sounds like an environment you'd love to work in, even if you don't meet every qualification listed above, we encourage you to apply.
+
+ We’re All In 
+
+ Lila Sciences is committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status.
+
+ Information you provide during your application process will be handled in accordance with our Candidate Privacy Policy .
+
+ A Note to Agencies 
+
+ Lila Sciences does not accept unsolicited resumes from any source other than candidates. The submission of unsolicited resumes by recruitment or staffing agencies to Lila Sciences or its employees is strictly prohibited unless contacted directly by Lila Science’s internal Talent Acquisition team. Any resume submitted by an agency in the absence of a signed agreement will automatically become the property of Lila Sciences, and Lila Sciences will not owe any referral or other fees with respect thereto."
 2026-12-01 14:00,Other software,Leidos,Front End Developer,"Rockville, MD",United States,Not stated,Level not stated,Software Engineering,Not stated,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-12-01,https://leidos.wd5.myworkdayjobs.com/External/job/Rockville-MD/Front-End-Developer_R-00197920,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
 2026-12-01 14:00,Needs review,Leidos,Countermeasures Engineer,"Shiloh, IL",United States,Not stated,Level not stated,Other technical,Not stated,Bachelor's accepted,Needs review — work-authorization wording: clearance mentioned as preferred,2026-12-01,https://leidos.wd5.myworkdayjobs.com/External/job/Shiloh-IL/Countermeasures-Engineer_R-00198022,"title not specific, but the work is technical: Python, data analysis, cloud, Git, Linux, Java","relevant role, experience level not stated",pending,,
 2026-12-01 14:00,Confirmed,KLA,Research Scientist Intern,"Milpitas, CA",United States,Internship,Internship,Research,1+ yrs required,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-01,https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1,"Research role; skills in posting: Python, machine learning, data analysis, C++",,pending,,
