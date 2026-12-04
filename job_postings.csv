@@ -1,4 +1,179 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-04 11:00,Confirmed,University of Chicago,Data Science Associate,"Chicago, IL",United States,Not stated,Entry-Level,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-04,https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901,Data Science role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-04 11:00,Confirmed,T-Mobile,"Summer 2027 Software Engineering, AI & Data Intelligence Internship","Bellevue, Washington",United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-04,https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364,Machine Learning / AI role; skills in posting: none listed,,pending,,
+2026-12-04 11:00,Other software,T-Mobile,Summer 2027 Software Engineering Intern,"Atlanta, Georgia",Atlanta metro,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-04,https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169,software role without AI/ML focus,metadata facet=Intern - Group,pending,,
+2026-12-04 11:00,Other software,SimVentions,Software Developer 1,"Dahlgren, VA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-04,https://simventions.jibeapply.com/jobs/1769?icims=1&lang=en-us,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-04,
+2026-12-04 11:00,Other software,SimVentions,Software Developer 1,"Dahlgren, VA",United States,Not stated,Entry-Level,Software Engineering,Not stated,"Bachelor's, Bachelor's",Not stated in the list entry - check the posting,2026-12-04,https://careers-simventions.icims.com/jobs/1769/job?mobile=true&needsRedirect=false,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-04,
+2026-12-04 11:00,Needs review,Rockwell Automation,Process Automation Software Engineer,"Milwaukee, Wisconsin, United States",United States,Not stated,Level not stated,AI Automation,Not stated,Not stated,Not stated (unverified),2026-12-04,https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Process-Automation-Software-Engineer_R26-4268-1,AI Automation role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-04 11:00,Other software,Nasdaq,Data Software Engineer,Philadelphia,United States,Not stated,Entry-Level,Software Engineering,2+ yrs required,Bachelor's accepted,Included — No Sponsorship (does not offer visa sponsorship),2026-12-04,https://job-boards.greenhouse.io/nasdaq/jobs/4534372009,software role without AI/ML focus,requires 2 yrs experience,saved,2026-12-04,"The Role &nbsp; As a Senior Software Developer (Data Engineering) you'll play a critical role in building and maintaining the data solutions that power regulatory reporting across U.S. equity and options markets.&nbsp; You'll thrive in this position if you're analytical, solutions-oriented, and collaborative — someone who takes ownership of complex technical problems and delivers reliable, scalable outcomes in a fast-paced environment.&nbsp; Key Responsibilities &nbsp; Design, develop, and maintain&nbsp; Java and Scala-based &nbsp;backend applications that support large-scale regulatory reporting workflows.&nbsp; Analyze technical and business requirements and translate them into reliable, scalable software solutions.&nbsp; Build, enhance, and support&nbsp; data processing and ETL workflows &nbsp;that ingest, transform, and deliver large volumes of trading and market data.&nbsp; Troubleshoot production issues, identify root causes, and implement durable, long-term fixes across distributed data platforms.&nbsp; Partner with cross-functional teams to deliver high-quality solutions using cloud and big data technologies&nbsp; Required Qualifications &nbsp; Bachelor's degree in Computer Science, Software Engineering, Information Systems, or a related field, or equivalent practical experience.&nbsp; 2+ years of software development experience with strong programming skills in Scala or/and Java. &nbsp; Experience developing&nbsp; backend services, data-intensive applications, or ETL/data processing solutions .&nbsp; Experience working in&nbsp; SQL and Linux/Unix environments , including scripting and troubleshooting. Strong analytical and problem-solving skills, with the ability to navigate ambiguous requirements and collaborate effectively with technical stakeholders.&nbsp; Preferred Qualifications &nbsp; Experience with large-scale data processing technologies and cloud platforms, particularly AWS.&nbsp; Experience with&nbsp; Apache Spark, Amazon EMR, Hadoop, or other big data technologies. &nbsp; Familiarity with AI-assisted development tools that enhance engineering productivity.&nbsp; Background in financial markets, regulatory reporting, or trading systems environments.&nbsp; This position will&nbsp;be located in&nbsp; Philadelphia and offers the opportunity for a hybrid work environment at least 3 days a week in-office, subject to change, providing flexibility and accessibility for qualified candidates.&nbsp; Please note that this posting supports our anticipated 2027 hiring plans. Candidates who move forward in the process should expect a projected start date in January 2027. Applicants must be authorized to work in the U.S. without the need for employment-based visa sponsorship now or in the future; Nasdaq will not sponsor applicants for U.S. work visa status for this opportunity (no sponsorship is available for H-1B, L-1, TN, O-1, E-3, H-1B1, F-1, J-1, OPT, CPT or any other employment-based visa) &nbsp; &nbsp; Come as You Are Nasdaq is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities. We are committed to fostering an inclusive workplace where diverse perspectives, experiences, and identities are valued and celebrated. We ensure that individuals with disabilities are provided with reasonable accommodation throughout the hiring process. To learn how Nasdaq collects and uses your personal data during the recruitment process, please review our Job Applicant Data Protection Notice ."
+2026-12-04 11:00,Other software,Fidelity Investments,Full Stack Developer – Angular & Mobile,"300 New Millennium Way, Durham NC",United States,Not stated,Entry-Level,Software Engineering,2+ yrs required,Bachelor's accepted,Included — No Sponsorship (does not offer visa sponsorship),2026-12-04,https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/300-New-Millennium-Way-Durham-NC/Full-Stack-Developer---Angular---Mobile_2134996-1,software role without AI/ML focus,requires 2 yrs experience,saved,2026-12-04,"Fidelity will not provide immigration sponsorship for this position. Job Description: The Role Fidelity’s Charitable Technology group is adding an Angular-focused Full Stack Developer in Durham. We're looking for a hardworking, collaborative, analytical thinker to help deliver the best digital solutions to our customers. The ideal candidate is entrenched in full stack development, with a passion for leveraging the right tools and frameworks to guide the development of stable, robust, and resilient apps that best serve our customer initiatives. Fidelity Charitable engineers develop next-generation technology that directly impacts how our customers accomplish their philanthropic goals. As a developer within our technology business unit, you will help take Fidelity Charitable applications to the next level of evolution. The position will require hands-on software development, cross team collaboration with a diverse and co-located engineering team, and the ability to visualize customer issues as drivers for internal change. Writing front-end and back-end code that fulfills various business needs across a variety of applications Work effectively with developers, stakeholders and cross-functional teams Commitment to producing clean, well-tested, and refactored code Dedication to continuous improvement, actively helping to elevate both personal and team performance Assisting with a wide variety of development, analysis, and testing responsibilities to ensure that the team can meet its software delivery commitments The Expertise and Skills You Bring 2+ years of full stack engineering and development experience Must have experience developing modern web applications using Angular and TypeScript Experience with HTML, CSS/SCSS, JavaScript, and responsive web development Experience with core Angular concepts, including components, services, routing, forms, and dependency injection Experience developing or integrating RESTful APIs Experience with a server-side development technology such as Java/Spring Boot Experience working with SQL and relational databases Experience with Git and source control Experience developing or deploying applications in AWS cloud environments Experience developing unit and integration tests Experience troubleshooting applications across front-end and back-end components Familiarity with CI/CD and automated build/deployment processes Understanding of web application security and secure coding practices Experience working in an Agile software development environment Experience developing mobile or cross-platform applications using Angular is a plus NgRx or advanced state management experience is helpful Experience with Docker/Kubernetes and cloud platforms is a plus Bachelor’s degree in computer science or equivalent The Team Fidelity Charitable is a 501(c)(3) public charity. We help donors maximize their generosity through our donor-advised fund, called the Giving Account. Established in 1991, we are the nation’s top grantmaker, distributing $18.3 billion to charities in 2025. Fidelity’s Charitable Technology group develops the next-generation technologies that directly impacts how customers accomplish their philanthropic goals. As a member of the Fidelity Philanthropic Services business unit, you will help Fidelity Charitable applications evolve through hands-on software development, technical mentoring, and cross-team collaboration with a diverse, co-located engineering team, while also visualizing customer issues as drivers for internal change. Fidelity’s Onsite Working Model Fidelity is transitioning to a full-time onsite working model through a phased rollout across regions and roles. Currently, some roles and locations require 100% onsite presence, while others require less. Onsite expectations are likely to evolve as the rollout continues. This transition does not apply to fully remote roles. Certifications: Category: Information Technology Please be advised that Fidelity’s business is governed by the provisions of the Securities Exchange Act of 1934, the Investment Advisers Act of 1940, the Investment Company Act of 1940, ERISA, numerous state laws governing securities, investment and retirement-related financial activities and the rules and regulations of numerous self-regulatory organizations, including FINRA, among others. Those laws and regulations may restrict Fidelity from hiring and/or associating with individuals with certain Criminal Histories."
+2026-12-04 11:00,Confirmed,Eyebot,Junior Vision Engineer,"Boston, MA",United States,Not stated,Entry-Level,Computer Vision,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-04,https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application?embed=true,Computer Vision role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-04,"ABOUT THE ROLE
+
+Eyebot builds self-guided vision test kiosks. A person walks up, takes a short vision test, and a licensed eye doctor reviews the results before a glasses prescription is issued. No appointment needed. We're based at the Schrafft's Center in Charlestown, backed by top investors and the National Science Foundation. Every kiosk goes through final assembly and calibration at our Charlestown production floor before it ships.
+
+The Eyebot S1+ kiosk sees its user through cameras: to find them, to measure their eyes, and to check its own work. The Junior Vision Engineer makes those cameras do more.
+
+Half the job is R&D: creating, improving, inventing new vision algorithms to aid our systems, building test rigs, and hacking fixtures together with 80/20, the laser cutter, and 3D printers.
+
+The other half is integration: getting that work running reliably on real kiosks, on the production floor, and in the field. You do both at once, on small problems first and bigger ones as you grow.
+
+This is an entry-level role on a new, small vision systems team. We are looking for someone who brings current academic grounding in computer vision, robotics, or imaging, and who already works the way engineering is heading: with a strong foundation in AI tools as a part of how they think, build, and learn.
+
+Reports to: the Senior Vision Engineer, who reports to the Hardware Team Manager. You'll work side by side with the Senior Vision Engineer daily.
+
+
+
+
+WHAT YOU'LL DO
+
+Most of the work ties back to the cameras in the kiosk. The mix shifts week to week between prototyping, testing, and integrating. Expect roughly a quarter experiments and prototypes, half integrating and hardening on kiosks, and the rest testing, verification, documentation, and production support.
+
+ - Perception: improve how the kiosk detects, tracks, and understands what's in front of its cameras.
+
+ - Camera and optics integration: bring new cameras, lenses, and lighting into the system, characterize them, and make them work in the space the kiosk actually has.
+
+ - Test and measurement rigs: design and build the rigs that prove that a camera, a display, or a mechanism performs the way it should, and write the software that runs them.
+
+ - Mechanisms that cameras drive: close the loop between what the camera sees and what the kiosk's moving parts do.
+
+ - Hack-and-slash hardware: CAD, laser cut, and 3D print brackets, mounts, and fixtures well enough to make something work. This is not a production CAD role.
+
+ - Software integration: take what you prototyped and build it into the kiosk software so it runs on every unit.
+
+ - Documentation: write up what you built, how to run it, and what you learned, so the next person can pick it up. AI is great for this, but the result should be short, accurate, easy to digest, and something you've read and stand behind.
+
+
+HOW YOU'LL WORK
+
+We're a data-driven engineering team: every idea is tested against real measurements and a clear baseline, and it ships only if the results improve. AI coding agents are central to how we work, both for writing code and for recording what we learn so the whole team benefits. We look for people who take pride in their work and can explain and stand behind everything they ship. We also want people who keep up with what's changing in the technology space, whether AI, vision systems or eyecare; bringing those ideas back into your work is something we value.
+
+
+
+
+THIS IS A STARTUP
+
+Eyebot is a small company moving fast, and it's worth being honest about what that means. Priorities shift, sometimes mid-week. Processes are still being written, and you could have the opportunity to help write them. You'll wear a lot of hats: one day you're improving how the kiosk finds a person's eyes, the next you're a detective on the floor with a kiosk that won't focus, the next you're building a test rig from scratch. The tech moves aggressively fast and we move with it.
+
+For the right person that's the fun part: real ownership early, a lot of variety, and work that ships to real users. For someone who wants a well-defined lane, a stable roadmap, and a finished playbook, this will be a frustrating place. We'd rather you know going in.
+
+
+
+
+WHAT WE'RE LOOKING FOR
+
+ - Bachelor's or Master's degree in computer science, robotics, electrical or mechanical engineering, or a related field. 
+
+ - A few years of engineering experience working with vision systems, or equivalent capstone, research, or school projects.
+
+ - Hands-on exposure to computer vision or image processing: OpenCV, camera calibration, detection or tracking, or similar.
+
+ - Working with Python on real projects from school, research, or personal work, such as OpenCV image processing, scripts that control a camera or other hardware, or tools that analyze test data.
+
+ - Some experience with real cameras and optics, not only datasets: sensors, lenses, lighting, and why an image looks the way it does.
+
+ - Enough CAD to design a bracket or a fixture and get it printed or cut the same day.
+
+ - AI-forward by habit: you are familiar with using AI tools to build, debug, learn, and automate, you keep up with what's new, and you can show us how you work, including how you check its output. Tell us about it in your application.
+
+ - A builder's instinct: you'd rather make a rough version and test it than wait for the perfect plan.
+
+ - Comfortable in a small, fast-moving startup where processes are still being written and you'll sometimes be the one writing them.
+
+
+GROWTH
+
+You'll be the first hire on a vision systems team that is just getting started. Today that team is one engineer; you make it two. That means a lot of direct time with the person who built most of what you'll be working on, real ownership early, and a say in how the team works as it grows. It also means you're not walking into a large, senior-led group: expect to learn fast, build a lot, and figure things out with us.
+
+The role grows toward owning vision features end to end, from idea through prototype to shipped on every kiosk.
+
+
+
+
+WHAT WE OFFER
+
+Starting target salary in the range of $90k to $120k, along with equity.
+
+We offer stock option grants, medical, dental, and vision coverage, a 401(k), paid time off and holidays, and parental leave. Charlestown employees also have parking and commuter support, catered lunches, and a wellness stipend.
+
+
+
+
+YOUR FIRST 30 DAYS
+
+Learn how the S1+ captures images and how the team verifies a unit before shipment. Reproduce a camera issue with the R&D lead, prototype one improvement, and test it on a system. Leave a repeatable test and a short handoff explaining what changed and what still needs work.
+
+
+
+
+APPLY
+
+Share a project where you used a real camera, built a fixture, or brought a vision algorithm onto hardware. Explain what you personally built, how you tested it, what issues arose, where AI helped, and what the final outcome was. Coursework and personal projects are welcome. Eyebot welcomes candidates from all backgrounds and provides equal employment opportunity. Employment offers are subject to a background check."
+2026-12-04 11:00,Needs review,Elevance Health,Engineering Graduate Intern - Summer 2027,"GA-ATLANTA, 740 W PEACHTREE ST NW; VA-RICHMOND, 2015 STAPLES MILL RD,; IN-INDIANAPOLIS, 220 VIRGINIA AVE; IL-CHICAGO, 233 S WACKER DR, STE 3700",Atlanta metro,Internship,Internship,Other technical,Not stated,Master's mentioned,Included — Existing U.S. work authorization required,2026-12-04,https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2,"title not specific, but the work is technical: Python, SQL, machine learning, LLMs, data analysis, Spark",metadata facet=Interns; title does not name a data/AI/software role,saved,2026-12-04,"Anticipated End Date: 2026-12-08 Position Title: Engineering Graduate Intern - Summer 2027 Job Description: This role requires associates to be in-office 1-2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office. Locations: Chicago, Atlanta, Indianapolis, Mason and Richmond. Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless an accommodation is granted as required by law. The Graduate Engineering Intern will support engineering teams in the design, development, testing, and validation of computer hardware, embedded systems, software, and integrated technologies for the company’s Digital Platforms and AI Organization (DPAIO). This internship provides hands-on experience working on projects involving hardware and software integration, system performance, automation, and product development while applying engineering principles in a collaborative environment. During the program our Interns will receive an orientation to the company and engage in challenging projects evolving around the rapidly changing healthcare tech industry. Interns are paired with industry professionals and mentors and will be given opportunities to stretch their skills and enrich their knowledge base to achieve a greater understanding within technology. How you will make an impact: Responsible for developing strategies, programs and solutions based on business priorities, consumer insights and industry trends that support digital strategy. Develop, test, and maintain software tools, scripts, or applications that improve engineering processes. Participate in system performance analysis, troubleshooting, and root cause investigations. Assist in the development and execution of test plans and validation procedures. Collaborate with cross-functional teams including Software Engineering, Systems Engineering, Quality, and Product Development. Create and maintain technical documentation, user guides, and design documentation. Present project results and recommendations to engineering leadership. Create, gather and assess market requirements through competitive intelligence and emerging trends, stakeholder and consumer feedback. Reimagine how technology works to deliver new capabilities, maintain system efficiency, and reinvest in accelerating transformation. Leverage AI to transform business processes, automate systems, and deliver the best service and experiences for our stakeholders Deliver technology capabilities cost efficiently to enable growth of topline revenue for the enterprise. Minimum Qualifications: Able to work 40 hours per week for the duration of internship program (May - August 2027) Currently enrolled in an accredited Masters degree program in Information Technology, Computer Science, Data Analytics, Actuarial Science, Mathematics or a related field of study. Students must be authorized to work in the U.S. without future visa sponsorship requirements For the Veteran internship, candidates do not need to be students as military experience and training can be substituted for educational experience. Preferred Skills, Capabilities and Experiences: Students will be assigned to a specific group within DPAIO based on skill set and need of the business. Students should have experience and education in: Critical thinking and analytical skills Proficiency in technical aspects of computer and software engineering Advanced knowledge of multiple technologies such as, but not limited to Java React, PySpark, Python, SQL, C++, Software Development & Testing, Software Development & Architecture, Cloud Computing, AI, ML, LLM, AWS Cloud, Snowflake, Azure. Technologies used vary team to team. Ability to convey the problem and solution pictorially using Powerpoint, Miro or other equivalent technologies. Advanced user of Excel, PowerPoint, and Word Proven analytical skills, excellent written and oral communication abilities For candidates working in person or virtually in the below locations, the salary* range for this specific position is $25.61 to $47.57 Location(s): Chicago, Illinois and Richmond, Virginia In addition to your salary, Elevance Health offers benefits such as a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). The salary offered for this specific position is based on a number of legitimate, non-discriminatory factors set by the Company. The Company is fully committed to ensuring equal pay opportunities for equal work regardless of gender, race, or any other category protected by federal, state, and local pay equity laws. * The salary range is the range Elevance Health in good faith believes is the range of possible compensation for this role at the time of this posting. This range may be modified in the future and actual compensation may vary from posting based on geographic location, work experience, education, and/or skill level. Even within the range, the actual compensation will vary depending on the above factors as well as market/business considerations. No amount is wages or compensation until such amount is earned, vested, and determinable under the terms and conditions of the applicable policies and plans. The amount and availability of any bonus, commission, benefits, or any other form of compensation and benefits that are. Job Level: Non-Management Non-Exempt Workshift: Job Family: IFT > IT Intern/Co-Op Please be advised that Elevance Health only accepts resumes for compensation from agencies that have a signed agreement with Elevance Health. Any unsolicited resumes, including those submitted to hiring managers, are deemed to be the property of Elevance Health. Who We Are Elevance Health is a health company dedicated to improving lives and communities – and making healthcare simpler. We are a Fortune 25 company with a longstanding history in the healthcare industry, looking for leaders at all levels of the organization who are passionate about making an impact on our members and the communities we serve. How We Work At Elevance Health, we are creating a culture that is designed to advance our strategy but will also lead to personal and professional growth for our associates. Our values and behaviors are the root of our culture. They are how we achieve our strategy, power our business outcomes and drive our shared success - for our consumers, our associates, our communities and our business. We offer a range of market-competitive total rewards that include merit increases, paid holidays, Paid Time Off, and incentive bonus programs (unless covered by a collective bargaining agreement), medical, dental, vision, short and long term disability benefits, 401(k) +match, stock purchase plan, life insurance, wellness programs and financial education resources, to name a few. Elevance Health operates in a Hybrid Workforce Strategy. Unless specified as primarily virtual by the hiring manager, associates are required to work at an Elevance Health location at least once per week, and potentially several times per week. Specific requirements and expectations for time onsite will be discussed as part of the hiring process. The health of our associates and communities is a top priority for Elevance Health. We require all new candidates in certain patient/member-facing roles to become vaccinated against COVID-19 and Influenza. If you are not vaccinated, your offer will be rescinded unless you provide an acceptable explanation. Elevance Health will also follow all relevant federal, state and local laws. Elevance Health is an Equal Employment Opportunity employer, and all qualified applicants will receive consideration for employment without regard to age, citizenship status, color, creed, disability, ethnicity, genetic information, gender (including gender identity and gender expression), marital status, national origin, race, religion, sex, sexual orientation, veteran status or any other status or condition protected by applicable federal, state, or local laws. Applicants who require accommodation to participate in the job application process should submit the following form: Accessibility Accommodation Request Form and a member of the team will be in contact. Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws, including, but not limited to, the Los Angeles County Fair Chance Ordinance and the California Fair Chance Act. Prospective employees required to be screened under Florida law should review the education and awareness resources at HB531 | Florida Agency for Health Care Administration . NOTE: Workday keeps job postings active through 11:59:59 PM on the day before the listed end date. Example: If the end date is 3/13, the posting will automatically come down on 3/12 at 11:59:59 PM. In other words — the job is posted until 3/13, not through 3/13."
+2026-12-04 11:00,Confirmed,CVS Health,Data Scientist - PBM Pricing Optimization and Advanced Analytics,Chicago-525 West Monroe,United States,Full time,Entry-Level,Data Science,1+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-04,https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Chicago-525-West-Monroe/Data-Scientist---PBM-Pricing-Optimization-and-Advanced-Analytics_R1049928,"Data Science role; skills in posting: Python, SQL, machine learning, statistics, data analysis, cloud",,saved,2026-12-04,"We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. Position Summary We’re looking for a Data Scientist to join our drug pricing optimization team supporting a major reseller health plan client. This is a strong opportunity for a data scientist who brings technical depth, practical problem-solving, and curiosity, and who wants to grow in a squad-based environment with real business impact. In this role, you would help the team solve complex pricing and optimization problems, contribute to data science workflows used in production-oriented settings, and partner with technical and business stakeholders to turn analytical work into clear decisions. Over time, this role offers room to grow into broader squad leadership responsibilities through strong ownership, follow-through, and communication. What you’ll do: Contribute to the design, development, and improvement of data science and optimization solutions for drug pricing Analyze complex datasets to identify patterns, issues, and opportunities that improve pricing performance and decision quality Build, test, debug, and maintain code in Python and SQL to support analytics, modeling, and operational workflows Breaking down messy business and technical problems into actionable analyses and practical next steps Work within cloud-based and production-oriented environments, including GCP and team development tools such as VS Code Support optimization workflows and collaborate on linear programming algorithms using Gurobi Use AI tools thoughtfully to accelerate coding, analysis, and iteration while applying strong judgment to validate quality and accuracy Partner with cross-functional stakeholders to explain technical tradeoffs clearly in business terms, including implications for speed, risk, scalability, and outcomes Operate as a strong squad member with the potential to take on squad captain responsibilities over time through ownership, initiative, and collaboration Required Qualifications Bachelor’s or Master's Degree with a minimum of 1 year of experience in Data Science, Computer Science, Applied Math, Operations Research, Statistics or related field, and: Strong analytical and problem-solving skills, with the ability to break down ambiguous business and technical problems into actionable parts Strong coding fundamentals in Python and SQL, including debugging, data wrangling, code quality, and reproducible workflows Comfort working in VS Code and collaborative development environments Familiarity with optimization modeling, constraints, and algorithmic thinking; experience with Gurobi is a plus Working knowledge of cloud-based data science workflows, especially GCP, is strongly preferred Comfort using AI tools productively and responsibly as part of day-to-day technical work 2 or more years of experience in Python or other modeling environments 2 or more years of experience with SQL Experience in deploying ML models to production and developing CI/CD pipelines Experience using Google Cloud Platform, Vertex AI or similar is a MUST Demonstrated proficiency in most areas of mathematical analysis methods, machine learning, statistical analyses, and predictive modeling and in-depth specialization in some areas Preferred Qualifications Experience working on pricing, optimization, or healthcare analytics problems Familiarity with PBM and drug pricing concepts, including the business nuances and operational realities of reseller health plan clients Exposure to productionizing models or working in cross-functional products, engineering, or analytics squads Familiarity with version control, testing practices, and collaborative coding workflows Strong communication skills, especially the ability to explain technical concepts and tradeoffs in a clear, practical, non-academic way Ownership mindset, willingness to do the work, and the judgment to balance innovation with execution Demonstrated curiosity, learning agility, and potential to grow into broader coordination or squad leadership responsibilities Ability to learn quickly and work independently or as part of a team Ability to anticipate and prevent problems and roadblocks before they occur Education Bachelor's degree or equivalent work experience in Applied Mathematics, Statistics, Data Science, Operations Research, Computer Science, Computer Engineering, or related discipline. Master's degree preferred Anticipated Weekly Hours 40 Time Type Full time Pay Range The typical pay range for this role is: $79,310.00 - $158,620.00 This pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls. The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors. This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. Our people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong. Great benefits for great people We take pride in offering a comprehensive and competitive mix of pay and benefits that reflects our commitment to our colleagues and their families. This full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility. Additional details about available benefits are provided during the application process and on Benefits Moments . We anticipate the application window for this opening will close on: 12/27/2026 Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws."
+2026-12-04 11:00,Confirmed,CoStar Group,Data Science Intern,"Richmond, VA",United States,Internship,Internship,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-04,https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1,Data Science role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-04,"Data Science Intern – Richmond, VA (Summer 2027) 
+
+ Job Description
+
+ Company Overview:  
+ CoStar Group (NASDAQ: CSGP) is a leading global provider of commercial and residential real estate information, analytics, and online marketplaces. Included in the S&P 500 Index, CoStar Group is on a mission to digitize the world’s real estate, empowering all people to discover properties, insights and connections that improve their businesses and lives.  
+
+ We have been living and breathing the world of real estate information and online marketplaces for over 35 years, giving us the perspective to create truly unique and valuable offerings to our customers. We’ve continually refined, transformed, and perfected our approach to our business, creating a language that has become standard in our industry, for our customers, and even our competitors. We continue that effort today and are always working to improve and drive innovation. This is how we deliver for our customers, our employees, and investors. By equipping the brightest minds with the best resources available, we provide an invaluable edge in real estate.  
+
+ Learn more about CoStar .    
+
+ Role Description: 
+ As a Data Science Intern at CoStar Group, you will support our Research organization by applying data science, statistical analysis, and analytical problem-solving techniques to large-scale commercial real estate datasets. This 10-week, project-based internship is designed for students who are comfortable working with data, interested in identifying patterns and trends, and eager to translate technical analysis into clear business insights. 
+
+ In this role, you will work with experienced analysts, researchers, and data professionals to explore, clean, organize, and interpret data from multiple sources. You may contribute to projects related to data quality, forecasting, exploratory analysis, automation, predictive modeling, AI-enabled analysis, and insight generation. This internship is ideal for a student who enjoys solving complex problems, working with large datasets, and using analytical methods to answer business or research questions. 
+
+ You will gain hands-on experience using tools such as Python and SQL while contributing to meaningful projects that support real business needs and help improve how data is used across the organization. 
+
+ This position is located in our Richmond, VA office and requires 5 days a week in office.  
+
+ Key Responsibilities: 
+ • Data Preparation and Analysis: Assist in collecting, cleaning, organizing, and analyzing large datasets related to commercial real estate markets. 
+• Exploratory Research: Use Python, SQL, and analytical methods to identify trends, patterns, anomalies, and relationships in data. 
+• Statistical Modeling and AI Support: Support projects involving statistical analysis, forecasting, predictive modeling, machine learning, or AI-enabled analysis to generate business or research insights. 
+• Data Quality and Process Improvement: Help identify data gaps, inconsistencies, or opportunities to improve data accuracy, repeatability, and efficiency. 
+• Visualization and Reporting: Create reports, dashboards, summaries, or presentations that communicate findings clearly to technical and non-technical audiences. 
+• Team Collaboration: Collaborate with Research, Product, Analytics, and other internal teams to understand business questions and contribute to data-driven solutions. 
+
+ Basic Qualifications: 
+ • Currently pursuing a bachelor’s degree from an accredited, not-for-profit university or college in Data Science, Statistics, Computer Science, Mathematics, Computational Modeling, Data Analytics, Economics, or a comparable major.  
+• Must be planning to return to school following the completion of the Summer 2027 internship.  
+ • Must have an expected graduation date of December 2027 - June 2028.  
+ • Minimum 3.0 cumulative GPA.  
+ • Available to participate in the full 10-week summer internship program and commit to a 40-hour work week throughout the internship.  
+ • Academic, internship, project, or work experience using Python and SQL. 
+ • Experience collecting, cleaning, organizing, and analyzing datasets. 
+ • Coursework, project, or prior experience in statistics, data science, machine learning, artificial intelligence, forecasting, or related analytical methods. 
+ • Coursework or project experience in model evaluation. 
+ • Experience creating data visualizations, reports, dashboards, or presentations to communicate findings. 
+
+ Preferred Qualifications: 
+ • Experience with Python libraries such as pandas, NumPy, scikit-learn, PyTorch, matplotlib, seaborn, or similar. 
+ • Experience or interest in applying large language models (e.g. via APIs, prompt design, or simple retrieval/extraction workflows) to analytical or data quality problems. 
+ • Exposure to a major cloud platform (AWS, Azure, or GCP) or to tools like Jupyter, Git, and Databricks. 
+ • Experience with Power BI, Tableau or similar data visualization tools. 
+ • Experience working with large, messy, or unstructured datasets. 
+ • Interest or experience in commercial real estate, economics, finance, urban planning, market research, or related fields. 
+
+ What’s in it for you?     
+ When you join CoStar Group, you’ll experience a collaborative and innovative culture working alongside the best and brightest to empower our people and customers to succeed.       
+
+ The final salary or hourly rate offered for this role will fall within the range set forth below based on a  variety of factors, including but not limited to, geographic location, skills, and competencies.  
+
+ Base Compensation: $30 per hour 
+
+ We welcome all qualified candidates who are currently eligible to work full-time in the United States to apply. However, please note that CoStar Group is not able to provide visa sponsorship for this position.  
+
+ CoStar Group is an Equal Employment Opportunity Employer; we maintain a drug-free workplace and perform pre-employment substance abuse testing"
+2026-12-04 11:00,Needs review,Cigna Group,Data Measurement & Reporting Analyst - Express Scripts - Remote,United States Work at Home,United States,Not stated,Level not stated,Analytics,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-04,https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Data-Measurement---Reporting-Analyst---Express-Scripts---Remote_26011848,"Analytics role; skills in posting: Python, SQL, data analysis, data visualization, databases","relevant role, experience level not stated",saved,2026-12-04,"Summary: The Data Measurement & Reporting Advisor supports Account Management, Account Executive and Clinical Account Executive functions and client output deliverables through tactical execution that ensures the availability, accuracy, and usability of data. The Data Measurement & Reporting Advisor works closely with process owners, account team representatives, and internal partners to fulfill both ad-hoc and scheduled deliverables including general reporting as well as advanced analytical guidance. The ideal candidate will also have the ability to communicate the results to project stakeholders. This role is a key team member responsible for consistent, timely, and accurate output of data. Responsibilities: Use Python, SQL, Tableau, Alteryx or similar tools to explore, examine and interpret large volumes of data in various forms Compile and construct data and data models Maintain and raise overall data quality and performance levels Identify, analyze, and interpret trends or patterns in complex data sets and present findings in a clear and concise manner Coordinate with other teams within the organization to understand stakeholder & business priorities Implement and create data governance procedures to improve data integrity and transparency Find and proactively improve reporting processes and procedures where identified Manage and oversee existing company data operation initiatives Evaluate and identify where system and process enhancements are needed Understand output of reports Provide consultative input to ensure stakeholders can clearly communicate results of reports to the client Develop new tools and processes as needed for client and account team support Requirements: 5-7 years' experience in health care/managed care field with direct responsibility for data analysis and management, relational databases, and reporting. Ability to use Alteryx, Tableau, Python or other data mining and manipulation tools Bachelor's Degree in related field preferred Basic understanding of relational database concepts with the ability to write programs/code to perform queries and retrieve data from multiple tables/sources via SAS or SQL. Strong preference for candidates with a background in claims reporting, deep-dive analysis and benefits utilization analysis. Intermediate level expertise in the use of relational database concepts with the ability to write programs/code to perform queries on data and retrieve data from multiple tables/sources via SAS or SQL is required. Proficient using Microsoft Office suite of tools, specifically Excel and Access required Proven experience in understanding and translating business needs into usable reports for use internally and client facing. Excellent communication skills including the ability to present technical information to a varied audience and lead meetings when necessary. Strong data mining skills including the ability to perform research and conduct root cause analysis. Self-motivated, initiative taking individual possessing the ability to access and prioritize work. If you will be working at home occasionally or permanently, the internet connection must be obtained through a cable broadband or fiber optic internet service provider with speeds of at least 10Mbps download/5Mbps upload. For this position, we anticipate offering an annual salary of 96,700 - 161,100 USD / yearly, depending on relevant factors, including experience and geographic location. This role is also anticipated to be eligible to participate in an annual bonus plan. At The Cigna Group, you’ll enjoy a comprehensive range of benefits, with a focus on supporting your whole health. Starting on day one of your employment, you’ll be offered several health-related benefits including medical, vision, dental, and well-being and behavioral health programs. We also offer 401(k), company paid life insurance, tuition reimbursement, a minimum of 18 days of paid time off per year, paid holidays, and leaves of absence. For more details on our employee benefits programs, click here . About Evernorth Health Services Evernorth Health Services, a division of The Cigna Group, creates pharmacy, care and benefit solutions to improve health and increase vitality. We relentlessly innovate to make the prediction, prevention and treatment of illness and disease more accessible to millions of people. Join us in driving growth and improving lives. Qualified applicants will be considered without regard to race, color, age, disability, sex, childbirth (including pregnancy) or related medical conditions including but not limited to lactation, sexual orientation, gender identity or expression, veteran or military status, religion, national origin, ancestry, marital or familial status, genetic information, status with regard to public assistance, citizenship status or any other characteristic protected by applicable equal employment opportunity laws. If you need a reasonable accommodation to complete the online application process, please email seeyourself@thecignagroup.com for assistance. Please note that this email inbox is dedicated to accommodation requests only and cannot provide application updates or accept resumes. The Cigna Group has a tobacco-free policy and reserves the right not to hire tobacco/nicotine users in states where that is legally permissible. Candidates in such states who use tobacco/nicotine will not be considered for employment unless they enter a qualifying smoking cessation program prior to the start of their employment. These states include: Alabama, Alaska, Arizona, Arkansas, Delaware, Florida, Georgia, Hawaii, Idaho, Iowa, Kansas, Maryland, Massachusetts, Michigan, Nebraska, Ohio, Pennsylvania, Texas, Utah, Vermont, and Washington State. Qualified applicants with criminal histories will be considered for employment in a manner consistent with all federal, state and local ordinances."
+2026-12-04 11:00,Confirmed,Chick-fil-A,Digital Transformation and Technology Software Engineer Intern - Summer 2027,"Atlanta, GA",Atlanta metro,Internship,Internship,Digital Transformation,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-04,https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us,Digital Transformation role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-04,
+2026-12-04 11:00,Other software,Booz Allen Hamilton,Full Stack Software Engineer,"Annapolis Junction, MD",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-04,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Annapolis-Junction-MD/Full-Stack-Software-Engineer_R0247324,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-04 11:00,Needs review,Booz Allen Hamilton,"Data Analyst, Mid","Houston, TX",United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-04,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Houston-TX/Data-Analyst--Mid_R0254761,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-04 11:00,Needs review,Bank of America,Financial Crimes Product Owner/Business Analyst,Charlotte,United States,Full time,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-04,https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Charlotte/Financial-Crimes-Product-Owner-Business-Analyst_26039262-2,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-04 11:00,Confirmed,Axcelis Technologies,Business Analyst,"Beverly, MA",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-04,https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Business-Analyst_12204,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
 2026-12-04 08:00,Other software,Visa,Software Engineer - Oracle ERP - Junior level,"Austin, TX",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-03,https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
 2026-12-04 08:00,Other software,Tesla,Software Engineer Intern - Robotaxi,"Austin, TX",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-03,https://www.tesla.com/careers/search/job/291830,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-04,
 2026-12-04 08:00,Confirmed,Sunday Robotics,Robotics Systems Engineer Intern,"Redwood City, CA",United States,Internship,Internship,IT / Technical Analyst,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-04,https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true,IT / Technical Analyst role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-04,"Join Us in Building the Future of Home Robotics
@@ -13160,25 +13335,287 @@ Powered by SmartRecruiters - Candidate Privacy Policy"
  Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.
 
  Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application."
-2026-12-01 08:00,Needs review,Robinhood,Finance and Strategy Intern,"Menlo Park, CA; New York, NY",United States,Internship,Internship,Other technical,1+ yrs required,Not stated,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830,"title not specific; some technical skills: data analysis, data visualization, Spark",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; relevance uncertain,pending,,
-2026-12-01 08:00,Needs review,Robinhood,Enterprise Security Intern (Summer 2027),"Menlo Park, CA",United States,Internship,Internship,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312,"title not specific; some technical skills: Python, Spark, cloud, Go/Rust/C#",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; relevance uncertain,pending,,
-2026-12-01 08:00,Needs review,Robinhood,Enterprise Risk Management Intern (Summer 2027),"Washington, DC",United States,Internship,Internship,Other technical,Not stated,Master's mentioned,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861,"title not specific, but the work is technical: Python, SQL, data analysis, Spark",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; title does not name a data/AI/software role,pending,,
-2026-12-01 08:00,Needs review,Robinhood,Corporate Systems Intern (Summer 2027),"Menlo Park, CA",United States,Internship,Internship,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411,"title not specific; some technical skills: Python, Spark, cloud, Go/Rust/C#",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; relevance uncertain,pending,,
+2026-12-01 08:00,Needs review,Robinhood,Finance and Strategy Intern,"Menlo Park, CA; New York, NY",United States,Internship,Internship,Other technical,1+ yrs required,Not stated,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830,"title not specific; some technical skills: data analysis, data visualization, Spark",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; relevance uncertain,saved,2026-12-04,"Join us in building the future of finance.
+
+ Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.
+
+ About the team + role 
+
+ We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.
+
+ The Crypto and International Finance and Strategy (F&S) team's mission is to help business leaders make strategic, financially sound decisions that grow long-term shareholder value. We turn data into insights through analytics, and we build repeatable frameworks for financial management. We also help align the company's operations and capital allocation with our corporate priorities. You will work with partners in product management, engineering, legal, partnerships, and accounting, who rely on our numbers to plan and decide. Our team values accuracy, ethics, and clear communication, and we hold a high bar for the work we share with leadership!
+
+ As a Crypto and International Finance & Strategy (F&S) summer intern, you will work with the Crypto and International finance leads to give the business clear financial insights. You will connect business and operational decisions to financial results, help set and track revenue targets, and keep leadership updated on key trends. You will build financial models, dashboards, and presentations that are ready to share with executives. The ideal intern supports decisions in a fast-changing finance and technology environment, handles ambiguity, balances multiple projects, and checks data for accuracy before sharing it. Your analysis will help shape real decisions across Crypto and International!
+
+ This role is based in our Menlo Park, CA and New York, NY offices, with in-person attendance expected at least 3 days per week. 
+
+ At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.
+
+ What you’ll do 
+
+• Turn financial data into insights, and prepare weekly, monthly, and quarterly decks that highlight trends and recommended next steps for leadership and Crypto and International product team leads
+
+• Partner with colleagues in product management, engineering, legal, partnerships, and accounting to evaluate new products, compare performance to budgets and forecasts, and agree on next steps
+
+• Build profit and loss (P&L), unit economics, and cash flow models, and summarize your recommendations for business partners
+
+• Take on one-off projects that check data accuracy to support forecasting, working closely with Accounting, procurement, and the business
+
+• Help simplify and standardize processes so they keep working as Robinhood grows
+
+ What you bring 
+
+• Currently enrolled in a full-time MBA program with an expected graduation date between Winter 2027 and Spring 2028, and you have 1-2 years of work experience
+
+• Manage projects well, work effectively with others on challenging tasks, and communicate clearly in writing and in conversation, including presenting alternatives to help others decide
+
+• Strong analytical skills, enjoy working with metrics, and balance the details with the big picture
+
+• Proficient in spreadsheets and presentation software, such as Google Sheets, Google Slides, Excel, and PowerPoint
+
+• Curious, creative, and positive, and you take initiative
+
+ What we offer 
+
+• Market competitive compensation structure
+
+• Quarterly lifestyle wallet for personal wellness, learning and development, and more
+
+• Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not 
+
+• Time away including company holidays, paid time off, and sick time
+
+• Lively office environment with catered meals, fully stocked kitchens, and geo-specific commuter benefits
+
+ Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected hourly range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process. 
+
+ Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)
+ $38 — $38 USD 
+
+ Click here to learn more about our Total Rewards, which vary by region and entity.
+
+ If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.
+
+ AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.
+
+ Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.
+
+ Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application."
+2026-12-01 08:00,Needs review,Robinhood,Enterprise Security Intern (Summer 2027),"Menlo Park, CA",United States,Internship,Internship,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312,"title not specific; some technical skills: Python, Spark, cloud, Go/Rust/C#",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; relevance uncertain,saved,2026-12-04,"Join us in building the future of finance.
+
+ Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.
+
+ About the team + role 
+
+ We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.
+
+ The Enterprise Security team’s mission is to support our teams as they pivot toward an AI-first operational model, Enterprise Security transitions from traditional defensive engineering into a continuous architectural control plane. The team governs what AI applications, autonomous agents, and workforce platforms are permitted to do, establishing the safety baselines and risk boundaries that allow high-velocity prototyping in experimental sandboxes to safely graduate into durable enterprise services. 
+
+ As an Enterprise Security Intern, you will work within the team that owns company-wide technology policy, third-party risk assessments, and security control baselines across the corporate infrastructure. You will partner with our enterprise technology and security teams in defining safety parameters while also owning a project that will further enable secure technology lifecycles.
+
+ This role is based in our Menlo Park, CA office, with in-person attendance expected at least 3 days per week. 
+
+ At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.
+
+ What you'll do 
+
+• Support with management of endpoint security services, identity systems (Okta), Google Cloud infrastructure (GCP), and Google Workspace to support secure and reliable operations
+
+• Build Security Agents under guidance to improve reduce manual work
+
+• Automation of evidence-gathering for GRC and other audit processes
+
+• Use AI-assisted development tools (e.g., Claude Code, Cursor, Gemini) to speed up your own development workflow
+
+• Write code and documentation, participate in code reviews, and learn established engineering practices from your mentors
+
+• Partner with engineers across Corporate Systems, IT, and compliance to see how enterprise projects and programs are delivered with speed and at scale
+
+ What you bring 
+
+• Currently pursuing a graduate degree in Computer Science, Information Security, or a related technical field, with an expected graduation date in Spring 2027 or later
+
+• Past hands on exposure to systems, infrastructure, or security concepts through coursework, personal projects, or prior internships / professional experience
+
+• Coding or scripting experience in languages such as Python, Swift, Go, Bash, or PowerShell
+
+• Passionate about identity systems (IAM), endpoint security (EDR), or security engineering (SIEM/SOAR), and eager to learn how they fit together in a real production environment
+
+• Experience with AI-assisted development tools (e.g., Claude Code, Cursor, Gemini)
+
+ What we offer 
+
+• Market competitive compensation structure
+
+• Quarterly lifestyle wallet for personal wellness, learning and development, and more
+
+• Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not 
+
+• Time away including company holidays, paid time off, and sick time
+
+• Lively office environment with catered meals, fully stocked kitchens, and geo-specific commuter benefits
+
+ Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected hourly range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process. 
+
+ Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)
+ $45 — $45 USD 
+
+ Click here to learn more about our Total Rewards, which vary by region and entity.
+
+ If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.
+
+ AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.
+
+ Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.
+
+ Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application."
+2026-12-01 08:00,Needs review,Robinhood,Enterprise Risk Management Intern (Summer 2027),"Washington, DC",United States,Internship,Internship,Other technical,Not stated,Master's mentioned,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861,"title not specific, but the work is technical: Python, SQL, data analysis, Spark",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; title does not name a data/AI/software role,saved,2026-12-04,"Join us in building the future of finance.
+
+ Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.
+
+ About the team + role 
+
+ We are building an elite team, applying frontier technologies to the world's biggest financial problems. We're looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn't a place for complacency, it's where ambitious people do the best work of their careers. We're a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.
+
+ The Enterprise Risk Management (ERM) team's mission is to help Robinhood manage risk effectively. We define the company's risk management standards. We independently review and question how business teams identify and assess their risks. We also report critical risks and make sure they reach the right people. We work closely with business risk teams across the company, and we hold ourselves to a high bar for accuracy, ethics, and clear communication.
+
+ As an Enterprise Risk Management intern, you will get hands-on experience with the risk program. You will help assess risks across the company and analyze risk data to find insights and opportunities. You will work with business risk teams and learn how a fast-moving financial company manages risk day to day. You will also use AI tools to build new risk capabilities and save time on recurring work. Your projects will help the team spot risks earlier and report them more clearly.
+
+ This role is based in our Washington, DC office, with in-person attendance expected at least 3 days per week. 
+
+ At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.
+
+ What you’ll do 
+
+• Help run ERM programs by learning the team's risk practice expectations and systems, and by working with business risk teams
+
+• Help identify risks by studying business goals, processes, technology, and products, and by reviewing how work is done in practice, including tools and code
+
+• Improve ERM's systems, templates, reporting, and analytics by starting from what the teams using them need, and by building simple, clear solutions
+
+• Learn and use AI tools to run analyses, create reports, improve quality, and build automations
+
+ What you bring 
+
+• Currently enrolled in a full-time master's program in Business, Economics, Data Analytics, Data Science, or a related field, with an expected graduation date in Winter 2027 or Spring 2028
+
+• Strong quantitative and analytical skills, and you think through problems carefully
+
+• Comfortable working with Python and SQL, and you are open to learning AI tools
+
+• Take ownership of your work and follow through to a clear result
+
+• Curious, you enjoy learning new things, and you can explain your findings clearly in writing and in conversation
+
+ What we offer 
+
+• Market competitive compensation structure
+
+• Quarterly lifestyle wallet for personal wellness, learning and development, and more
+
+• Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not 
+
+• Time away including company holidays, paid time off, and sick time
+
+• Lively office environment with catered meals, fully stocked kitchens, and geo-specific commuter benefits
+
+ Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected hourly range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process. 
+
+ Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)
+ $32 — $32 USD 
+
+ Click here to learn more about our Total Rewards, which vary by region and entity.
+
+ If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.
+
+ AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.
+
+ Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.
+
+ Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application."
+2026-12-01 08:00,Needs review,Robinhood,Corporate Systems Intern (Summer 2027),"Menlo Park, CA",United States,Internship,Internship,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-01,https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411,"title not specific; some technical skills: Python, Spark, cloud, Go/Rust/C#",metadata Careers Page Bucket=EARLY TALENT AND INTERNSHIPS; relevance uncertain,saved,2026-12-04,"Join us in building the future of finance.
+
+ Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history. If you’re ready to be at the epicenter of this historic cultural and financial shift, keep reading.
+
+ About the team + role 
+
+ We are building an elite team, applying frontier technologies to the world’s biggest financial problems. We’re looking for bold thinkers. Sharp problem-solvers. Builders who are wired to make an impact. Robinhood isn’t a place for complacency, it’s where ambitious people do the best work of their careers. We’re a high-performing, fast-moving team with ethics at the center of everything we do. Expectations are high, and so are the rewards.
+
+ The Corporate Systems team's mission is to keep Robinhood's employee-facing systems secure, reliable, and scalable — spanning identity, endpoint devices, cloud infrastructure, and the enterprise security tooling that protects them. The team sits at the intersection of Corporate Systems and Enterprise Security, working closely with Security, IT, GRC, and Engineering partners to manage identity systems, harden endpoints, and build the control plane behind our security tooling.
+
+ As a Corporate Systems Intern, you'll get hands-on exposure to both sides of this work: helping manage and improve systems that support identity, device management, and cloud infrastructure, while also getting exposure to enterprise security engineering — from endpoint security and authentication flows to automation for compliance and audit evidence-gathering. You'll build real automation, use AI-assisted tools to speed up your workflow, and contribute to projects that ship — all with close mentorship from engineers on the team.
+
+ This role is based in our Menlo Park, CA office, with in-person attendance expected at least 3 days per week. 
+
+ At Robinhood, we believe in the power of in-person work to accelerate progress, spark innovation, and strengthen community. Our office experience is intentional, energizing, and designed to fully support high-performing teams.
+
+ What you’ll do 
+
+• Support with management of endpoint devices, identity systems, Okta, Google Cloud infrastructure, and Google Workspace to support secure and reliable operations
+
+• Build small tools and scripts, under guidance, to improve system functionality and reduce manual work
+
+• Contribute automation for device, account, and identity lifecycle management processes
+
+• Get exposure to enterprise security workflows — including endpoint security, authentication flows, and security telemetry — and help automate evidence-gathering for GRC and audit processes
+
+• Use AI-assisted development tools (e.g., Claude Code, Cursor, Gemini) to speed up your own development workflow
+
+• Write code and documentation, participate in code reviews, and learn established engineering practices from your mentors
+
+ What you bring 
+
+• Currently pursuing a graduate degree in Computer Science, Information Security, or a related technical field, with an expected graduation date in Spring 2028 or later
+
+• Past hands on exposure to systems, infrastructure, or security concepts through coursework, personal projects, or prior internships / professional experience
+
+• Coding or scripting experience in languages such as Python, Swift, Go, Bash, or PowerShell
+
+• Passionate about identity systems, endpoint management, or security engineering, and eager to learn how they fit together in a real production environment
+
+• You've experimented with or are interested in AI-assisted development tools (e.g., Claude Code, Cursor, Gemini)
+
+ What we offer 
+
+• Market competitive compensation structure
+
+• Quarterly lifestyle wallet for personal wellness, learning and development, and more
+
+• Access to the best AI tools on the market and continuous AI skill-building for every employee, technical or not 
+
+• Time away including company holidays, paid time off, and sick time
+
+• Lively office environment with catered meals, fully stocked kitchens, and geo-specific commuter benefits
+
+ Base pay for the successful applicant will depend on a variety of job-related factors, which may include education, training, experience, location, business needs, or market demands. The expected hourly range for this role is based on the location where the work will be performed and is aligned to one of 3 compensation zones. For other locations not listed, compensation can be discussed with your recruiter during the interview process. 
+
+ Zone 1 (Menlo Park, CA; New York, NY; Bellevue, WA; Washington, DC)
+ $40 — $40 USD 
+
+ Click here to learn more about our Total Rewards, which vary by region and entity.
+
+ If our mission energizes you and you’re ready to build the future of finance, we look forward to seeing your application.
+
+ AI Usage Disclosure: Robinhood uses artificial intelligence (AI) tools to support parts of our recruiting process. These tools enhance the efficiency and consistency of our hiring process; however, all hiring decisions are made by our hiring teams.
+
+ Application Limit: Candidates may submit no more than 3 applications in any 90 days. Within that time, they may apply to each role only once.
+
+ Robinhood provides equal opportunity for all applicants, offers reasonable accommodations upon request, and complies with applicable equal employment and privacy laws. Inclusion is built into how we hire and work—welcoming different backgrounds, perspectives, and experiences so everyone can do their best. Please review the Privacy Policy for your country of application."
 2026-12-01 08:00,Other software,RaceTrac,Software Developer Intern,"Atlanta, GA",Atlanta metro,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-11-30,https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
-2026-12-01 08:00,Confirmed,Portland State University Foundation,Data and Technology Assistant Intern,"Portland, OR",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-01,https://psuf.bamboohr.com/careers/46/,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-01 08:00,Confirmed,Portland State University Foundation,Data and Technology Assistant Intern,"Portland, OR",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-01,https://psuf.bamboohr.com/careers/46/,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-04,
 2026-12-01 08:00,Other software,NVIDIA,Optical Package Test Engineer - New College Grad 2027,"US, CA, Santa Clara; Santa Clara, CA; United States",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-11-30,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525,software role without AI/ML focus,metadata facet=New College Graduate,pending,,
 2026-12-01 08:00,Confirmed,NVIDIA,"Developer Relationship Management Intern, NVIDIA DRIVE Automotive – Summer 2027","US, CA, Santa Clara",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-11-30,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332,"Software Engineering role; skills in posting: Python, machine learning, computer vision, generative AI, Linux",,pending,,
 2026-12-01 08:00,Confirmed,NVIDIA,"Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027","US, CA, Santa Clara; US, Remote; Remote in USA; United States",United States,Not stated,New Graduate,Machine Learning / AI,2+ yrs required,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-11-30,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928,"Machine Learning / AI role; skills in posting: Python, machine learning, deep learning, PyTorch, LLMs, generative AI",,pending,,
 2026-12-01 08:00,Confirmed,NVIDIA,"Business Operations Innovation Intern, Software and Services Operations – 2027","US, CA, Santa Clara",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-11-30,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794,"Software Engineering role; skills in posting: generative AI, agentic AI, data analysis",,pending,,
-2026-12-01 08:00,Other software,Meyer Distributing,Junior Full Stack Developer,"Indianapolis, IN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-11-30,https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
-2026-12-01 08:00,Confirmed,Meta,Research Scientist Intern - Multimodal Agentic Post-Training,"Menlo Park, CA; NYC",United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-11-30,https://www.metacareers.com/jobs/4748097332169551,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-01 08:00,Other software,Meyer Distributing,Junior Full Stack Developer,"Indianapolis, IN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-11-30,https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-04,
+2026-12-01 08:00,Confirmed,Meta,Research Scientist Intern - Multimodal Agentic Post-Training,"Menlo Park, CA; NYC",United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-11-30,https://www.metacareers.com/jobs/4748097332169551,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-04,
 2026-12-01 08:00,Needs review,Leidos,Field/Base Communications Network Technician,"San Diego, CA",United States,Not stated,Entry-Level,IT / Technical Analyst,2+ yrs required,Not stated,Needs review — work-authorization wording: security clearance mentioned (not as a requirement),2026-12-01,https://leidos.wd5.myworkdayjobs.com/External/job/San-Diego-CA/Field-Base-Communications-Network-Technician_R-00197818,IT / Technical Analyst role; skills in posting: Python,requires 2 yrs experience; work-authorization wording needs review,pending,,
-2026-12-01 08:00,Confirmed,ITC Federal,Data Scientist,"Springfield, VA; Redmond, WA; Reston, VA",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-01,https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false,Data Science role; skills in posting: none listed (via SimplifyJobs list),,pending,,
-2026-12-01 08:00,Confirmed,ITC Federal,Data Scientist,"Springfield, VA; Redmond, WA; Reston, VA",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-01,https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false,Data Science role; skills in posting: none listed (via SimplifyJobs list),,pending,,
-2026-12-01 08:00,Confirmed,ITC Federal,Data Scientist,"Springfield, VA; Redmond, WA; Reston, VA",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-01,https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false,Data Science role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-01 08:00,Confirmed,ITC Federal,Data Scientist,"Springfield, VA; Redmond, WA; Reston, VA",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-01,https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-04,
+2026-12-01 08:00,Confirmed,ITC Federal,Data Scientist,"Springfield, VA; Redmond, WA; Reston, VA",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-01,https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-04,
+2026-12-01 08:00,Confirmed,ITC Federal,Data Scientist,"Springfield, VA; Redmond, WA; Reston, VA",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-01,https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-04,
 2026-12-01 08:00,Needs review,Intel,Compiler Engineer Graduate Intern,"US, California, Folsom",United States,Internship,Internship,Other technical,Not stated,Master's mentioned,Not stated (unverified),2026-12-01,https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520,"title not specific, but the work is technical: machine learning, deep learning, Linux, C++",metadata facet=Intern; title does not name a data/AI/software role,pending,,
 2026-12-01 08:00,Needs review,Fidelity Investments,"Analyst, Fraud Data Analytics and Insights","Covington, KY",United States,Not stated,Level not stated,Analytics,Not stated,Bachelor's accepted,Included — No Sponsorship (does not offer visa sponsorship),2026-11-30,https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Covington-KY/Analyst--Fraud-Data-Analytics-and-Insights_2131396-1,"Analytics role; skills in posting: Python, SQL, statistics, data analysis, data visualization, data pipelines","relevant role, experience level not stated",pending,,
-2026-12-01 08:00,Other software,Daycos,Software Engineer Intern,"Norfolk, NE",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-01,https://daycos.bamboohr.com/careers/32/,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-01 08:00,Other software,Daycos,Software Engineer Intern,"Norfolk, NE",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-01,https://daycos.bamboohr.com/careers/32/,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-04,
 2026-12-01 08:00,Other software,ByteDance,Software Engineer Intern - CIS,"San Jose, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-01,https://jobs.bytedance.com/en/position/7713877957139810613/detail,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
 2026-12-01 08:00,Other software,ByteDance,Software Engineer Graduate Intern,"San Jose, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-01,https://jobs.bytedance.com/en/position/7714218114375764277/detail,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
 2026-11-30 20:00,Other software,Wex,Software Engineer Intern,Georgia,Georgia,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-11-30,https://wexinc.wd5.myworkdayjobs.com/en-US/WEXInc/job/Georgia---Remote-Office/IT-Undergraduate-Student_R22553,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
