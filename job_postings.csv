@@ -22101,23 +22101,907 @@ This is a broad, high-impact role that combines hardcore supercompute and comput
  SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
 
  Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
-2026-11-30 17:00,Needs review,SpaceX,"Security Engineer, Kubernetes","Palo Alto, CA",United States,Regular,Level not stated,IT / Technical Analyst,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002,"IT / Technical Analyst role; skills in posting: Python, Docker/Kubernetes, Go/Rust/C#","relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Needs review,SpaceX,"Security Engineer, Kubernetes","New York City, NY",United States,Regular,Level not stated,IT / Technical Analyst,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8957280002?gh_jid=8957280002,"IT / Technical Analyst role; skills in posting: Python, Docker/Kubernetes, Go/Rust/C#","relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Needs review,SpaceX,"Security Engineer, Kubernetes","Washington, DC",United States,Regular,Level not stated,IT / Technical Analyst,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002,"IT / Technical Analyst role; skills in posting: Python, Docker/Kubernetes, Go/Rust/C#","relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Needs review,SpaceX,"Model Engineer, Post-Training & RL","Palo Alto, CA",United States,Regular,Level not stated,Other technical,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8946304002?gh_jid=8946304002,"title not specific, but the work is technical: Python, PyTorch, C++, Go/Rust/C#","relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Public Sector","Washington, DC",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,"Needs review — work-authorization wording: U.S. person / export control, clearance mentioned as preferred",2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965953002?gh_jid=8965953002,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), High Tech","New York City, NY",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965599002?gh_jid=8965599002,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), High Tech","San Francisco, CA",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965601002?gh_jid=8965601002,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Healthcare","New York City, NY",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-29,https://boards.greenhouse.io/spacex/jobs/8946128002?gh_jid=8946128002,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Healthcare","San Francisco, CA",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965965002?gh_jid=8965965002,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Financial Services","San Francisco, CA",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965817002?gh_jid=8965817002,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Financial Services","New York City, NY",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8962518002?gh_jid=8962518002,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Needs review,SpaceX,Analytics Engineer (X),"Palo Alto, CA",United States,Regular,Entry-Level,Data Engineering,2+ yrs required,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002,"Data Engineering role; skills in posting: Python, SQL, statistics, data analysis, Spark, data pipelines",requires 2 yrs experience; work-authorization wording needs review,pending,,
+2026-11-30 17:00,Needs review,SpaceX,"Security Engineer, Kubernetes","Palo Alto, CA",United States,Regular,Level not stated,IT / Technical Analyst,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002,"IT / Technical Analyst role; skills in posting: Python, Docker/Kubernetes, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ SECURITY ENGINEER, KUBERNETES 
+
+ We protect the platform that runs X and SpaceXSI. We don’t just report issues, we actively look for real risks and exploits in our Kubernetes environments and turn them into durable fixes and tooling. You will secure the platform behind X and SpaceXSI’s infrastructure, products, and workloads. If you know pod and platform security, think in attack paths, and want to build the defenses that make the platform safer at scale, we want to hear from you.
+
+ We value a understanding of how Kubernetes can actually be abused – not just how it is configured. We prioritize shipping practical controls and tooling over writing policy documents, applying least privilege and defense-in-depth at fleet scale, delivering clear findings and fixes that platform teams can act on, and conducting safe, constrained validation that does not put production at risk.
+
+ RESPONSIBILITIES: 
+
+• Secure the platform end to end: nodes, clusters, pods, roles, tokens, secrets, service-to-service communication, and the supply chain
+
+• Find and remediate overprivileged permissions, dangerous pod and workload settings, and escalation paths in operators, admission, networking, identity, and monitoring
+
+• Assess our own platform the way an adversary would, including container and pod breakout, privilege escalation, and movement across workloads, using safe and constrained validation, then fix what you find
+
+• Design and build security tooling and automation, including AI-assisted analysis, that catches risky configuration and overprivilege before or after it ships
+
+• Strengthen identity and secrets handling so workloads receive only the access they need
+
+• Improve supply-chain security through secure base images, continuous scanning, and related controls
+
+• Review changes that affect RBAC, operators, ServiceAccounts, network policies, and anything running with elevated privileges
+
+• Partner with platform and product teams as a security owner, taking problems from identification through rollout
+
+• Contribute to fleet-wide hardening, policy enforcement, and safer defaults
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in platform security, Kubernetes security, or offensive security against production infrastructure
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Deep knowledge of pod and workload security: privileged containers, capabilities, host namespaces, host path mounts, service accounts, RBAC, admission control, and network isolation
+
+• Working knowledge of identity, secrets, workload identity, service-to-service trust, supply chain, runtime, and cloud access
+
+• Able to think like an attacker, measure blast radius, and turn the path into a detection, control, or tool
+
+• Comfortable with operators, custom resources, Helm, and GitOps workflows
+
+• Able to build or modify security tooling in Go, Python, or Rust when a control needs automation
+
+• Bonus: Image scanning, SBOMs, secure base images, policy-as-code (Kyverno, OPA), multi-cluster environments, runtime detection, and security testing of customer-facing application
+
+• Experience developing AI-driven security tools or integrating AI into security workflows
+
+• Familiarity with Kubernetes-based environments and securing cloud-native infrastructure
+
+• Proven ability to drive technical decisions and influence security practices across teams
+
+• A passion for challenging the status quo and building transformative security solutions
+
+• Strong collaboration skills, with experience working in dynamic, cross-functional teams
+
+• A sense of humor and adaptability to thrive in a fast-paced, mission-driven environment
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Open to working out of one of our offices: Palo Alto, Austin, DC, or New York
+
+ COMPENSATION AND BENEFITS: 
+
+ $100,000 - $198,000 USD
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Needs review,SpaceX,"Security Engineer, Kubernetes","New York City, NY",United States,Regular,Level not stated,IT / Technical Analyst,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8957280002?gh_jid=8957280002,"IT / Technical Analyst role; skills in posting: Python, Docker/Kubernetes, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ SECURITY ENGINEER, KUBERNETES 
+
+ We protect the platform that runs X and SpaceXSI. We don’t just report issues, we actively look for real risks and exploits in our Kubernetes environments and turn them into durable fixes and tooling. You will secure the platform behind X and SpaceXSI’s infrastructure, products, and workloads. If you know pod and platform security, think in attack paths, and want to build the defenses that make the platform safer at scale, we want to hear from you.
+
+ We value a understanding of how Kubernetes can actually be abused – not just how it is configured. We prioritize shipping practical controls and tooling over writing policy documents, applying least privilege and defense-in-depth at fleet scale, delivering clear findings and fixes that platform teams can act on, and conducting safe, constrained validation that does not put production at risk.
+
+ RESPONSIBILITIES: 
+
+• Secure the platform end to end: nodes, clusters, pods, roles, tokens, secrets, service-to-service communication, and the supply chain
+
+• Find and remediate overprivileged permissions, dangerous pod and workload settings, and escalation paths in operators, admission, networking, identity, and monitoring
+
+• Assess our own platform the way an adversary would, including container and pod breakout, privilege escalation, and movement across workloads, using safe and constrained validation, then fix what you find
+
+• Design and build security tooling and automation, including AI-assisted analysis, that catches risky configuration and overprivilege before or after it ships
+
+• Strengthen identity and secrets handling so workloads receive only the access they need
+
+• Improve supply-chain security through secure base images, continuous scanning, and related controls
+
+• Review changes that affect RBAC, operators, ServiceAccounts, network policies, and anything running with elevated privileges
+
+• Partner with platform and product teams as a security owner, taking problems from identification through rollout
+
+• Contribute to fleet-wide hardening, policy enforcement, and safer defaults
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in platform security, Kubernetes security, or offensive security against production infrastructure
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Deep knowledge of pod and workload security: privileged containers, capabilities, host namespaces, host path mounts, service accounts, RBAC, admission control, and network isolation
+
+• Working knowledge of identity, secrets, workload identity, service-to-service trust, supply chain, runtime, and cloud access
+
+• Able to think like an attacker, measure blast radius, and turn the path into a detection, control, or tool
+
+• Comfortable with operators, custom resources, Helm, and GitOps workflows
+
+• Able to build or modify security tooling in Go, Python, or Rust when a control needs automation
+
+• Bonus: Image scanning, SBOMs, secure base images, policy-as-code (Kyverno, OPA), multi-cluster environments, runtime detection, and security testing of customer-facing application
+
+• Experience developing AI-driven security tools or integrating AI into security workflows
+
+• Familiarity with Kubernetes-based environments and securing cloud-native infrastructure
+
+• Proven ability to drive technical decisions and influence security practices across teams
+
+• A passion for challenging the status quo and building transformative security solutions
+
+• Strong collaboration skills, with experience working in dynamic, cross-functional teams
+
+• A sense of humor and adaptability to thrive in a fast-paced, mission-driven environment
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Open to working out of one of our offices: Palo Alto, Austin, DC, or New York
+
+ COMPENSATION AND BENEFITS: 
+
+ $100,000 - $198,000 USD
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Needs review,SpaceX,"Security Engineer, Kubernetes","Washington, DC",United States,Regular,Level not stated,IT / Technical Analyst,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002,"IT / Technical Analyst role; skills in posting: Python, Docker/Kubernetes, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ SECURITY ENGINEER, KUBERNETES 
+
+ We protect the platform that runs X and SpaceXSI. We don’t just report issues, we actively look for real risks and exploits in our Kubernetes environments and turn them into durable fixes and tooling. You will secure the platform behind X and SpaceXSI’s infrastructure, products, and workloads. If you know pod and platform security, think in attack paths, and want to build the defenses that make the platform safer at scale, we want to hear from you.
+
+ We value a understanding of how Kubernetes can actually be abused – not just how it is configured. We prioritize shipping practical controls and tooling over writing policy documents, applying least privilege and defense-in-depth at fleet scale, delivering clear findings and fixes that platform teams can act on, and conducting safe, constrained validation that does not put production at risk.
+
+ RESPONSIBILITIES: 
+
+• Secure the platform end to end: nodes, clusters, pods, roles, tokens, secrets, service-to-service communication, and the supply chain
+
+• Find and remediate overprivileged permissions, dangerous pod and workload settings, and escalation paths in operators, admission, networking, identity, and monitoring
+
+• Assess our own platform the way an adversary would, including container and pod breakout, privilege escalation, and movement across workloads, using safe and constrained validation, then fix what you find
+
+• Design and build security tooling and automation, including AI-assisted analysis, that catches risky configuration and overprivilege before or after it ships
+
+• Strengthen identity and secrets handling so workloads receive only the access they need
+
+• Improve supply-chain security through secure base images, continuous scanning, and related controls
+
+• Review changes that affect RBAC, operators, ServiceAccounts, network policies, and anything running with elevated privileges
+
+• Partner with platform and product teams as a security owner, taking problems from identification through rollout
+
+• Contribute to fleet-wide hardening, policy enforcement, and safer defaults
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in platform security, Kubernetes security, or offensive security against production infrastructure
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Deep knowledge of pod and workload security: privileged containers, capabilities, host namespaces, host path mounts, service accounts, RBAC, admission control, and network isolation
+
+• Working knowledge of identity, secrets, workload identity, service-to-service trust, supply chain, runtime, and cloud access
+
+• Able to think like an attacker, measure blast radius, and turn the path into a detection, control, or tool
+
+• Comfortable with operators, custom resources, Helm, and GitOps workflows
+
+• Able to build or modify security tooling in Go, Python, or Rust when a control needs automation
+
+• Bonus: Image scanning, SBOMs, secure base images, policy-as-code (Kyverno, OPA), multi-cluster environments, runtime detection, and security testing of customer-facing application
+
+• Experience developing AI-driven security tools or integrating AI into security workflows
+
+• Familiarity with Kubernetes-based environments and securing cloud-native infrastructure
+
+• Proven ability to drive technical decisions and influence security practices across teams
+
+• A passion for challenging the status quo and building transformative security solutions
+
+• Strong collaboration skills, with experience working in dynamic, cross-functional teams
+
+• A sense of humor and adaptability to thrive in a fast-paced, mission-driven environment
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Open to working out of one of our offices: Palo Alto, Austin, DC, or New York
+
+ COMPENSATION AND BENEFITS: 
+
+ $100,000 - $198,000 USD
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Needs review,SpaceX,"Model Engineer, Post-Training & RL","Palo Alto, CA",United States,Regular,Level not stated,Other technical,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8946304002?gh_jid=8946304002,"title not specific, but the work is technical: Python, PyTorch, C++, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ MODEL ENGINEER, POST-TRAINING & RL 
+
+ You will work on the most critical post-training and reinforcement learning challenges at any given time — including reward modeling, preference optimization (RLHF/DPO), and RL for improving reasoning, truthfulness, and real-world capabilities.
+
+ RESPONSIBILITIES: 
+
+• Design and run rigorous experiments that turn research ideas into measurable gains in model capability
+
+• Improve model recipes through data quality, deduplication, and mixture experiments
+
+• Define what makes RL data and rewards good, including grader design and preventing reward hacking
+
+• Advance training science, from architecture and scaling experiments to post-training recipes for coding and computer-use agents
+
+• Build evals and targeted tasks that expose model weaknesses and guide where the team invests next
+
+• Partner with engineers to take promising results from small experiments to frontier-scale training runs
+
+ BASIC QUALIFICATIONS: 
+
+• Experience writing production-quality code in Python, PyTorch, JAX, Rust, or C++
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• You believe truth-seeking AI is the most important and challenging problem
+
+• You are obsessed about building incredibly useful models through post-training and RL techniques
+
+• You are a power user of AI models and eager to push the boundaries of what’s possible with reinforcement learning and alignment methods
+
+• If you previously worked on post-training, RLHF, or trained models used by millions of people it’s a big plus, but relevant experience is not required
+
+• You take pride in your work and thrive in meritocratic environments
+
+ COMPENSATION AND BENEFITS: 
+
+ $160,000 - $250,000 USD
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Public Sector","Washington, DC",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,"Needs review — work-authorization wording: U.S. person / export control, clearance mentioned as preferred",2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965953002?gh_jid=8965953002,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ Field Engineer (Developer Platform), Public Sector 
+
+ We're hiring a Field Engineer to join Public Sector on our Strategic Verticals team at SpaceXSI. You'll be the technical lead in the field for federal civilian, defense, state and local government agencies and education institutions modernizing how software gets written, partnering with Account Executives to win new business and grow the accounts we already have. You'll help developers, engineering leaders and program teams evaluate Grok Build, our APIs and the Agent SDK, part of the broader SpaceXSI platform, run proofs of concept, and see the full value of agentic coding in their real workflows. You'll work hand in hand with Sales, Product and Engineering as a deal partner.
+
+ RESPONSIBILITIES: 
+
+• Own the technical win across the most strategic public sector accounts, partnering with Account Executives to lead technical strategy, discovery, demos and proofs of concept, and serve as the go-to public sector expert who shapes industry solutions
+
+• Build working prototypes and live demos that show how a real public sector workflow runs end to end
+
+• Build trusted relationships with engineering, security, product and IT stakeholders across agencies and institutions, lead security and technical reviews, and get hands-on with customer engineers on architecture, debugging and production readiness in mission-critical and high-security environments
+
+• Help customers connect Grok Build and the broader SpaceXSI platform to measurable outcomes such as developer productivity, secure software delivery and mission velocity, and drive implementation, onboarding, adoption and expansion
+
+• Deliver technical presentations, whiteboard sessions and hands-on workshops, and partner with engineering and executive leaders to shape their superintelligence strategy
+
+• Be the voice of the customer with our product and engineering teams, relaying feedback and turning recurring themes from the field into specific asks that shape the roadmap
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or technical consulting)
+
+• 1+ year of hands-on software development experience in any programming language
+
+• Active U.S. government security clearance
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Experience in or selling to federal civilian, defense, or state, local and education (SLED) organizations, with exposure to their technical systems and compliance frameworks, such as FedRAMP, StateRAMP, DoD Impact Level environments, air-gapped networks, CJIS, FERPA, and state, local and campus enterprise systems
+
+• Working knowledge of the software development lifecycle
+
+• Led technical evaluations or proofs of concept for developer tools or AI products sold to technical or business teams
+
+• Power user of AI tooling in your day-to-day
+
+• Presented to technical and business leaders, up to the C-level
+
+• Working knowledge of enterprise security reviews
+
+• Experience co-owning deals with Account Executives and navigating complex stakeholder maps
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Up to 50% travel to customer sites
+
+ COMPENSATION AND BENEFITS: 
+
+ The expected annual base salary range for this role is $196,000 to $217,000 . This role is also eligible for sales commissions or bonuses, with an annual on-target earnings (OTE) range of $280,000 to $310,000 . OTE includes base salary plus target incentive compensation, assuming 100% achievement of applicable performance targets. Actual incentive earnings depend on performance and the terms of the applicable plan.
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), High Tech","New York City, NY",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965599002?gh_jid=8965599002,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ Field Engineer (Developer Platform), High Tech 
+
+ We're hiring a Field Engineer to join High Tech on our Strategic Verticals team at SpaceXSI. You'll be the technical lead in the field for the most strategic high-tech accounts, partnering with Account Executives to win new business and grow the accounts we already have. You'll help their teams evaluate Grok Build, our APIs and the Agent SDK, part of the broader SpaceXSI platform, run proofs of concept, and see the full value in their real workflows.
+
+ RESPONSIBILITIES: 
+
+• Own the technical win across the most strategic high-tech accounts, partnering with Account Executives to lead technical strategy, discovery, demos and proofs of concept, and serve as the go-to high-tech expert who shapes industry solutions
+
+• Build working prototypes and live demos that show how a real workflow runs end to end
+
+• Build trusted relationships across engineering, security, product and IT stakeholders, lead security and technical reviews, and get hands-on with customer engineers on architecture, debugging and production readiness
+
+• Help customers connect Grok Build and the broader SpaceXSI platform to measurable outcomes such as developer productivity and secure software delivery, and drive implementation, onboarding, adoption and expansion
+
+• Deliver technical presentations, whiteboard sessions and hands-on workshops, and partner with engineering and executive leaders to shape their superintelligence strategy
+
+• Be the voice of the customer with our product and engineering teams, relaying feedback and turning recurring themes from the field into specific asks that shape the roadmap
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or technical consulting)
+
+• 1+ year of hands-on software development experience in any programming language
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Working knowledge of the software development lifecycle
+
+• Led technical evaluations or proofs of concept for developer tools or AI products sold to technical or business teams
+
+• Power user of AI tooling in your day-to-day
+
+• Experience in or selling to high-tech organizations, with exposure to their technical systems, such as developer platforms, cloud infrastructure and CI/CD pipelines
+
+• Presented to technical and business leaders, up to the C-level
+
+• Working knowledge of enterprise security reviews
+
+• Experience shipping production, enterprise code
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Up to 50% travel to customer sites
+
+ COMPENSATION AND BENEFITS: 
+
+ The expected annual base salary range for this role is $196,000 to $217,000 . This role is also eligible for sales commissions or bonuses, with an annual on-target earnings (OTE) range of $280,000 to $310,000 . OTE includes base salary plus target incentive compensation, assuming 100% achievement of applicable performance targets. Actual incentive earnings depend on performance and the terms of the applicable plan.
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), High Tech","San Francisco, CA",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965601002?gh_jid=8965601002,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ Field Engineer (Developer Platform), High Tech 
+
+ We're hiring a Field Engineer to join High Tech on our Strategic Verticals team at SpaceXSI. You'll be the technical lead in the field for the most strategic high-tech accounts, partnering with Account Executives to win new business and grow the accounts we already have. You'll help their teams evaluate Grok Build, our APIs and the Agent SDK, part of the broader SpaceXSI platform, run proofs of concept, and see the full value in their real workflows.
+
+ RESPONSIBILITIES: 
+
+• Own the technical win across the most strategic high-tech accounts, partnering with Account Executives to lead technical strategy, discovery, demos and proofs of concept, and serve as the go-to high-tech expert who shapes industry solutions
+
+• Build working prototypes and live demos that show how a real workflow runs end to end
+
+• Build trusted relationships across engineering, security, product and IT stakeholders, lead security and technical reviews, and get hands-on with customer engineers on architecture, debugging and production readiness
+
+• Help customers connect Grok Build and the broader SpaceXSI platform to measurable outcomes such as developer productivity and secure software delivery, and drive implementation, onboarding, adoption and expansion
+
+• Deliver technical presentations, whiteboard sessions and hands-on workshops, and partner with engineering and executive leaders to shape their superintelligence strategy
+
+• Be the voice of the customer with our product and engineering teams, relaying feedback and turning recurring themes from the field into specific asks that shape the roadmap
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or technical consulting)
+
+• 1+ year of hands-on software development experience in any programming language
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Working knowledge of the software development lifecycle
+
+• Led technical evaluations or proofs of concept for developer tools or AI products sold to technical or business teams
+
+• Power user of AI tooling in your day-to-day
+
+• Experience in or selling to high-tech organizations, with exposure to their technical systems, such as developer platforms, cloud infrastructure and CI/CD pipelines
+
+• Presented to technical and business leaders, up to the C-level
+
+• Working knowledge of enterprise security reviews
+
+• Experience shipping production, enterprise code
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Up to 50% travel to customer sites
+
+ COMPENSATION AND BENEFITS: 
+
+ The expected annual base salary range for this role is $196,000 to $217,000 . This role is also eligible for sales commissions or bonuses, with an annual on-target earnings (OTE) range of $280,000 to $310,000 . OTE includes base salary plus target incentive compensation, assuming 100% achievement of applicable performance targets. Actual incentive earnings depend on performance and the terms of the applicable plan.
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Healthcare","New York City, NY",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-29,https://boards.greenhouse.io/spacex/jobs/8946128002?gh_jid=8946128002,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ Field Engineer (Developer Platform), Healthcare 
+
+ We're hiring a Field Engineer to join Healthcare on our Strategic Verticals team at SpaceXSI. You'll be the technical lead in the field for payers, providers, health systems and health tech companies, partnering with Account Executives to win new business and grow the accounts we already have. You'll help their engineering teams evaluate Grok Build, our APIs and the Agent SDK, part of the broader SpaceXSI platform, run proofs of concept, and see the full value of superintelligence in their engineering workflows. You'll work hand in hand with Sales, Product and Engineering as a trusted advisor to technical stakeholders.
+
+ RESPONSIBILITIES: 
+
+• Own the technical win across the most strategic healthcare accounts, partnering with Account Executives to lead technical strategy, discovery, demos and proofs of concept, and serve as the go-to healthcare expert who shapes industry solutions
+
+• Build working prototypes and live demos that show how a real healthcare workflow runs end to end
+
+• Build trusted relationships across engineering, security, product and IT stakeholders, lead security and technical reviews, and get hands-on with customer engineers on architecture, debugging and production readiness in high-security, regulated environments
+
+• Help customers connect Grok Build and the broader SpaceXSI platform to measurable outcomes such as developer productivity and secure software delivery, and drive implementation, onboarding, adoption and expansion
+
+• Deliver technical presentations, whiteboard sessions and hands-on workshops, and partner with engineering and executive leaders to shape their superintelligence strategy
+
+• Be the voice of the customer with our product and engineering teams, relaying feedback and turning recurring themes from the field into specific asks that shape the roadmap
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or technical consulting)
+
+• 1+ year of hands-on software development experience in any programming language
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Experience in or selling to payers, providers, health systems or health tech organizations, with exposure to their technical systems, such as EHR platforms, clinical data systems, and HL7 and FHIR integrations
+
+• Experience working in or with regulated healthcare environments (HIPAA, HITRUST, HITECH or similar)
+
+• Working knowledge of the software development lifecycle
+
+• Led technical evaluations or proofs of concept for developer tools or AI products sold to technical or business teams
+
+• Power user of AI tooling in your day-to-day
+
+• Presented to technical and business leaders, up to the C-level
+
+• Working knowledge of enterprise security reviews
+
+• Experience co-owning deals with Account Executives and navigating complex stakeholder maps
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Up to 50% travel to customer sites
+
+ COMPENSATION AND BENEFITS: 
+
+ The expected annual base salary range for this role is $196,000 to $217,000 . This role is also eligible for sales commissions or bonuses, with an annual on-target earnings (OTE) range of $280,000 to $310,000 . OTE includes base salary plus target incentive compensation, assuming 100% achievement of applicable performance targets. Actual incentive earnings depend on performance and the terms of the applicable plan.
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Healthcare","San Francisco, CA",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965965002?gh_jid=8965965002,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ Field Engineer (Developer Platform), Healthcare 
+
+ We're hiring a Field Engineer to join Healthcare on our Strategic Verticals team at SpaceXSI. You'll be the technical lead in the field for payers, providers, health systems and health tech companies, partnering with Account Executives to win new business and grow the accounts we already have. You'll help their engineering teams evaluate Grok Build, our APIs and the Agent SDK, part of the broader SpaceXSI platform, run proofs of concept, and see the full value of superintelligence in their engineering workflows. You'll work hand in hand with Sales, Product and Engineering as a trusted advisor to technical stakeholders.
+
+ RESPONSIBILITIES: 
+
+• Own the technical win across the most strategic healthcare accounts, partnering with Account Executives to lead technical strategy, discovery, demos and proofs of concept, and serve as the go-to healthcare expert who shapes industry solutions
+
+• Build working prototypes and live demos that show how a real healthcare workflow runs end to end
+
+• Build trusted relationships across engineering, security, product and IT stakeholders, lead security and technical reviews, and get hands-on with customer engineers on architecture, debugging and production readiness in high-security, regulated environments
+
+• Help customers connect Grok Build and the broader SpaceXSI platform to measurable outcomes such as developer productivity and secure software delivery, and drive implementation, onboarding, adoption and expansion
+
+• Deliver technical presentations, whiteboard sessions and hands-on workshops, and partner with engineering and executive leaders to shape their superintelligence strategy
+
+• Be the voice of the customer with our product and engineering teams, relaying feedback and turning recurring themes from the field into specific asks that shape the roadmap
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or technical consulting)
+
+• 1+ year of hands-on software development experience in any programming language
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Experience in or selling to payers, providers, health systems or health tech organizations, with exposure to their technical systems, such as EHR platforms, clinical data systems, and HL7 and FHIR integrations
+
+• Experience working in or with regulated healthcare environments (HIPAA, HITRUST, HITECH or similar)
+
+• Working knowledge of the software development lifecycle
+
+• Led technical evaluations or proofs of concept for developer tools or AI products sold to technical or business teams
+
+• Power user of AI tooling in your day-to-day
+
+• Presented to technical and business leaders, up to the C-level
+
+• Working knowledge of enterprise security reviews
+
+• Experience co-owning deals with Account Executives and navigating complex stakeholder maps
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Up to 50% travel to customer sites
+
+ COMPENSATION AND BENEFITS: 
+
+ The expected annual base salary range for this role is $196,000 to $217,000 . This role is also eligible for sales commissions or bonuses, with an annual on-target earnings (OTE) range of $280,000 to $310,000 . OTE includes base salary plus target incentive compensation, assuming 100% achievement of applicable performance targets. Actual incentive earnings depend on performance and the terms of the applicable plan.
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Financial Services","San Francisco, CA",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8965817002?gh_jid=8965817002,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ Field Engineer (Developer Platform), Financial Services 
+
+ We're hiring a Field Engineer to join Financial Services on our Strategic Verticals team at SpaceXSI. You'll be the technical lead in the field for banks, insurers, exchanges and fintechs, partnering with Account Executives to win new business and grow the accounts we already have. Every deal in this regulated industry runs through security and risk review, so you'll earn the trust of technical, risk and security stakeholders as well as engineers. You'll help these teams evaluate Grok Build, our APIs and the Agent SDK, part of the broader SpaceXSI platform, run proofs of concept, and see the full value in their real workflows.
+
+ RESPONSIBILITIES: 
+
+• Own the technical win across the most strategic financial services accounts, partnering with Account Executives to lead technical strategy, discovery, demos and proofs of concept, and serve as the go-to financial services expert who shapes industry solutions
+
+• Build working prototypes and live demos that show how a real financial services workflow runs end to end
+
+• Build trusted relationships across technical, security and risk stakeholders, lead security and technical reviews, and get hands-on with customer engineers on architecture, debugging and production readiness in regulated environments
+
+• Help customers connect Grok Build and the broader SpaceXSI platform to measurable outcomes such as developer productivity and secure software delivery, and drive implementation, onboarding, adoption and expansion
+
+• Deliver technical presentations, whiteboard sessions and hands-on workshops, and partner with engineering and executive leaders to shape their superintelligence strategy
+
+• Be the voice of the customer with our product and engineering teams, relaying feedback and turning recurring themes from the field into specific asks that shape the roadmap
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or technical consulting)
+
+• 1+ year of hands-on software development experience in any programming language
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Experience in or selling to banks, insurers, exchanges, fintechs or other regulated financial services organizations, with exposure to their technical systems, such as core banking, trading and payments platforms
+
+• Working knowledge of enterprise security, risk and compliance reviews
+
+• Presented to technical and business leaders, up to the C-level
+
+• Working knowledge of the software development lifecycle
+
+• Led technical evaluations or proofs of concept for developer tools or AI products sold to technical or business teams
+
+• Power user of AI tooling in your day-to-day
+
+• Experience shipping production, enterprise code
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Up to 50% travel to customer sites
+
+ COMPENSATION AND BENEFITS: 
+
+ The expected annual base salary range for this role is $196,000 to $217,000 . This role is also eligible for sales commissions or bonuses, with an annual on-target earnings (OTE) range of $280,000 to $310,000 . OTE includes base salary plus target incentive compensation, assuming 100% achievement of applicable performance targets. Actual incentive earnings depend on performance and the terms of the applicable plan.
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Other software,SpaceX,"Field Engineer (Developer Platform), Financial Services","New York City, NY",United States,Regular,Level not stated,Software Engineering,Not stated,Not stated,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8962518002?gh_jid=8962518002,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ Field Engineer (Developer Platform), Financial Services 
+
+ We're hiring a Field Engineer to join Financial Services on our Strategic Verticals team at SpaceXSI. You'll be the technical lead in the field for banks, insurers, exchanges and fintechs, partnering with Account Executives to win new business and grow the accounts we already have. Every deal in this regulated industry runs through security and risk review, so you'll earn the trust of technical, risk and security stakeholders as well as engineers. You'll help these teams evaluate Grok Build, our APIs and the Agent SDK, part of the broader SpaceXSI platform, run proofs of concept, and see the full value in their real workflows.
+
+ RESPONSIBILITIES: 
+
+• Own the technical win across the most strategic financial services accounts, partnering with Account Executives to lead technical strategy, discovery, demos and proofs of concept, and serve as the go-to financial services expert who shapes industry solutions
+
+• Build working prototypes and live demos that show how a real financial services workflow runs end to end
+
+• Build trusted relationships across technical, security and risk stakeholders, lead security and technical reviews, and get hands-on with customer engineers on architecture, debugging and production readiness in regulated environments
+
+• Help customers connect Grok Build and the broader SpaceXSI platform to measurable outcomes such as developer productivity and secure software delivery, and drive implementation, onboarding, adoption and expansion
+
+• Deliver technical presentations, whiteboard sessions and hands-on workshops, and partner with engineering and executive leaders to shape their superintelligence strategy
+
+• Be the voice of the customer with our product and engineering teams, relaying feedback and turning recurring themes from the field into specific asks that shape the roadmap
+
+ BASIC QUALIFICATIONS: 
+
+• 3+ years in a customer-facing technical role (Field Engineering, Solutions Engineering or Architecture, pre-sales, forward deployed engineering, or technical consulting)
+
+• 1+ year of hands-on software development experience in any programming language
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Experience in or selling to banks, insurers, exchanges, fintechs or other regulated financial services organizations, with exposure to their technical systems, such as core banking, trading and payments platforms
+
+• Working knowledge of enterprise security, risk and compliance reviews
+
+• Presented to technical and business leaders, up to the C-level
+
+• Working knowledge of the software development lifecycle
+
+• Led technical evaluations or proofs of concept for developer tools or AI products sold to technical or business teams
+
+• Power user of AI tooling in your day-to-day
+
+• Experience shipping production, enterprise code
+
+ ADDITIONAL REQUIREMENTS: 
+
+• Up to 50% travel to customer sites
+
+ COMPENSATION AND BENEFITS: 
+
+ The expected annual base salary range for this role is $196,000 to $217,000 . This role is also eligible for sales commissions or bonuses, with an annual on-target earnings (OTE) range of $280,000 to $310,000 . OTE includes base salary plus target incentive compensation, assuming 100% achievement of applicable performance targets. Actual incentive earnings depend on performance and the terms of the applicable plan.
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
+2026-11-30 17:00,Needs review,SpaceX,Analytics Engineer (X),"Palo Alto, CA",United States,Regular,Entry-Level,Data Engineering,2+ yrs required,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-11-30,https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002,"Data Engineering role; skills in posting: Python, SQL, statistics, data analysis, Spark, data pipelines",requires 2 yrs experience; work-authorization wording needs review,saved,2026-12-05,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars.
+
+ SpaceXSI is building Super Intelligence to help humanity understand the universe. Our teams are building the full Super Intelligence stack: from our Colossus supercomputers, to Grok models, to our suite of applications, including Grok Bot, Grok Build, Grok Imagine, Grok Voice, and X. We're creating a powerful flywheel where more compute trains better models, better models power more useful products, and what we learn from people using those products shapes what we build next.
+
+ ANALYTICS ENGINEER (X) 
+
+ We are seeking a skilled Analytics Engineer to build and maintain robust data systems that enable high-impact quantitative analysis and business decision-making. This role combines strong software engineering practices with expertise in large-scale data processing and advanced analytical methods to deliver reliable, scalable solutions across the organization. This is an opportunity to work on mission-critical systems that power quantitative decision-making at global scale.
+
+ RESPONSIBILITIES: 
+
+• Design, implement, and optimize end-to-end data pipelines for processing high-volume datasets using tools such as Spark, Kafka, and/or Flink
+
+• Develop quantitative models and statistical frameworks to support experimentation, forecasting, and performance measurement
+
+• Build and maintain data infrastructure that ensures data quality, consistency, and accessibility for analytical workflows
+
+• Collaborate with product engineering, product, and operations teams to translate business requirements into production-grade data systems and insights
+
+• Conduct A/B tests, causal analysis, and performance evaluations to drive measurable improvements in key metrics
+
+• Implement monitoring, alerting, and automation for data systems to support real-time decision support
+
+• Mentor team members on best practices for scalable data engineering and quantitative problem-solving
+
+ BASIC QUALIFICATIONS: 
+
+• Bachelor's or master's degree in computer science, statistics, applied mathematics, or quantitative field
+
+• 2+ years of experience building production data pipelines and infrastructure at scale
+
+• Experience in Python, SQL, and distributed computing frameworks (e.g., Spark, Flink, Hadoop)
+
+ PREFERRED SKILLS AND EXPERIENCE: 
+
+• Demonstrated expertise in statistical methods, predictive modeling, hypothesis testing, and experimental design
+
+• Solid understanding of cloud services for data storage, processing, and orchestration
+
+• Excellent problem-solving skills with a focus on delivering business impact through reliable systems
+
+• Prior work in consumer technology, or social media domains
+
+• Experience with real-time streaming systems and low-latency data processing
+
+• Contributions to open-source data tools or publications on large-scale analytics systems
+
+• Track record of reducing operational costs or improving system efficiency through data optimizations
+
+• Have the ability to bridge engineering excellence with rigorous analytical approaches
+
+ COMPENSATION AND BENEFITS: 
+
+ $140,000 - $225,000 USD
+
+ Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience.
+
+ Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law.
+ ITAR REQUIREMENTS: 
+
+• To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . 
+
+ SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.
+
+ Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to EEOCompliance@spacex.com ."
 2026-11-30 17:00,Other software,RTX,Software Engineer I (Onsite),"US-IA-CEDAR RAPIDS-130 ~ 5350 C Ave NE ~ BLDG 130; Cedar Rapids, IA",United States,Full time,Entry-Level,Software Engineering,Not stated,Bachelor's accepted,"Needs review — work-authorization wording: U.S. person / export control, clearance mentioned as preferred",2026-11-30,https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Software-Engineer-I--Onsite-_01891149,software role without AI/ML focus,title (description mentions co-op - check); work-authorization wording needs review,pending,,
 2026-11-30 17:00,Needs review,Prudential Financial,"Specialist, Data Loss Prevention(DLP) - Cyber Defense & Response","Newark, NJ, USA",United States,Not stated,Level not stated,Analytics,Not stated,Bachelor's accepted,Not stated (unverified),2026-11-30,https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Specialist--Data-Loss-Prevention-DLP----Cyber-Defense---Response_R-125424,"Analytics role; skills in posting: data analysis, cloud","relevant role, experience level not stated",pending,,
 2026-11-30 17:00,Confirmed,PayPal,Data Scientist,"Chicago, Illinois, United States of America; Omaha, Nebraska, United States of America",United States,Not stated,Entry-Level,Data Science,1+ yrs required,Bachelor's accepted,Not stated (unverified),2026-11-30,https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139171-1,"Data Science role; skills in posting: statistics, software development",,pending,,
-2026-11-30 17:00,Needs review,Nuro,"Machine Learning Engineer, Sensor Simulation","Mountain View, California (HQ)",United States,Full-time,Level not stated,Machine Learning / AI,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-11-30,https://nuro.ai/careersitem?gh_jid=8430558,"Machine Learning / AI role; skills in posting: Python, machine learning, deep learning, PyTorch, software development","relevant role, experience level not stated",pending,,
-2026-11-30 17:00,Other software,NISC,"Intern - Technical Application Analyst (Financials Software, SQL)","Mandan, ND",United States,Intern,Internship,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-11-30,https://job-boards.greenhouse.io/nisc/jobs/8430969,software role without AI/ML focus,metadata Employment Type=Intern,pending,,
+2026-11-30 17:00,Needs review,Nuro,"Machine Learning Engineer, Sensor Simulation","Mountain View, California (HQ)",United States,Full-time,Level not stated,Machine Learning / AI,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-11-30,https://nuro.ai/careersitem?gh_jid=8430558,"Machine Learning / AI role; skills in posting: Python, machine learning, deep learning, PyTorch, software development","relevant role, experience level not stated",not available,2026-12-05,
+2026-11-30 17:00,Other software,NISC,"Intern - Technical Application Analyst (Financials Software, SQL)","Mandan, ND",United States,Intern,Internship,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-11-30,https://job-boards.greenhouse.io/nisc/jobs/8430969,software role without AI/ML focus,metadata Employment Type=Intern,saved,2026-12-05,"About NISC 
+
+ NISC develops and implements enterprise-level and customer-facing software solutions for over 1200+ energy cooperatives and communication organizations across North America. Our mission is to deliver technology solutions and services that are Member-focused, quality-driven and valued-priced. We exist to serve our Members and help them serve their communities through our innovative software products, services and outstanding customer support. We are an AI-forward company committed to being a technology leader in our industry. 
+
+ Position Overview: 
+
+ This position reports to an Application Analysis Team Lead and collaborates with application analysts, software developers, software engineers, quality assurance teams, and subject matter experts. The intern will gain hands-on experience supporting NISC's Financials Software product through technical troubleshooting, data analysis, database querying, testing, and application support activities.
+
+ This position provides practical experience working with business application data, SQL queries, data validation, issue investigation, and software enhancement efforts. Interns will develop technical skills by researching and resolving software issues, analyzing database records, performing data corrections, validating system behavior, and partnering with cross-functional teams to improve software functionality and user experience.
+
+ To Learn more about NISC's internships, click HERE . 
+
+ **Current applications submitted will be under consideration for Summer 2027 (May - August)** 
+
+ Work Schedule:  
+
+• Hybrid from the following office location: 
+
+• Mandan, ND  
+
+• Requirement: Minimum of working 3 days per week out of an office location and ability to work up to all 5 days a week from an office location. 
+
+ Essential Functions: 
+
+• Assists with researching, troubleshooting, and resolving software- and data-related issues within NISC's Financials Software product.
+
+• Utilizes SQL and database tools to query, analyze, validate, and troubleshoot application data.
+
+• Investigates reported defects, data discrepancies, and system issues to identify root causes and recommend solutions.
+
+• Performs data correction activities and validates data integrity following established processes and best practices.
+
+• Supports application analysts and development teams in evaluating software enhancements, defect fixes, and change requests.
+
+• Collaborates with developers and technical teams to understand software design specifications, interfaces, and database structures.
+
+• Assists with testing software enhancements, bug fixes, and data-related changes through unit and system integration testing activities.
+
+• Analyzes business processes, application functionality, and data relationships to support continuous improvement initiatives.
+
+• Creates and maintains technical documentation, workflows, troubleshooting notes, and knowledge base articles.
+
+• Participates in design reviews, technical discussions, and team meetings to gain exposure to enterprise software development processes.
+
+• Assists with documentation and maintenance of information within Confluence and/or the iVUE Support tool.
+
+• Performs other duties as assigned.
+
+ Desired Job Experience: 
+
+• Strong interest in software systems, databases, data analysis, and technology solutions.
+
+• Basic understanding of relational database concepts, database structures, and data relationships.
+
+• Familiarity with SQL and an interest in writing database queries for analysis and troubleshooting.
+
+• Interest in troubleshooting software issues, identifying root causes, and solving technical problems.
+
+• Strong analytical and critical-thinking skills.Strong attention to detail and ability to identify data inconsistencies and anomalies.
+
+• Familiarity with software development lifecycle concepts and methodologies.
+
+• Excellent verbal and written communication skills.
+
+• Experience with using agentic AI coding tools (Claude Code, Augment, JetBrains Junie, GitHub Copilot, Cursor, OpenAI Codex).Ability to learn new technologies, software applications, and business processes quickly.
+
+• Ability to organize and prioritize multiple tasks.
+
+• Ability to work independently as well as in a team environment.
+
+• Ability to interact professionally and positively with internal and external contacts.
+
+• Ability to adapt effectively to change.
+
+• Proficiency with Microsoft Office applications.
+
+• Commitment to NISC's Statement of Shared Values.
+
+ NISC’s Shared Values & Competencies: 
+
+ We’re a cooperative, which means we’re owned by the Members we serve. It also means that our focus is on taking care of our Members and our employees, rather than having a big bottom line. Quality service and innovative technology starts with happy and dedicated employees. Join our team and learn for yourself what sets NISC apart. 
+
+• Integrity – We are committed to doing the right thing – always. 
+
+• Relationships – We are committed to building and preserving lasting relationships. 
+
+• Innovation – We promote the spirit of creativity and champion new ideas. 
+
+• Teamwork – We exemplify the cooperative spirit by working together. 
+
+• Empowerment – We believe individuals have the power to make a difference. 
+
+• Personal Development – We believe the free exchange of knowledge and information is absolutely necessary to the success of each individual and the organization. 
+
+ Desired Education and/or Certification(s): 
+
+• ​​High School diploma or equivalency required 
+
+• Pursuing Bachelor’s Degree in a Computer Science, Information Technology, Management Information Systems Computer Engineering, or a related technical field. 
+
+ Minimum Physical Requirements: 
+
+ The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. While performing the essential functions of this position, employees must be able to see and communicate. Employees are regularly required to maintain a stationary position, move, and operate computer keyboards or office equipment. 
+
+ Disclaimer: 
+
+ Management may modify this job description by assigning or reassigning duties and responsibilities at any time."
 2026-11-30 17:00,Needs review,Nationwide,Asset Liability Management Professional,"Ohio - Columbus, One Nationwide Plaza",United States,Not stated,Level not stated,Other technical,Not stated,Bachelor's accepted,Not stated (unverified),(no date),https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-One-Nationwide-Plaza/Asset-Liability-Management-Professional_098771,"title not specific, but the work is technical: Python, SQL, statistics, data analysis, data visualization, pandas/NumPy","relevant role, experience level not stated; feed gives no posting date",pending,,
 2026-11-30 17:00,Needs review,Micron Technology,"ENGINEER, F4HVM ME - PH PROCESS","Boise, ID - ID1",United States,Full time,Level not stated,Other technical,Not stated,Bachelor's accepted,Not stated (unverified),2026-11-30,https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/ENGINEER--F4HVM-ME---PH-PROCESS_JR118772,"title not specific, but the work is technical: Python, generative AI, statistics, data analysis, data visualization, Java","relevant role, experience level not stated",pending,,
 2026-11-30 17:00,Confirmed,Merck,Automation Engineer Packaging,USA - Pennsylvania - West Point,United States,Full time,Entry-Level,AI Automation,2+ yrs required,Not stated,Not stated (unverified),2026-11-30,https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/Automation-Engineer-Packaging_R428441-1,"AI Automation role; skills in posting: software development, databases",,pending,,
