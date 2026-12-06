@@ -5,7 +5,7 @@
   "consecutive_failures": 0,
   "last_job_count": 72,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:applied": {
   "baselined": true,
@@ -13,7 +13,7 @@
   "consecutive_failures": 0,
   "last_job_count": 321,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:beaconai": {
   "baselined": true,
@@ -21,7 +21,7 @@
   "consecutive_failures": 0,
   "last_job_count": 17,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:benchling": {
   "baselined": true,
@@ -29,7 +29,7 @@
   "consecutive_failures": 0,
   "last_job_count": 61,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:cerebras": {
   "baselined": true,
@@ -37,7 +37,7 @@
   "consecutive_failures": 0,
   "last_job_count": 111,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:character": {
   "baselined": true,
@@ -45,7 +45,7 @@
   "consecutive_failures": 0,
   "last_job_count": 13,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:clickup": {
   "baselined": true,
@@ -53,7 +53,7 @@
   "consecutive_failures": 0,
   "last_job_count": 51,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:cohere": {
   "baselined": true,
@@ -61,7 +61,7 @@
   "consecutive_failures": 0,
   "last_job_count": 113,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:commure": {
   "baselined": true,
@@ -69,7 +69,7 @@
   "consecutive_failures": 0,
   "last_job_count": 78,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:cursor": {
   "baselined": true,
@@ -84,9 +84,9 @@
   "baselined": true,
   "company": "FullStory",
   "consecutive_failures": 0,
-  "last_job_count": 12,
+  "last_job_count": 13,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:ibotta": {
   "baselined": true,
@@ -94,7 +94,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:instructure": {
   "baselined": true,
@@ -102,7 +102,7 @@
   "consecutive_failures": 0,
   "last_job_count": 54,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:meshy": {
   "baselined": true,
@@ -110,7 +110,7 @@
   "consecutive_failures": 0,
   "last_job_count": 23,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:miro": {
   "baselined": true,
@@ -118,7 +118,7 @@
   "consecutive_failures": 0,
   "last_job_count": 13,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:notion": {
   "baselined": true,
@@ -126,7 +126,7 @@
   "consecutive_failures": 0,
   "last_job_count": 177,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:openai": {
   "baselined": true,
@@ -134,7 +134,7 @@
   "consecutive_failures": 0,
   "last_job_count": 884,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:opengov": {
   "baselined": true,
@@ -142,7 +142,7 @@
   "consecutive_failures": 0,
   "last_job_count": 85,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:pariveda": {
   "baselined": true,
@@ -150,7 +150,7 @@
   "consecutive_failures": 0,
   "last_job_count": 23,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:perplexity": {
   "baselined": true,
@@ -158,7 +158,7 @@
   "consecutive_failures": 0,
   "last_job_count": 143,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:plaid": {
   "baselined": true,
@@ -166,7 +166,7 @@
   "consecutive_failures": 0,
   "last_job_count": 140,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:quadric": {
   "baselined": true,
@@ -174,7 +174,7 @@
   "consecutive_failures": 0,
   "last_job_count": 17,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:quora": {
   "baselined": true,
@@ -182,7 +182,7 @@
   "consecutive_failures": 0,
   "last_job_count": 8,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:ramp": {
   "baselined": true,
@@ -190,7 +190,7 @@
   "consecutive_failures": 0,
   "last_job_count": 185,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:sentilink": {
   "baselined": true,
@@ -198,7 +198,7 @@
   "consecutive_failures": 0,
   "last_job_count": 42,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:skydio": {
   "baselined": true,
@@ -206,7 +206,7 @@
   "consecutive_failures": 0,
   "last_job_count": 186,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:snowflake": {
   "baselined": true,
@@ -214,7 +214,7 @@
   "consecutive_failures": 0,
   "last_job_count": 399,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:vanta": {
   "baselined": true,
@@ -222,7 +222,7 @@
   "consecutive_failures": 0,
   "last_job_count": 56,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:webfx": {
   "baselined": true,
@@ -230,7 +230,7 @@
   "consecutive_failures": 0,
   "last_job_count": 38,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "ashby:whoop": {
   "baselined": true,
@@ -238,7 +238,7 @@
   "consecutive_failures": 0,
   "last_job_count": 106,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:abacusinsights": {
   "baselined": true,
@@ -246,7 +246,7 @@
   "consecutive_failures": 0,
   "last_job_count": 15,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:affirm": {
   "baselined": true,
@@ -254,7 +254,7 @@
   "consecutive_failures": 0,
   "last_job_count": 226,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:agilysys": {
   "baselined": true,
@@ -262,7 +262,7 @@
   "consecutive_failures": 0,
   "last_job_count": 11,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:airbnb": {
   "baselined": true,
@@ -270,7 +270,7 @@
   "consecutive_failures": 0,
   "last_job_count": 191,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:airtable": {
   "baselined": true,
@@ -278,7 +278,7 @@
   "consecutive_failures": 0,
   "last_job_count": 9,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:akunacapital": {
   "baselined": true,
@@ -286,7 +286,7 @@
   "consecutive_failures": 0,
   "last_job_count": 29,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:alarmcom": {
   "baselined": true,
@@ -294,7 +294,7 @@
   "consecutive_failures": 0,
   "last_job_count": 83,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:americaninstitutesforresearch": {
   "baselined": true,
@@ -302,7 +302,7 @@
   "consecutive_failures": 0,
   "last_job_count": 11,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:andurilindustries": {
   "baselined": true,
@@ -310,7 +310,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2603,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:anthropic": {
   "baselined": true,
@@ -318,7 +318,7 @@
   "consecutive_failures": 0,
   "last_job_count": 667,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:appian": {
   "baselined": true,
@@ -326,7 +326,7 @@
   "consecutive_failures": 0,
   "last_job_count": 155,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:aquaticcapitalmanagement": {
   "baselined": true,
@@ -334,7 +334,7 @@
   "consecutive_failures": 0,
   "last_job_count": 11,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:asana": {
   "baselined": true,
@@ -342,7 +342,7 @@
   "consecutive_failures": 0,
   "last_job_count": 111,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:asteralabs": {
   "baselined": true,
@@ -350,7 +350,7 @@
   "consecutive_failures": 0,
   "last_job_count": 183,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:axon": {
   "baselined": true,
@@ -358,7 +358,7 @@
   "consecutive_failures": 0,
   "last_job_count": 478,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:billiontoone": {
   "baselined": true,
@@ -366,7 +366,7 @@
   "consecutive_failures": 0,
   "last_job_count": 80,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:block": {
   "baselined": true,
@@ -374,7 +374,7 @@
   "consecutive_failures": 0,
   "last_job_count": 178,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:botauto": {
   "baselined": true,
@@ -382,7 +382,7 @@
   "consecutive_failures": 0,
   "last_job_count": 20,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:brex": {
   "baselined": true,
@@ -390,7 +390,7 @@
   "consecutive_failures": 0,
   "last_job_count": 260,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:calendly": {
   "baselined": true,
@@ -398,7 +398,7 @@
   "consecutive_failures": 0,
   "last_job_count": 4,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:callrail": {
   "baselined": true,
@@ -406,7 +406,7 @@
   "consecutive_failures": 0,
   "last_job_count": 15,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:cambridgemobiletelematics": {
   "baselined": true,
@@ -414,7 +414,7 @@
   "consecutive_failures": 0,
   "last_job_count": 16,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:canonical": {
   "baselined": true,
@@ -422,15 +422,15 @@
   "consecutive_failures": 0,
   "last_job_count": 318,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:capco": {
   "baselined": true,
   "company": "Capco",
   "consecutive_failures": 0,
-  "last_job_count": 707,
+  "last_job_count": 708,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:cargurus": {
   "baselined": true,
@@ -438,7 +438,7 @@
   "consecutive_failures": 0,
   "last_job_count": 48,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:carta": {
   "baselined": true,
@@ -446,7 +446,7 @@
   "consecutive_failures": 0,
   "last_job_count": 81,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:charterup": {
   "baselined": true,
@@ -454,7 +454,7 @@
   "consecutive_failures": 0,
   "last_job_count": 24,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:chime": {
   "baselined": true,
@@ -462,7 +462,7 @@
   "consecutive_failures": 0,
   "last_job_count": 77,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:cirruslogic": {
   "baselined": true,
@@ -470,7 +470,7 @@
   "consecutive_failures": 0,
   "last_job_count": 14,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:cloudflare": {
   "baselined": true,
@@ -478,7 +478,7 @@
   "consecutive_failures": 0,
   "last_job_count": 540,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:coinbase": {
   "baselined": true,
@@ -486,7 +486,7 @@
   "consecutive_failures": 0,
   "last_job_count": 259,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:coursera": {
   "baselined": true,
@@ -494,15 +494,15 @@
   "consecutive_failures": 0,
   "last_job_count": 33,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:databricks": {
   "baselined": true,
   "company": "Databricks",
   "consecutive_failures": 0,
-  "last_job_count": 846,
+  "last_job_count": 845,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:datadog": {
   "baselined": true,
@@ -510,7 +510,7 @@
   "consecutive_failures": 0,
   "last_job_count": 392,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:didi": {
   "baselined": true,
@@ -518,7 +518,7 @@
   "consecutive_failures": 0,
   "last_job_count": 10,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:discord": {
   "baselined": true,
@@ -526,7 +526,7 @@
   "consecutive_failures": 0,
   "last_job_count": 32,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:doordashusa": {
   "baselined": true,
@@ -534,7 +534,7 @@
   "consecutive_failures": 0,
   "last_job_count": 402,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:drivewealth": {
   "baselined": true,
@@ -542,7 +542,7 @@
   "consecutive_failures": 0,
   "last_job_count": 30,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:dropbox": {
   "baselined": true,
@@ -550,7 +550,7 @@
   "consecutive_failures": 0,
   "last_job_count": 78,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:duolingo": {
   "baselined": true,
@@ -558,7 +558,7 @@
   "consecutive_failures": 0,
   "last_job_count": 58,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:earnin": {
   "baselined": true,
@@ -566,7 +566,7 @@
   "consecutive_failures": 0,
   "last_job_count": 27,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:elastic": {
   "baselined": true,
@@ -574,7 +574,7 @@
   "consecutive_failures": 0,
   "last_job_count": 366,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:epicgames": {
   "baselined": true,
@@ -582,7 +582,7 @@
   "consecutive_failures": 0,
   "last_job_count": 119,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:esri": {
   "baselined": true,
@@ -590,7 +590,7 @@
   "consecutive_failures": 0,
   "last_job_count": 455,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:fastly": {
   "baselined": true,
@@ -598,7 +598,7 @@
   "consecutive_failures": 0,
   "last_job_count": 50,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:fervoenergy": {
   "baselined": true,
@@ -606,7 +606,7 @@
   "consecutive_failures": 0,
   "last_job_count": 60,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:figma": {
   "baselined": true,
@@ -614,7 +614,7 @@
   "consecutive_failures": 0,
   "last_job_count": 132,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:figure": {
   "baselined": true,
@@ -622,7 +622,7 @@
   "consecutive_failures": 0,
   "last_job_count": 29,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:fivetran": {
   "baselined": true,
@@ -630,7 +630,7 @@
   "consecutive_failures": 0,
   "last_job_count": 183,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:flatironhealth": {
   "baselined": true,
@@ -638,7 +638,7 @@
   "consecutive_failures": 0,
   "last_job_count": 25,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:flexport": {
   "baselined": true,
@@ -646,7 +646,7 @@
   "consecutive_failures": 0,
   "last_job_count": 214,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:florencehealthcare": {
   "baselined": true,
@@ -654,7 +654,7 @@
   "consecutive_failures": 0,
   "last_job_count": 10,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:formlabs": {
   "baselined": true,
@@ -662,7 +662,7 @@
   "consecutive_failures": 0,
   "last_job_count": 278,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:further": {
   "baselined": true,
@@ -670,7 +670,7 @@
   "consecutive_failures": 0,
   "last_job_count": 5,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:gassouth": {
   "baselined": true,
@@ -678,7 +678,7 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:genevatrading": {
   "baselined": true,
@@ -686,7 +686,7 @@
   "consecutive_failures": 0,
   "last_job_count": 12,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:geotab": {
   "baselined": true,
@@ -694,7 +694,7 @@
   "consecutive_failures": 0,
   "last_job_count": 57,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:gitlab": {
   "baselined": true,
@@ -702,7 +702,7 @@
   "consecutive_failures": 0,
   "last_job_count": 231,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:gleanwork": {
   "baselined": true,
@@ -710,7 +710,7 @@
   "consecutive_failures": 0,
   "last_job_count": 116,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:godaddy": {
   "baselined": true,
@@ -718,7 +718,7 @@
   "consecutive_failures": 0,
   "last_job_count": 25,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:goodr": {
   "baselined": true,
@@ -726,7 +726,7 @@
   "consecutive_failures": 0,
   "last_job_count": 8,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:gusto": {
   "baselined": true,
@@ -734,7 +734,7 @@
   "consecutive_failures": 0,
   "last_job_count": 84,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:hivefinancialsystems": {
   "baselined": true,
@@ -742,15 +742,15 @@
   "consecutive_failures": 0,
   "last_job_count": 7,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:hubspotjobs": {
   "baselined": true,
   "company": "HubSpot",
   "consecutive_failures": 0,
-  "last_job_count": 65,
+  "last_job_count": 63,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:idme": {
   "baselined": true,
@@ -758,7 +758,7 @@
   "consecutive_failures": 0,
   "last_job_count": 43,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:imc": {
   "baselined": true,
@@ -766,7 +766,7 @@
   "consecutive_failures": 0,
   "last_job_count": 142,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:incidentiq": {
   "baselined": true,
@@ -774,7 +774,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:indeed": {
   "baselined": true,
@@ -782,7 +782,7 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:instacart": {
   "baselined": true,
@@ -790,7 +790,7 @@
   "consecutive_failures": 0,
   "last_job_count": 104,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:ispottv": {
   "baselined": true,
@@ -798,7 +798,7 @@
   "consecutive_failures": 0,
   "last_job_count": 8,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:ixllearning": {
   "baselined": true,
@@ -806,7 +806,7 @@
   "consecutive_failures": 0,
   "last_job_count": 108,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:janestreet": {
   "baselined": true,
@@ -814,7 +814,7 @@
   "consecutive_failures": 0,
   "last_job_count": 223,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:jumptrading": {
   "baselined": true,
@@ -822,7 +822,7 @@
   "consecutive_failures": 0,
   "last_job_count": 80,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:khanacademy": {
   "baselined": true,
@@ -830,7 +830,7 @@
   "consecutive_failures": 0,
   "last_job_count": 6,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:klaviyo": {
   "baselined": true,
@@ -838,7 +838,7 @@
   "consecutive_failures": 0,
   "last_job_count": 131,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:komodohealth": {
   "baselined": true,
@@ -846,7 +846,7 @@
   "consecutive_failures": 0,
   "last_job_count": 19,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:lilasciences": {
   "baselined": true,
@@ -854,7 +854,7 @@
   "consecutive_failures": 0,
   "last_job_count": 111,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:lucidmotors": {
   "baselined": true,
@@ -862,7 +862,7 @@
   "consecutive_failures": 0,
   "last_job_count": 525,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:lyft": {
   "baselined": true,
@@ -870,7 +870,7 @@
   "consecutive_failures": 0,
   "last_job_count": 147,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:majorleaguebaseball": {
   "baselined": true,
@@ -878,7 +878,7 @@
   "consecutive_failures": 0,
   "last_job_count": 35,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:mongodb": {
   "baselined": true,
@@ -886,15 +886,15 @@
   "consecutive_failures": 0,
   "last_job_count": 432,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:nasdaq": {
   "baselined": true,
   "company": "Nasdaq",
   "consecutive_failures": 0,
-  "last_job_count": 34,
+  "last_job_count": 49,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:neuralink": {
   "baselined": true,
@@ -902,7 +902,7 @@
   "consecutive_failures": 0,
   "last_job_count": 76,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:newrelic": {
   "baselined": true,
@@ -910,7 +910,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:newsbreak": {
   "baselined": true,
@@ -918,7 +918,7 @@
   "consecutive_failures": 0,
   "last_job_count": 59,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:nextdoor": {
   "baselined": true,
@@ -926,7 +926,7 @@
   "consecutive_failures": 0,
   "last_job_count": 26,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:nintendo": {
   "baselined": true,
@@ -934,7 +934,7 @@
   "consecutive_failures": 0,
   "last_job_count": 64,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:nisc": {
   "baselined": true,
@@ -942,7 +942,7 @@
   "consecutive_failures": 0,
   "last_job_count": 26,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:nuro": {
   "baselined": true,
@@ -950,7 +950,7 @@
   "consecutive_failures": 0,
   "last_job_count": 99,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:okta": {
   "baselined": true,
@@ -958,7 +958,7 @@
   "consecutive_failures": 0,
   "last_job_count": 358,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:oneimaging": {
   "baselined": true,
@@ -966,7 +966,7 @@
   "consecutive_failures": 0,
   "last_job_count": 9,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:onetrust": {
   "baselined": true,
@@ -974,7 +974,7 @@
   "consecutive_failures": 0,
   "last_job_count": 96,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:optiver": {
   "baselined": true,
@@ -982,7 +982,7 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:oscar": {
   "baselined": true,
@@ -990,7 +990,7 @@
   "consecutive_failures": 0,
   "last_job_count": 181,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:pathai": {
   "baselined": true,
@@ -998,7 +998,7 @@
   "consecutive_failures": 0,
   "last_job_count": 22,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:peloton": {
   "baselined": true,
@@ -1006,7 +1006,7 @@
   "consecutive_failures": 0,
   "last_job_count": 46,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:perpay": {
   "baselined": true,
@@ -1014,7 +1014,7 @@
   "consecutive_failures": 0,
   "last_job_count": 14,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:pinterest": {
   "baselined": true,
@@ -1022,7 +1022,7 @@
   "consecutive_failures": 0,
   "last_job_count": 145,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:pmg": {
   "baselined": true,
@@ -1030,7 +1030,7 @@
   "consecutive_failures": 0,
   "last_job_count": 82,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:point72": {
   "baselined": true,
@@ -1038,7 +1038,7 @@
   "consecutive_failures": 0,
   "last_job_count": 206,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:prizepicks": {
   "baselined": true,
@@ -1046,7 +1046,7 @@
   "consecutive_failures": 0,
   "last_job_count": 25,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:purestorage": {
   "baselined": true,
@@ -1054,7 +1054,7 @@
   "consecutive_failures": 0,
   "last_job_count": 437,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:qualtrics": {
   "baselined": true,
@@ -1062,7 +1062,7 @@
   "consecutive_failures": 0,
   "last_job_count": 196,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:reddit": {
   "baselined": true,
@@ -1070,7 +1070,7 @@
   "consecutive_failures": 0,
   "last_job_count": 171,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:relativity": {
   "baselined": true,
@@ -1078,7 +1078,7 @@
   "consecutive_failures": 0,
   "last_job_count": 412,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:relaypayments": {
   "baselined": true,
@@ -1086,7 +1086,7 @@
   "consecutive_failures": 0,
   "last_job_count": 3,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:rfsmart": {
   "baselined": true,
@@ -1094,7 +1094,7 @@
   "consecutive_failures": 0,
   "last_job_count": 19,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:riotgames": {
   "baselined": true,
@@ -1102,7 +1102,7 @@
   "consecutive_failures": 0,
   "last_job_count": 193,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:robinhood": {
   "baselined": true,
@@ -1110,15 +1110,15 @@
   "consecutive_failures": 0,
   "last_job_count": 179,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:roblox": {
   "baselined": true,
   "company": "Roblox",
   "consecutive_failures": 0,
-  "last_job_count": 257,
+  "last_job_count": 259,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:roboforce": {
   "baselined": true,
@@ -1126,7 +1126,7 @@
   "consecutive_failures": 0,
   "last_job_count": 18,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:rocketlab": {
   "baselined": true,
@@ -1134,7 +1134,7 @@
   "consecutive_failures": 0,
   "last_job_count": 544,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:rubrik": {
   "baselined": true,
@@ -1142,7 +1142,7 @@
   "consecutive_failures": 0,
   "last_job_count": 230,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:sagesure": {
   "baselined": true,
@@ -1150,7 +1150,7 @@
   "consecutive_failures": 0,
   "last_job_count": 22,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:salesloft": {
   "baselined": true,
@@ -1158,7 +1158,7 @@
   "consecutive_failures": 0,
   "last_job_count": 18,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:sambanovasystems": {
   "baselined": true,
@@ -1166,15 +1166,15 @@
   "consecutive_failures": 0,
   "last_job_count": 96,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:samsara": {
   "baselined": true,
   "company": "Samsara",
   "consecutive_failures": 0,
-  "last_job_count": 295,
+  "last_job_count": 298,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:samsungresearchamerica": {
   "baselined": true,
@@ -1182,7 +1182,7 @@
   "consecutive_failures": 0,
   "last_job_count": 22,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:samsungsemiconductor": {
   "baselined": true,
@@ -1190,7 +1190,7 @@
   "consecutive_failures": 0,
   "last_job_count": 76,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:scaleai": {
   "baselined": true,
@@ -1198,7 +1198,7 @@
   "consecutive_failures": 0,
   "last_job_count": 160,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:sigmacomputing": {
   "baselined": true,
@@ -1206,7 +1206,7 @@
   "consecutive_failures": 0,
   "last_job_count": 82,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:singlestore": {
   "baselined": true,
@@ -1214,7 +1214,7 @@
   "consecutive_failures": 0,
   "last_job_count": 39,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:smartsheet": {
   "baselined": true,
@@ -1222,7 +1222,7 @@
   "consecutive_failures": 0,
   "last_job_count": 85,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:sofi": {
   "baselined": true,
@@ -1230,7 +1230,7 @@
   "consecutive_failures": 0,
   "last_job_count": 58,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:spacex": {
   "baselined": true,
@@ -1238,7 +1238,7 @@
   "consecutive_failures": 0,
   "last_job_count": 3363,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:squarespace": {
   "baselined": true,
@@ -1246,7 +1246,7 @@
   "consecutive_failures": 0,
   "last_job_count": 21,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:stepstone": {
   "baselined": true,
@@ -1254,15 +1254,15 @@
   "consecutive_failures": 0,
   "last_job_count": 62,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:stripe": {
   "baselined": true,
   "company": "Stripe",
   "consecutive_failures": 0,
-  "last_job_count": 750,
+  "last_job_count": 751,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:tenstorrent": {
   "baselined": true,
@@ -1270,7 +1270,7 @@
   "consecutive_failures": 0,
   "last_job_count": 140,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:thenewyorktimes": {
   "baselined": true,
@@ -1278,7 +1278,7 @@
   "consecutive_failures": 0,
   "last_job_count": 118,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:thenuclearcompany": {
   "baselined": true,
@@ -1286,7 +1286,7 @@
   "consecutive_failures": 0,
   "last_job_count": 61,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:thetradedesk": {
   "baselined": true,
@@ -1294,7 +1294,7 @@
   "consecutive_failures": 0,
   "last_job_count": 143,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:theweathercompany": {
   "baselined": true,
@@ -1302,7 +1302,7 @@
   "consecutive_failures": 0,
   "last_job_count": 35,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:thoughtworks": {
   "baselined": true,
@@ -1319,7 +1319,7 @@
   "consecutive_failures": 0,
   "last_job_count": 294,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:torcrobotics": {
   "baselined": true,
@@ -1327,7 +1327,7 @@
   "consecutive_failures": 0,
   "last_job_count": 49,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:toshibaglobalcommercesolutions": {
   "baselined": true,
@@ -1335,7 +1335,7 @@
   "consecutive_failures": 0,
   "last_job_count": 84,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:towerresearchcapital": {
   "baselined": true,
@@ -1343,7 +1343,7 @@
   "consecutive_failures": 0,
   "last_job_count": 90,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:truveta": {
   "baselined": true,
@@ -1351,7 +1351,7 @@
   "consecutive_failures": 0,
   "last_job_count": 34,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:twilio": {
   "baselined": true,
@@ -1359,7 +1359,7 @@
   "consecutive_failures": 0,
   "last_job_count": 103,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:twitch": {
   "baselined": true,
@@ -1367,7 +1367,7 @@
   "consecutive_failures": 0,
   "last_job_count": 53,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:uberfreight": {
   "baselined": true,
@@ -1375,7 +1375,7 @@
   "consecutive_failures": 0,
   "last_job_count": 75,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:upbound": {
   "baselined": true,
@@ -1383,7 +1383,7 @@
   "consecutive_failures": 0,
   "last_job_count": 7,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:upstart": {
   "baselined": true,
@@ -1391,7 +1391,7 @@
   "consecutive_failures": 0,
   "last_job_count": 74,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:veeamsoftware": {
   "baselined": true,
@@ -1399,7 +1399,7 @@
   "consecutive_failures": 0,
   "last_job_count": 211,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:vercel": {
   "baselined": true,
@@ -1407,7 +1407,7 @@
   "consecutive_failures": 0,
   "last_job_count": 81,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:verkada": {
   "baselined": true,
@@ -1415,7 +1415,7 @@
   "consecutive_failures": 0,
   "last_job_count": 341,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:vestmark": {
   "baselined": true,
@@ -1423,7 +1423,7 @@
   "consecutive_failures": 0,
   "last_job_count": 3,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:walleyecapital": {
   "baselined": true,
@@ -1431,7 +1431,7 @@
   "consecutive_failures": 0,
   "last_job_count": 0,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:waymo": {
   "baselined": true,
@@ -1439,7 +1439,7 @@
   "consecutive_failures": 0,
   "last_job_count": 333,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:wehrtyou": {
   "baselined": true,
@@ -1447,7 +1447,7 @@
   "consecutive_failures": 0,
   "last_job_count": 86,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:westernunion": {
   "baselined": true,
@@ -1455,7 +1455,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:xairatherapeutics": {
   "baselined": true,
@@ -1463,7 +1463,7 @@
   "consecutive_failures": 0,
   "last_job_count": 20,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:xpengmotors": {
   "baselined": true,
@@ -1471,15 +1471,15 @@
   "consecutive_failures": 0,
   "last_job_count": 21,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "greenhouse:zscaler": {
   "baselined": true,
   "company": "Zscaler",
   "consecutive_failures": 0,
-  "last_job_count": 368,
+  "last_job_count": 369,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:actian": {
   "baselined": true,
@@ -1487,7 +1487,7 @@
   "consecutive_failures": 0,
   "last_job_count": 3,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:aledade": {
   "baselined": true,
@@ -1495,7 +1495,7 @@
   "consecutive_failures": 0,
   "last_job_count": 53,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:allegiantair": {
   "baselined": true,
@@ -1503,7 +1503,7 @@
   "consecutive_failures": 0,
   "last_job_count": 46,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:analyticpartners": {
   "baselined": true,
@@ -1511,7 +1511,7 @@
   "consecutive_failures": 0,
   "last_job_count": 21,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:finquery": {
   "baselined": true,
@@ -1519,7 +1519,7 @@
   "consecutive_failures": 0,
   "last_job_count": 7,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:greenlight": {
   "baselined": true,
@@ -1527,7 +1527,7 @@
   "consecutive_failures": 0,
   "last_job_count": 11,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:hermeus": {
   "baselined": true,
@@ -1535,7 +1535,7 @@
   "consecutive_failures": 0,
   "last_job_count": 79,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:innodata": {
   "baselined": true,
@@ -1543,7 +1543,7 @@
   "consecutive_failures": 0,
   "last_job_count": 3,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:kitware": {
   "baselined": true,
@@ -1551,7 +1551,7 @@
   "consecutive_failures": 0,
   "last_job_count": 22,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:palantir": {
   "baselined": true,
@@ -1559,7 +1559,7 @@
   "consecutive_failures": 0,
   "last_job_count": 302,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:reply": {
   "baselined": true,
@@ -1567,7 +1567,7 @@
   "consecutive_failures": 0,
   "last_job_count": 42,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:revenueanalytics": {
   "baselined": true,
@@ -1575,7 +1575,7 @@
   "consecutive_failures": 0,
   "last_job_count": 2,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:spotify": {
   "baselined": true,
@@ -1583,7 +1583,7 @@
   "consecutive_failures": 0,
   "last_job_count": 110,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:veeva": {
   "baselined": true,
@@ -1591,7 +1591,7 @@
   "consecutive_failures": 0,
   "last_job_count": 884,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "lever:zoox": {
   "baselined": true,
@@ -1599,7 +1599,7 @@
   "consecutive_failures": 0,
   "last_job_count": 247,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "simplify:New-Grad-Positions": {
   "baselined": true,
@@ -1607,7 +1607,7 @@
   "consecutive_failures": 0,
   "last_job_count": 276,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "simplify:Summer2027-Internships": {
   "baselined": true,
@@ -1615,7 +1615,7 @@
   "consecutive_failures": 0,
   "last_job_count": 488,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:3m": {
   "baselined": true,
@@ -1623,7 +1623,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:abbott": {
   "baselined": true,
@@ -1631,7 +1631,7 @@
   "consecutive_failures": 0,
   "last_job_count": 68,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:accenture": {
   "baselined": true,
@@ -1639,7 +1639,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:adobe": {
   "baselined": true,
@@ -1647,7 +1647,7 @@
   "consecutive_failures": 0,
   "last_job_count": 277,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:aep": {
   "baselined": true,
@@ -1655,15 +1655,15 @@
   "consecutive_failures": 0,
   "last_job_count": 212,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:allstate": {
   "baselined": true,
   "company": "Allstate",
   "consecutive_failures": 0,
-  "last_job_count": 372,
+  "last_job_count": 373,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:amat": {
   "baselined": true,
@@ -1671,7 +1671,7 @@
   "consecutive_failures": 0,
   "last_job_count": 92,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:amgen": {
   "baselined": true,
@@ -1679,7 +1679,7 @@
   "consecutive_failures": 0,
   "last_job_count": 80,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:analogdevices": {
   "baselined": true,
@@ -1687,7 +1687,7 @@
   "consecutive_failures": 0,
   "last_job_count": 80,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:bah": {
   "baselined": true,
@@ -1695,15 +1695,15 @@
   "consecutive_failures": 0,
   "last_job_count": 58,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:blackrock": {
   "baselined": true,
   "company": "BlackRock",
   "consecutive_failures": 0,
-  "last_job_count": 234,
+  "last_job_count": 233,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:boeing": {
   "baselined": true,
@@ -1711,7 +1711,7 @@
   "consecutive_failures": 0,
   "last_job_count": 43,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:bristolmyerssquibb": {
   "baselined": true,
@@ -1719,7 +1719,7 @@
   "consecutive_failures": 0,
   "last_job_count": 63,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:broadcom": {
   "baselined": true,
@@ -1727,7 +1727,7 @@
   "consecutive_failures": 0,
   "last_job_count": 9,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:cadence": {
   "baselined": true,
@@ -1735,15 +1735,15 @@
   "consecutive_failures": 0,
   "last_job_count": 700,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:capitalone": {
   "baselined": true,
   "company": "Capital One",
   "consecutive_failures": 0,
-  "last_job_count": 1273,
+  "last_job_count": 1271,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:cat": {
   "baselined": true,
@@ -1751,7 +1751,7 @@
   "consecutive_failures": 0,
   "last_job_count": 89,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:chevron": {
   "baselined": true,
@@ -1759,7 +1759,7 @@
   "consecutive_failures": 0,
   "last_job_count": 110,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:chewy": {
   "baselined": true,
@@ -1767,15 +1767,15 @@
   "consecutive_failures": 0,
   "last_job_count": 218,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:cigna": {
   "baselined": true,
   "company": "Cigna Group",
   "consecutive_failures": 0,
-  "last_job_count": 43,
+  "last_job_count": 44,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:citi": {
   "baselined": true,
@@ -1783,7 +1783,7 @@
   "consecutive_failures": 0,
   "last_job_count": 48,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:cmegroup": {
   "baselined": true,
@@ -1791,7 +1791,7 @@
   "consecutive_failures": 0,
   "last_job_count": 69,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:coke": {
   "baselined": true,
@@ -1799,7 +1799,7 @@
   "consecutive_failures": 0,
   "last_job_count": 162,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:crowdstrike": {
   "baselined": true,
@@ -1807,7 +1807,7 @@
   "consecutive_failures": 0,
   "last_job_count": 419,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:cvshealth": {
   "baselined": true,
@@ -1815,7 +1815,7 @@
   "consecutive_failures": 0,
   "last_job_count": 4689,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:danaher": {
   "baselined": true,
@@ -1823,15 +1823,15 @@
   "consecutive_failures": 0,
   "last_job_count": 80,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:dow": {
   "baselined": true,
   "company": "Dow",
   "consecutive_failures": 0,
-  "last_job_count": 184,
+  "last_job_count": 183,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:dukeenergy": {
   "baselined": true,
@@ -1839,15 +1839,15 @@
   "consecutive_failures": 0,
   "last_job_count": 60,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:ebay": {
   "baselined": true,
   "company": "eBay",
   "consecutive_failures": 0,
-  "last_job_count": 291,
+  "last_job_count": 288,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:elevancehealth": {
   "baselined": true,
@@ -1855,15 +1855,15 @@
   "consecutive_failures": 0,
   "last_job_count": 267,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:equifax": {
   "baselined": true,
   "company": "Equifax",
   "consecutive_failures": 0,
-  "last_job_count": 175,
+  "last_job_count": 174,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:fmr": {
   "baselined": true,
@@ -1871,7 +1871,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:freddiemac": {
   "baselined": true,
@@ -1879,7 +1879,7 @@
   "consecutive_failures": 0,
   "last_job_count": 65,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:gdit": {
   "baselined": true,
@@ -1887,7 +1887,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:geaerospace": {
   "baselined": true,
@@ -1895,15 +1895,15 @@
   "consecutive_failures": 0,
   "last_job_count": 261,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:gehc": {
   "baselined": true,
   "company": "GE HealthCare",
   "consecutive_failures": 0,
-  "last_job_count": 404,
+  "last_job_count": 403,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:generalmotors": {
   "baselined": true,
@@ -1911,7 +1911,7 @@
   "consecutive_failures": 0,
   "last_job_count": 76,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:genpt": {
   "baselined": true,
@@ -1919,7 +1919,7 @@
   "consecutive_failures": 0,
   "last_job_count": 81,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:ghr": {
   "baselined": true,
@@ -1927,7 +1927,7 @@
   "consecutive_failures": 0,
   "last_job_count": 1957,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:gilead": {
   "baselined": true,
@@ -1935,7 +1935,7 @@
   "consecutive_failures": 0,
   "last_job_count": 395,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:globalfoundries": {
   "baselined": true,
@@ -1943,15 +1943,15 @@
   "consecutive_failures": 0,
   "last_job_count": 99,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:globalhr": {
   "baselined": true,
   "company": "RTX",
   "consecutive_failures": 0,
-  "last_job_count": 2328,
+  "last_job_count": 2326,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:hdsupply": {
   "baselined": true,
@@ -1959,7 +1959,7 @@
   "consecutive_failures": 0,
   "last_job_count": 287,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:homedepot": {
   "baselined": true,
@@ -1967,7 +1967,7 @@
   "consecutive_failures": 0,
   "last_job_count": 913,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:hp": {
   "baselined": true,
@@ -1975,7 +1975,7 @@
   "consecutive_failures": 0,
   "last_job_count": 80,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:hpe": {
   "baselined": true,
@@ -1983,7 +1983,7 @@
   "consecutive_failures": 0,
   "last_job_count": 80,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:humana": {
   "baselined": true,
@@ -1991,7 +1991,7 @@
   "consecutive_failures": 0,
   "last_job_count": 355,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:illumina": {
   "baselined": true,
@@ -1999,7 +1999,7 @@
   "consecutive_failures": 0,
   "last_job_count": 177,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:intel": {
   "baselined": true,
@@ -2007,15 +2007,15 @@
   "consecutive_failures": 0,
   "last_job_count": 76,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:jj": {
   "baselined": true,
   "company": "Johnson & Johnson",
   "consecutive_failures": 0,
-  "last_job_count": 479,
+  "last_job_count": 478,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:kla": {
   "baselined": true,
@@ -2023,7 +2023,7 @@
   "consecutive_failures": 0,
   "last_job_count": 82,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:leidos": {
   "baselined": true,
@@ -2031,7 +2031,7 @@
   "consecutive_failures": 0,
   "last_job_count": 65,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:manh": {
   "baselined": true,
@@ -2039,7 +2039,7 @@
   "consecutive_failures": 0,
   "last_job_count": 39,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:marvell": {
   "baselined": true,
@@ -2047,7 +2047,7 @@
   "consecutive_failures": 0,
   "last_job_count": 437,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:mastercard": {
   "baselined": true,
@@ -2055,7 +2055,7 @@
   "consecutive_failures": 0,
   "last_job_count": 462,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:medtronic": {
   "baselined": true,
@@ -2063,15 +2063,15 @@
   "consecutive_failures": 0,
   "last_job_count": 78,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:micron": {
   "baselined": true,
   "company": "Micron Technology",
   "consecutive_failures": 0,
-  "last_job_count": 2463,
+  "last_job_count": 2466,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:modernatx": {
   "baselined": true,
@@ -2079,7 +2079,7 @@
   "consecutive_failures": 0,
   "last_job_count": 220,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:motorolasolutions": {
   "baselined": true,
@@ -2087,15 +2087,15 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:msd": {
   "baselined": true,
   "company": "Merck",
   "consecutive_failures": 0,
-  "last_job_count": 285,
+  "last_job_count": 281,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:nationwide": {
   "baselined": true,
@@ -2103,23 +2103,23 @@
   "consecutive_failures": 0,
   "last_job_count": 101,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:ngc": {
   "baselined": true,
   "company": "Northrop Grumman",
   "consecutive_failures": 0,
-  "last_job_count": 3000,
+  "last_job_count": 2996,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:nike": {
   "baselined": true,
   "company": "Nike",
   "consecutive_failures": 0,
-  "last_job_count": 177,
+  "last_job_count": 175,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:nvidia": {
   "baselined": true,
@@ -2127,7 +2127,7 @@
   "consecutive_failures": 0,
   "last_job_count": 117,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:paypal": {
   "baselined": true,
@@ -2135,7 +2135,7 @@
   "consecutive_failures": 0,
   "last_job_count": 416,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:pfizer": {
   "baselined": true,
@@ -2143,7 +2143,7 @@
   "consecutive_failures": 0,
   "last_job_count": 41,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:pru": {
   "baselined": true,
@@ -2151,7 +2151,7 @@
   "consecutive_failures": 0,
   "last_job_count": 185,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:rb": {
   "baselined": true,
@@ -2159,23 +2159,23 @@
   "consecutive_failures": 0,
   "last_job_count": 142,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:rockwellautomation": {
   "baselined": true,
   "company": "Rockwell Automation",
   "consecutive_failures": 0,
-  "last_job_count": 471,
+  "last_job_count": 469,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:ryder": {
   "baselined": true,
   "company": "Ryder",
   "consecutive_failures": 0,
-  "last_job_count": 420,
+  "last_job_count": 421,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:salesforce": {
   "baselined": true,
@@ -2183,7 +2183,7 @@
   "consecutive_failures": 0,
   "last_job_count": 56,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:snc": {
   "baselined": true,
@@ -2191,7 +2191,7 @@
   "consecutive_failures": 0,
   "last_job_count": 376,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:statestreet": {
   "baselined": true,
@@ -2199,7 +2199,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:stryker": {
   "baselined": true,
@@ -2207,7 +2207,7 @@
   "consecutive_failures": 0,
   "last_job_count": 69,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:target": {
   "baselined": true,
@@ -2215,7 +2215,7 @@
   "consecutive_failures": 0,
   "last_job_count": 75,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:thermofisher": {
   "baselined": true,
@@ -2223,7 +2223,7 @@
   "consecutive_failures": 0,
   "last_job_count": 343,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:tmobile": {
   "baselined": true,
@@ -2231,23 +2231,23 @@
   "consecutive_failures": 0,
   "last_job_count": 42,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:transunion": {
   "baselined": true,
   "company": "TransUnion",
   "consecutive_failures": 0,
-  "last_job_count": 201,
+  "last_job_count": 194,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:travelers": {
   "baselined": true,
   "company": "Travelers",
   "consecutive_failures": 0,
-  "last_job_count": 381,
+  "last_job_count": 380,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:truist": {
   "baselined": true,
@@ -2255,7 +2255,7 @@
   "consecutive_failures": 0,
   "last_job_count": 40,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:trustage": {
   "baselined": true,
@@ -2263,15 +2263,15 @@
   "consecutive_failures": 0,
   "last_job_count": 30,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:tsys": {
   "baselined": true,
   "company": "Global Payments",
   "consecutive_failures": 0,
-  "last_job_count": 244,
+  "last_job_count": 242,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:usaa": {
   "baselined": true,
@@ -2279,23 +2279,23 @@
   "consecutive_failures": 0,
   "last_job_count": 200,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:vanguard": {
   "baselined": true,
   "company": "Vanguard",
   "consecutive_failures": 0,
-  "last_job_count": 337,
+  "last_job_count": 333,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:verizon": {
   "baselined": true,
   "company": "Verizon",
   "consecutive_failures": 0,
-  "last_job_count": 78,
+  "last_job_count": 79,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:warnerbros": {
   "baselined": true,
@@ -2303,7 +2303,7 @@
   "consecutive_failures": 0,
   "last_job_count": 171,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:wf": {
   "baselined": true,
@@ -2311,7 +2311,7 @@
   "consecutive_failures": 0,
   "last_job_count": 49,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:workday": {
   "baselined": true,
@@ -2319,7 +2319,7 @@
   "consecutive_failures": 0,
   "last_job_count": 347,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:zillow": {
   "baselined": true,
@@ -2327,7 +2327,7 @@
   "consecutive_failures": 0,
   "last_job_count": 193,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  },
  "workday:zoom": {
   "baselined": true,
@@ -2335,6 +2335,6 @@
   "consecutive_failures": 0,
   "last_job_count": 55,
   "last_ok": "2026-12-06",
-  "last_ok_ts": "2026-12-06T11:00:34-05:00"
+  "last_ok_ts": "2026-12-06T14:00:33-05:00"
  }
 }
