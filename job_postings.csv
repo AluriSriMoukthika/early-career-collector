@@ -1,4 +1,490 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-08 08:00,Confirmed,Woven,Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion,"Palo Alto, CA",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-07,https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society.
+ 
+Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions empower these teams to execute, and together, we’re working toward one bold goal: a world with zero accidents and enhanced well-being for all.
+
+
+TEAM
+At Woven by Toyota, the World Understanding team works on a diverse set of core challenges across automated driving ML. Our domain spans 3D geometric computer vision, visual-inertial odometry (VIO), vehicle ego-motion perception, dynamic scene understanding, automated data labeling, and novel foundation models for perception, prediction, and motion planning. We explore end-to-end driving paradigms alongside modern post-training and alignment techniques to build robust, scalable intelligence for real-world deployment.
+The team is looking for a highly motivated intern with a strong background in computer vision, deep learning, sensor fusion, and automated driving systems. During the internship, you will work alongside world-class machine learning engineers to push the boundaries of automated driving ML. Your future colleagues are experts who have developed and deployed state-of-the-art models across the software stack. This is an excellent opportunity to conduct research, refine large-scale models, and make an impact on safe mobility and society at Toyota scale.
+
+WHAT WE’LL GIVE YOU
+The objective of this internship is to acquire hands-on industry experience and conduct research across key automated driving frontiers. You will leverage our infrastructure and petabyte-scale datasets to research and build innovative models, ranging from foundation model pre-training and alignment to sensor fusion, VIO, autolabeling pipelines, and end-to-end driving architectures. The ultimate focus is on evaluating and validating your work for real-world deployment on prototype autonomous vehicles. Together, we will shape the future of one of the world's most trusted brands and ship tangible tech to millions of people worldwide.
+Woven by Toyota internships are structured to ensure you grow both technically and professionally. You will get a chance to work on real projects that affect future key results of our mission, while receiving constant feedback, with clear goals. You'll be supported by mentors and managers throughout your internship. At the end of the internship, you will share the results of your project with the team, and others that may be interested in your work.
+
+
+RESPONSIBILITIES
+• 
+ Research and develop automated driving ML models, exploring foundation architectures, end-to-end driving formulations, VIO, and multi-modal perception and prediction techniques.
+
+• 
+ Build and scale autolabeling workflows and post-training refinement pipelines to improve dataset quality and model alignment.
+
+• 
+ Own model development end-to-end with a strong focus on execution and a ""get things done"" mindset—from initial research through optimization, metric-based validation, and vehicle testing.
+
+• 
+ Serve as a collaborative team player, working closely with cross-functional autonomy teams (Perception, Planning, Infrastructure) to integrate and benchmark novel ML methods.
+
+• 
+ Summarize experimental findings in a technical report and present results to the autonomy team and broader organization.
+
+MINIMUM QUALIFICATIONS
+• 
+ Currently pursuing a Master's or PhD degree in Computer Science, Robotics, Electrical Engineering, or a related field with a focus on Deep Learning, Computer Vision, or Automated Driving.
+
+• 
+ Strong programming skills in Python and ML development with PyTorch
+
+• 
+ Demonstrated background or research experience in areas such as foundation models, end-to-end driving, visual-inertial odometry (VIO), vehicle motion estimation, autolabeling systems, or post-training/fine-tuning methodologies.
+
+• 
+ Extensive experience in deep learning 
+
+• 
+ Strong communication skills and ability to communicate concepts clearly and precisely
+
+• 
+ Passionate about self driving car technology and its potential for humanity
+
+The base pay for this position ranges from $30 - $55 per hour.
+
+This internship is a temporary, non-permanent position designed to provide practical experience and learning opportunities. The duration of the internship is 12 weeks. The total compensation offered to an intern will be dependent upon the individual's skills, experience, qualifications, location, and level.
+
+
+Our Commitment
+・We are an equal opportunity employer and value diversity.
+・Any information we receive from you will be used only in the hiring and onboarding process. Please see our privacy notice for more details."
+2026-12-08 08:00,Other software,Workday,Software Development Engineer - Developer Platform,"USA, CO, Boulder",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-07,https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Development-Engineer_JR-0107838,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-08,"Your work days are brighter here. 
+
+ We’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.
+
+ About the Team 
+The Developer Platform team is building the foundation for Workday's open developer ecosystem. We design and deliver the platform capabilities, APIs, SDKs, and developer-facing services that enable external developers and partners to build on Workday products—including Peakon, HiredScore, VNDLY, and more. Our mission is to make the platform reliable, extensible, and straightforward for developers to adopt and extend.
+
+Within the team, the UI Platform focuses on the front-end surfaces and developer tooling that power the Workday Developer Portal—the experience developers use to discover, try, and integrate with our platform. We work closely with senior and principal engineers, product managers, and cross-functional teams to turn platform growth goals into well-scoped, high-quality engineering work. We care deeply about technical craft, give direct and constructive feedback, and celebrate shipping capabilities that developers actually want to use. If you are energized by hands-on UI implementation, improving developer tooling, and growing your craft alongside experienced engineers, you will find a collaborative team that values thoughtful execution and makes the work enjoyable along the way. 
+ About the Role 
+
+ As a Software Engineer on the Developer Platform team, you will build and improve the front-end surfaces and developer tooling that make up the Workday Developer Portal. You will execute against well-scoped technical work defined in partnership with senior engineers, contribute to shared UI components and build infrastructure, and collaborate across product and engineering teams to ship reliable, easy-to-use experiences for internal and external developers.
+ In this role, you will:
+ • Build and maintain front-end surfaces within the Workday Developer Portal, working within established micro-frontend (MFE) boundaries and shared component patterns.
+• Contribute to developer tooling and build infrastructure—including local dev environments, CI/CD pipelines, linting, and testing setups—that improve velocity and reliability for the broader engineering team.
+• Implement features and fixes against designs and technical direction set by senior and principal engineers, with growing autonomy over implementation details.
+• Collaborate closely with senior engineers, product managers, and cross-functional teams to understand requirements and deliver well-scoped engineering work on schedule.
+• Follow established API governance and engineering best practices, including versioning, backward compatibility, and security standards for public-facing surfaces.
+• Participate in code review, design discussions, and pairing sessions, both giving and receiving feedback to raise the technical bar on the team.
+• Contribute to developer-facing documentation, onboarding flows, and tooling improvements that make the platform easier to adopt and extend.
+
+ About You 
+
+ Basic Qualifications 
+ • 4+ years of software engineering experience, including ownership of features or components in production web applications.
+• 4+ years of experience building front-end applications with modern web technologies (for example, TypeScript/JavaScript, React) in a production environment.
+• 4+ years of experience working with REST or GraphQL APIs from the client side, including handling authentication, error states, and data fetching patterns.
+• Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience.
+ Other Qualifications 
+ • Familiarity with cloud-native environments (for example GCP, AWS, or Azure) and basic operational practices such as logging and monitoring.
+• Growing understanding of developer experience (DX) as a quality bar, with an interest in applying that lens to UI and tooling decisions.
+• Exposure to micro-frontend architecture, shared component libraries, or design systems, and an interest in deepening that expertise.
+• Familiarity with build tooling and CI/CD concepts (for example, Webpack, Vite, GitHub Actions, or similar), with willingness to grow into deeper build infrastructure work.
+• Solid API design fundamentals, including familiarity with REST, GraphQL, and OAuth 2.0/OIDC concepts.
+• Demonstrated ability to execute well-scoped technical work independently, with sound judgment on when to ask for guidance versus proceed.
+• Effective communication skills, both verbal and written, with the ability to collaborate across product, engineering, and design teams.
+• Eagerness to learn from senior engineers and grow into greater ownership of architecture and technical direction over time.
+ The following are advantageous but not required:
+ • Exposure to agentic AI capabilities, including LLM-backed services, agent frameworks, or tool-use patterns (e.g., MCP).
+• Familiarity with enterprise HCM, talent, or workforce management domains.
+• Experience working with developer portals, API catalogs, or self-serve onboarding tooling.
+• Background in multi-product or multi-tenant SaaS environments.
+• Interest in developer relations or technical writing, including contributing to docs, guides, or developer-facing content.
+
+ Workday Pay Transparency Statement 
+
+ The annualized base salary ranges for the primary location and any additional locations are listed below. Workday pay ranges vary based on work location. As a part of the total compensation package, this role may be eligible for the Workday Bonus Plan or a role-specific commission/bonus, as well as annual refresh stock grants. Recruiters can share more detail during the hiring process. Each candidate’s compensation offer will be based on multiple factors including, but not limited to, geography, experience, skills, job duties, and business need, among other things. For more information regarding Workday’s comprehensive benefits, please click here .
+
+Primary Location: USA.CO.Boulder 
+
+Primary Location Base Pay Range: $130,400 USD - $195,600 USD 
+
+Additional US Location(s) Base Pay Range: $123,900 USD - $222,000 USD 
+ Additional Considerations: 
+
+ The application deadline for this role is the same as the posting end date stated as below: 
+
+12/13/2026 
+
+ Our Approach to Flexible Work 
+
+ With Flex Work, we’re combining the best of both worlds: in-person time and remote. Our approach enables our teams to deepen connections, maintain a strong community, and do their best work. We know that flexibility can take shape in many ways, so rather than a number of required days in-office each week, we simply spend at least half (50%) of our time each quarter in the office or in the field with our customers, prospects, and partners (depending on role). This means you'll have the freedom to create a flexible schedule that caters to your business, team, and personal needs, while being intentional to make the most of time spent together. Those in our remote ""home office"" roles also have the opportunity to come together in our offices for important moments that matter. 
+
+ Pursuant to applicable Fair Chance law, Workday will consider for employment qualified applicants with arrest and conviction records. 
+
+ Workday is an Equal Opportunity Employer including individuals with disabilities and protected veterans. 
+
+ Workday is committed to providing reasonable accommodations for qualified individuals during our application process, in order to perform one or more essential functions of their job, as well as regarding the use of AI tools for employment decision-making to any degree. Please see below for more details including how to request an accommodation as a qualified veteran, due to a disability or for religious reasons, or as otherwise provided under applicable law. 
+
+ Workday prohibits taking adverse action against any candidate or employee for reporting a possible violation of this policy, requesting one or more work accommodations, exercising a privacy right, or cooperating in an investigation in accordance with applicable law. Any employee who retaliates against a candidate or employee for doing so may be subject to disciplinary action, up to and including termination of employment, to the fullest extent allowable under applicable law. 
+
+ If you require a reasonable accommodation, you may email accommodations@workday.com , as far in advance as possible. 
+
+ Are you being referred to one of our roles? If so, ask your connection at Workday about our Employee Referral process! 
+ At Workday, we value our candidates’ privacy and data security. Workday will never ask candidates to apply to jobs through websites that are not Workday Careers. 
+
+ Please be aware of sites that may ask for you to input your data in connection with a job posting that appears to be from Workday but is not.
+
+ In addition, Workday will never ask candidates to pay a recruiting fee, or pay for consulting or coaching services, in order to apply for a job at Workday."
+2026-12-08 08:00,Other software,SpaceX,Integration & Test Engineer (Falcon),"Hawthorne, CA",United States,Regular,Entry-Level,Software Engineering,1+ yrs required,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-12-07,https://boards.greenhouse.io/spacex/jobs/8974629002?gh_jid=8974629002,software role without AI/ML focus,requires 1 yrs experience; work-authorization wording needs review,saved,2026-12-08,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. INTEGRATION &amp; TEST ENGINEER (FALCON) As an Integration and Test Engineer on Falcon 9 Stage 1, you will take hardware from structural assembly through propulsion and avionics integration and vehicle checkout. You will work on launch vehicles that deliver satellites to orbit, carry people to and from the International Space Station, and extend humanity’s reach beyond Earth. You will be a vital part of the relationship between our development and production teams. You will provide input into the design and development of new and existing hardware and take a lead role in manufacturing and integration on our current and next generation vehicles. RESPONSIBILITIES: Own the build, integration, inspection, and test of Falcon 9 Stage 1, including primary and secondary structure, pneumatic and hydraulic systems, propulsion integration, avionics integration, and stage checkout Assist design engineers in taking new designs from concept to qualified, production-capable flight hardware Work with design engineers to evaluate designs for manufacturability, integration, and test, then implement them in a rapidly evolving production environment Develop, qualify, and refine manufacturing, integration, and test processes so hardware meets safety, quality, rate, and delivery requirements from prototype through high-volume production Define and improve standards and practices for building, integrating, and testing Stage 1 hardware Develop and refine floor layouts, capacity models, and product flow for vehicles delivery to manifest on time Plan and execute integration and checkout work, including test setups, procedures, and clear go/no-go judgment and rationale Ideate and implement tooling, integration, and test solutions that support a high-quality build Interface with engineers, subject matter experts, and technicians to solve production-scale problems Resolve non-conformances quickly, and work with quality teams on root cause and corrective action Identify, plan, and execute capital equipment, machine, and layout upgrades to meet production demand Mentor other team members on engineering tasks and reinforce technical excellence across the team BASIC QUALIFICATIONS: Bachelor’s degree in an engineering discipline 1+ years of engineering experience in manufacturing, integration, or test PREFERRED SKILLS AND EXPERIENCE: 3+ years building, integrating, and testing complex multi-disciplinary systems, including moving hardware from development into high-rate production Experience with the build, integration, and test of large structural assemblies and of pneumatic, hydraulic, fluid, and avionics systems Experience with checkout and test equipment (pumps, valves, heaters, instrumentation, data acquisition, and automation), including work around high-pressure, high-energy, or hazardous fluids and gases Experience writing work instructions, test plans, and procedures, with configuration management and clear go/no-go rationale Knowledge of metallic processes (welding, forming, fastening, drilling, bonding, and automation) and of tooling or design for manufacture and assembly (DFMA) using 3D CAD Experience with large assembly moves, including crane operations Master's degree in mechanical, manufacturing, aerospace, materials, or industrial engineering ADDITIONAL REQUIREMENTS: Must be willing to work 1st shift with 2nd shift surge support as needed Willing to work extended hours and/or weekends as needed Will sometimes work directly with hardware on the floor and must be comfortable stooping, bending, and standing Based in Hawthorne, CA and requires being onsite - remote work is not considered COMPENSATION AND BENEFITS: Pay Range: Level 1: $100,000.00 - $130,000.00 Level 2: $115,000.00 - $160,000.00 Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;"
+2026-12-08 08:00,Other software,Smartsheet,Software Engineering Intern - Vsactual,"Bellevue, WA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
+
+ As a Software Engineering Intern on the vsActual team, you will help build Smartsheet’s AI-native planning and execution product. vsActual connects to the systems where work and money are tracked, uses AI agents to spot where actual progress has drifted from the plan, and recommends what leaders should do about it. Over 12 weeks, you will own a real project from design through release, ship production code alongside experienced engineers, and learn how an AI-powered product is built, tested, and delivered at scale.
+
+ Internship Details 
+
+• Location and schedule: This internship is based at our Bellevue, Washington, office. Interns work on-site three days a week and remotely two days a week.
+
+• Start date: The internship begins in May or June 2027.
+
+• Duration: The program runs for 12 weeks. 40 hours a week.
+
+• Compensation: The hourly rate for this internship is $40.00. This rate is fixed.
+
+• Work authorization: Applicants must be legally authorized to work in the US on an ongoing basis. 
+
+• Summer availability: Interns are expected to be available for the full 12 weeks, so please plan any summer travel or time away accordingly.
+
+ You Will: 
+
+• Be a rising senior (will graduate in 2028) or a rising junior (will graduate in 2029)
+
+• Design, build, and ship features for vsActual, such as AI agent workflows, integrations with enterprise systems, or experiences built on the Execution Graph, under the guidance of experienced engineers
+
+• Write clean, well-tested, maintainable code, including tests that check the behavior of AI-driven features, and participate in code reviews
+
+• Collaborate with engineers, product managers, and designers in an agile environment, with a focus on how executives and finance leaders review and act on AI recommendations
+
+• Investigate and fix bugs and help improve the performance, reliability, and data quality of the product
+
+• Present your project, results, and learnings to the team and stakeholders at the end of your internship
+
+ You Have: 
+
+• Currently pursuing a Bachelor's degree in Computer Science, Software Engineering, or a related field.
+
+• Proficiency in at least one modern programming language such as Java, TypeScript, JavaScript, Python, or C#.
+
+• Familiarity with data structures, algorithms, web development fundamentals, and working with APIs.
+
+• Strong problem-solving, communication, and collaboration skills, with curiosity and a drive to learn.
+
+• Experience building software through coursework, personal projects, hackathons, or prior internships. Experience with LLMs, AI agents, or data pipelines is a plus, but not required.
+
+• Must be legally eligible to work in the US on an ongoing basis.
+
+ Get to Know Us: 
+
+ At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+
+ Equal Opportunity Employer: 
+
+ Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information. 
+
+ If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+
+ #LI-Remote"
+2026-12-08 08:00,Other software,Smartsheet,Software Engineer Intern - Find Team,"Bellevue, WA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
+
+ As a Software Engineering Intern on the Find team, you will help build and improve the wayfinding experience that customers rely on every day to quickly & easily search, navigate and manage their work in Smartsheet
+
+ Internship Details 
+
+• Location and schedule: This internship is based at our Bellevue, Washington, office. Interns work on-site three days a week and remotely two days a week.
+
+• Start date: The internship begins in May or June 2027.
+
+• Duration: The program runs for 12 weeks. 40 hours a week.
+
+• Compensation: The hourly rate for this internship is $40.00. This rate is fixed.
+
+• Work authorization: Applicants must be legally authorized to work in the US on an ongoing basis. 
+
+• Summer availability: Interns are expected to be available for the full 12 weeks, so please plan any summer travel or time away accordingly.
+
+ You Will: 
+
+• Be a rising senior (will graduate in 2028) or a rising junior (will graduate in 2029)
+
+• Design, build, and ship features for the Table team under the guidance of experienced engineers
+
+• Write clean, well-tested, maintainable code and participate in code reviews
+
+• Collaborate with engineers, product managers, and designers in an agile environment
+
+• Investigate and fix bugs and help improve the performance and reliability of the product
+
+• Present your project, results, and learnings to the team and stakeholders at the end of your internship
+
+ You Have: 
+
+• Currently pursuing a Bachelor's degree in Computer Science, Software Engineering, or a related field.
+
+• Proficiency in at least one modern programming language such as Java, TypeScript, JavaScript, Python, or C#.
+
+• Familiarity with data structures, algorithms, and web development fundamentals.
+
+• Strong problem-solving, communication, and collaboration skills, with curiosity and a drive to learn.
+
+• Experience building software through coursework, personal projects, hackathons, or prior internships.
+
+• Must be legally eligible to work in the US on an ongoing basis.
+
+ Get to Know Us: 
+
+ At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+
+ Equal Opportunity Employer: 
+
+ Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information. 
+
+ If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+
+ #LI-Remote"
+2026-12-08 08:00,Confirmed,Samsung Semiconductor (US),"Intern, Generative AI Software Engineer","San Jose, California, United States",United States,Intern,Internship,Machine Learning / AI,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-08,https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003,"Machine Learning / AI role; skills in posting: Python, machine learning, deep learning, LLMs, databases",,saved,2026-12-08,"Please Note: To provide the best candidate experience amidst our high application volumes, each candidate is limited to 10 applications across all open jobs within a 6-month period.&nbsp; Advancing the World’s Technology Together Our technology solutions power the tools you use every day--including smartphones, electric vehicles, hyperscale data centers, IoT devices, and so much more. Here, you’ll have an opportunity to be part of a global leader whose innovative designs are pushing the boundaries of what’s possible and powering the future.&nbsp; We believe innovation and growth are driven by an inclusive culture and a diverse workforce. We’re dedicated to empowering people to be their true selves. Together, we’re building a better tomorrow for our employees, customers, partners, and communities. What You’ll Learn Project Overview: Development and optimization of neural network-based tools to improve work efficiency. Skills You’ll Learn: Framework definition: - problem understanding, literature survey, selection of algorithm Tool development: - implementation, verification, deployment NN fine tuning: - optimization of NN parameters and configuration What You’ll Do You’ll be part of the Multimedia Software team and you will work alongside senior software engineers and researchers to develop AI-based tools that will be used by other teams within Samsung to make data mining and data extraction faster and more efficient. Location: Daily onsite presence at our San Jose headquarters&nbsp;in alignment with our Flexible Work policy Reports to: Sr. Principal Engineer Understand the problem statements and define potential LLM- based solutions. Perform literature survey of existing state-of-the-art for the specific problem Identify, implement and test software solutions that could best address the problem Create and maintain database used for training, evaluation and testing of the implemented solution Make the solution available to other teams by integrating it into frameworks for AI applications Prepare summaries, presentations and documentation of the implemented solution Complete other responsibilities as assigned What You Bring Pursuing Bachelor’s, Master’s, or Ph.D. in Computer Science, Computer Engineering, Electrical Engineering, or a closely-related technical field (e.g., Robotics, Artificial Intelligence/Machine Learning, Applied Mathematics, or Embedded Systems) Must have at least 1 academic quarter/semester remaining Proficiency in Python Machine Learning/Deep Learning experience Experience with LLM and transformer-based architectures You’re inclusive, adapting your style to the situation and diverse global norms of our people. An avid learner, you approach challenges with curiosity and resilience, seeking data to help build understanding. You’re collaborative, building relationships, humbly offering support and openly welcoming approaches. Innovative and creative, you proactively explore new ideas and adapt quickly to change &nbsp; #LI-AD1 What We Offer The pay range below is for all roles at this level across all US locations and functions. Pay within this range varies by work location and may also depend on job-related knowledge, skills, and experience. This is in addition to our diverse package of benefits centered around the wellbeing of our employees and their loved ones. In addition to the usual Medical/Dental/Vision, our inclusive rewards plan empowers our people to care for their whole selves. An investment in your future is an investment in ours. Relocation Support Live 50+ miles away from your new office? No worries! We'll provide a stipend to help support your move. Housing Stipend Signing a lease on a new place for your summer internship? We'll help you pay your way with a monthly stipend. Give Back With a charitable giving match and frequent opportunities to get involved, we take an active role in supporting the community. Prioritize Emotional Wellness With on-demand apps and paid therapy sessions, you’ll have support no matter where you are. Stay Fit Eating well and being active are important parts of a healthy life. Our onsite Café and gym, plus virtual classes, make it easier. Embrace Flexibility Benefits are best when you have the space to use them. That’s why we facilitate a flexible environment so you can find the right balance for you. Hourly Base Pay Rate $28 &mdash; $68 USD Equal Opportunity Employment Policy&nbsp; Samsung Semiconductor takes pride in being an equal opportunity workplace dedicated to fostering an environment where all individuals feel valued and empowered to excel, regardless of race, religion, color, age, disability, sex, gender identity, sexual orientation, ancestry, genetic information, marital status, national origin, political affiliation, or veteran status. When selecting team members, we prioritize talent and qualities such as humility, kindness, and dedication. We extend comprehensive accommodations throughout our recruiting processes for candidates with disabilities, long-term conditions, neurodivergent individuals, or those requiring pregnancy-related support. All candidates scheduled for an interview will receive guidance on requesting accommodations. Our Commitment to Innovation and Fairness At Samsung Semiconductor, we use Artificial Intelligence (AI) tools in the recruitment process to enhance efficiency. However, AI is used as a support tool, not a final decision-maker. All hiring decisions are made by our human recruiting team and hiring managers to ensure every candidate is evaluated fairly and holistically. Recruiting Agency Policy We do not accept unsolicited resumes. Only authorized recruitment agencies that have a current and valid agreement with Samsung Semiconductor, Inc. are permitted to submit resumes for any job openings. Applicant AI Use Policy&nbsp; At Samsung Semiconductor, we support innovation and technology. However, to ensure a fair and authentic assessment, we ask that candidates rely on their own knowledge and skills throughout the process. AI tools may be used for basic preparation, grammar, and research, but should not be used to generate or assist with submitted content or live interview responses. If we determine that AI is being used outside these guidelines, we reserve the right to pause or end the interview, and your candidacy may be disqualified. Trade Secret Notice By submitting an application, you agree not to disclose to Samsung—or encourage Samsung to use—any confidential or proprietary information (including trade secrets) belonging to a current or former employer or other entity. &nbsp; Applicant Privacy Policy https://semiconductor.samsung.com/about-us/careers/us/privacy/"
+2026-12-08 08:00,Confirmed,NVIDIA,"Product Marketing Manager for Local AI MBA Intern, Summer 2027","US, CA, Santa Clara",United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),(no date),https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Manager-for-Local-AI-MBA-Intern--Summer-2027_JR2029396,"Machine Learning / AI role; skills in posting: generative AI, agentic AI",,saved,2026-12-08,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. NVIDIA is seeking an MBA intern to work with the Local AI Product team to help shape how developers, creators, and consumers discover and adopt AI running locally on PCs and workstations. During summer 2027, you will own a focused business project that you manage end to end, working with product managers, product marketers, engineering, and ecosystem partners. What you’ll be doing Researching customer needs, emerging use cases, and market trends to find opportunities for Local AI. Analyzing the competitive landscape and translating findings into recommendations for product differentiation, positioning, and growth. Defining target audiences, customer value propositions, and messaging that explain technical capabilities in clear, compelling terms. Collaborating with cross-functional teams on product and go-to-market initiatives, such as launch planning, partner enablement, content, or adoption programs. Defining success metrics, evaluating business impact, and presenting actionable recommendations to team leaders. What we need to see Pursuing an MBA or a similar academic background, or possessing equivalent experience (graduating in winter 2027 or summer 2028) Background in product management, product marketing, strategy, consulting, or a related business role Experience turning research and data into clear recommendations Experience producing customer-facing content, such as product collateral, messaging, or briefs, that explains complex technology to different audiences Experience owning a project from start to finish while collaborating across teams Hands-on experience with AI assistants and agentic workflows to accelerate day-to-day work Ways to stand out from the crowd Experience with AI applications, software platforms, developer ecosystems, or PC and workstation markets Familiarity with customer research, market segmentation, competitive analysis, product positioning, or go-to-market planning Hands-on curiosity about generative AI, AI agents, or running AI locally A record of influencing decisions and delivering results across technical and business teams Interest in AI, developer tools, and how emerging technology becomes useful products and customer experiences NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you’re creative and autonomous, we want to hear from you! Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this position is 38 USD – 94 USD. You will also be eligible for Intern benefits . ​ Applications for this job will be accepted at least until December 12, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
+2026-12-08 08:00,Other software,NVIDIA,Datacenter Software Systems Engineer,"US, CA, Santa Clara",United States,Not stated,Entry-Level,Software Engineering,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-07,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Datacenter-Software-Systems-Engineer_JR2030349-1,software role without AI/ML focus,requires 2 yrs experience,saved,2026-12-08,"NVIDIA's deep learning platform has already made a major impact to the field and is broadly used across leading academic institutions, start-ups, and industry, including the world’s largest Internet companies. We need hardworking, and creative people to help us dive into more of these rare opportunities in GPU application in enterprise solution space. We are now looking for a Software Applications Engineer with the ability to focus on customer enablement of datacenter products, work with customers and internal teams to resolve firmware and system management software issues, and provide key technical collateral. This is a highly technical engineering role that is responsible for providing best-in-class support to NVIDIA's enterprise customers. We are looking for someone who has superb interpersonal skills, and can understand, explain, and solve customer problems. This position will focus on NVIDIA enterprise datacenter products in workstation and server applications. What you'll be doing: Perform system design review for data center applications to ensure partner designs meet NVIDIA guidelines for UEFI, BMC, platform security and system management services. Responsible for customer collateral to enable partners to implement platform security, UEFI firmware and system management services for NVIDIA enterprise products. Work on resolving system integration issues related to UEFI firmware, OS kernel optimization including system management for out of band management services. Conduct the bring-up, development and debug of enterprise platform software on partner server designs. Work directly with our NVIDIA customers, and analyze data to answer questions, reproduce errors, resolve same, or escalate customer issues. Be involved in customer interaction, customer communication via conference calls, or face to face meetings. Track, file new bugs and reproduce issues as needed. Create technical specifications, software design guides, application notes, and other supporting technical collateral. What we need to see: BS or higher in Computer Science, Computer or Systems Engineering or equivalent experience. 2+ years of relevant experience in supporting enterprise datacenter products for x86 or ARM architecture. Understanding of x86 and ARM system architecture for server design including OpenBMC, security and out of band management standards such as IPMI, MTCP, DMTF and Redfish. Knowledge of secure boot and attestation architectures. Have strong analytical skills and past experience in reviewing enterprise UEFI firmware implementation on servers. Knowledge of TianoCore/UEFI is a plus. Professional-level interpersonal skills, including your ability to adjust your communication to the technical level of the audience. An innate capability to accurately and succinctly communicate procedures, results, and recommendations to customers. Possess a nurtured knowledge of Linux, and be very comfortable working in various Linux environments as well as with Windows OS’s NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 138,750 USD – 266,500 USD for Level 3; and 172,500 USD – 325,000 USD for Level 4. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 11, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
+2026-12-08 08:00,Needs review,Northrop Grumman,Systems Engineer - Level 4 - Space AHT,United States-Arizona-Chandler,United States,Full time,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-07,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/Systems-Engineer---Level-4---Space-AHT_R10263293,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-08 08:00,Other software,Nationwide,"Consultant, Software Engineer - Java and Angular",(not listed) [US? unverified],United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),(no date),https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Consultant--Software-Engineer---Java-and-Angular_101608,software role without AI/ML focus,"relevant role, experience level not stated; feed gives no posting date",pending,,
+2026-12-08 08:00,Other software,Nationwide,"Consultant, Software Engineer (E-Risk Services - Rockaway, NJ)",(not listed) [US? unverified],United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),(no date),https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/New-Jersey---Rockaway-100-Enterprise-Drive/Consultant--Software-Engineer--E-Risk-Services---Rockaway--NJ-_101637,software role without AI/ML focus,"relevant role, experience level not stated; feed gives no posting date",pending,,
+2026-12-08 08:00,Other software,Motorola Solutions,Cloud Software Developer,"Schaumburg, IL, More...",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-07,https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Cloud-Software-Developer_R70133-1,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-08 08:00,Other software,ION Group,Software Developer - 2027 Leadership Development Program,"Houston, TX",United States,Not stated,Graduate Program,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-08,https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41/apply,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"Our Company
+ 
+ION is the world’s most progressive FinTech company providing pioneering software and consultancy services to customers around the globe. We serve large financial institutions, trading firms, central banks, and corporations. We are committed to automating processes that positively impact on our customers’ work and provide insights to enable more informed decision making. We provide software and data to our customers to simplify complex processes and digitize their businesses. Our products and services help the world's leading organizations do more, in a better and simpler way, than ever before. 
+ION software underpins the global fixed income, foreign exchange, and derivatives markets, powers the world’s central banks, and manages cash and risk for thousands of companies worldwide. ION data and analytics are the golden source for M&A, equity, and leverage finance bankers worldwide. With a dynamic team of 9,000+ employees, 43+ global offices, and 25,000+ customers worldwide, ION provides an unparalleled career experience for those who share our passion for growth and technology evolution.
+ 
+ION Group consists of the following divisions:
+ 
+·         ION Analytics: Provider of investment banking M&A, equity and debt data, analytics, and content       
+·         ION Commodities: Provider of energy and commodities trading and risk management solutions 
+·         ION Markets: Provider of workflow solutions that automate the complete trade lifecycle and deliver actionable insights in real-time 
+·         ION Treasury: Provider of unique treasury and risk management solutions that help clients manage liquidity of any scale while mitigating operational, financial, and reputational risk 
+ 
+ 
+Our Programme
+ 
+Our Leadership Development Program (LDP) is a foundational global initiative focused on developing talent for ION’s growing operations around the world. The program provides an opportunity for outstanding university graduates to start a career in a dynamic and fast-paced global FinTech firm. 
+ 
+Analysts will spend the first 3 years of their career in 3 unique, 12-month rotations gaining experience across the product lifecycle. At the end of their 3 rotations analysts will transition to a deeper dive in one area of ION.
+ 
+ 
+What you'll do
+ 
+In the role of Software Developer, you will develop products for our global customers including Tier 1 banks and Fortune 100 corporations. You will be part of an Agile team, who are responsible for end-to-end product development, including: 
+Analyzing business requirements and product solutioning. 
+
+
+
+
+Basic Qualifications
+• Winter 2026 or Spring 2027 graduation 
+
+• 3.3 GPA or above (transcript required) 
+
+• Bachelor’s, or Master’s, in Computer Science or related STEM majors, such as Data Science, or Quantitative Finance, with experience in hands-on programming required
+
+• Authorization to work in selected country without restriction or need for sponsorship 
+
+• Demonstrated interest in finance and/or technology, ideally including work experience 
+
+• Passion for learning, self-improvement, and a questioning and challenging mindset 
+
+• Motivated self-starter who is proactive, enthusiastic, and passionate about what they do 
+
+• Strong problem-solving capabilities and the desire to understand the “why” behind each problem
+
+How You'll Grow
+Our 36-month Leadership Development Program (LDP) allows you to rotate through different areas of the product lifecycle. You will work closely with ION product teams, and clients, and grow, gaining: 
+
+• 
+ Deep knowledge in: 
+
+• 
+ Diverse set of technologies, development methodologies, and processes required to build complex mission-critical systems using distributed architectures. 
+
+• 
+ Financial domain to build world class products. 
+
+• 
+ E2E Software Product Development Lifecycle. 
+
+• 
+ A mastery of foundational technologies, keeping on top of constant technological evolution through your work with subject matter experts. 
+
+• 
+ Personality traits in an Imaginative and Positive culture: 
+
+• 
+
+• Passionate. 
+
+• 
+ Expressive. 
+
+• I ntelligent . 
+
+• 
+ Exposure to: 
+
+• 
+
+• 
+ Product Management. 
+
+• 
+
+• 
+ Client Services. 
+
+• 
+
+• 
+ Support. 
+
+• 
+
+• 
+ Deployment. 
+
+ Our total rewards program is designed to support employee well-being and professional growth. We offer a competitive benefits package including a discretionary bonus, paid holidays, a 401(k), and comprehensive medical, dental, and vision coverage. Additional benefits include life insurance, short and long-term disability, Commuter FSA, Family Building Benefits, and more. All benefits are subject to eligibility requirements.
+
+ ION is committed to maintaining a supportive and inclusive environment for people with diverse backgrounds and experiences. We respect the varied identities, abilities, cultures, and traditions of the individuals who comprise our organization and recognize the value that different backgrounds and points of view bring to our business. 
+
+ION adheres to an equal employment opportunity policy that prohibits discriminatory practices or harassment against applicants or employees based on any legally impermissible factor.
+
+Application process & deadline
+ 
+Applicants that submit successful online applications will be required to complete online verbal and numerical reasoning assessments within 4 days of receiving the test link.
+ 
+Successful applicants will subsequently be invited to a video interview.
+ 
+The final part of the process is an assessment day consisting of interviews, a case study and a group exercise.
+ 
+We review applications on a rolling basis and encourage you to apply as soon as you are ready because initial video interviews can occur prior to the application period closing."
+2026-12-08 08:00,Other software,Hewlett Packard Enterprise,Systems Software Engineer,"Ft. Collins, Colorado, United States of America",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-07,https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214694-2,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-08 08:00,Confirmed,Hewlett Packard Enterprise,Systems Engineering Intern,(not listed) [US? unverified],United States,Internship,Internship,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),(no date),https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Houston-Texas-United-States-of-America/Systems-Engineering-Intern_1213649,IT / Technical Analyst role; skills in posting: none listed,,pending,,
+2026-12-08 08:00,Other software,Grant PUD,Software Developer Engineer 1,"Ephrata, WA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-08,
+2026-12-08 08:00,Other software,DHI Group,Associate Software Engineer,"Des Moines, IA; Remote in USA; Denver, CO",United States,Not stated,Entry-Level,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"This Is the Place to Be: ​
+ Connecting Futures Now! DHI Group, Inc. is the parent company of career marketplaces, Dice and ClearanceJobs . We connect candidates with career advice, resources and ultimately a dream job. At DHI, we’ve built a workplace where great people do meaningful work. This is the place to be, and we want you here with us. ​
+
+ You Belong Here: ​
+ Join a mission-driven company that puts its people first. We’re a collaborative, supportive team that lives by our “One Team” value – working together and winning together. Voted as a certified Great Place to Work®, our team members feel their opinions count and are cared for by DHI. 92% of employees say DHI is a Great Place to Work – 35% higher than the average U.S. company. We’ve built a culture grounded in collaboration, growth, and giving back through volunteering and employee resource groups. Come be part of something worth showing up for! 
+
+ About the role: 
+
+ We're looking for an early-career full stack engineer to join the team building ClearanceJobs.com, the leading career marketplace for security-cleared professionals. You'll work across a Vue.js frontend, a Laravel (PHP) backend and a MySQL database. You'll contribute to the main web application and the internal APIs that power it.
+
+ You'll pick up well-scoped features and bug fixes and take them from implementation through testing and deployment, using a modern development lifecycle and AI tooling. Experienced engineers will guide you along the way. The work covers features that help recruiters find and engage with cleared candidates, such as search, job tools, messaging, and reporting. We're a small team that values shipping and steady improvement, and we'll invest in helping you grow.
+
+ Why we’re hiring for this role: 
+
+ We want to add capacity and grow engineering talent from within. We're looking for someone curious and eager to learn, who keeps at a problem when it gets hard and asks for help when they need it. You'll help deliver product improvements, write tests, and get better at your craft through code reviews and pairing.
+
+ In the Short Term, You Will: 
+
+ Learn the Systems and Codebase 
+
+ Get familiar with the product, the codebase, and how your team's work supports recruiters and candidates.
+
+ Deliver Well-Scoped Work 
+
+ Complete bug fixes and small-to-medium features with guidance. Write tests for your changes and take part in code reviews, both giving and receiving feedback.
+
+ Collaborate and Learn 
+
+ Work with engineers, product managers, and designers to understand requirements. Ask questions early and share progress openly.
+
+ In the Long Term, You Will 
+
+ Grow Your Technical Depth 
+
+ Take on larger and less-defined work over time, and build confidence across the frontend, backend, and database.
+
+ Contribute to Code Quality 
+
+ Learn, adopt and follow team standards, add test coverage and help pay down technical debt in the areas you work in.
+
+ Build Ownership 
+
+ Move toward owning features end-to-end and bringing your own ideas to team discussions, gain an understanding of the platform and product.
+
+ What you bring to the team :
+
+• Curiosity and a willingness to learn new tools, codebases and domains
+
+• Willingness to ask questions to understand the product and what you're building
+
+• Openness to feedback and the ability to apply it
+
+• Clear communication: raising blockers, sharing concerns and explaining your thinking
+
+• Interest in debugging and working through problems step by step
+
+• Comfort using AI coding tools, and the fundamentals to understand and verify the code you ship
+
+ Required: 
+
+• Working knowledge of JavaScript (TypeScript a plus)
+
+• Exposure to a server-side web server and framework
+
+• Basic SQL and familiarity with relational databases such as MySQL
+
+• Familiarity with Git (commits, branching, pull requests)
+
+• Familiarity with Linux
+
+ Preferred:
+
+• Exposure to a front end framework like React, Vue, or Angular
+
+• Familiarity with an ORM and database migrations
+
+• Experience with unit and E2E testing
+
+• Knowledge of AWS or devops
+
+• Exposure to CI/CD pipelines
+
+• A portfolio, Github profile, or internship project you could discuss
+
+ NOTE: This job description is not intended to be an all-inclusive list of the duties and responsibilities of the job described, nor are they intended to be such a listing of the skills and abilities required to do the job. Rather, they are intended only to describe the general nature of the job as of the date this job description was prepared. Management reserves the right to modify this job in order to meet business needs. 
+
+ All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran. 
+
+ Denver pay range: Base salary/pay per year, plus 10% annual bonus at 100% of plan targets tied to company and individual performance. Offer will depend on location and level of job-related knowledge, skills, abilities, and experience.
+ $80,000 — $110,000 USD 
+
+ Des Moines pay range: Base salary/pay per year, plus 10% annual bonus at 100% of plan targets tied to company and individual performance. Offer will depend on location and level of job-related knowledge, skills, abilities, and experience.
+ $70,000 — $100,000 USD 
+
+ Remote (US-only) pay range: Base salary/pay per year, plus 10% annual bonus at 100% of plan targets tied to company and individual performance. Offer will depend on location and level of job-related knowledge, skills, abilities, and experience.
+ $80,000 — $110,000 USD 
+
+ Benefits 
+
+ Healthy living - medical, dental, vision, FSA, HSA, disability, life, wellness & fitness programs
+Future living - 401(k) match, performance bonuses, education assistance, learning & development
+Enjoy living - generous paid time off, parental leave, flexible summer hours, social & giving events
+
+ How to apply? 
+
+ You can apply below. You'll just need to provide your resume and answer a few questions—it'll only take you a few minutes!
+
+ All qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran."
+2026-12-08 08:00,Other software,Dell Technologies,Software Engineer 1,"Hopkinton, MA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-08,https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-08,
+2026-12-08 08:00,Other software,ByteDance,Software Engineer Intern - Infrastructure Distributed Storage,"San Jose, CA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://jobs.bytedance.com/en/position/7714139341548554501/detail,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-08,
+2026-12-08 08:00,Confirmed,Bristol Myers Squibb,Spatial Omics Data Platform & AI Agents Intern,"Cambridge, MA; Princeton, NJ",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-07,https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-08 08:00,Confirmed,Bristol Myers Squibb,Agentic AI & Enterprise Workflow Automation Intern,"Remote in USA; Princeton, NJ",United States,Internship,Internship,Machine Learning / AI,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-08 08:00,Confirmed,Bloom Ads,Data Analytics Coordinator,"Woodland Hills, LA",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://bloomadsglobalmedia.bamboohr.com/careers/142/,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-08,
 2026-12-07 20:00,Other software,Zebra Technologies,Firmware / Software Engineer Intern,"Lincolnshire, IL",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"Overview: 
  At Zebra, we are a community of innovators who come together to create new ways of working. United by curiosity and a culture of caring, we develop smart solutions that anticipate our customer’s and partner’s needs and solve their challenges.
 
