@@ -1,4 +1,1669 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-07 20:00,Other software,Zebra Technologies,Firmware / Software Engineer Intern,"Lincolnshire, IL",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"Overview: 
+ At Zebra, we are a community of innovators who come together to create new ways of working. United by curiosity and a culture of caring, we develop smart solutions that anticipate our customer’s and partner’s needs and solve their challenges.
+
+ Being part of Zebra Nation means you are seen, heard, valued, and respected. Drawing from our unique perspectives, we collaborate to deliver on our purpose. Here you are part of a team pushing boundaries today to redefine the work of tomorrow for organizations, their employees, and those they serve.
+
+ You’ll have opportunities to learn and lead in a forward-thinking environment, defining your path to a fulfilling career while channeling your skills toward causes you care about—locally and globally. 
+
+ Come make an impact every day at Zebra.
+
+ What We're Looking For: 
+The purpose of this internship is to prepare students for entry into the business world by providing a thorough understanding of the various functions of the Zebra Technologies organization. The program is designed to provide students with experiences that provide insights into a career with Zebra. Students will be positioned for success with training and hands-on experiences, invited to social and development activities, and provided a professional mentor relationship.
+
+The Printing Solutions firmware team builds and maintains the embedded software that runs on Zebra’s printers. The team develops the firmware platform and new features including security, RFID encoding, network and printing protocols, wireless and radios, and webpages to release new printers.
+
+US Summer Internship Benefits:
+- Summer Fridays, As Applicable With Your Team
+- 30+ Social and Professional Events in 12 Weeks
+- Global Immersion With Your Teams and Interns
+- Intern Allowance (when applicable) Essential Duties and Responsibilities: 
+ • Develop new firmware features on printers
+• Test new features developed by other engineers
+• Setup test automation
+• Develop automation to support global firmware team
+• Develop planning, organizational and leadership skills
+• Increase technology knowledge and skills
+• Develop team-based work proficiencies
+• Develop interpersonal skills to connect with day-to-day business contacts through follow up activities
+ Minimum Qualifications: 
+ • Current enrollment in an undergraduate degree program in Computer Engineering, Computer Science or related field. 
+• Must have an anticipated graduation date of May 2029 
+• Must be authorized to work in the US without requiring sponsorship now or in the future
+
+ Preferred Qualifications: 
+ • Coursework in robotics / low level / application development
+• Solid C and C++ programming
+• Debugging and problem-solving skills, with basic OS/RTOS and tooling familiarity
+• Excitement in software development
+
+ This position requires hybrid work (3 days/week in office) in the Lincolnshire, IL office. 
+
+ Salary: USD $29.00-$30.00/hour 
+
+ Equal Opportunity Employer: 
+ Zebra is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability and protected veteran status, or any other basis prohibited by law. If you are an individual with a disability and need assistance in applying for a position, please contact us at workplace.accommodations@zebra.com.
+
+ Know Your Rights:
+ https://www.eeoc.gov/sites/default/files/2022-10/EEOC_KnowYourRights_screen_reader_10_20.pdf 
+
+ Conozca sus Derechos:
+ https://www.eeoc.gov/sites/default/files/2022-10/22-088_EEOC_KnowYourRightsSp_10_20.pdf 
+
+ We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us to request accommodation at workplace.accommodations@zebra.com .
+
+ Pay Range: 
+$0.00 - $0.00 Hourly 
+ Zebra Total Rewards: 
+ Zebra Total Rewards includes more than just pay and is structured to meet the needs of our changing global business and evolving talent. We are committed to providing our employees with a benefits program that is comprehensive and competitive – including healthcare, wellness, inclusion networks, and continued learning and development offerings. We offer community service days, in addition to the traditional insurances, compensation, parental leave, employee assistance program and paid time off offerings depending on the country where you work.
+
+ Salary offered will vary depending on your location, job-related skills, knowledge, and experience.
+
+ Additionally, all Zebra roles are eligible for cash incentive programs. For example, sales roles have additional opportunity to earn substantial variable compensation tied to quota achievement. In most other roles, the Zebra annual cash incentive program links Company and individual performance together. Some roles may also be eligible for long-term incentive equity awards.
+
+ Job Posting Statement: 
+ To protect candidates from falling victim to online fraudulent activity involving fake job postings and employment offers, please be aware our recruiters will always connect with you via @zebra.com email accounts. Applications are only accepted through our applicant tracking system and only accept personal identifying information through that system. Our Talent Acquisition team will not ask for you to provide personal identifying information via e-mail or outside of the system. If you are a victim of identity theft contact your local police department.
+
+ AI Technology Statement: 
+ Zebra Technologies leverages AI technology to evaluate job applications using objective, job-relevant criteria. This approach enhances efficiency and promotes fairness in the hiring process. However, every decision regarding interviews and hiring is made by our dedicated team, because we believe people make the best decisions about people. For more on how we use technology in hiring and how we process applicant data, see our Zebra Privacy Policy ."
+2026-12-07 20:00,Confirmed,XPENG Motors (US),"Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL","Santa Clara, CA",United States,Internship,Internship,Research,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-07,https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002,"Research role; skills in posting: machine learning, PyTorch, NLP, LLMs",,saved,2026-12-08,"XPENG is a leading smart technology company at the forefront of innovation, integrating advanced AI and autonomous driving technologies into its vehicles, including electric vehicles (EVs), electric vertical take-off and landing (eVTOL) aircraft, and robotics. With a strong focus on intelligent mobility, XPENG is dedicated to reshaping the future of transportation through cutting-edge R&amp;D in AI, machine learning, and smart connectivity. &nbsp; About the Role We are seeking full-time Research Scientist Interns to advance XPENG's next-generation Vision-Language-Action (VLA) foundation model — the brain of our end-to-end autonomous driving system — together with the two systems that decide how fast that brain improves: a generative world model that renders driving futures, and a closed-loop reinforcement learning pipeline that trains the policy inside them. Imitation learning on logged driving can only reproduce what a driver did. It cannot tell a model what would have happened had it acted differently. Closing that loop is the problem we work on, and you will work on it with fleet-scale real data, industry-scale compute, and a short path from an experiment to a production vehicle. Research Directions Pick one — we do not expect all three. VLA foundation models and reasoning. Multi-modal architectures for end-to-end driving; reasoning that measurably changes the trajectory rather than decorating it, under a hard real-time budget on automotive compute; distillation from large teacher VLMs into deployable students. World models and neural simulation. Action-conditioned video generation (diffusion / flow matching) that stays multi-camera and temporally consistent; causal few-step generation, long-horizon memory and drift; fidelity measured by whether a policy behaves the same on rendered frames as on real ones. Closed-loop RL and post-training. GRPO / AWR-style policy optimization inside a learned simulator; searching over candidate futures and deciding which are worth rendering; reward design for safety, navigation, efficiency and comfort — and the open question of making closed-loop scores predict on-road behavior. Key Responsibilities Design and train large-scale multi-modal models (vision–language–action transformers, video generative models) for end-to-end autonomous driving. Develop reasoning, alignment, and post-training methods — visual grounding, temporal reasoning, policy distillation, imitation and reinforcement learning. Build and evaluate closed-loop training pipelines , from world-model rollout to reward design to policy update. Collaborate with researchers and engineers across modeling and infrastructure, and contribute to top-tier AI/CV/ML publications. Minimum Qualifications Enrolled in a Master's or Ph.D. program in Computer Science, Electrical/Computer Engineering, or a related field , specializing in CV/NLP/ML/Robotics. Experience in at least one of multi-modal modeling , generative modeling (diffusion, flow matching, autoregressive video), or reinforcement learning , with a solid grasp of representation learning and temporal modeling. Strong proficiency in PyTorch and modern transformer-based model design. Able to design and interpret a controlled experiment, not only to train a model. Preferred Qualifications Publications at top-tier AI conferences (CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML, CoRL, RSS). Experience with foundation or end-to-end driving models , or LLM / VLM architectures (ViT, BEVFormer, RT-2 / OpenVLA-style policies). Experience with world models or video generation — diffusion and flow matching, causal or few-step distillation, neural rendering or 3D reconstruction (NeRF / 3DGS). Knowledge of RLHF / DPO / GRPO , reward modeling, trajectory prediction, or search-based planning. Experience with reasoning in LLMs/VLMs (chain-of-thought training, process supervision, test-time compute) or with distributed training (DDP, FSDP) and inference optimization. What We Offer Massive real-world data and industry-scale compute , in a collaborative, research-driven team. Genuinely open problems — world-model fidelity, closed-loop reward design, reasoning under a latency budget — rather than incremental benchmark chasing. A real validation loop: your model can be evaluated in closed-loop simulation and then driven on a real vehicle. Competitive compensation, comprehensive benefits, meals, and team activities. What do we provide: A fun, supportive and engaging environment Infrastructures and computational resources to support your work. Opportunity to work on cutting edge technologies with the top talents in the field. Opportunity to make significant impact on the transportation revolution by the means of advancing autonomous driving Competitive compensation package Snacks, lunches, dinners, and fun activities &nbsp; We are an Equal Opportunity Employer. It is our policy to provide equal employment opportunities to all qualified persons without regard to race, age, color, sex, sexual orientation, religion, national origin, disability, veteran status or marital status or any other prescribed category set forth in federal or state regulations."
+2026-12-07 20:00,Other software,Workday,Software Development Engineer - Data Cloud,"USA, CA, Pleasanton",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-07,https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Software-Development-Engineer_JR-0110956,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-08,"Your work days are brighter here. 
+
+ We’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.
+
+ About the Team 
+The Data Cloud organization is at the forefront of Workday’s next major wave of innovation, driven by a bold mandate to build the industry’s first true Platform for Agents. We are a high-energy, ambitious team that balances Workday's deep foundational expertise with fresh, forward-thinking perspectives to accelerate our pace of delivery and unlock massive new commercial value. By leveraging Workday’s unique business context, trusted data, and identity guardrails, we are building the critical engine that will power the future of AI and agentic workflows across the enterprise. 
+ About the Role 
+
+ As part of Workday’s Data Platform Engineering org, you will be responsible for building and enhancing Workday's Data Cloud. You're an engineer who is passionate about data management and distributed data processing frameworks and algorithms. Performance, scalability, and reliability of these algorithms are constantly on your mind and looking to stay involved in these areas. You have the chops to build the infrastructure that powers high-performance data crunching on large volumes of data while ensuring simplicity and ease-­of­-use of the overall product. You enjoy the thrill of coming up with brilliant ideas and can articulate their value­-prop to partners but are most satisfied when you turn these ideas into solid high­ quality implementations that make customers successful. 
+
+ About You 
+
+ You are an engineer who takes pride in your work. Furthermore, you: 
+ • Understand the importance of doing what is right for the customer 
+• Are passionate about software development and think and code in terms of well-defined abstractions 
+• Enjoy coming up with novel solutions and can clearly articulate their value to stakeholders 
+• Are excited about working as part of an engineering team 
+• Have a strong interest in learning about and developing data management and distributed data processing systems and algorithms 
+• Are a fast learner who enjoys exploring new technical areas, languages, and frameworks 
+ Basic Qualifications 
+ • 4+ years software development experience in an object-oriented or functional language 
+• Bachelor’s degree in Computer Science or relevant field or MS in Computer Science or a relevant field 
+ Other Qualifications 
+ • Background in data warehousing, database system internals and/or distributed systems ​ 
+• Experience in distributed data processing engines or data management systems 
+• Good grasp of SQL 
+• Experience with one or more of: Kubernetes, Apache Spark and Spark SQL internals, Apache Iceberg and zero-copy architectures, Apache Polaris, Trino 
+
+ Workday Pay Transparency Statement 
+
+ The annualized base salary ranges for the primary location and any additional locations are listed below. Workday pay ranges vary based on work location. As a part of the total compensation package, this role may be eligible for the Workday Bonus Plan or a role-specific commission/bonus, as well as annual refresh stock grants. Recruiters can share more detail during the hiring process. Each candidate’s compensation offer will be based on multiple factors including, but not limited to, geography, experience, skills, job duties, and business need, among other things. For more information regarding Workday’s comprehensive benefits, please click here . 
+
+Primary Location: USA.CA.Pleasanton 
+
+Primary Location Base Pay Range: $148,000 USD - $222,000 USD 
+
+Additional US Location(s) Base Pay Range: $123,900 USD - $222,000 USD 
+
+ Our Approach to Flexible Work 
+
+ With Flex Work, we’re combining the best of both worlds: in-person time and remote. Our approach enables our teams to deepen connections, maintain a strong community, and do their best work. We know that flexibility can take shape in many ways, so rather than a number of required days in-office each week, we simply spend at least half (50%) of our time each quarter in the office or in the field with our customers, prospects, and partners (depending on role). This means you'll have the freedom to create a flexible schedule that caters to your business, team, and personal needs, while being intentional to make the most of time spent together. Those in our remote ""home office"" roles also have the opportunity to come together in our offices for important moments that matter. 
+
+ Pursuant to applicable Fair Chance law, Workday will consider for employment qualified applicants with arrest and conviction records. 
+
+ Workday is an Equal Opportunity Employer including individuals with disabilities and protected veterans. 
+
+ Workday is committed to providing reasonable accommodations for qualified individuals during our application process, in order to perform one or more essential functions of their job, as well as regarding the use of AI tools for employment decision-making to any degree. Please see below for more details including how to request an accommodation as a qualified veteran, due to a disability or for religious reasons, or as otherwise provided under applicable law. 
+
+ Workday prohibits taking adverse action against any candidate or employee for reporting a possible violation of this policy, requesting one or more work accommodations, exercising a privacy right, or cooperating in an investigation in accordance with applicable law. Any employee who retaliates against a candidate or employee for doing so may be subject to disciplinary action, up to and including termination of employment, to the fullest extent allowable under applicable law. 
+
+ If you require a reasonable accommodation, you may email accommodations@workday.com , as far in advance as possible. 
+
+ Are you being referred to one of our roles? If so, ask your connection at Workday about our Employee Referral process! 
+ At Workday, we value our candidates’ privacy and data security. Workday will never ask candidates to apply to jobs through websites that are not Workday Careers. 
+
+ Please be aware of sites that may ask for you to input your data in connection with a job posting that appears to be from Workday but is not.
+
+ In addition, Workday will never ask candidates to pay a recruiting fee, or pay for consulting or coaching services, in order to apply for a job at Workday."
+2026-12-07 20:00,Other software,Veolia,Manufacturing Software Engineer Intern,"Boulder, CO",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"Are you looking for a rewarding career where you can make an impact? One with advancement opportunities? Do you have a passion to help others? 
+ If you answered YES to any of the above, then this may be the perfect opportunity for you! We want YOU to join our growing team and partner with other exceptional team members dedicated to providing a level of services
+
+unique to the industry.
+ Veolia is seeking thoughtful, dedicated professionals to join our ever-growing team as we deliver leading water treatment solutions for clients across municipal and industrial markets, in locations on six continents. Finding solutions to the world's biggest water use and reuse problems as well as optimizing and decarbonizing energy production and use has never been more important than it is right now. 
+ Working at Veolia means helping people. Our careers have purpose and are vital to everyday quality of life. Veolia’s mission is to resource the world and we hope you will join us!
+
+The Manufacturing Software Engineer Intern will be responsible for developing and maintaining software and reports specifically used in manufacturing environments. This role focuses on maintaining, upgrading, and redeveloping existing applications that control and interact with customized fixtures or instruments.
+ In this role, you will collaborate with cross-functional teams and management to design and develop custom manufacturing software applications, using preferred languages such as VC++, C#, Java, and Python. Additionally, you will work on visualizing process metrics through reports and live dashboards. You will also spend time on the production floor, assisting with troubleshooting software, workstations, and network-related issues.
+ Potential Intern Responsibilities 
+ • Create and maintain software applications and databases that support manufacturing in a variety of languages VC++, C#, Java, Python, MySQL, Tableau.
+• Oversee the day-to-day administration, monitoring, troubleshooting, maintenance, and ongoing support of the MES system.
+• Create documentation for software usage, maintenance, and other requirements.
+• Works closely with management, engineering, manufacturing, and quality teams to design and develop intuitive custom applications to reduce downtime, maintain regulatory compliance, and improve productivity.
+• Create and execute advanced SQL queries to produce process metrics, reports, and live dashboards.
+• Liaison for manufacturing and Corporate IT for project implementation.
+
+• Currently working toward a Bachelor’s degree in software engineering, Information Technology, or relevant degree.
+• Ability to commit to a full-time, on-site internship starting in May 2027
+• Must be able to be on-site in Boulder, Colorado
+• Experience with MES (Manufacturing Execution Systems) is a plus
+• Capable of integrating paperless workflows, automating data collection, and improving visualization and quality control in the manufacturing process is a plus
+• Understanding of shop floor process applications is a plus
+• Ability to effectively troubleshoot and problem solve.
+• Ability to work both independently and in a cross functional team-oriented environment.
+• Ability to effectively prioritize and execute tasks.
+• Experience with Microsoft Visual Studio, VS Code, VC++, C#, Python
+• Experience with RDBMS such as MySQL, Microsoft SQL Server, PostgreSQL, etc.
+• Experience with SAP and Tableau.
+• Experience with development process tools such as Git, GitHub, GitLab and Jira.
+ Additional information 
+ ****Candidates must be immediately eligible to work legally in the US; the employer will not sponsor candidates for a work permit or any other US work authorization for this opportunity. ****
+ Working Conditions 
+ • Work will primarily take place on the production floor (70%) but also in office or laboratory environments.
+• 85% of the time will be dedicated to supporting existing/legacy manufacturing software, with 15% focused on supporting new MES development. (Note: The time spent on new MES development will gradually increase as the new system phases out the legacy system.)
+• Must be able to sit or stand at a workstation or work cell for the duration of a full work shift.
+• Occasionally required to lift to 40 pounds.
+
+Why You’ll Love Working Here! 
+ At Veolia, we realize diverse teams make smarter decisions, deliver better results, and build stronger communities. We’re an organization that champions diversity and inclusion at every rung of the ladder and are proud to be an equal opportunity workplace. Because our people are our greatest assets, we also offer competitive compensation and benefits that include:
+ Compensation - The salary range is tied to the market for similarly benchmarked roles. The range is not an absolute, but a guide, and offers will be based on the individual candidate’s knowledge, skills, experience, and market conditions, as well as internal peer equity. Depending upon all the preceding considerations for the final selected individual candidate, the offer may be lower or higher than the stated range: $20.00-25.00 USD
+
+ As an inclusive company, Veolia is committed to diversity and gives equal consideration to all applications, without discrimination."
+2026-12-07 20:00,Confirmed,University of Wisconsin System,AI Automation Specialist,"Menomonie, WI",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Associate's,Not stated in the list entry - check the posting,2026-12-07,https://wisconsin.wd1.myworkdayjobs.com/UW_Comprehensives/job/Menomonie-WI/AI-Automation-Specialist_JR10017257,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Confirmed,Underwriters Laboratories,Data Science Intern,Remote in USA,United States,Internship,Internship,Data Science,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1,Data Science role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"Job Description 
+ We have an exciting opportunity for a Data Science Intern at UL Research Institutes , based in our office. 
+
+ Are you passionate about using research to address real-world environmental challenges? UL Research Institutes is seeking a motivated and dedicated Data Science and Data Engineering Research Intern to join our team for the summer. This role will support research focused on understanding and quantifying fire risk across communities and the built environment. The intern will work with researchers to prepare, integrate, analyze, and visualize large and complex datasets used to characterize fire risk, exposure, vulnerability, and resilience.
+
+ This 3-month internship provides a unique opportunity to gain hands-on experience applying data science to real-world challenges at the intersection of fire safety, the built environment, wildland-urban interface (WUI), community resilience, and geospatial analysis.
+
+ UL Research Institutes: 
+ At UL Research Institutes (ULRI) , we expand the boundaries of safety science to create a more secure and sustainable world. For more than a century, we have studied the unintended consequences of innovation, designed solutions to mitigate risk and shared our findings with academia, scientists, manufacturers, and policymakers across industries. We identify critical safety and sustainability issues, asking the tough questions because we believe a safer world begins with knowledge.
+
+ Build a safer, more secure, and sustainable future with us. Join us and work with our Fire Safety teams who conduct the research required to produce that knowledge and put into practice.
+
+ Fire Safety Research Institute (FSRI) 
+ UL’s Fire Safety Research Institute (FSRI) advances fire safety knowledge to address the world’s unresolved fire safety risks and emerging dangers. As part of UL Research Institutes, we are committed to sharing our fire safety insights with everyone to advance UL’s public safety mission of providing safe living and working environments for people everywhere. Through advanced fire science, rigorous research, extensive outreach, and education in collaboration with our international network of partners, we share with stakeholders the information, tools, and resources that enable them to make better, more fire-safe decisions that ultimately save lives and property. To learn more, visit FSRI.org .
+
+ What you’ll learn and achieve: 
+ As the Data Science Intern, you will play a key role in the rapid growth of UL as you:
+ • Contributes to Python-based workflows to clean, transform, integrate, and analyze large datasets.
+• Works with large geospatial datasets, including vector, raster, and tabular information at building, parcel, community, and regional scales.
+• Integrates datasets from multiple sources using spatial relationships, geographic identifiers, addresses, and other common attributes.
+• Supports geospatial and statistical analyses related to fire risk, exposure, vulnerability, and resilience.
+• Processes and analyzes vegetation, land cover, fuels, and other environmental datasets relevant to wildfire and WUI fire risk.
+• Works with U.S. Census Bureau datasets, including Census geography and demographic, housing, and socioeconomic demographics.
+• Conducts exploratory data analysis to identify patterns, relationships, gaps, outliers, and data-quality issues.
+• Collaborates with researchers and subject-matter experts to translate fire-risk research questions into practical data-analysis approaches.
+
+ What you’ll experience working at UL Research Institutes: We have pursued our mission of working for a safer, more secure, and sustainable world for nearly 130 years, embedding conscientious stewardship into everything we do.
+ • People : Our people make us special. You’ll work with a diverse team of experts respected for their independence and transparency and build a network, because our approach is collaborative. We collaborate across disciplines, organizations, and geographies to build the global scientific response that today’s global challenges require.
+• Interesting work : Every day is different for us here. We see what’s on the horizon and use our expertise to build the foundations of a safer future. You’ll have the opportunity to push the boundaries of human understanding as part of a team working to advance the public good.
+• Grow and achieve : We learn, work, and grow together through targeted development, reward, and recognition programs.
+• Values . Four core values guide our work: collaboration, respect, integrity, and beneficence. By living our values, we inspire the trust essential to fulfilling our mission and foster the partnerships that enable us to pursue a beneficent future in which we all can thrive.
+
+ What makes you a great fit: 
+ While no one candidate will embody every quality, the successful candidate will bring many of the following professional competencies and personal attributes : 
+ • Experience programming in Python for data processing or analysis.
+ • Experience working with common Python data-science libraries such as pandas, NumPy, GeoPandas, Shapely, or similar tools; familiarity with SQL or spatial databases such as PostgreSQL/PostGIS is preferred.
+ • Familiarity with GIS and geospatial data, including coordinate systems, spatial joins, vector and/or raster data.
+ • Ability to work with large, complex datasets and perform data cleaning, quality assurance, and exploratory analysis.
+ • Strong analytical and problem-solving skills.
+ • Ability to document analytical methods and communicate technical findings clearly.
+ • Detail-oriented with strong organizational skills.
+ • Ability to work independently and as part of a team.
+ • An eagerness to learn, adapt, and take on new challenges.
+
+ Professional education and experience requirements for the role include: 
+ • Currently enrolled in a bachelor’s or master’s program in mechanical engineering, data science, computer science, statistics, geography/GIS, environmental science, urban planning, applied mathematics, or in a related field.
+• Strong interest in applying data science to fire risk, disaster resilience, community risk reduction, or other safety, social, or environmental issues within a non-profit research environment.
+
+ About UL Research Institutes and UL Standards & Engagement 
+
+ UL Research Institutes and UL Standards & Engagement are nonprofit organizations dedicated to advancing safety science research through the discovery and application of scientific knowledge. We conduct rigorous independent research and analyze safety data, convene experts worldwide to address risks, share knowledge through safety education and public outreach initiatives, and develop standards to guide safe commercialization of evolving technologies. We foster communities of safety, from grassroots initiatives for neighborhoods to summits of world leaders. Our organization employs collaborative and scientific approaches with partners and stakeholders to drive innovation and progress toward improving safety, security, and sustainability, ultimately enhancing societal well-being.
+
+ To learn more, visit our websites UL.org and ULSE.org .
+
+ Salary Range: 
+ Pay Type: 
+Hourly"
+2026-12-07 20:00,Confirmed,Trilon Group,Data Specialist,"Baton Rouge, LA",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://trilongroup.pinpointhq.com/en/postings/44a74917-03ed-4a47-9c40-8b8a41b4f83b?ats=pinpointhq,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-08,
+2026-12-07 20:00,Other software,Trace3,Software Engineer Intern,"Colorado Springs, CO",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"Who is Trace3 ?
+
+ Trace3 is a leading Transformative IT Authority, providing unique technology solutions and consulting services to our clients. Equipped with elite engineering and dynamic innovation, we empower IT executives and their organizations to achieve competitive advantage through a process of Integrate, Automate, Innovate.
+
+ Our culture at Trace3 embodies the spirit of a startup with the advantage of a scalable business. Employees can grow their career and have fun while doing it!
+
+ Trace3 is headquartered in Irvine, California. We employ more than 1,200 people all over the United States. Our major field office locations include Denver, Indianapolis, Grand Rapids, Lexington, Los Angeles, Louisville, Texas, San Francisco. 
+
+ Ready to discover the possibilities that live in technology? 
+
+ Come Join Us! 
+
+ Street-Smart - Thriving in Dynamic Times 
+
+ We are flexible and resilient in a fast-changing environment. We continuously innovate and drive constructive change while keeping a focus on the “big picture.” We exercise sound business judgment in making high-quality decisions in a timely and cost-effective manner. We are highly creative and can dig deep within ourselves to find positive solutions to different problems.
+
+ Juice - The “Stuff” it takes to be a Needle Mover 
+
+ We get things done and drive results. We lead without a title, empowering others through a can-do attitude. We look forward to the goal, mentally mapping out every checkpoint on the pathway to success, and visualizing what the final destination looks and feels like.
+
+ Teamwork - Humble, Hungry and Smart 
+
+ We are humble individuals who understand how our job impacts the company's mission. We treat others with respect, admit mistakes, give credit where it’s due and demonstrate transparency. We “bring the weather” by exhibiting positive leadership and solution-focused thinking. We hug people in their trials, struggles, and failures – not just their success. We appreciate the individuality of the people around us.
+
+ JOB SUMMARY: 
+
+ As part of the Trace3xperience Program, the Software Engineer Tracer (Intern) will support the engineering team in designing, documenting, developing, testing, and maintaining software applications. This role is intended for a current college student pursuing a degree in computer science, software engineering, information systems, or a related field. The intern will gain hands-on experience working alongside professional engineers, contributing to real development projects while learning industry best practices in software development, coding standards, and collaborative engineering environments. Supports the engineering team in designing, developing, testing, and maintaining software applications. This role is intended for a current college student pursuing a degree in computer science, software engineering, information systems, or a related field. The intern will gain hands-on experience working alongside professional engineers, contributing to real development projects while learning industry best practices in software development, coding standards, and collaborative engineering environments.
+
+ Tracers in this program will receive accelerated professional development, exposure to all technical functions of an IT consulting organization, world-class mentoring, and unique networking opportunities across the organization.
+
+ WHAT YOU CAN EXPECT TO LEARN AND DO: 
+
+• Assist engineering teams in the design, development, testing, and debugging of software or database applications.
+
+• Write clean, maintainable, and efficient code under the supervision of senior engineers.
+
+• Participate in code reviews and learn established coding standards and development practices.
+
+• Support the team in troubleshooting software issues and bugs.
+
+• Assist with software testing, quality assurance, and documentation.
+
+• Work with engineers to implement new features, enhancements, or system improvements.
+
+• Participate in Agile development processes, including sprint planning, stand-ups, and retrospectives.
+
+• Document technical processes, system functionality, and development workflows.
+
+ ELIGIBILITY AND PREFERRED SKILLS: 
+
+• Enrollment in the Junior or Senior year of an undergraduate program, at an accredited college or university
+
+• Candidates should be pursuing a field of study applicable to the Software Engineer Internship
+
+• Cumulative grade point average (GPA) of 3.0 or better; People and Organizational Health may require a copy of the applicant’s transcript
+
+• Academic or professional/internship experience working in a professional setting is a plus
+
+• Ability to work independently on assigned tasks and accepts direction on given assignments
+
+• Self-motivated individuals with a customer mindset and desire to help people
+
+• Enthusiasm for technical problem solving with attention to detail and strong communication skills
+
+• Ability to learn and research in a dynamic and engaging environment
+
+• Availability to work 40 hours per week throughout the internship
+
+• US Citizen
+
+• Eligible to obtain security clearance
+
+ PHYSICAL DEMANDS: 
+
+ While performing the standard duties of this job, the employee can expect light physical exertion with long periods of sitting, occasional standing and walking; limited bending, crouching, stooping, stretching, reaching, or similar activities; occasional lifting/moving of items up to 25 pounds. Hearing and speech communication in person and over the telephone is essential to fulfilling the duties of this position. Specific vision abilities required to read printed materials and a computer screen; including close vision and the ability to adjust focus.
+
+ WORK ENVIRONMENT: 
+
+ While performing the duties of this job, the employee is frequently surrounded by other employees and their conversations on the telephone and in person. The noise level and indoor office temperature may vary. 
+ Actual salary will be based on a variety of factors, including location, experience, skill set, performance, licensure and certification, and business needs. The range for this position in other geographic locations may differ. Certain positions may also be eligible for variable incentive compensation, such as bonuses or commissions, that is not included in the base salary.
+ Estimated Pay Range
+ $17 — $21 USD 
+
+ The Perks 
+
+• Comprehensive medical, dental and vision plans for you and your dependents
+
+• 401(k) Retirement Plan with Employer Match, 529 College Savings Plan, Health Savings Account, Life Insurance, and Long-Term Disability
+
+• Competitive Compensation
+
+• Training and development programs
+
+• Major offices stocked with snacks and beverages
+
+• Collaborative and cool culture
+
+• Work-life balance and generous paid time off
+
+ Our Commitment 
+
+ At the core of Trace3's DNA is our people. We are a diverse group of talented individuals who understand the importance of teamwork and demonstrating leadership, character, and passion in all that we do.
+
+ We’re committed to fostering an inclusive workplace where everyone feels respected, valued, and empowered to grow. We recognize that embracing diversity drives innovation, improves outcomes, fosters collaboration, boosts teammate satisfaction, and builds a more inclusive culture.
+
+ As an equal opportunity employer, Trace3 bases all employment decisions based on individual qualifications, merit, and business requirements. We do not engage in discrimination on the basis of race, color, religion, sex (including gender identity, sexual orientation, and pregnancy), national origin, age (40 or older), disability, genetic information, or any other characteristic protected by federal, state, or local law.
+
+ Any demographic information provided is strictly voluntary, kept confidential in accordance with Equal Employment Opportunity (EEO) regulations, and will not be used in employment decisions, including hiring, promotions, or mentorship programs. We are committed to providing equal employment opportunities for all.
+
+ If you require a reasonable accommodation to complete the application process or participate in an interview, please email recruiting@trace3.com .
+
+ ***To all recruitment agencies: Trace3 does not accept unsolicited agency resumes/CVs. Please do not forward resumes/CVs to our careers email addresses, Trace3 employees or any other company location. Trace3 is not responsible for any fees related to unsolicited resumes/CVs."
+2026-12-07 20:00,Confirmed,Synopsys,R&D Intern - AI-Driven FPGA,"Sunnyvale, CA",United States,Internship,Internship,Machine Learning / AI,Not stated,Master's,Not stated in the list entry - check the posting,2026-12-07,https://synopsys.avature.net/careers/JobDetail/20005,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-08,
+2026-12-07 20:00,Confirmed,State of North Carolina,Recovery Court Data Support Intern,North Carolina,United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"Agency 
+Office of State Human Resources 
+ Division 
+Temporary Solutions 
+ Job Classification Title 
+Administrative Specialist I (S) 
+ Position Number 
+
+ Grade 
+NC08 
+ About Us 
+ To provide a solid Human Resource management foundation, responsible oversight, and creative solutions through a collaborative approach with all stakeholders to maximize the potential of our greatest asset – OUR EMPLOYEES. 
+
+ Description of Work 
+
+ Knowledge Skills and Abilities/Management Preferences 
+ Agency:  Administrative Office of the Courts 
+
+ Division: Court Programs Division - Recovery Courts Office 
+
+ Job Duties: Provide analytical and programmatic supports to increase awareness and operations reflective of recovery court best practice. Intern will be provided with written and experiential learning opportunities to provide a foundation for the anticipated work. Recovery Courts are one of the most studied criminal justice interventions in history. The research indicates that, when best and recommended practice is followed, recovery courts successfully engage participants in treatment and problem-solve barriers to sustained recovery and lawful community participation. Criminal and abuse/neglect recidivism is lower and sustained recovery is higher than ""treatment and probation as usual"" when an individual participates in a recovery court. Recovery courts are growing quickly across NC and the intern will likely have the opportunity to support a community as they plan and then implement a recovery court as well as working with well-established programs. Recovery courts in NC include adult criminal, DWI, mental health, veteran, family, and youth treatment courts. The intern will be introduced to all of these courts and have an opportunity to engage in more substantial work with one or more types of recovery and treatment courts based on their interests.
+
+ Major Task to be Performed:  Analyze and summarize quantitative and qualitative data reported by recovery courts. 
+
+ Final Product or Outcome Anticipated: 
+ • Data summaries that will be presented in meetings including the State Judicially Managed Accountability and Recovery Court Advisory Committee.
+• Development of a ""model"" recovery court policy and procedure manual and participant handbook (for whichever recovery court type the intern decides to do a ""deep dive"" learning).
+• Participation and presentation opportunities in various meetings and trainings.
+
+ Academic Majors Desired: Social Work, Criminal Justice, and related fields
+
+ 2027 State of North Carolina Internship Period: Monday, May 17 – Friday, July 23, 2027 
+
+ Knowledge, Skills and Abilities / Competencies: 
+ • Interest in interventions that support recovery from substance use and mental health disorders
+• Interest in macro-level social work and criminal justice policy
+• A belief that people can and do recover from substance use and mental health disorders, criminal justice and child welfare involvement to become healthy, contributing family and community members.
+• Ability to analyze and summarize data
+• Minimum of mid-level excel skills
+• Strong oral and written communication skills
+• Ability to listen respectfully and for meaning to stakeholders ranging from a State Secretary to judges, attorneys, peer recovery support specialists, and individuals actively engaged in a recovery court
+
+ Minimum Education and Experience Requirements: 
+ • An applicant must be a permanent North Carolina resident attending a college, university, law school, community college or technical institute in North Carolina or a North Carolina resident attending an equivalent institution out of state.  
+ • Applicants must carry a 2.5 or greater overall grade point average on a 4.0 scale. 
+ • Applicant must be a high school graduate and at least 18 years old by January 1, 2027. 
+ • Applicants must be continuing their education in the fall following their participation in the program. 
+ • To qualify for a law internship, applicants must have completed at least one year of law school before the beginning of the internship, unless other majors are listed. 
+ • Students having previously held paid internships with this program are not eligible to apply. 
+ • Applicants must be willing and able to work full-time for the entire 10-week internship. Applicants must be able to provide legal proof of identity and work authorization within three working days of employment. 
+
+ This position will close at 11:59 p.m. the night before the end date. 
+
+ Minimum Education and Experience 
+ Some state job postings say you can qualify by an “equivalent combination of education and experience.” If that language appears below, then you may qualify through EITHER years of education OR years of directly related experience, OR a combination of both. See the Education and Experience Equivalency Guide for details. 
+
+High school diploma or General Educational Development (GED) diploma and two years of related administrative experience; or equivalent combination of education and experience. 
+ EEO Statement 
+ T he State of North Carolina is an Equal Employment Opportunity Employer and dedicated to providing employees with a work environment free from all forms of unlawful employment discrimination, harassment, or retaliation. The state provides reasonable accommodation to employees and applicants with disabilities; known limitations related to pregnancy, childbirth, or related medical conditions; and for religious beliefs, observances, and practices. 
+
+ Recruiter: 
+Aileen Grisel Rodriguez 
+ Recruiter Email: 
+AILEEN.RODRIGUEZ@NC.GOV"
+2026-12-07 20:00,Confirmed,State of North Carolina,Groundwater Quality Data & Visualization Intern,"Raleigh, NC",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Raleigh-Wake/Groundwater-Quality-Data---Visualization-Intern_JR-129687,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"Agency 
+
+ Division 
+Temporary Solutions 
+ Job Classification Title 
+Summer Intern (S) 
+ Position Number 
+
+ Grade 
+JBFR 
+ About Us 
+ North Carolina State Government is one of the state’s largest employers, with over 76,000 employees all working toward a common goal: a safer and stronger North Carolina. We are a large organization comprised of various agencies, offices, and universities, each providing important public services. 
+
+ Eligible state employees are entitled to comprehensive benefits, including a variety of leave options, professional development opportunities, insurance, and more. To learn more about the benefits of being a North Carolina state employee, visit the N.C. Office of State Human Resources' website . 
+
+ Permanent, temporary, and time-limited state government jobs can be found from the mountains to the coast. Find your next opportunity today! 
+
+ Description of Work 
+
+ Knowledge Skills and Abilities/Management Preferences 
+ Agency: Environmental Quality 
+
+ Division: Water Resources 
+
+ Job Duties: Empower public and internal stakeholders with accessible groundwater quality information through web-based tools and data visualizations. The intern will collaborate with the Groundwater Resources staff to collect and analyze statewide groundwater quality data, evaluate groundwater chemistry, and develop useful, interactive GIS mapping and web communication products. 
+
+ Major Task to be Performed: 
+ • Assist with groundwater quality field sampling and foundational data management tasks. 
+ • Analyze groundwater quality data to evaluate North Carolina aquifer health and water chemistry. 
+ • Develop web-based communication tools, maps, and graphics to present water quality data to public and internal audiences. 
+ • Assist other groundwater programs as needed, including the Central Coastal Plain Capacity Use Area (CCPCUA), etc. 
+
+ Final Product or Outcome Anticipated: 
+ • Tangibles: Published web-ready data products, visualizations, and communication materials for the DWR website. Written summaries/reports detailing groundwater data analyses and project findings. 
+ • Intangibles: Practical experience in environmental data collection, groundwater quality analysis, and web-based data visualization. Development of core skills in technical communication, independent problem-solving, and cross-team collaboration. 
+
+ Academic Majors Desired: Data Science, Data Analytics, GIS, and related fields. 
+
+ 2027 State of North Carolina Internship Period: Monday, May 17 – Friday, July 23, 2027 
+
+ Knowledge, Skills and Abilities / Competencies: 
+ • Familiarity with data collection, management, and gathering techniques. 
+ • Proficiency in data analysis, manipulation, and software tools (e.g., GIS or data visualization software). 
+ • Basic experience or interest in organizing field studies and water sampling.
+ • Strong written and verbal communication skills for technical and public-facing reports. 
+ • Ability to work effectively both independently and as part of a collaborative team. 
+
+ Minimum Education and Experience Requirements: 
+ • An applicant must be a permanent North Carolina resident attending a college, university, law school, community college or technical institute in North Carolina or a North Carolina resident attending an equivalent institution out of state. 
+• Applicants must carry a 2.5 or greater overall grade point average on a 4.0 scale. 
+• Applicant must be a high school graduate and at least 18 years old by January 1, 2027. 
+• Applicants must be continuing their education in the fall following their participation in the program. 
+• To qualify for a law internship, applicants must have completed at least one year of law school before the beginning of the internship, unless other majors are listed. 
+• Students having previously held paid internships with this program are not eligible to apply. 
+• Applicants must be willing and able to work full-time for the entire 10-week internship. Applicants must be able to provide legal proof of identity and work authorization within three working days of employment. 
+
+ This position will close at 11:59 p.m. the night before the end date. 
+
+ Minimum Education and Experience 
+ Some state job postings say you can qualify by an “equivalent combination of education and experience.” If that language appears below, then you may qualify through EITHER years of education OR years of directly related experience, OR a combination of both. See the Education and Experience Equivalency Guide for details. 
+
+ EEO Statement 
+ The State of North Carolina is an Equal Employment Opportunity Employer and dedicated to providing employees with a work environment free from all forms of unlawful employment discrimination, harassment, or retaliation. The state provides reasonable accommodation to employees and applicants with disabilities; known limitations related to pregnancy, childbirth, or related medical conditions; and for religious beliefs, observances, and practices. 
+
+ Recruiter: 
+Jessica Dawn Lamb 
+ Recruiter Email: 
+JESSICA.LAMB@NC.GOV"
+2026-12-07 20:00,Other software,State of Montana,Software Developer,"Helena, MT",United States,Not stated,New Graduate,Software Engineering,Not stated,Associate's,Not stated in the list entry - check the posting,2026-12-07,https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142998,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,not available,2026-12-08,
+2026-12-07 20:00,Other software,Smartsheet,Software Engineering Intern - Table Team,"Bellevue, WA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
+
+ As a Software Engineering Intern on the Table team, you will help build and improve the table experience that customers rely on every day to plan, track, and manage their work in Smartsheet. Over 12 weeks, you will own a real project from design through release, ship production code alongside experienced engineers, and learn how a modern SaaS product is built, tested, and delivered at scale.
+
+ Internship Details 
+
+• Location and schedule: This internship is based at our Bellevue, Washington, office. Interns work on-site three days a week and remotely two days a week.
+
+• Start date: The internship begins in May or June 2027.
+
+• Duration: The program runs for 12 weeks. 40 hours a week.
+
+• Compensation: The hourly rate for this internship is $40 an hour.This rate is fixed.
+
+• Work authorization: Applicants must be legally authorized to work in the US on an ongoing basis. 
+
+• Summer availability: Interns are expected to be available for the full 12 weeks, so please plan any summer travel or time away accordingly.
+
+ You Will: 
+
+• Be a rising senior (will graduate in 2028) or a rising junior (will graduate in 2029)
+
+• Design, build, and ship features for the Table team under the guidance of experienced engineers
+
+• Write clean, well-tested, maintainable code and participate in code reviews
+
+• Collaborate with engineers, product managers, and designers in an agile environment
+
+• Investigate and fix bugs and help improve the performance and reliability of the product
+
+• Present your project, results, and learnings to the team and stakeholders at the end of your internship
+
+ You Have: 
+
+• Currently pursuing a Bachelor's degree in Computer Science, Software Engineering, or a related field.
+
+• Proficiency in at least one modern programming language such as Java, TypeScript, JavaScript, Python, or C#.
+
+• Familiarity with data structures, algorithms, and web development fundamentals.
+
+• Strong problem-solving, communication, and collaboration skills, with curiosity and a drive to learn.
+
+• Experience building software through coursework, personal projects, hackathons, or prior internships.
+
+• Must be legally eligible to work in the US on an ongoing basis.
+
+ Get to Know Us: 
+
+ At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+
+ Equal Opportunity Employer: 
+
+ Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information. 
+
+ If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+
+ #LI-Remote"
+2026-12-07 20:00,Other software,Smartsheet,Software Engineering Intern - Subscriptions Team,"Bellevue, WA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/smartsheetur/jobs/8457811,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"The Subscriptions team is at the heart of Smartsheet’s growth engine. We are responsible for the critical systems that are responsible for purchasing and managing a plan . Our mission is to build a seamless purchasing experience that supports millions of users and enables the business to rapidly evolve its product and AI offerings at scale.
+
+ Internship Details 
+
+• Location and schedule: This internship is based at our Bellevue, Washington, office. Interns work on-site three days a week and remotely two days a week.
+
+• Start date: The internship begins in May or June 2027.
+
+• Duration: The program runs for 12 weeks. 40 hours a week.
+
+• Compensation: The hourly rate for this internship is $40.00. $45.00 for Master's students. This rate is fixed.
+
+• Work authorization: Applicants must be legally authorized to work in the US on an ongoing basis. 
+
+• Summer availability: Interns are expected to be available for the full 12 weeks, so please plan any summer travel or time away accordingly.
+
+ You Will: 
+
+• Participate in design and development of scalable backend services (Java) to support global payment processing and complex licensing logic.
+
+• Work closely with Engineering leaders, Product Managers, and other team members to drive impact on high value projects while gaining mentorship in a growth mindset environment. 
+
+• Help integrate and maintain modern cloud infrastructure (AWS) and participate in all phases of quality assurance and defect resolution.
+
+• Learn to utilize AI tools to improve the speed and quality of routine engineering tasks, such as design, coding, code reviews and testing.
+
+• Learn and leverage cutting edge AI technologies to solve real problems with active agents that improve the customer experience and add meaningful value.
+
+• Some sample projects:
+
+• Working on enabling new features to monetize.
+
+• Making key plan data realtime and moving away from batch processing of data.
+
+ You Have: 
+
+• Working towards a degree in Computer Science or other closely related areas, and with good standing.
+
+• Critical thinking capabilities. You can solve complex problems and work with a team to break down tasks.
+
+• Experience with Infrastructure as Code (IaC). Familiarity with tools such as Terraform.
+
+• Strong Java and Python skills; comfortable working in data-heavy environments (Databricks, Delta tables, or equivalent.
+
+• Strong communication skills. Comfortable explaining complex problems to both technical and non-technical stakeholders.
+
+• Recent experience that demonstrates a passion to work with AI technologies. 
+
+• Must be legally eligible to work in the US on an ongoing basis."
+2026-12-07 20:00,Confirmed,Smartsheet,Product Management Intern - AI Experiences Team,"Bellevue, WA",United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity, and big thinking. That is magic at work, and it’s what we show up for every day.
+
+ Smartsheet is hiring a Product Management Intern for the AI Experiences team, which owns how AI shows up in Smartsheet: the Smart Assist panel and full screen, the Home entry point, conversation history, prompt guidance, and the shared components other product teams build on. You will own one real question about how people meet, trust and keep using AI, and take it from raw evidence to a working prototype and a recommendation that product leadership reads at the end of the summer. This is a working PM seat, not a research sidecar. You will work daily with Agent Engineering, design, engineering, support and the field, and you will leave with a prototype, a written recommendation and a portfolio piece you can show.
+
+ Internship Details 
+
+• Location and schedule: This internship is based at our Bellevue, Washington, office. Interns work on-site three days a week and remotely two days a week.
+
+• Start date: The internship begins in May or June 2027.
+
+• Duration: The program runs for 12 weeks. 40 hours a week.
+
+• Compensation: The hourly rate for this internship is $40.00. This rate is fixed.
+
+• Work authorization: Applicants must be legally authorized to work in the US on an ongoing basis. 
+
+• Summer availability: Interns are expected to be available for the full 12 weeks, so please plan any summer travel or time away accordingly.
+
+ You Will: 
+
+• Own an intern project end to end: a defined question about the first-use or return-use experience of Smart Assist, such as why some people stop after their first prompt, taken from problem framing to a written recommendation.
+
+• Read real, anonymized conversations and usage data, build a taxonomy of where people drop off or lose trust, and turn the patterns into test cases the team can reuse to evaluate the experience.
+
+• Talk to customers and to support, customer success and field teammates, so you can separate problems that recur across accounts from one-off noise.
+
+• Prototype at least one proposed change yourself using AI-assisted tools and put it in front of users or teammates before you write the spec, then write a short PRD or PRFAQ with success metrics and the evidence behind them.
+
+• Join the team's rituals, including weekly session review and planning, and present your findings to product leadership at the end of the internship.
+
+ You Have: 
+
+• You are a rising senior (will graduate in 2028) or a recent graduate (graduated in 2027), in business, computer science, information systems, design, data science or a related field. No specific major is required.
+
+• Hands-on experience using AI tools such as Claude, ChatGPT or Gemini for real work beyond summarizing and lookup, and an honest account of where the output needed your judgment.
+
+• Clear written communication: you can turn an ambiguous problem into a structured document someone else can act on.
+
+• Comfort with data, enough to read a spreadsheet or basic SQL query and say what it does and does not show, and curiosity about the people who run complex work in enterprise software.
+
+• Nice to have: a prototype you built yourself with a tool such as Claude Code, Lovable, v0 or Figma Make; exposure to MCP, agent frameworks or automation tools such as Zapier or n8n; prior customer research, product or startup experience.
+
+• Must be legally eligible to work in the US on an ongoing basis
+
+ Get to Know Us: 
+
+ At Smartsheet, your ideas are heard, your potential is supported, and your contributions have real impact. You’ll have the freedom to explore, push boundaries, and grow beyond your role. We welcome diverse perspectives and nontraditional paths—because we know that impact comes from individuals who care deeply and challenge thoughtfully. When you’re doing work that stretches you, excites you, and connects you to something bigger, that’s magic at work. Let’s build what’s next, together.
+
+ Equal Opportunity Employer: 
+
+ Smartsheet is an Equal Opportunity (EEO) employer committed to fostering an inclusive environment with the best employees. It is our policy to provide equal employment opportunities to all qualified applicants in accordance with applicable laws in the US, UK, Australia, Germany, Costa Rica, Japan, Bulgaria, India, and Singapore. All qualified applicants will receive consideration without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information. 
+
+ If there are preparations we can make to help ensure you have a comfortable and positive interview experience, please let us know.
+
+ #LI-Remote"
+2026-12-07 20:00,Confirmed,Robert Bosch Venture Capital,AI for Embedded System Intern,"Pittsburgh, PA",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-07,https://jobs.smartrecruiters.com/BoschGroup/744000165828909,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"​​​​​​The Bosch Research and Technology Center North America with offices in Sunnyvale, California, Pittsburgh, Pennsylvania and Cambridge, Massachusetts is a part of the global Bosch Group, a company with over 90 billion euro revenue, 400,000 employees worldwide, a very diverse product portfolio, and a history spanning over 125 years. The Research and Technology Center North America provides technologies and system solutions for various Bosch business fields, primarily in the field of artificial intelligence (for example, human-assisted AI, natural language processing, robotics, 3D perception, and AI platform), energy technologies, internet technologies, circuit design, semiconductors and wireless, as well as advanced MEMS design.
+ The Bosch Research and Technology Center in Pittsburgh, PA is focused on the research and development of cutting-edge AI and sensing technologies that will shape the future of the company's products. This position is part of an ambitious effort to design and develop intelligent multi-modal sensing at the intersection of deep learning and signal processing, with diverse application domains ranging from physical security to intelligent and connected vehicles.
+
+We are looking for highly motivated students (spring/summer/fall 2027) to join our research team in developing new AI and Large Language Model (LLM) algorithms for real-world engineering applications, including but not limited to:
+ • Large Language Models (LLMs) and agentic AI systems,
+• AI-driven software analysis, functional and security testing, and verification, and
+• Intelligent reasoning for cyber-physical and embedded systems.
+ This internship role will focus on the following responsibilities:
+ • Design, development, and implementation of novel LLM-based and agentic AI methods targeted towards automated software analysis, testing, and system validation across Bosch application domains such as mobility and embedded systems.
+• Technical discussions with the research team towards creation of new ideas and improvement upon existing solutions.
+• Clean, efficient, and well-documented implementation of new AI methods.
+• Code contributions to our internal AI and research frameworks.
+• Publish at leading conferences and ultimately shape the future of Bosch products and services.
+
+Required Qualification: 
+ • Pursuing MS or PhD degree in Computer Science / Engineering, Electrical Engineering, Software Engineering, or a related field.
+• Strong foundation and broad knowledge of Machine Learning and Large Language Models (LLMs).
+• Programming experience in Python (familiarity with C/C++ is a plus).
+• Solid understanding of software engineering or embedded systems fundamentals.
+• Excellent communication skills.
+ Desired Qualification: 
+ • Experience working on LLM agents, automated software/security testing, program analysis, or formal methods.
+• Hands-on experience with automotive embedded systems and in-vehicle communication networks (e.g., CAN, LIN, Automotive Ethernet).
+• Experience with hardware-software integration or system-level validation/debugging.
+• Established publication record in Machine Learning, Software, Systems, or Security venues.
+• Good coding practices, ability to write efficient and readable code.
+• Good writing and presentation skills.
+
+Equal Opportunity Employer, including disability / veterans.    
+ *Bosch adheres to Federal, State, and Local laws regarding drug-testing. Employment is contingent upon the successful completion of a drug screen and background check. Candidates who have been offered the position must pass both screenings before their start date."
+2026-12-07 20:00,Other software,RAVE Aerospace,Software Engineering Intern,"Brea, CA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-08,
+2026-12-07 20:00,Needs review,Pure Storage,"Pre-Sales Systems Engineer, Commercial - MN/IA","Minneapolis, Minnesota; Remote, Iowa",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-07,https://job-boards.greenhouse.io/purestorage/jobs/8439624,"IT / Technical Analyst role; skills in posting: SQL, cloud, Linux, software development, databases","relevant role, experience level not stated",saved,2026-12-08,"Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us. THE ROLE: As a Commercial Pre-Sales Systems Engineer you will partner closely with sales to guide customers through their data and infrastructure challenges with confidence.&nbsp; This role is ideal for a technically curious, customer-focused systems engineer who enjoys translating complex technical concepts into clear business value and adopts a consultative, solution oriented approach in customer interactions.&nbsp; You thrive in dynamic environments, quickly learning and adapting as technologies, customer needs, and market trends evolve. WHAT YOU’LL DO: Develop an understanding of what drives a customer’s business and what motivates their decision making Connect the dots from technology solutions, inclusive of the Pure Storage portfolio and others from the ecosystem, to measurable customer business outcomes Partner closely with account managers, specialists and channel partners to create a seamless and holistic customer experience and strategy to drive revenue growth and net new business Take control of evaluations,&nbsp; benchmarks and system configurations Build and deliver technical product and architecture presentations with vigor to customers and lock in the technical win with clients and prospective accounts Seek out and spur new opportunities for interoperability, functional, and performance testing/validation Promote mutual roadmap and planning exchanges Stay current with the competition and ensure that materials accurately reflect the latest, differentiated solution positioning Move with market trends and competitive landscape to promote thought leadership within our organization Lead by example living the Pure Values:&nbsp; Persistence, Creativity, Teamwork, Ownership and Customer-first&nbsp;&nbsp; Approach your business with a consultative mindset, asking targeted questions to uncover customer requirements, align solutions to measurable business value, and effectively position the full Pure portfolio. WHAT YOU BRING: Pre-sales experience is required 3+ years’ relevant experience, mixed among technology, design, and communications required. Experience supporting the sales of enterprise storage, networking, systems, cloud, or software to commercial accounts preferred Ability to learn rapidly, absorb complex concepts, and adapt to evolving technologies and customer needs Understanding of the architecture, design and implementation of multi-tiered client/server and web-based computing solutions Familiarity with modern web architecture a plus (LAMP stack, scale-out vs scale-up architectures, AWS well-architected framework, microservices architecture) preferred Experience in targeting new prospects and converting them into clients needed Contribute significant portions and/or lead responses to RFPs, RFQs and RFIs Previous experience with Linux, NFS file systems and Linux distributed network environment Installation/configuration of distributed computing, multiprocessing, virtual memory subsystem, storage subsystems architecture, shared memory architectures, cache architectures, windowing systems Strong knowledge of digital transformation to a Cloud Native architecture, On-Prem, Public Cloud, Provisioning Automation, and Containers Knowledge of VMware, Local Area Networking, Ethernet, TCP/IP and general networking Curiosity and passion around technology and explaining and showing new technology platforms and concepts to customers Familiarity with storage-intensive applications and their requirements such as structured databases (SQL, Oracle) is highly desirable Excellent verbal and written interpersonal skills #LI-REMOTE #LI-JL4 &nbsp; This range is our good faith estimate of the base pay we reasonably expect to pay for this position upon hire, as of the date of this posting. Actual base pay within this range will depend on job-related factors such as skills, experience, qualifications, and work location. For positions open to candidates in multiple geographical locations, the base salary range is reflective of the labor market across the applicable locations.&nbsp; This role may be eligible for incentive pay and/or equity.&nbsp; There is no application deadline and we accept applications on an ongoing basis until the job is filled. The annual base salary hiring range is: $132,930 &mdash; $162,470 USD WHAT YOU CAN EXPECT FROM US: Innovation : We celebrate those who think critically, like a challenge, and aspire to be trailblazers. Growth : We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®! Team : We build each other up and set aside ego for the greater good. And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out http://benefits.everpuredata.com/ for more information. ACCOMMODATIONS AND ACCESSIBILITY: Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at TA-Ops@purestorage.com if you’re invited to an interview. OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM: We’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership. Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire. Join us and bring your best. Bring your bold. Pure and simple."
+2026-12-07 20:00,Confirmed,Proofpoint,AI Engineer Intern,"Sunnyvale, CA",United States,Internship,Internship,Machine Learning / AI,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"About Us: 
+
+ Proofpoint is a global leader in human- and agent-centric cybersecurity. We protect how people, data, and AI agents connect across email, cloud, and collaboration tools. Over 80 of the Fortune 100, 10,000 large enterprises, and millions of smaller organizations trust Proofpoint to stop threats, prevent data loss, and build resilience across their people and AI workflows. Our mission is simple: safeguard the digital world and empower people to work securely and confidently. Join us in our pursuit to defend data and protect people.
+
+ How We Work: 
+
+ At Proofpoint you’ll be part of a global team that breaks barriers to redefine cybersecurity guided by our BRAVE core values: 
+
+ Bold in how we dream and innovate
+ Responsive to feedback, challenges and opportunities
+ Accountable for results and best in class outcomes
+ Visionary in future focused problem-solving
+ Exceptional in execution and impact
+ About the Role
+ Proofpoint is building the next generation of AI-powered security systems to protect organizations from rapidly evolving threats. We are looking for a highly skilled AI Engineer Intern to help design and build production-grade agentic AI systems that power intelligent security workflows at scale.
+
+ This role is focused on developing and deploying autonomous agents that are reliable, composable, cost-efficient, and capable of operating in real-world, high-throughput security environments. You will work closely with security researchers, platform engineers, and product teams to turn cutting-edge agentic AI techniques into robust, automated detection and response capabilities used in production.
+
+ If you enjoy architecting multi-agent systems, optimizing for reliability and cost, orchestrating tool-using LLMs, and building observable pipelines — while solving difficult security problems — we'd love to talk to you.
+
+ This is a 12-week full-time internship opportunity for Summer 2027, based at Proofpoint’s Sunnyvale, CA office. 
+
+ What You'll Do
+ • Design, build, evaluate, and deploy autonomous AI agents and multi-agent systems for security detection and response use cases.
+• Build reliable, cost-efficient agentic pipelines optimized for latency, accuracy, operational stability, and tool-use fidelity.
+• Develop orchestration frameworks for LLM-based agents with tool use, memory, planning, and multi-step reasoning.
+• Experiment with techniques such as ReAct, chain-of-thought prompting, structured output, retrieval-augmented generation (RAG), and agentic memory architectures.
+
+ Qualifications
+ • Currently pursuing a Bachelor's degree in Computer Science or a related field.
+• Experience building AI agents through coursework, research, or a personal project.
+• Foundational knowledge of AI gained through coursework or hands-on projects.
+• Curiosity and the ability to learn new concepts quickly.
+• Interest in contributing to meaningful projects and developing new skills.
+
+ Nice to Haves 
+ • Cybersecurity-related coursework, projects, or other experience.
+• Familiarity with AI applications in security.
+ Why Proofpoint? 
+
+ At Proofpoint, we believe that an exceptional career experience includes a comprehensive compensation and benefits package. Here are just a few reasons you’ll love working with us:
+
+ • Competitive compensation
+
+• Comprehensive benefits
+
+• Career success on your terms
+
+• Flexible work environment
+
+• Annual wellness and community outreach days
+
+• Always on recognition for your contributions
+
+• Global collaboration and networking opportunities
+
+ Our Culture: 
+
+ Our culture is rooted in values that inspire belonging, empower purpose and drive success-every day, for everyone.
+ We encourage applications from individuals of all backgrounds, experiences, and perspectives. If you need accommodation during the application or interview process, please reach out to accessibility@proofpoint.com .
+
+ How to Apply 
+
+ Interested? Submit your application along with any supporting information- we can’t wait to hear from you!"
+2026-12-07 20:00,Confirmed,PNC Financial Services,"Data, Modeling, and Analytics Intern - Modeling","Tysons, VA; Pittsburgh, PA; East Brunswick, NJ",United States,Internship,Internship,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"Overview 
+
+At PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. As a Data, Modeling, and Analytics Intern within PNC's Data, Modeling, and Analytics organization, you will be based in East Brunswick, NJ, Pittsburgh, PA or Tysons, VA. 
+
+PNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals. 
+
+PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. 
+
+ Job Description 
+ As a PNC Intern, you will participate in a best-in-class internship program and jump start your career at a top U.S. bank. During this 10-week program you will work directly with PNC’s team of quantitative analysts, portfolio managers, and data scientists . You will develop the tools you need to launch a successful career and complement your education with real-world experience. 
+
+ The Data, Modeling, and Analytics (DMA ) Internship Program provides exposure to quantitative and business analytics, data science and modeling, and data‑driven decision‑making across commercial and consumer businesses. Interns work with experienced professionals who transform data into actionable insights to support portfolio management, risk management, capital decisions, and business strategy. 
+
+ Interns gain exposure to real-world business problems and apply PNC’s vast collection of analytical and modeling tools: 
+ • Generative AI (e.g. GitHub Copilot) 
+• Cloud-based platforms (e.g. AWS) 
+• Big Data systems (e.g. Apache Hadoop) 
+• Application Development (e.g. SQL, Python, R, and Tableau) 
+• Quantitative development and deployment environments 
+
+ Job Profile 
+ • Participates as an intern in the PNC summer internship program. 
+• Performs or assists with the core activities of the group by applying knowledge learned to drive business results (e.g. deal, sales, or process support, internal or external customer interaction, or supporting internal projects). Works under supervision and may have limited approval and/or exception authority. 
+• Participates in social learning within the organization (e.g. identifies and networks with business representatives and peers, participates in mentoring, job shadowing and community outreach) 
+
+ PNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:
+ • Customer Focused - Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.
+• Managing Risk - Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.
+
+ To learn more about this opportunity, please watch this video . 
+
+ Required Education and Experience : 
+
+ • Working toward a bachelor's degree , preferably STEM or business majors ( e.g. Analytics, Data Science, Mathematics, Statistics, Finance, Economics, Business ) . Other majors can be considered if there is a strong proven interest in analytics. 
+
+ • Junior status 
+
+ • Minimum GPA 3.2. 
+
+ • Experience in data analysis, preferably using SQL, Python, R, and/or Tableau. 
+
+PNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:
+
+• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.
+
+• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework. 
+
+ Qualifications 
+
+ Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.
+
+ Competencies 
+Accuracy and Attention to Detail, Analytical Thinking, Effective Communications, Flexibility and Adaptability, Information Capture, Initiative, Products and Services, Self-Directed Growth and Development 
+
+ Work Experience 
+Roles at this level are filled by recent university / college graduates with little or no professional experience, but possessing relevant skills. Includes individuals joining the organization through a Corporate development/ training program. In lieu of a degree, a comparable combination of education, job specific certification(s), and experience (including military service) may be considered. 
+
+ Education 
+No Degree 
+
+ Language Assessments 
+
+No Required or Preferred Language Assessments 
+
+ Pay Transparency 
+
+Base Salary: $18.00 – $35.00 
+
+Salaries may vary based on geographic location, market data and on individual skills, experience, and education. 
+
+ Application Window 
+
+Generally, this opening is expected to be posted for two business days from 12/07/2026, although it may be longer with business discretion. 
+
+ Disability Accommodations Statement 
+
+ If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to accommodation requests will not receive responses. Applicants may also call 877-968-7762 and say ""Workday"" for accommodation assistance. All information provided will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations. 
+
+ At PNC we foster an inclusive and accessible workplace. We provide reasonable accommodations to employment applicants and qualified individuals with a disability who need an accommodation to perform the essential functions of their positions. 
+
+ Equal Employment Opportunity (EEO) 
+
+ PNC provides equal employment opportunity to qualified persons regardless of race, color, sex, religion, national origin, age, sexual orientation, gender identity, disability, veteran status, or other categories protected by law. 
+
+ This position is subject to the requirements of Section 19 of the Federal Deposit Insurance Act (FDIA) and, for any registered role, the Secure and Fair Enforcement for Mortgage Licensing Act of 2008 (SAFE Act) and/or the Financial Industry Regulatory Authority (FINRA), which prohibit the hiring of individuals with certain criminal history. 
+
+ California Residents 
+
+ Refer to the California Consumer Privacy Act Privacy Notice to gain understanding of how PNC may use or disclose your personal information in our hiring practices."
+2026-12-07 20:00,Confirmed,OCLC,Security Engineer Intern,"Dublin, OH",United States,Internship,Internship,IT / Technical Analyst,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992,IT / Technical Analyst role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Needs review,Northrop Grumman,AI and Data Analyst Intern,"Falls Church, VA",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",pending,,
+2026-12-07 20:00,Other software,Northmarq,Junior Full Stack Engineer,"Bloomington, MN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/northmarq/jobs/5504138008,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"At Northmarq, you can be part of something special. Northmarq is a unique capital markets resource for commercial real estate investors, providing our clients access to experts in debt, equity, investment sales, loan servicing, and fund management. We offer you a career path with best-in-class training, and we foster inclusive teams committed to collaboration, mentoring, and growth. At Northmarq, we will help you unlock your potential – whether you are an industry veteran or you’re just getting started. Your new career is waiting. Start something special today. Northmarq was voted by Real Estate Forum as one of The Best Places to Work in Commercial Real Estate! 
+
+ Northmarq is hiring a Junior Full Stack Engineer in its Bloomington, MN headquarters office. In this role you will use your passion for technology to help deliver on the strategic roadmap at Northmarq. We are building upon platforms of success and are seeking creative-minded individuals who are eager to learn, grow, and thrive on innovation and collaboration. You will work alongside teams of engineers, product owners, and business analysts to solve problems, learn and enhance our software development processes, adhere to industry standards, and stay current with emerging technologies.
+
+ Northmarq does not provide immigration sponsorship for this position. Candidates must possess unrestricted authorization to work in the U.S. for any employer, without the need for sponsorship now or in the future, to be considered for this position. 
+
+ *This role supports a flexible schedule that prioritizes in ‑ office teamwork, with flexibility for remote work when appropriate. 
+
+ Position Responsibilities: 
+
+• Develop secure, reliable, maintainable, and scalable cloud-based services and client/server web applications with guidance from senior engineers.
+
+• Write automated unit tests to ensure code quality and reliability.
+
+• Revise, update, refactor, troubleshoot, and debug existing code.
+
+• Participate in code reviews, providing and receiving constructive feedback from peers.
+
+• Contribute to technical design discussions and documentation.
+
+• Collaborate with the engineering teams to design and launch improvements.
+
+• Assist in developing and maintaining APIs and data pipelines.
+
+• Stay up to date with industry terminology, concepts, and best practices, and take part in upgrades and proof-of-concepts.
+
+• Provide technical support, identify issues, and communicate resolutions to the team.
+
+• Occasionally work weekends/nights for maintenance and support activities.
+
+ Qualifications: 
+
+• Bachelor's Degree in Computer Science or equivalent education and experience in software development.
+
+• 0-2 years of experience in software development, including client/server web applications.
+
+• Exposure to both frontend and backend development, including consuming and creating APIs.
+
+• Basic knowledge of SQL queries and database interactions; exposure to Snowflake is a plus.
+
+• Familiarity with using git for version control.
+
+• Understanding of cloud platforms such as Azure, AWS, or GCP.
+
+• Nice to have: Exposure to DevOps methodologies and infrastructure as code tools.
+
+• Familiarity with Agile methodologies and work item tracking systems such as Jira or Azure DevOps.
+
+• Ability to work quickly, independently, and collaboratively in a team environment with a focus on delivering high-quality work.
+
+ Demonstrated Technical and Professional Competencies:
+
+• A curious drive with strong problem-solving abilities and attention to detail.
+
+• Disciplined, dynamic, and flexible approach to work.
+
+• Strong organizational skills with the ability to handle multiple tasks and prioritize to meet deadlines.
+
+• Self-motivated with the ability to work with minimal supervision.
+
+• Excellent interpersonal and customer management skills.
+
+• Strong oral and written communication skills.
+
+• Demonstrated work ethic and willingness to work extended hours as required.
+
+ Northmarq offers a highly competitive benefits package including: medical, dental, vision, paid time off, 401K match and an annual discretionary contribution based on business performance, paid parental leave and adoption assistance, education assistance, volunteer paid time off, charitable contribution match and so much more! 
+
+ Northmarq carefully considers multiple factors to determine compensation, including a candidate’s education, training, and experience. The salary range is $75,000.00 to $90,000.00 annually. This range is a good faith estimate and the actual compensation that is offered to a successful candidate will depend on the candidate’s skills, qualifications, and experience."
+2026-12-07 20:00,Other software,Nebo,Full Stack Engineer Intern,"Atlanta, GA",Atlanta metro,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-08,
+2026-12-07 20:00,Other software,Nebo,Entry-Level Full Stack Engineering,"Atlanta, GA",Atlanta metro,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-08,
+2026-12-07 20:00,Needs review,Nasdaq,Product Development Specialist,Philadelphia,United States,Not stated,Entry-Level,Other technical,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-07,https://job-boards.greenhouse.io/nasdaq/jobs/4537617009,"title not specific, but the work is technical: Python, SQL, data pipelines, software development, databases",requires 2 yrs experience; title does not name a data/AI/software role,saved,2026-12-08,"We’re looking for a Data Engineer to join Nasdaq’s ETF Solutions team. In this role, you’ll build and improve the data pipelines, infrastructure, and analytical tools that support quantitative research platform and help turn large, complex datasets into reliable insights. You’ll fit right in if you have a strong technical and quantitative mindset, enjoy solving complex data problems, and like working closely with researchers and analysts in a collaborative environment. What You’ll Do Build, maintain, and improve scalable data pipelines that support quantitative research and analysis. Work with large, complex financial and economic datasets, improving how data is collected, structured, validated, and accessed. Partner closely with quantitative researchers and analysts to translate research needs into practical technical solutions. Develop tools and infrastructure that make research workflows more reliable, efficient, and repeatable. Help improve data quality, automation, and processes across the Nasdaq ETF Solutions team. What You’ll Bring Bachelor’s degree in Computer Science, Computer Engineering, Mathematics , or another highly quantitative technical field. 2–5 years of experience in data engineering, quantitative technology, data infrastructure, or a similarly technical role. Strong programming skills, particularly Python and SQL , with hands-on experience working with large datasets and data pipelines. Strong understanding of data structures, databases, data processing, and building reliable data workflows. Analytical problem-solving skills and the ability to collaborate effectively with quantitative researchers and other technical partners. Come as You Are Nasdaq is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities. We are committed to fostering an inclusive workplace where diverse perspectives, experiences, and identities are valued and celebrated. We ensure that individuals with disabilities are provided with reasonable accommodation throughout the hiring process. To learn how Nasdaq collects and uses your personal data during the recruitment process, please review our Job Applicant Data Protection Notice ."
+2026-12-07 20:00,Confirmed,Meta,Embodied AI Intern - Advanced Manufacturing,"Seattle, WA",United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://www.metacareers.com/jobs/1788979895518004,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-08,
+2026-12-07 20:00,Confirmed,MassMutual Ascend,AI Engineer,"Boston, MA; Springfield, MA; NYC",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/AI-Engineer-Associate_R20724,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Confirmed,Maersk,Insights & Analytics Intern,"Santa Fe Springs, CA",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/USA-California-Santa-Fe-Springs-90670/Intern--Insights---Analytics_R203969-2,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Other software,Machina Cognita Technologies,Junior Software Engineer,"Carlsbad, CA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"About Machina Cognita Technologies
+
+Machina Cognita Technologies is an R&D-driven company advancing machine learning innovations for government, commercial, and educational applications. We work at the forefront of machine learning, tackling ambitious challenges across uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning.
+
+
+
+Junior Software Engineer
+
+We are looking for a Junior Software Engineer who is energized by complex problems and excited to push the boundaries of emerging technology.
+
+
+
+In this role, you will:
+
+ - Partner closely with Product Managers to understand client needs and translate pain points into forward-thinking solutions
+
+ - Collaborate with engineers across disciplines to design, build, and ship ideas from concept to production
+
+ - Gain end-to-end exposure across the full software development lifecycle
+
+ - Expand your technical breadth and creative freedom while growing a wide-ranging skillset
+
+
+
+If you are curious, collaborative, and want to work on cutting-edge ML problems with real impact, we’d love to meet you.
+
+
+
+This is a full-time, onsite role located in Carlsbad, CA.
+
+
+
+Who You Are
+
+ - Energized by open-ended technical challenges in early-stage product development
+
+ - Curious and excited about emerging machine learning methodologies, concepts, and tools
+
+ - Able to turn failures into learning opportunities
+
+ - Bachelor's degree in Computer Science, Engineering, or a related field
+
+ - 0–3 years of professional software development experience
+
+ - Proficient in Python, Java, or Golang
+
+ - Proficient with version control systems
+
+ - Proficient in relational databases and distributed storage systems
+
+ - Proficient in containerization technologies such as Docker or Kubernetes
+
+ - Strong communication, interpersonal, and collaboration skills
+
+
+
+We encourage you to apply even if you don’t meet 100% of these qualifications.
+We’re looking for the right people - not just the right skill set. If you have the work ethic, adaptability, and creativity to make a difference in our products and future, we’d love to hear from you.
+
+
+
+Responsibilities
+
+ - Partner with researchers and product managers to translate scientific concepts into working prototypes
+
+ - Design and implement experimental features and MVPs for ML-driven products
+
+ - Build supporting infrastructure for uncrewed autonomous systems, simulation environments, and large language model applications
+
+ - Develop backend services and APIs that enable rapid testing of new ideas
+
+ - Debug and profile complex systems to improve performance and reliability
+
+ - Contribute to internal knowledge sharing through documentation, demos, and technical write-ups
+
+ - Travel to client destinations to facilitate product delivery and provide ongoing support and optimization
+
+ - Help drive the overall corporate vision toward new cutting-edge technologies
+
+
+
+Compensation
+
+Compensation is based on a variety of factors, including but not limited to relevant experience, ability, education, certifications, specialized skills, business needs, and scope and responsibilities of the position. 
+
+
+
+Benefits
+
+ - Safe Harbor 401(k) with 4% employer match
+
+ - Health, dental, and vision insurance with 99% employer contribution towards employee premiums
+
+ - Medical and dependent care FSA
+
+ - Onsite gym
+
+ - Flexible work hours + inclusive PTO policy to support work-life balance
+
+ - Professional development reimbursement for continual learning
+
+ - Freedom to explore, create, play, and problem-solve while receiving support and guidance from senior leaders
+
+ - Every engineer, at every level, has a voice in what projects we pursue and how we accomplish our technical goals
+
+
+
+Machina Cognita Technologies does not discriminate on the basis of race, color, religion, gender, sexual orientation, marital status, disability, genetic information, age, or other non-merit factors. We recognize and appreciate the value of a diverse workforce and encourage all qualified individuals to apply."
+2026-12-07 20:00,Other software,Machina Cognita Technologies,Junior Software Engineer,"Northern Virginia, VA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"About Machina Cognita Technologies
+
+Machina Cognita Technologies is an R&D-driven company advancing machine learning innovations for government, commercial, and educational applications. We work at the forefront of machine learning, tackling ambitious challenges across uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning.
+
+
+
+Junior Software Engineer
+
+We are looking for a Junior Software Engineer who is energized by complex problems and excited to push the boundaries of emerging technology.
+
+
+
+In this role, you will:
+
+ - Partner closely with Product Managers to understand client needs and translate pain points into forward-thinking solutions
+
+ - Collaborate with engineers across disciplines to design, build, and ship ideas from concept to production
+
+ - Gain end-to-end exposure across the full software development lifecycle
+
+ - Expand your technical breadth and creative freedom while growing a wide-ranging skillset
+
+
+
+If you are curious, collaborative, and want to work on cutting-edge ML problems with real impact, we’d love to meet you.
+
+
+
+This is a full-time, onsite role located in Northern Virginia.
+
+
+
+Who You Are
+
+ - Energized by open-ended technical challenges in early-stage product development
+
+ - Curious and excited about emerging machine learning methodologies, concepts, and tools
+
+ - Able to turn failures into learning opportunities
+
+ - Bachelor's degree in Computer Science, Engineering, or a related field
+
+ - 0–3 years of professional software development experience
+
+ - Proficient in Python, Java, or Golang
+
+ - Proficient with version control systems
+
+ - Proficient in relational databases and distributed storage systems
+
+ - Proficient in containerization technologies such as Docker or Kubernetes
+
+ - Strong communication, interpersonal, and collaboration skills
+
+
+
+We encourage you to apply even if you don’t meet 100% of these qualifications.
+We’re looking for the right people - not just the right skill set. If you have the work ethic, adaptability, and creativity to make a difference in our products and future, we’d love to hear from you.
+
+
+
+Responsibilities
+
+ - Partner with researchers and product managers to translate scientific concepts into working prototypes
+
+ - Design and implement experimental features and MVPs for ML-driven products
+
+ - Build supporting infrastructure for uncrewed autonomous systems, simulation environments, and large language model applications
+
+ - Develop backend services and APIs that enable rapid testing of new ideas
+
+ - Debug and profile complex systems to improve performance and reliability
+
+ - Contribute to internal knowledge sharing through documentation, demos, and technical write-ups
+
+ - Travel to client destinations to facilitate product delivery and provide ongoing support and optimization
+
+ - Help drive the overall corporate vision toward new cutting-edge technologies
+
+
+
+Compensation
+
+Compensation is based on a variety of factors, including but not limited to relevant experience, ability, education, certifications, specialized skills, business needs, and scope and responsibilities of the position. 
+
+
+
+Benefits
+
+ - Safe Harbor 401(k) with 4% employer match
+
+ - Health, dental, and vision insurance with 99% employer contribution towards employee premiums
+
+ - Medical and dependent care FSA
+
+ - Flexible work hours + inclusive PTO policy to support work-life balance
+
+ - Professional development reimbursement for continual learning
+
+ - Freedom to explore, create, play, and problem-solve while receiving support and guidance from senior leaders
+
+ - Every engineer, at every level, has a voice in what projects we pursue and how we accomplish our technical goals
+
+
+
+Machina Cognita Technologies does not discriminate on the basis of race, color, religion, gender, sexual orientation, marital status, disability, genetic information, age, or other non-merit factors. We recognize and appreciate the value of a diverse workforce and encourage all qualified individuals to apply."
+2026-12-07 20:00,Other software,Machina Cognita Technologies,Junior Software Engineer,"Lafayette, IN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"About Machina Cognita Technologies
+
+Machina Cognita Technologies is an R&D-driven company advancing machine learning innovations for government, commercial, and educational applications. We work at the forefront of machine learning, tackling ambitious challenges across uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning.
+
+
+
+Junior Software Engineer
+
+We are looking for a Junior Software Engineer who is energized by complex problems and excited to push the boundaries of emerging technology.
+
+
+
+In this role, you will:
+
+ - Partner closely with Product Managers to understand client needs and translate pain points into forward-thinking solutions
+
+ - Collaborate with engineers across disciplines to design, build, and ship ideas from concept to production
+
+ - Gain end-to-end exposure across the full software development lifecycle
+
+ - Expand your technical breadth and creative freedom while growing a wide-ranging skillset
+
+
+
+If you are curious, collaborative, and want to work on cutting-edge ML problems with real impact, we’d love to meet you.
+
+
+
+This is a full-time, onsite role located in Lafayette, IN.
+
+
+
+Who You Are
+
+ - Energized by open-ended technical challenges in early-stage product development
+
+ - Curious and excited about emerging machine learning methodologies, concepts, and tools
+
+ - Able to turn failures into learning opportunities
+
+ - Bachelor's degree in Computer Science, Engineering, or a related field
+
+ - 0–3 years of professional software development experience
+
+ - Proficient in Python, Java, or Golang
+
+ - Proficient with version control systems
+
+ - Proficient in relational databases and distributed storage systems
+
+ - Proficient in containerization technologies such as Docker or Kubernetes
+
+ - Strong communication, interpersonal, and collaboration skills
+
+
+
+We encourage you to apply even if you don’t meet 100% of these qualifications.
+We’re looking for the right people - not just the right skill set. If you have the work ethic, adaptability, and creativity to make a difference in our products and future, we’d love to hear from you.
+
+
+
+Responsibilities
+
+ - Partner with researchers and product managers to translate scientific concepts into working prototypes
+
+ - Design and implement experimental features and MVPs for ML-driven products
+
+ - Build supporting infrastructure for uncrewed autonomous systems, simulation environments, and large language model applications
+
+ - Develop backend services and APIs that enable rapid testing of new ideas
+
+ - Debug and profile complex systems to improve performance and reliability
+
+ - Contribute to internal knowledge sharing through documentation, demos, and technical write-ups
+
+ - Travel to client destinations to facilitate product delivery and provide ongoing support and optimization
+
+ - Help drive the overall corporate vision toward new cutting-edge technologies
+
+
+
+Compensation
+
+Compensation is based on a variety of factors, including but not limited to relevant experience, ability, education, certifications, specialized skills, business needs, and scope and responsibilities of the position. 
+
+
+
+Benefits
+
+ - Safe Harbor 401(k) with 4% employer match
+
+ - Health, dental, and vision insurance with 99% employer contribution towards employee premiums
+
+ - Medical and dependent care FSA
+
+ - Flexible work hours + inclusive PTO policy to support work-life balance
+
+ - Professional development reimbursement for continual learning
+
+ - Freedom to explore, create, play, and problem-solve while receiving support and guidance from senior leaders
+
+ - Every engineer, at every level, has a voice in what projects we pursue and how we accomplish our technical goals
+
+
+
+Machina Cognita Technologies does not discriminate on the basis of race, color, religion, gender, sexual orientation, marital status, disability, genetic information, age, or other non-merit factors. We recognize and appreciate the value of a diverse workforce and encourage all qualified individuals to apply."
+2026-12-07 20:00,Confirmed,Machina Cognita Technologies,Junior Machine Learning Engineer,"Carlsbad, CA",United States,Not stated,Entry-Level,Machine Learning / AI,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d/application?embed=true,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"About Machina Cognita Technologies
+
+Machina Cognita Technologies is an R&D-driven company advancing machine learning innovations for government, commercial, and educational applications. We work at the forefront of machine learning, tackling ambitious challenges across uncrewed autonomous systems, large language models, realistic simulation environments, computer vision, and reinforcement learning.
+
+
+
+Junior Machine Learning Engineer
+
+We’re looking for a Junior Machine Learning Engineer who is energized by research problems and excited to turn exploratory ideas into working prototypes.
+
+
+
+Who You Are
+
+ - Energized by open-ended research challenges in early-stage product development
+
+ - Curious and excited about emerging machine learning methodologies, concepts, and tools
+
+ - Able to turn setbacks and failed experiments into learning opportunities
+
+ - Bachelor’s or Master’s degree in Computer Science, Engineering, Physics, or related field
+
+ - 0–3 years experience building ML prototypes or research projects
+
+ - Proficient in Python and ML frameworks such as PyTorch, TensorFlow, or JAX
+
+ - Comfortable with version control and collaborative coding workflows
+
+ - Solid foundation in statistics, linear algebra, and software engineering best practices
+
+ - Strong communication and collaboration skills for cross-functional R&D teams
+
+
+
+We encourage you to apply even if you don’t meet 100% of these qualifications.
+We are looking for the right people - not just the right skill set. If you have the work ethic, adaptability, and creativity to make a difference in our products and future, we’d love to hear from you.
+
+
+
+Responsibilities
+
+ - Build proof-of-concept prototypes and client demonstrations to win contract bids and drive new business opportunities
+
+ - Design, develop, and deploy scalable machine learning systems
+
+ - Contribute to system architecture and technical design discussions
+
+ - Build and train models for computer vision, reinforcement learning, and LLM-enabled applications
+
+ - Profile and debug models and systems for performance, reliability, and bias
+
+ - Document experiments, results, and findings for internal knowledge sharing and client reporting
+
+ - Travel to client destinations to facilitate product field testing and provide ongoing support and optimization
+
+ - Stay current with emerging ML methodologies and contribute ideas for next-generation prototypes
+
+ - Help drive the overall corporate vision toward new cutting-edge technologies
+
+
+
+Compensation
+
+Compensation is based on a variety of factors, including but not limited to relevant experience, ability, education, certifications, specialized skills, business needs, and scope and responsibilities of the position. The estimated range for this role is $90,000-$120,000.
+
+
+
+Benefits
+
+ - Safe Harbor 401(k) with 4% employer match
+
+ - Health, dental, and vision insurance with 99% employer contribution towards employee premiums
+
+ - Medical and Dependent Care FSA
+
+ - Flexible work hours + inclusive PTO policy to support work-life balance
+
+ - Onsite gym
+
+ - Professional development reimbursement for continual learning
+
+ - Freedom to explore, create, play, and problem-solve while receiving support and guidance from senior leaders
+
+ - Every engineer, at every level, has a voice in what projects we pursue and how we accomplish our technical goals
+
+
+
+Machina Cognita Technologies does not discriminate on the basis of race, color, religion, gender, sexual orientation, marital status, disability, genetic information, age, or other non-merit factors. We recognize and appreciate the value of a diverse workforce and encourage all qualified individuals to apply."
+2026-12-07 20:00,Other software,Leidos,Software Simulation Engineer,"Lynnwood, WA",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-07,https://leidos.wd5.myworkdayjobs.com/External/job/Lynnwood-WA/Software-Simulation-Engineer_R-00198623,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-07 20:00,Needs review,Leidos,AI Software Developer,"Reston, VA",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-07,https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/AI-Software-Developer_R-00198633-1,Machine Learning / AI role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-07 20:00,Confirmed,Intuitive Surgical,Computer Vision Engineer Intern,"Sunnyvale, CA",United States,Internship,Internship,Computer Vision,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-07,https://jobs.smartrecruiters.com/Intuitive/744000165830379,Computer Vision role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"It started with a simple idea: what if surgery could be less invasive and recovery less painful? Nearly 30 years later, that question still fuels everything we do at Intuitive. As a global leader in robotic-assisted surgery and minimally invasive care, our technologies—like the da Vinci surgical system and Ion—have transformed how care is delivered for millions of patients worldwide.
+ We’re a team of engineers, clinicians, and innovators united by one purpose: to make surgery smarter, safer, and more human. Every day, our work helps care teams perform with greater precision and patients recover faster, improving outcomes around the world.
+ The problems we solve demand creativity, rigor, and collaboration. The work is challenging, but deeply meaningful because every improvement we make has the potential to change a life.
+ If you’re ready to contribute to something bigger than yourself and help transform the future of healthcare, you’ll find your purpose here.
+
+Primary Function of Position 
+ The candidate will join a leading R&D team to advance research and development in cutting-edge computer vision for robotic endoscopic video technologies. The focus will be on vision foundation/diffusion models, world and scene modeling, feature detection, and multimodal and procedural video understanding, contributing to next-generation AI platforms for real-world applications.
+ We are seeking a talented individual passionate about the latest advancements in computer vision and deep learning. Expected contributions include literature research, algorithm development and implementation, and experimental evaluation on large-scale video and image datasets.
+ Essential Job Duties 
+ • Explore and experiment with state-of-the-art computer vision models, including foundation models and generative diffusion models, with applications to video understanding, multi-modal data, 3D scene understanding/representation, and visual feature extraction.
+• Prototype novel algorithms and evaluate performance using public and proprietary datasets.
+• Conduct literature surveys and summarize key findings in reports and presentations.
+
+Required Skills and Experience 
+ • Solid understanding and hands-on experience in computer vision, deep learning, and video analysis.
+• Knowledge in one or more areas: large vision-language models, generative models, world modeling, 3D vision, scene/video understanding, data-centric machine learning, or multimodal learning.
+• Proficiency in programming with Python or C++, with experience in relevant frameworks (e.g., PyTorch, OpenCV, DINO/CLIP, HuggingFace Transformers, etc.).
+• Strong research and communication skills, with the ability to summarize findings and present them clearly.
+• Passionate about pushing the boundaries of AI technologies to solve complex, real-world problems.
+• Passion for developing technologies to improve the lives of patients and physicians.
+• Self-driven, able to work independently and deliver rapid prototyping and experimentation.
+• Ability to perform fast prototyping iterations; thinking outside the box to solve practical problems.
+ University Hiring Program Eligibility Requirements: 
+ • University Enrollment: Must be currently enrolled in and returning to an accredited degree-seeking academic program in the Fall.
+• Internship Work Period: Must be available to work full-time (approximately 40 hours per week) during a 10-12 week period starting May or June. Specific start dates are shared during the recruiting process.
+ Required Education and Training 
+ • Current enrollment in a Computer Science, Robotics, Mechanical Engineering, Electrical Engineering, Biomedical Engineering or related degree-seeking program at the Doctorate level. Master's level students would also be considered based on specific relevant experience.
+
+Due to the nature of our business and the role, please note that Intuitive and/or your customer(s) may require that you show current proof of vaccination against certain diseases including COVID-19. Details can vary by role.
+ Intuitive is an Equal Opportunity Employer. We provide equal employment opportunities to all qualified applicants and employees, and prohibit discrimination and harassment of any type, without regard to race, sex, pregnancy, sexual orientation, gender identity, national origin, color, age, religion, protected veteran or disability status, genetic information or any other status protected under federal, state, or local applicable laws.
+ Mandatory Notices 
+ U.S. Export Controls Disclaimer: In accordance with the U.S. Export Administration Regulations (15 CFR §743.13(b)), some roles at Intuitive Surgical may be subject to U.S. export controls for prospective employees who are nationals from countries currently on embargo or sanctions status.
+ Certain information you provide as part of the application will be used for purposes of determining whether Intuitive Surgical will need to (i) obtain an export license from the U.S. Government on your behalf (note: the government’s licensing process can take 3 to 6+ months) or (ii) implement a Technology Control Plan (“TCP”) (note: typically adds 2 weeks to the hiring process). 
+ For any Intuitive role subject to export controls, final offers are contingent upon obtaining an approved export license and/or an executed TCP prior to the prospective employee’s start date, which may or may not be flexible, and within a timeframe that does not unreasonably impede the hiring need. If applicable, candidates will be notified and instructed on any requirements for these purposes. 
+ We will consider for employment qualified applicants with arrest and conviction records in accordance with fair chance laws.
+ Accommodation & Accessibility Notice:
+ Intuitive is committed to providing reasonable accommodations to qualified individuals with disabilities. If you require assistance or an accommodation during any part of the application or interview process, please contact People Services at HRHelpNow@intusurg.com.
+ We provide market-competitive compensation packages, inclusive of base pay (paid at an hourly rate), benefits, and a housing allowance. It would not be typical for someone to be hired at the top end of range for the role, as actual pay will be determined based on several factors, including relevant skills and experience for this internship, degree-seeking academic program (PhD, Master’s, Bachelor’s, etc), year in school, and location. The hourly rate is prorated against the intern program salaries listed and total program compensation will be based on internship duration."
+2026-12-07 20:00,Confirmed,GRVTY,AI Scientist Intern,"Cambridge, MA",United States,Internship,Internship,Machine Learning / AI,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/grvty/jobs/4538647009,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"What Impact You'll Have 
+
+ We are looking for enthusiastic AI Scientist Intern for our Human-Centered AI division. We are seeking students with an interest in learning about and a successful academic background in the following areas: software engineering, computer science, machine learning, artificial intelligence, or applied mathematics. Our interns work on real projects and cutting-edge technology. We believe strongly in promoting within, which is demonstrated by the fact that we not only have hired former interns, but that several of our senior-level staff began their careers at Charles River as interns! 
+
+ You will use a variety of technologies such as machine learning, probabilistic modeling, cybersecurity, data analytics, knowledge representation, natural language processing, computational social science, and search and optimization. During your time at Charles River, you will work in small project-oriented groups of scientists and software engineers to build working prototypes in Human-Centered AI. 
+
+ What You Need: 
+
+• U.S. Citizenship
+
+• Currently pursuing or have completed a B.S. degree in Computer Science or similar 
+
+• Proven proficiency in Python and a solid background in designing, programming, and documenting complex software systems
+
+• Demonstrated ability to rapidly learn new programming languages, technologies, and programming tools
+
+• Candidates should have demonstrated the capability to work independently as well as effectively within a team environment
+
+• Experience working for a defense customer or contractor 
+
+ Additional Skills: 
+
+• Algorithms (artificial intelligence, optimization, machine learning)
+
+• Natural language processing
+
+• Probabilistic modeling and reasoning (e.g., Bayesian networks)
+
+• Cyber security
+
+• Data analytics
+
+ Benefits:
+
+ Charles River Analytics offers an attractive benefits package that includes, but is not limited to the following:
+
+• Casual work environment
+
+• Free snacks and beverages
+
+• Eligible for medical plan enrollment or opt-out incentive
+
+• Paid sick/excused time
+
+• Free onsite parking and easily accessible by public transportation (the MBTA)
+
+ Internship Activities:
+
+ Interns at Charles River Analytics can participate in activities such as:
+
+• Intern challenge problems
+
+• Seminars
+
+• Company-wide outings
+
+ Pay Range: At GRVTY, we understand that compensation is influenced by many factors—such as geographic location, federal contract labor categories, wage rates, prior experience, skillsets, education, and certifications.
+We’re proud to offer a work environment that empowers our team to achieve a strong work-life balance. GRVTY provides competitive pay, comprehensive benefits, and meaningful opportunities for professional growth.
+Our benefits package is designed to support the well-being of our employees and their families, and includes coverage in areas such as healthcare, financial wellness, retirement planning, family assistance, continued education, and paid time off.
+
+ Massachusetts Pay Range
+ $25 — $28 USD 
+
+ Why Choose GRVTY 
+
+ The toughest national security challenges demand vision and ingenuity, not just resources. We deliver mission and technical expertise to outpace our adversaries. We’re purpose-built to tackle the most entrenched, systemic national security issues around the world.
+
+ We partner with our customers to help them overcome challenges in every corner of technology and defense—including the ones still being explored. Our growing capabilities create complementary advantages, giving on-the-ground operations the edge they need to succeed. We muster everything we have to answer every challenge presented, every day of our lives.
+
+ At GRVTY, we believe that when our employees thrive, our company thrives. That’s why we offer a comprehensive and competitive benefits package designed to support your well-being, growth, and work-life balance.
+
+ • Robust health plan including medical, dental, and vision 
+
+ • Health Savings Account with company contribution 
+
+ • Annual Paid Time Off and Paid Holidays 
+
+ • Paid Parental Leave 
+
+ • 401k with generous company match 
+
+ • Training and Development Opportunities 
+
+ • Award Programs 
+
+ • Variety of Company Sponsored Events
+
+ EEO Statement 
+
+ GRVTY, is an Equal Opportunity Employer.  All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran and will not be discriminated against on the basis of disability. 
+
+ Anyone requiring reasonable accommodations should email  recruiting@grvty.com  or call 703-544-7930 with requested details.  A member of the HR team will respond to your request within 2 business days. 
+
+ Know Your Rights: Workplace Discrimination is Illegal (eeoc.gov)   
+
+ Please review our current job openings and apply for the positions you believe may be a fit. If you are not an immediate fit, we will also keep your resume in our database for future opportunities."
+2026-12-07 20:00,Confirmed,GM Financial,Robotic Process Automation Intern,"Irving, TX",United States,Internship,Internship,AI Automation,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394,AI Automation role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-08,
+2026-12-07 20:00,Needs review,General Motors,"Software Engineer, AV Data Collection","Sunnyvale, California, United States of America",United States,Not stated,Early-Career Full-Time,Data Engineering,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-07,https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1,"Data Engineering role; skills in posting: Python, SQL, machine learning, statistics, data pipelines, Git",description has early-career wording,saved,2026-12-08,"Job Description About the Team The AV Logging and Data Recording team within GM’s Autonomous Vehicle Platform Core organization builds the embedded vehicle software that turns real-world driving into high-quality training data for autonomous driving. Our systems collect the sensor, vehicle, and scenario data that AV teams use to improve perception, prediction, planning, and other artificial intelligence capabilities. We focus on capturing the right data from the fleet, preserving privacy, maintaining data quality, and reliably moving vehicle data into the AI development pipeline. We build the software that helps autonomous vehicles learn from the real world. About the Role As a Software Engineer on the AV Data Recording team, you will help build embedded vehicle software that enables fleet-scale data collection for artificial intelligence development. Your work will support how GM autonomous vehicles capture meaningful real-world driving data, validate its quality, enforce privacy requirements, and deliver it for model training, evaluation, debugging, and continuous improvement. You will work on software running on automotive edge platforms and collaborate closely with artificial intelligence, backend, embedded platform, and system development engineering teams to turn real-world driving into high-quality data for autonomous driving development. This is an early-career / new graduate role designed for candidates who have recently completed, or will complete, their Bachelor’s, Master’s, or PhD degree before joining GM. You will be paired with experienced engineers to ramp up on AV software, embedded systems, real-time operating systems, vehicle data pipelines, and the production engineering practices required to support autonomous driving at fleet scale. What You’ll Be Doing Develop embedded vehicle software that collects high-value data for autonomous driving AI learning. Build components that capture, filter, validate, package, and offload vehicle and sensor data from the fleet. Improve data quality, privacy enforcement, reliability, observability, and performance across vehicle data collection workflows. Build embedded software that controls how high-value driving data is captured, monitored, and delivered from vehicle compute platforms. Debug complex issues across Linux and QNX-based vehicle software, real-time data recording pipelines, and backend integration points. Collaborate with AI, backend, embedded platform, and system development engineering teams to ensure collected data meets autonomous driving development needs. Deliver reliable software through clear requirements, code reviews, automated testing, CI, issue tracking, and incremental development. Learn and apply production engineering practices for performance testing, regression prevention, rollout readiness, and operational support. Basic Qualifications Bachelor’s, Master’s, or Ph.D. degree in Computer Science, Computer Engineering, Electrical Engineering, Robotics, Artificial Intelligence, Machine Learning, or a related technical field. 2+ professional software engineering experience Strong software fundamentals, including data structures, algorithms, operating systems, computer architecture, or distributed systems concepts. Solid coding ability in C++, Python, or both, demonstrated through coursework, internships, research, or substantial projects. Experience developing in a Linux environment through class projects, labs, internships, research, or personal projects. Ability to debug complex software problems, reason about system behavior, and communicate clearly in a collaborative team environment. Interest in autonomous vehicles, robotics, embedded systems, real-time operating systems, data platforms, artificial intelligence data pipelines, or high-performance software. Preferred Qualifications Experience with embedded Linux, QNX, automotive systems, robotics platforms, or edge compute devices. Exposure to C++ systems programming, IPC, messaging, networking, serialization, or data pipelines. Experience with performance-sensitive, real-time, or resource-constrained software. Familiarity with logging, telemetry, observability, data quality, or data recording systems. Experience with build and test systems such as Bazel, CMake, GitHub Actions, or similar tooling. Exposure to SQL, cloud storage, backend services, or data processing workflows. Bachelor’s, Master’s, or Ph.D. degree in Computer Science, Computer Engineering, Electrical Engineering, Robotics, Artificial Intelligence, Machine Learning, or a related technical field. 2+ professional software engineering experience Compensation: The compensation information is a good faith estimate only. It is based on what a successful applicant might be paid in accordance with applicable state laws. The compensation may not be representative for positions located outside of New York, Colorado, California, or Washington. The salary range for this role : is $123,200 to $189,100. The actual base salary a successful candidate will be offered within this range will vary based on factors relevant to the position. Bonus Potential: An incentive pay program offers payouts based on company performance, job level, and individual performance. &#xa;&#xa;&#xa;&#xa;This role is categorized as hybrid. This means the selected candidate is expected to report to a specific location at least 3 times a week {or other frequency dictated by their manager}.&#xa;&#xa;Relocation benefits are available for candidates who qualify under company policy.&#xa;&#xa; About GM Our vision is a world with Zero Crashes, Zero Emissions and Zero Congestion and we embrace the responsibility to lead the change that will make our world better, safer and more equitable for all. Why Join Us We believe we all must make a choice every day – individually and collectively – to drive meaningful change through our words, our deeds and our culture. Every day, we want every employee to feel they belong to one General Motors team. Benefits Overview From day one, we're looking out for your well-being–at work and at home–so you can focus on realizing your ambitions. Learn how GM supports a rewarding career that rewards you personally by visiting Total Rewards resources . Non-Discrimination and Equal Employment Opportunities (U.S.) General Motors is committed to being a workplace that is not only free of unlawful discrimination, but one that genuinely fosters inclusion and belonging. We strongly believe that providing an inclusive workplace creates an environment in which our employees can thrive and develop better products for our customers. All employment decisions are made on a non-discriminatory basis without regard to sex, race, color, national origin, citizenship status, religion, age, disability, pregnancy or maternity status, sexual orientation, gender identity, status as a veteran or protected veteran, or any other similarly protected status in accordance with federal, state and local laws. We encourage interested candidates to review the key responsibilities and qualifications for each role and apply for any positions that match their skills and capabilities. Applicants in the recruitment process may be required, where applicable, to successfully complete a role-related assessment(s) and/or a pre-employment screening prior to beginning employment. To learn more, visit How we Hire . Accommodations General Motors offers opportunities to all job seekers including individuals with disabilities. If you need a reasonable accommodation to assist with your job search or application for employment, email us or call us at 1-800-865-7580. In your email, please include a description of the specific accommodation you are requesting as well as the job title and requisition number of the position for which you are applying."
+2026-12-07 20:00,Confirmed,G2,AI Engineering Intern,"Chicago, IL",United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537/application?embed=true,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-08,"About G2 - The Company
+
+
+G2 is the world's largest and most trusted software marketplace. When you join G2, you’re joining the industry’s leading team that helps businesses reach their peak potential by powering decisions and strategies with trusted insights from real software users.
+
+
+
+Now, we have joined forces with Capterra https://www.capterra.com/, SoftwareAdvice https://www.softwareadvice.com/, and GetApp https://www.getapp.com/ to create the largest source of online data and software insights to fuel intelligent buying in the age of AI. With 200M+ combined annual visitors and 6M verified reviews, we are now the centralized place to enable software buyers to make better and faster decisions with confidence.
+
+
+
+And we are just getting started! We are setting out to transform the global B2B software industry and become the most trusted data foundation for buyers and sellers of software for the age of AI.
+
+
+
+Does that sound exciting to you? Come join us as we try to reach our next PEAK!
+
+
+
+About G2 - Our People
+
+
+
+At G2, everything we are and what we do is grounded in our  PEAK values— (Performance + Entrepreneurship + Authenticity + Kindness. Working at G2 means you are part of a value-driven, growing global community that climbs PEAKs together. We cheer for each other’s successes, learn from our mistakes, and support and lean on one another during challenging times. With ambition and entrepreneurial spirit we push each other to take on challenging work, which will help us all to grow and learn.
+
+
+
+You will be part of a global, diverse team of smart, dedicated, and kind individuals - each with unique talents, aspirations, and life experiences. At the heart of our community and culture are our people-led ERGs, which celebrate and highlight the diverse identities of our global team. As an organization, we are intentional about our DEI https://company.g2.com/dei and philanthropic work (like our G2 Gives https://company.g2.com/gives program) because it encourages us all to be better people.
+
+
+
+
+ABOUT THE ROLE
+
+
+
+Schedule: Ongoing, year-round, part-time, 15–20 hours per week.
+
+Target start: January 2027
+
+As an AI Engineering Intern, you'll build working AI software, not just presentations or prompt ideas. You will report directly to Tim Handorf and turn promising G2 AI opportunities into small, testable prototypes, evaluate what works, and document recommendations grounded in evidence. This is a hands-on engineering internship with scoped projects, technical feedback, and collaboration with relevant engineering and product partners. No people-management responsibilities.
+
+In this role, you will:
+
+ - Build and iterate on small applications and services using LLM APIs, Python and/or TypeScript, with working code in version control.
+
+ - Connect approved APIs and datasets to prototypes, using structured outputs, retrieval or tool use where the problem calls for them.
+
+ - Create repeatable evaluation datasets and scripts to measure task quality, failure modes, latency and API cost.
+
+ - Debug unreliable model behavior and software failures; add tests, input validation, logging and sensible error handling.
+
+ - Compare approaches against a clear baseline and explain whether an experiment should advance, change or stop.
+
+ - Demo working software regularly to Tim, incorporate feedback and leave clear setup instructions and technical handoffs.
+
+ - Use approved data and tools, protect secrets and customer information, and flag privacy, security or safety risks before expanding access or deploying.
+
+Minimum qualifications:
+
+ - Ability to write and debug working software in Python or JavaScript/TypeScript, demonstrated through coursework, personal projects, open-source contributions or equivalent experience.
+
+ - Comfort with APIs, JSON, Git and basic software testing.
+
+ - Experience building at least one small AI/LLM application or a comparable technical project, with the ability to explain your own implementation and tradeoffs.
+
+ - Ability to learn unfamiliar tools, break an ambiguous problem into manageable experiments and communicate results clearly.
+
+ - Availability for an ongoing 15–20-hour weekly schedule.
+
+What can help your application stand out:
+
+ - A runnable project, repository or demo showing more than a chatbot wrapper.
+
+ - Experience with LLM evaluation, retrieval, agents/tool calling or structured outputs.
+
+ - Experience with SQL, simple web interfaces or deploying small applications.
+
+ - Evidence of testing assumptions, measuring failures and improving an implementation.
+
+ - Chicago-area availability. Formal degree requirements are not proposed; relevant coursework or equivalent practical learning is welcome.
+
+
+
+Our Commitment to Inclusivity and Diversity
+
+
+
+At G2, we are committed to creating an inclusive and diverse environment where people of every background can thrive and feel welcome. We consider applicants without regard to race, color, creed, religion, national origin, genetic information, gender identity or expression, sexual orientation, pregnancy, age, or marital, veteran, or physical or mental disability status. Learn more about our commitments here https://culture.g2.com/commitments. 
+
+
+
+--
+
+
+For job applicants in California, the United Kingdom, and the European Union, please review this applicant privacy notice https://legal.g2.com/applicant-privacy-notice before applying to this job.
+
+
+
+How We Use AI Technology in Our Hiring Process
+G2 incorporates AI-powered technology to enhance our candidate evaluation process. These tools may assist with initial application screening, skills assessment analysis, and identifying candidates whose qualifications align with specific role requirements. While AI technology supports our recruitment workflow, all final hiring decisions remain under human oversight and judgment.
+
+
+Your Choice Matters: If you would prefer that your application be reviewed without AI assistance, you can opt out by entering your email address in the email entry field at the bottom of the Automated Processing Legal Notice. Choosing to opt out will not disadvantage your application in any way—we will ensure your materials receive a thorough manual review by our hiring team.
+For additional details about how we handle your information throughout the application process, please review G2's Applicant Privacy Notice https://legal.g2.com/applicant-privacy-notice."
+2026-12-07 20:00,Other software,Firefly Aerospace,Software Engineering Intern,"Cedar Park, TX",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-07 20:00,Other software,Everfox,Software Engineer 1,"Richardson, TX",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-07 20:00,Confirmed,Deluxe,Associate Data Engineer,"Atlanta, GA",Atlanta metro,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://deluxe.wd5.myworkdayjobs.com/en-US/USA_CAN/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Confirmed,Cooper Standard,AI & Digital Tools Intern - Fluids Product Development,"Northville, MI",United States,Internship,Internship,Machine Learning / AI,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Needs review,Cloudflare,"Security Research Analyst, WAF Managed Rules",Hybrid [US? unverified],United States,Not stated,Level not stated,Research,Not stated,Not stated,Included — No Sponsorship (does not offer visa sponsorship); Needs review — work-authorization wording: U.S. person / export control,2026-12-07,https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916,"Research role; skills in posting: Python, SQL, machine learning, statistics, data analysis, data visualization","relevant role, experience level not stated",saved,2026-12-08,"About Us At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world’s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine’s Top Company Cultures list and ranked among the World’s Most Innovative Companies by Fast Company. At Cloudflare, we’re not looking for people who wait for a polished roadmap; we’re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a ""normalized"" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you’re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you’ll fit right in. Available Locations United States: Austin, TX; San Francisco, CA; New York City United Kingdom: London Portugal: Lisbon About the Team Our team researches web application attacks and turns that research into protections in Cloudflare’s Web Application Firewall (WAF). We build and maintain managed rules that help protect millions of Internet properties from known vulnerabilities, emerging exploits, and new attack techniques. We work at the intersection of vulnerability research, large-scale traffic analysis, and detection engineering. Using threat intelligence and telemetry from Cloudflare’s global network, we identify exploitation patterns, develop mitigations, and measure how well they work against real traffic. We partner with Engineering, Product, and customer-facing teams to improve coverage while minimizing false positives and disruption to legitimate applications. Who You Are You have hands-on experience in web application security, vulnerability research, or detection engineering, including writing and improving WAF rules, exploit signatures, or comparable detection logic. You understand HTTP/HTTPS, how web applications and proxies process requests, and common vulnerability classes such as SQL injection, cross-site scripting, remote code execution, SSRF, and insecure deserialization. You can analyze a vulnerability advisory or proof of concept, reproduce the exploit in a controlled environment, and identify the request characteristics that distinguish exploitation from legitimate traffic. You use SQL to investigate large datasets and a language such as Python, Go, or Rust to build research tools, automate analysis, and validate detections. You make evidence-based tradeoffs between detection coverage, false positives, and performance. You are comfortable investigating ambiguous reports and following issues through to resolution. You work effectively with engineers, product partners, and customer-facing teams, and communicate technical findings clearly to both technical and non-technical audiences. You use AI fluently in research and coding workflows and have the judgment to know where it accelerates the work and where its outputs need independent validation. You are curious about how attackers exploit web applications and bypass defenses. You do not need to know our exact stack, but you should be eager to go deep in the domain. What You'll Do We are looking for a Security Research Analyst to research web application threats and develop the managed rules that protect Cloudflare customers. You will turn public CVEs, threat intelligence, customer reports, and internal telemetry into tested, effective mitigations. Your work will span the detection lifecycle: understanding an exploit, designing a rule, validating it against malicious and legitimate requests, and measuring its behavior in production. You will collaborate with engineering and research partners to close coverage gaps and continuously improve the quality of our WAF protections. Key responsibilities: Research vulnerabilities and exploitation. Analyze public CVEs, proof-of-concept exploits, and observed attacks to understand root causes, exploit chains, and opportunities for WAF mitigation. Develop and maintain managed rules. Design, test, and deploy WAF managed rules and exploit signatures, keeping protections effective as applications, exploits, and attacker techniques evolve. Investigate false positives and missed attacks. Analyze customer reports and request telemetry, reproduce issues, and refine detections to improve protection without unnecessarily blocking legitimate traffic. Validate coverage and resistance to bypasses. Use targeted penetration testing, exploit variants, and adversarial testing to identify detection gaps and evaluate proposed mitigations. Automate research and validation. Build tools and reproducible test cases that accelerate exploit analysis, rule validation, regression testing, and traffic analysis. Measure detection quality. Use SQL, dashboards, and production data to assess rule efficacy, track attack trends, and guide improvements to coverage, false-positive rates, and performance. Collaborate across teams. Partner with Engineering, Product, and other detection teams to deliver reliable protections and resolve recurring customer problems at their roots. Share actionable research. Document findings, explain mitigation decisions, and contribute to internal research reports and public-facing blogs on vulnerabilities and Internet-wide attack trends. Additional Experience We Value Experience developing WAF rules or contributing to open-source WAF projects, such as ModSecurity or the OWASP Core Rule Set. Experience finding WAF bypasses, analyzing request parsing and encoding differences, or researching novel exploitation techniques. Experience with large-scale security analytics, advanced SQL, columnar databases such as ClickHouse, and visualization tools such as Grafana. Experience building automated exploit-reproduction environments, detection test suites, or CI pipelines for security rules. Familiarity with Linux/UNIX systems, TCP/IP networking, reverse proxies, and the performance constraints of inspecting production traffic. Published security research, conference presentations, open-source security tools, or demonstrated work through bug bounty programs or CTFs. Experience partnering with data science or machine learning teams to combine rule-based detections with other security signals. Compensation Compensation may be adjusted depending on work location. For San Francisco based hires: Estimated annual salary of 157,000 - 216,000 USD For New York City based hires: Estimated annual salary of 150,000 - 206,000 USD For Lisbon based hires: Estimated annual salary of 54,000 - 75,000 EUR Equity This role is eligible to participate in Cloudflare’s equity plan. Benefits Cloudflare offers a complete package of benefits and programs to support you and your family.&nbsp; Our benefits programs can help you pay health care expenses, support caregiving, build capital for the future and make life a little easier and fun!&nbsp; The below is a description of our benefits for employees in the United States, and benefits may vary for employees based outside the U.S. Health &amp; Welfare Benefits Medical/Rx Insurance Dental Insurance Vision Insurance Flexible Spending Accounts Commuter Spending Accounts Fertility &amp; Family Forming Benefits On-demand mental health support and Employee Assistance Program Global Travel Medical Insurance Financial Benefits Short and Long Term Disability Insurance Life &amp; Accident Insurance 401(k) Retirement Savings Plan Employee Stock Participation Plan Time Off Flexible paid time off covering vacation and sick leave Leave programs, including parental, pregnancy health, medical, and bereavement leave &nbsp; What Makes Cloudflare Special? We’re not just a highly ambitious, large-scale technology company. We’re a highly ambitious, large-scale technology company with a soul. Fundamental to our mission to help build a better Internet is protecting the free and open Internet. Project Galileo : Since 2014, we've equipped more than 2,400 journalism and civil society organizations in 111 countries with powerful tools to defend themselves against attacks that would otherwise censor their work, technology already used by Cloudflare’s enterprise customers--at no cost. Athenian Project : In 2017, we created the Athenian Project to ensure that state and local governments have the highest level of protection and reliability for free, so that their constituents have access to election information and voter registration. Since the project, we've provided services to more than 425 local government election websites in 33 states. 1.1.1.1 : We released 1.1.1.1 to help fix the foundation of the Internet by building a faster, more secure and privacy-centric public DNS resolver. This is available publicly for everyone to use - it is the first consumer-focused service Cloudflare has ever released. Here’s the deal - we don’t store client IP addresses never, ever. We will continue to abide by our privacy commitment and ensure that no user data is sold to advertisers or used to target consumers. Sound like something you’d like to be a part of? We’d love to hear from you! Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&nbsp; More details about this will be available at that stage of the interview process. This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations. Please note that any offer of employment may be conditioned on your authorization to receive software or technology controlled under these U.S. export laws without sponsorship for an export license. Cloudflare is proud to be an equal opportunity employer. &nbsp;We are committed to providing equal employment opportunity for all people and place great value in both diversity and inclusiveness. &nbsp;All qualified applicants will be considered for employment without regard to their, or any other person's, perceived or actual race, color, religion, sex, gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship, age, physical or mental disability, medical condition, family care status, or any other basis protected by law. We are an AA/Veterans/Disabled Employer. Cloudflare provides reasonable accommodations to qualified individuals with disabilities. &nbsp;Please tell us if you require a reasonable accommodation to apply for a job. Examples of reasonable accommodations include, but are not limited to, changing the application process, providing documents in an alternate format, using a sign language interpreter, or using specialized equipment. &nbsp;If you require a reasonable accommodation to apply for a job, please contact us via e-mail at hr@cloudflare.com or via mail at 101 Townsend St. San Francisco, CA 94107."
+2026-12-07 20:00,Confirmed,Centene,Context Data Analyst 1,Pennsylvania; Iowa; California; Texas; Florida; South Carolina; Georgia; Arizona; Tennessee; Colorado; NYC; Massachusetts; North Carolina; Missouri; Ohio; Indiana; Michigan; Illinois,Georgia,Not stated,Entry-Level,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Context-Data-Analyst-I---Wisdom-AI_1679085-1,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Other software,Built Technologies,Software Engineer 1 - Internal Tooling,"Nashville, TN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://job-boards.greenhouse.io/getbuilt/jobs/4761399005,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-08,"Built's Mission: Connect and simplify doing business in real estate. 
+
+Built is the AI-powered platform transforming the way real estate is financed, developed, and managed. Purpose-built for real estate and construction, Built began by fixing construction draw management for lenders and has grown into a comprehensive operating system addressing some of the industry’s most complex challenges. Today, Built is a partner to more than 350 lenders, over 80,000 borrowers and owners, and thousands of contractors, powering 86,000 active projects valued at more than $300 billion. Learn more at getbuilt.com . 
+__________________________
+
+ Software Engineer, Internal Tooling 
+
+ This position is in Nashville, TN, with an expectation that you will primarily work from our Nashville office. 
+
+ The Real Story: We're hiring a hungry engineer fresh out of school who wants to move the needle from day one. This is a solo role building the operational nervous system for our implementation team - the automations, workflows, and tools that let 20+ people move 10x faster.
+
+ You'll own outcomes that directly impact our Time-to-Value and revenue. You'll work in ambiguity, ship fast, and learn the construction finance business while you build. This is not a junior support role. You're the only person writing code here. You move.
+
+ What You'll Actually Do 
+
+• Build internal tools and automations using AI and agentic frameworks (Claude, LLMs, MCP servers) on top of Built's bapps infrastructure
+
+• Ship fast and iterate—if it works and people use it, it's good. If it doesn't, kill it and build the next thing
+
+• Work from real operational pain points (your team will tell you exactly what's broken)
+
+• Own the full stack: design, build, deploy, measure, iterate based on what actually gets used
+
+• Learn the real estate finance domain by shipping solutions, not by reading docs
+
+• Partner with product and engineering to understand our architecture and use it
+
+ What Success Looks Like 
+
+• Your code directly reduces manual hours on the implementation team (and you'll measure it)
+
+• You ship your first tool within your first 30 days
+
+• You get comfortable shipping and iterating quickly with real feedback
+
+• People on your team actually use the things you build - adoption matters
+
+• You grow from ""new grad"" to ""engineer who owns critical internal systems"" in 12-18 months
+
+ Required 
+
+• Recent Computer Science graduate or software engineer with up to ~1 year of experience (including internships, co-ops, or substantial academic projects). 
+
+• 0–2 years of professional or serious personal project experience (bootcamp counts; passion projects count)
+
+• Ability to write clean code in any modern language (you'll pick up our stack)
+
+• Comfort with ambiguity and ownership - you'll get a problem statement, not a spec
+
+• Genuine curiosity about the business - why we're automating this, what it enables downstream
+
+• Speed and shipping bias over perfection
+
+ Preferred 
+
+• Hands-on with AI/LLM tools or agentic frameworks (even a personal project)
+
+• Experience with APIs and integrations
+
+• Ability to identify inefficiencies and solve them independently
+
+ Tech Stack You'll Use 
+ TypeScript, Next.js, React, PostgreSQL, and AWS IAC. You don't need to know all of these coming in - you'll learn them. The bapps team (senior engineers building core infrastructure) will do code review and coaching, so you're not completely solo technically. You ship, they validate and help you level up.
+
+ What This Is Really For Our implementation needs have grown 3x faster than we can hire. Instead of hiring 5 more ops people, we're building tools to eliminate the work. You're the person who makes that possible. You're not supporting a team. You're unlocking a team.
+
+ This role is the fastest path to 3+ years of experience in 18 months. You'll learn the codebase, the business, how to ship in a fast-growing startup, and how to measure impact—all while working solo with real autonomy.
+
+ Built’s salary range for this position is $85,000 - $115,000 USD per year. The pay range is designed to accommodate upward mobility in the role, therefore it encompasses the full span of proficiency levels for this role and we believe that the midpoint of the range is competitive in the market. Salary is just one component of Built's total compensation package for employees. Your total rewards package at Built will include equity, top-notch medical, dental and vision coverage, an unlimited PTO policy, and other benefits.
+ __________________________
+
+ Travel Requirement: Employees who are not based in the Nashville area are required to travel to our Nashville office at least twice per year for company gatherings, such as Connect Week. Additional travel to Nashville may be required based on your role and business needs.
+
+ Perks: 
+
+• The rare opportunity to radically disrupt a $1.5T industry 
+
+• Competitive benefits including: uncapped vacation [US ONLY], medical, dental & vision insurance 
+
+• Robust compensation package, including equity in the form of stock options 
+
+• Learning Grant program to support ongoing professional development 
+
+• 401k with match and expedited vesting [US ONLY] 
+
+ Built brings together passionate people who are driven in a variety of disciplines, each bringing their unique perspective to everything they do. We’re committed to building a safe, inclusive workplace where every employee can succeed, and we recruit, hire, and promote fairly - without bias based on race, color, religion, sex, sexual orientation, gender identity, national origin, age, marital status, veteran status, disability, genetic information, or any other characteristic protected by law.
+
+ Built is committed to providing reasonable accommodations for qualified individuals with disabilities. If you need assistance or an accommodation during the application process, please share with your Talent Partner or email careers@getbuilt.com .
+
+ Greenhouse Data Disclosure: When you apply to a job on this site, the personal data contained in your application will be collected by Built. Your personal data will be processed for the purposes of managing Built’s recruitment related activities, which include setting up and conducting interviews and tests for applicants, evaluating and assessing the results thereto, communicating with you regarding your application (including via text message),and as is otherwise needed in the recruitment and hiring processes. Your personal data will be shared with Greenhouse Software, Inc., a cloud services provider located in the United States of America and engaged by Built to help manage its recruitment and hiring process on Built’s behalf. Your personal data will also be shared with Grayscale Labs, Inc., a cloud services provider located in the United States of America and engaged by Built Technologies to facilitate candidate communications, including text messaging.Your personal data will be retained by Built as long as Built determines it is necessary to evaluate your application for current or future employment. You have the right to request access to your personal data, to request that your personal data be rectified or erased, and to request that processing of your personal data be restricted. You also have the right to data portability. 
+
+ Built Privacy Policy 
+
+ By providing your phone number, you consent to receive text messages from Built related to your application. Message and data rates may apply. You may opt out at any time by replying STOP. 
+
+ If you would like to contact Built to ask questions surrounding processing of your personal data or to make a request, you can send an email to privacy@getbuilt.com . California residents: Please note that Built does not sell your personal data. For details on how your data is shared with our service providers, please see our Privacy Policy ."
+2026-12-07 20:00,Confirmed,Bristol Myers Squibb,Deep Learning & Foundation Models for Drug Discovery Intern,"Cambridge, MA",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-07,https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Needs review,Booz Allen Hamilton,AV Systems Engineer,"California, MD",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-07,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/California-MD/AV-Systems-Engineer_R0254856-1,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-07 20:00,Confirmed,Bank of Montreal,Data Analyst New Grad,"Chicago, IL",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Confirmed,Bank of Montreal,Data Analyst New Grad,"Chicago, IL",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Data-Analyst--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260033083-1,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Confirmed,Bank of America,Analyst/Associate - ABS Research Associate,New York,United States,Full time,Entry-Level,Research,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-07,https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/New-York/Analyst-Associate---ABS-Research-Associate_26044974-2,"Research role; skills in posting: Python, SQL, statistics, data analysis, databases",,saved,2026-12-08,"Job Description: At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering for our clients, teammates, communities and shareholders every day. Being a Great Place to Work and providing a culture of caring is core to how we drive Responsible Growth. We are intentional about fostering an inclusive workplace where every teammate has the opportunity to succeed, build a career and contribute to our shared success. This includes attracting and developing exceptional talent, recognizing and rewarding performance, and supporting our teammates’ physical, emotional, and financial wellness through affordable, competitive and flexible benefits. We value the unique perspectives individuals bring from all backgrounds and career paths - whether shaped by military service, community college education, or a wide range of work and life experiences. These journeys foster resilience, leadership and innovation, strengthening our workforce and positively impact the communities we serve. Bank of America is committed to an in-office culture that supports collaboration, engagement, and career development. Our approach includes clear in-office expectations, while providing an appropriate level of flexibility based on role-specific responsibilities and business needs. At Bank of America, you can build a successful career with opportunities to learn, grow, and make an impact. Join us! Job Description: ABS Research Associate Overview We are seeking an ABS Research Associate to join BofA’s highly ranked Securitized Products Research team. The role offers the opportunity to contribute to a group known for analytical depth, rigorous credit work, and strong engagement with institutional investors and internal partners across sales, trading, and banking. The associate will gain hands‑on experience with ABS data, market trends, deal performance, and sector commentary across auto, credit card, consumer loan, student loan, equipment, and esoteric ABS subsectors. Key Responsibilities Sector & Market Research Leverage AI to automate routine analytical work while focusing on understanding how AI diffusion is reshaping the economy and translating those structural changes into implications for ABS sectors and financing. Conduct detailed research across consumer and commercial ABS sectors, analyzing credit performance, deal structures, collateral attributes, macro drivers, and issuer behavior. A successful candidate will need to develop complete understanding of rating agency rating methodologies, including surveillance and ongoing vulnerabilities to ratings. Identify emerging themes, risks, and opportunities that shape sector‑ and deal‑level views. Contribute to weekly, monthly, and quarterly ABS research publications. Track monthly remittance data, borrower performance, new‑issuance activity, and secondary‑market spread movements. Quantitative & Data Analytics Use SQL, Excel, Python, or similar tools to analyze collateral trends, cash‑flow behavior, credit enhancement, and relative‑value metrics. Perform scenario analyses and stress tests to assess deal sensitivity in varying market environments. Maintain and enhance internal databases, models, and analytical frameworks Client & Internal Engagement Participate in client discussions to communicate sector views and respond to inquiries on data, analytics, and market developments. Build strong working relationships across research, trading, sales, risk, and banking teams to support cross‑functional information flow. Prepare presentation and marketing materials for senior team members and client meetings Qualifications Bachelor’s degree required; a master’s degree or other advanced degree is preferred; backgrounds in Economics, Finance, Statistics, Math, Computer Science, or Engineering preferred. Strong analytical and quantitative skills, with experience in SQL, Python, Excel, or similar data‑processing tools. Excellent written and verbal communication skills, with the ability to clearly articulate complex topics. Exceptional attention to detail and a strong commitment to quality control. Ability to manage multiple priorities and meet deadlines in a fast‑paced, market‑driven environment. Self‑starter with a collaborative mindset; adaptable and eager to learn from evolving market dynamics. Shift: 1st shift (United States of America) Hours Per Week: 40 Pay Transparency details US - NY - New York - ONE BRYANT PARK - BANK OF AMERICA TOWER (NY1100) Pay and benefits information Pay range $110,000.00 - $175,000.00 annualized salary, offers to be determined based on experience, education and skill set. Discretionary incentive eligible This role is eligible to participate in the annual discretionary plan. Employees are eligible for an annual discretionary award based on their overall individual performance results and behaviors, the performance and contributions of their line of business and/or group; and the overall success of the Company. Benefits This role is currently benefits eligible. We provide industry-leading benefits, access to paid time off, resources and support to our employees so they can make a genuine impact and contribute to the sustainable growth of our business and the communities we serve."
+2026-12-07 20:00,Confirmed,AstraZeneca,Research and Development Graduate Programme - R&D - Data Sciences & AI,"Cambridge, MA",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Confirmed,Ascension,Data Quality Analyst,"Wichita, KS",United States,Not stated,New Graduate,Analytics,Not stated,"Bachelor's, Associate's",Not stated in the list entry - check the posting,2026-12-07,https://jobs.ascension.org/us/en/job/34021,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-08,
+2026-12-07 20:00,Confirmed,Armstrong World Industries,Junior Data Analyst,"Lancaster, PA",United States,Not stated,Entry-Level,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://jobs.armstrong.com/job/Lancaster-Junior-Data-Analyst-Job-PA-17603/1456600300/?ats=successfactors,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-08,
+2026-12-07 20:00,Other software,Apple,Home Energy Software Engineer,"Cupertino, CA",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-07,https://jobs.apple.com/en-us/details/200693245,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,not available,2026-12-08,
+2026-12-07 20:00,Needs review,Anthropic,"Research Engineer, Visual Safety","New York City, NY; San Francisco, CA; Seattle, WA",United States,Not stated,Level not stated,Research,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-07,https://job-boards.greenhouse.io/anthropic/jobs/5503602008,"Research role; skills in posting: machine learning, computer vision, LLMs","relevant role, experience level not stated",saved,2026-12-08,"About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role We're looking for a research engineer who believes that the safeguards protecting what Claude sees and creates should be as robust as those protecting what it reads and writes. You'll own the end-to-end process of making Claude's visual capabilities safe to deploy, achieving defense-in-depth by building evals, training models, and improving classifiers while partnering with Safeguards, Alignment, Pretraining, RL, Policy, and Product teams. What you'll do: Red-team our models and safeguards with image-based attacks, including jailbreaks, prompt injections, and adversarial perturbations, and turn what you find into training data and evals Build RL environments and training data that make Claude robust to visual prompt injection and misuse, without over-refusing or regressing on capabilities Train and evaluate multimodal classifiers and probes that detect harmful visual inputs and outputs, and improve the filters that keep harmful or poisoned images out of training data Partner with Safeguards, Alignment, Pretraining, RL, and Product teams to ensure our defenses keep pace with Claude’s capabilities You may be a good fit if you: Have 7+ years of ML, computer vision, and software engineering experience through industry, academia, or other projects Have experience with reinforcement learning, classifier training, or training data curation for vision-language models Are familiar with the architecture, training, and operation of large vision-language models Are comfortable working cross-functionally and iterating quickly on launch timelines Are results-oriented, with a bias towards flexibility and impact Care about the societal impacts of your work Strong candidates may also have experience with: Adversarial machine learning, including adversarial examples, transfer and black-box attacks, or data poisoning Red-teaming, jailbreak, or prompt injection research on LLMs, vision language models, or agents Trust and safety, content moderation, or abuse detection systems for images or video Designing evals or benchmarks for LLMs or vision language models Large-scale pretraining, SL, and RL on language models Interpretability or probing of model representations Representative projects: Building RL environments that train Claude to ignore instructions embedded in screenshots, documents, and charts Building an automated red-teaming pipeline that discovers new image-based attacks, then running experiments to evaluate our defenses Training and calibrating classifiers to detect violating visual content The annual compensation range for this role is listed below.&nbsp; For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $500,000 &mdash; $850,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study:&nbsp; A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: &nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team. Your safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp; anthropic.com/careers &nbsp;directly for confirmed position openings. How we're different We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills. The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences. Come work with us! Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: &nbsp;Learn about&nbsp; our policy for using AI in our application process."
+2026-12-07 20:00,Other software,Ally Financial,Technology Intern - Software Engineering,"Detroit, MI; Charlotte, NC",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-07,https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-07 20:00,Needs review,AeroVironment,Data Analytics and Generative AI Intern,"Simi Valley, CA",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",pending,,
+2026-12-07 20:00,Needs review,AeroVironment,Data Analytics and GenAI Intern,"Albuquerque, NM",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-07,https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",pending,,
+2026-12-07 20:00,Confirmed,Adobe,Research Scientist New Grad,"San Jose, CA",United States,Not stated,New Graduate,Research,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-07,https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587,Research role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-07 20:00,Confirmed,Adobe,2027 University Graduate - Research Scientist/Engineerr,Seattle,United States,Not stated,New Graduate,Research,Not stated,Not stated,Not stated (unverified),2026-12-07,https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582,Research role; skills in posting: none listed,,pending,,
 2026-12-07 17:00,Needs review,Zoox,Software Engineer - Perception Metrics Platform,"Foster City, CA",United States,Not stated,Level not stated,Computer Vision,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-07,https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452,"Computer Vision role; skills in posting: Python, SQL, machine learning, Spark, data pipelines, cloud","relevant role, experience level not stated",saved,2026-12-07,"We're looking for a full stack engineer with a strong backend focus to grow the platform Zoox uses to measure how well our perception system performs. Perception is the ""eyes and ears"" of the Zoox robot. It turns raw sensor data into an understanding of the agents and environment the vehicle has to navigate safely.
 In this role, you will work closely with data engineers, data scientists, and software engineers to build a scalable and high-performance platform that enables perception engineers to efficiently evaluate their models across petabytes of multimodal data. You will be responsible for guiding the design of our metrics platform and managing a suite of APIs and frontends that power our platform, ensuring that they follow best practices and increase the efficiency, safety, and accuracy of not only Perception, but Zoox’s autonomous driving stack as a whole. 
  Build backend services, APIs, data pipelines and frontends using technologies such as Python, React, gRPC, Postgres, Redis, Kafka, Kubernetes and AWS, so perception and ML engineers can generate insights into how their models perform. Monitor and optimize metric computation and query performance for scalability, reliability and low latency, supporting the development of mission-critical autonomous driving technology. Collaborate with ML engineers, data scientists and perception teams to understand their requirements and design a scalable, efficient metrics platform that abstracts away complexity so perception engineers can build their own metrics. Integrate the metrics platform into the organization's CI/CD pipeline, to ensure that metrics are tracked and analyzed throughout the development lifecycle. Develop frameworks and processes for the metrics lifecycle, including: designing metrics, efficiently implementing metric calculations, comparison and traceability of metrics over time, visualization of metrics and insight. Bachelor's or Master's in Computer Science, Engineering or a related field, or equivalent experience, plus 3+ years of professional software engineering. Strong backend Python, including building APIs and services (e.g. FastAPI, gRPC). Experience designing data-intensive applications that process, query and visualize data at scale. Comfortable working across the stack, including building web UIs with modern frameworks (e.g. React, Vue). Excellent communication and collaboration skills in a cross-functional team. Experience with model evaluation or metrics frameworks for autonomous driving or ML. Experience with large-scale data processing (e.g. Spark, Databricks). Experience building tools for experimentation, such as A/B comparison or tracking performance over time."
