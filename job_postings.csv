@@ -1,4 +1,479 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-09 14:00,Confirmed,USAA,Information Security Engineer (Intermediate) – Identity Governance & Administration (SailPoint),"San Antonio Home Office I; Charlotte, NC - CENTS; Plano Legacy",United States,Full time,Entry-Level,IT / Technical Analyst,2+ yrs required,Bachelor's accepted,Included — No Sponsorship (does not offer visa sponsorship),2026-12-09,https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Information-Security-Engineer--Intermediate----Identity-Governance---Administration--SailPoint-_R0122117,"IT / Technical Analyst role; skills in posting: Python, machine learning, LLMs, generative AI, data warehouse, software development",,saved,2026-12-09,"Why USAA? At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek to be the #1 choice for the military community and their families. Embrace a fulfilling career at USAA, where our core values – honesty, integrity, loyalty and service – define how we treat each other and our members. Be part of what truly makes us special and impactful. We are proud to support active-duty military spouses. USAA roles may offer remote or hybrid flexibility for active-duty military spouses consistent with applicable policy and business needs. The Opportunity As an Intermediate Information Security Engineer supporting Identity Governance and Administration (IGA), you will help engineer, configure, test, and support identity governance and administration (IGA) capabilities, with a focus on SailPoint Identity Security Cloud (ISC). Working within established engineering standards, you will contribute to identity lifecycle processes, access request and provisioning workflows, application integrations, and production troubleshooting. You will collaborate with IAM, application, and security partners to strengthen least-privilege access, automate controls, and improve the reliability of access services. We offer a flexible work environment that requires an individual to be in the office 4 days per week. This position can be based in one of the following locations: San Antonio TX, Plano TX or Charlotte NC. Relocation assistance is not available for this position. What you'll do: Responsible for ensuring that security requirements are adequately addressed in all aspects of a solution/application enablement and sustainment lifecycle. Design, develop, code, integrate, and test complex cross functional technical solutions with a focus on security, often collaborating with Engineers or Architects within the team/department. Developing comprehension of Site Reliability Engineering practices in their domain. Monitors and troubleshoots systems, tools, and vendor integrations. Supports continuous research, analysis, and troubleshooting to identify, resolve, and report on security issues. Collaborates with Security Analysts, IT and Business Partners to tune, harden, and enhance Security solutions and technologies to keep up with the latest trends and threats. Ensures risks associated with business activities are effectively identified, measured, monitored, and controlled in accordance with risk and compliance policies and procedures. What you have: Bachelor's degree; OR 4 years of relevant education and/or experience. 2 years of related experience in Security Engineering and/or Information Technology with a security focus to include demonstrated experience leading company-wide technology projects or initiatives. 1 year of experience delivering technology solutions in all phases of a solution development lifecycle. Working experience with modern programming/scripting languages and frameworks. Developing experience implementing security engineering activities utilizing modern DevSecOps practices. Developing experience with platform engineering concepts on security best practices in infrastructure/policy as code, security architecture design patterns, security vendor integrations, and CI/CD pipelines with built in application security controls. Familiarity with cloud and emergent technologies such as: Public Cloud, Containerization, Security Data Lakes, ML/LLMs, GenAI, etc. What sets you apart: Foundational hands-on experience with SailPoint Identity Security Cloud (ISC) or a comparable IGA platform, including identities, access profiles, roles, and lifecycle events. Exposure to identity provisioning and deprovisioning, access request workflows, application onboarding, and integration troubleshooting. Working knowledge of REST APIs, JSON, and scripting (such as PowerShell or Python), with an interest in automation and secure IAM engineering practices. US military experience gained through military service or gained as a military spouse / domestic partner. Compensation range: The salary range for this position is: $85,040 - $162,550 . USAA does not provide visa sponsorship for this role. Please do not apply for this role if at any time (now or in the future) you will need immigration support (i.e., H-1B, TN, STEM OPT Training Plans, etc.). Compensation: USAA has an effective process for assessing market data and establishing ranges to ensure we remain competitive. You are paid within the salary range based on your experience and market data of the position. The actual salary for this role may vary by location. Employees may be eligible for pay incentives based on overall corporate and individual performance and at the discretion of the USAA Board of Directors. The above description reflects the details considered necessary to describe the principal functions of the job and should not be construed as a detailed description of all the work requirements that may be performed in the job. Benefits: At USAA our employees enjoy best-in-class benefits to support their physical, financial, and emotional wellness. These benefits include comprehensive medical, dental and vision plans, 401(k), pension, life insurance, parental benefits, adoption assistance, paid time off program with paid holidays plus 16 paid volunteer hours, and various wellness programs. Additionally, our career path planning and continuing education assists employees with their professional goals. For more details on our outstanding benefits, visit our benefits page on USAAjobs.com. USAA may use artificial intelligence (AI) and other technology-enabled tools to support certain aspects of the recruitment process, including application screening, candidate assessment, candidate job matching, and recruiter workflows. These tools are intended to enhance efficiency, consistency, and the candidate experience throughout the hiring process. AI-generated outputs, assessments, and recommendations may be used as part of the recruitment and hiring process and may inform employment-related decisions. While AI may help inform these decisions, people remain actively involved throughout the hiring process and are ultimately responsible for employment decisions. USAA is committed to equal opportunity in employment, the responsible use of AI, and compliance with applicable laws. USAA's Privacy terms govern USAA's collection and use of your personal information. USAA also uses a service provider to support this hiring experience. To learn more about how that service provider processes personal information, please review the Eightfold Privacy Notice . Information provided on your resume may be shared with authorized USAA personnel, as appropriate, to support recruitment and employment-related activities. Applications for this position are accepted on an ongoing basis, this posting will remain open until the position is filled. Thus, interested candidates are encouraged to apply the same day they view this posting. USAA is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran."
+2026-12-09 14:00,Needs review,SpaceX,Security Analyst (Vulnerability Management),"Starbase, TX",United States,Regular,Entry-Level,IT / Technical Analyst,2+ yrs required,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-12-09,https://boards.greenhouse.io/spacex/jobs/8973360002?gh_jid=8973360002,"IT / Technical Analyst role; skills in posting: Python, cloud, Linux",requires 2 yrs experience; work-authorization wording needs review,saved,2026-12-09,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SECURITY ANALYST (VULNERABILITY MANAGEMENT) SpaceX is looking for a Security Analyst (Vulnerability Management) with experience in vulnerability scanning, triage, and remediation tracking across applications, infrastructure, and cloud environments. You will identify, validate, and prioritize vulnerabilities, triage Bugcrowd reports, and work with engineering teams to remediate findings. RESPONSIBILITIES: Identify, validate, and prioritize vulnerabilities across applications, infrastructure, and cloud environments. Triage and validate Bugcrowd reports, coordinate with researchers, and work with internal teams on remediation and disclosure. Monitor emerging vulnerabilities and threat intelligence, and send timely alerts with mitigation options to affected teams. Review vulnerability scanning coverage and work with asset owners to close coverage gaps. Track findings through remediation with engineering teams and verify that each fix closes the issue. Escalate critical or time-sensitive issues promptly with practical mitigation options. Partner with detection and response, compliance, application security, and infrastructure teams to keep efforts consistent. Document findings, produce vulnerability metrics, and provide regular risk summaries to leadership. BASIC QUALIFICATIONS: Bachelor's degree in cybersecurity, computer science, engineering, information technology, or other STEM discipline; OR 2+ years of professional experience in information security and high school diploma or equivalency certificate in lieu of a degree. Experience with vulnerability scanning or assessment tools. Knowledge of operating system and networking fundamentals for Linux, Windows, or macOS environments. PREFERRED SKILLS AND EXPERIENCE: Experience identifying, assessing, and remediating vulnerabilities in applications, infrastructure, or cloud environments. Experience triaging reports from bug bounty platforms such as Bugcrowd or HackerOne. Experience working directly with engineering teams to close findings. Knowledge of risk scoring such as CVSS and risk-based vulnerability prioritization. Experience with threat intelligence or emerging vulnerability alerting workflows. Understanding of networking fundamentals such as TCP/IP, DNS, HTTP/S, and firewalls, and how they relate to vulnerability exposure. Experience with asset discovery or inventory processes. Knowledge of cloud environments such as AWS, Azure, or GCP and their native security and vulnerability features. Experience with configuration management or patching processes. Experience with a scripting language such as Python, Bash, or PowerShell to automate analysis and reporting. Ability to translate technical findings into business impact and concrete remediation steps. Relevant certifications such as GSEC, OSCP, or equivalent. ADDITIONAL REQUIREMENTS: Must be willing to work extended hours and/or weekends as needed. Must be willing to travel as needed, including to SpaceX launch sites at Cape Canaveral, FL and Vandenberg, CA. This role requires you to be onsite. Hybrid or remote work will not be considered. Ability to pass Air Force background check for Cape Canaveral and Vandenberg. Must have a valid driver's license. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;"
+2026-12-09 14:00,Confirmed,PrizePicks,Data Scientist - Revenue Analytics,"Atlanta, GA preferred, Remote; Remote",Atlanta metro,Not stated,Entry-Level,Data Science,2+ yrs required,Bachelor's accepted,Included — No Sponsorship (does not offer visa sponsorship),2026-12-09,https://prizepicks.com/position?gh_jid=8226840003,"Data Science role; skills in posting: statistics, data analysis, JavaScript/TypeScript",,saved,2026-12-09,"At PrizePicks, we are the fastest-growing sports company in North America, as recognized by Inc. 5000. As the leading platform for Daily Fantasy Sports, we cover a diverse range of sports leagues, including the NFL, NBA, and Esports titles like League of Legends and Counter-Strike. Our team of over 550 employees thrives in an inclusive culture that values individuals from diverse backgrounds, regardless of their level of sports fandom. Ready to reimagine the DFS industry together?&nbsp; &nbsp; We are looking for a technically rigorous, intellectually curious Data Scientist to join our Revenue Analytics team. In this role, you will build and maintain the models and analyses behind customer value and customer health, including LTV, segmentation, and retention, and help evaluate and automate the promotion and messaging decisions that depend on them. You are the right fit if you have a solid foundation in applied statistics and modeling, enjoy working close to the business, and thrive when working on complex, white space problems. What you’ll do: Build, validate, and maintain LTV, customer valuation, and behavioral models Develop and refresh customer segmentation to support a holistic view of customer value and cohort health Analyze retention and engagement trends, and surface the drivers of churn, reactivation, and recency and frequency patterns Support the design and analysis of experiments and holdout tests that measure the incremental impact of promotions, messaging, and lifecycle programs Help automate scoring, segment refresh, and reporting so insights reach CRM and lifecycle teams reliably and on time Partner with Marketing, Finance, and Product stakeholders to answer customer economics questions, and effectively communicate the results Contribute to team standards through clean, documented code, peer review, and knowledge sharing What you have: 2+ years of experience in data science or quantitative analytics, ideally with exposure to customer analytics, retention, CRM, or revenue analytics Experience building and validating predictive or statistical models (for example regression, classification, clustering, or churn models) Familiarity with LTV, cohort, or RFM-style analysis Experience with experiment design and A/B testing, including results interpretation Experience working in app-based, DTC, or subscription environments strongly preferred; daily fantasy sports or online gaming industry background a plus Exceptional communication skills, strong business judgment, and a collaborative, solution-oriented mindset Tool proficiency across the data science tech stack Bachelor's degree in Business, Analytics, Statistics, Econometrics, Information Systems, Computer Science, or a related field. Advanced degree preferred &nbsp; Where you’ll live: While we prefer candidates based in Atlanta, we are open to qualified applicants from anywhere in the U.S. and are willing to consider remote candidates. #LI-Remote&nbsp; Working at PrizePicks: The typical salary range for this position is $120,000 to $140,000. At PrizePicks, we consider your role, level, and where you'll be working when determining our salary ranges. The compensation info you see on our job postings gives you an idea of the starting pay range for the position. Your actual pay within that range will depend on your specific work location, as well as your skills, experience, and education. Your recruiter will be happy to chat more about the specific pay range for your location and how we arrived at it during the hiring process.&nbsp; This application period will remain open for 30 days. We’re committed to finding the best candidate, so this date may be adjusted, and any changes will be reflected in this posting. Date Posted:&nbsp; 12/7/2026 &nbsp; Benefits you’ll receive: In addition to your great compensation package, full-time employees will be eligible for the following perks:&nbsp; Company-subsidized medical, dental, &amp; vision plans&nbsp; 401(k) plan with company match Annual bonus Flexible PTO to encourage a healthy work/life balance (2 weeks STRONGLY encouraged!) Generous paid leave programs, including 16-week paid parental leave and disability benefits Workplace flexibility and modern work schedules focused on getting the job done, not hours clocked Company-wide in-person events and team outings Lifestyle enhancement program Company equipment provided (Windows &amp; Mac options) Annual performance reviews with opportunities for growth and career development You must be authorized to work for any employer in the U.S.&nbsp; We are unable to sponsor or take over sponsorship of an employment Visa at this time.&nbsp; PrizePicks is an Equal Opportunity Employer.&nbsp; All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status."
+2026-12-09 14:00,Confirmed,Persona AI,Perception Engineer Intern,"Houston, TX; Pensacola, FL",United States,Internship,Internship,Computer Vision,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-09,https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true,Computer Vision role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-09,"[https://app.ashbyhq.com/api/images/user-content/aa49b1e1-7c30-48a6-95a0-274e978c150a/7ae64923-0843-4950-94ff-1cc0225719ff/image.png]
+
+Job Title: Intern, Perception Engineer
+
+Department: Robot Software
+
+Employment Type: Internship
+
+FLSA Status: Non-Exempt
+
+Location: Houston, TX or Pensacola, FL
+
+Travel: None
+
+ 
+
+
+WHO WE ARE
+
+Persona is building humanoid robots for the most demanding environments in heavy industry — shipyards, steel mills, fabrication facilities, and offshore platforms — performing welding, grinding, maintenance, inspection, and material-handling work that is dangerous, physically demanding, and increasingly difficult to staff.
+
+We are backed by leading strategic and financial investors and engaged with global industrial leaders across Korea, Japan, the United States, and Singapore. Korea is the center of gravity for our early commercial strategy, anchored by relationships with the world’s leading shipbuilders and steelmakers. Our work spans both the robot platform itself and the systems, partners, and playbooks required to deploy it at scale.
+
+
+WHY JOIN PERSONA?
+
+ - We offer competitive compensation, 100% employer covered medical benefits for most healthcare plans, paid sick leave, and a one-week, company-wide paid winter break.
+
+ - You’ll shape technology that’s redefining the possibilities of robotics and human interaction.
+
+ - Work alongside passionate teammates who value creativity, and continuous learning.
+
+
+ABOUT THE ROLE
+
+As a Perception Engineering Intern, you'll join Persona's Perception team and help our humanoid robots see and understand the industrial environments they work in, from the cameras and depth sensors on the robot to the algorithms that turn that data into something the robot can act on.
+
+This is a hands-on internship. You'll work closely with senior engineers, test your work on real sensors and robots, and get mentorship and regular feedback along the way.
+
+If you want to see your computer vision and robotics coursework and research running on a humanoid robot, this internship is for you.
+
+
+WHAT YOU WILL BE DOING
+
+ - Help bring up, calibrate, and characterize cameras, depth sensors, and IMUs on the robot.
+
+ - Contribute to perception algorithms such as object detection, segmentation, pose estimation, and 3D reconstruction from camera and depth data.
+
+ - Help build and test sensor data pipelines on NVIDIA Jetson, with attention to latency and time synchronization across sensors.
+
+ - Support calibration and validation tooling, including intrinsics/extrinsics and automated bench tests.
+
+ - Run tests in simulation and on real hardware, and help analyze the results.
+
+ - Work with the manipulation, locomotion, and autonomy teams on what the perception stack needs to deliver.
+
+
+WHAT WE ARE LOOKING FOR:
+
+ - Currently pursuing a BS, MS, or PhD in Computer Science, Robotics, Electrical Engineering, or a related field.
+
+ - Coursework, lab research, or project experience in computer vision, 3D perception, or sensor processing.
+
+ - Programming proficiency in C++ and/or Python.
+
+ - Familiarity with tools such as OpenCV, PyTorch, ROS, or point cloud libraries through coursework or projects.
+
+ - A strong desire to learn quickly and contribute in a fast-paced startup environment.
+
+
+BONUS SKILLS:
+
+ - Experience with camera or depth sensor bring-up, calibration, or drivers.
+
+ - Exposure to NVIDIA Jetson, CUDA, or GPU-accelerated pipelines.
+
+ - Experience with sensor fusion or time synchronization across sensors.
+
+ - Published research related to perception or computer vision.
+
+
+OUR INTERNSHIP PROGRAM
+
+At Persona, our internship program gives you direct, hands-on experience building cutting-edge humanoid robotics alongside industry experts. We offer full-time term opportunities across three upcoming cohorts:
+
+ - Spring 2027: January – May
+
+ - Summer 2027: May – August
+
+ - Fall 2027: August – December
+
+As an intern, you’ll be paired 1:1 with a senior engineer mentor to accelerate your growth and guide your technical contributions. You will bond with your cohort through intern group lunches, gain cross-functional perspective during company-wide learning lunches, and unwind with fun team activities throughout the term. Whether you're working on advanced motion planning or real-world system testing, you'll tackle meaningful engineering challenges while immersing yourself in our collaborative startup culture.
+
+Persona is an Equal Opportunity Employer.
+
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, age, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law."
+2026-12-09 14:00,Confirmed,Persona AI,Data Collection Engineer Intern,"Houston, TX",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-09,https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-09,"[https://app.ashbyhq.com/api/images/user-content/aa49b1e1-7c30-48a6-95a0-274e978c150a/7ae64923-0843-4950-94ff-1cc0225719ff/image.png]
+
+Job Title: Intern, Data Collection Engineer
+
+Department: Robot Intelligence
+
+Employment Type: Internship
+
+FLSA Status: Non-Exempt
+
+Location: Houston, TX
+
+Travel: None
+
+ 
+
+
+WHO WE ARE
+
+Persona is building humanoid robots for the most demanding environments in heavy industry — shipyards, steel mills, fabrication facilities, and offshore platforms — performing welding, grinding, maintenance, inspection, and material-handling work that is dangerous, physically demanding, and increasingly difficult to staff.
+
+We are backed by leading strategic and financial investors and engaged with global industrial leaders across Korea, Japan, the United States, and Singapore. Korea is the center of gravity for our early commercial strategy, anchored by relationships with the world’s leading shipbuilders and steelmakers. Our work spans both the robot platform itself and the systems, partners, and playbooks required to deploy it at scale.
+
+
+WHY JOIN PERSONA?
+
+ - We offer competitive compensation, 100% employer covered medical benefits for most healthcare plans, paid sick leave, and a one-week, company-wide paid winter break.
+
+ - You’ll shape technology that’s redefining the possibilities of robotics and human interaction.
+
+ - Work alongside passionate teammates who value creativity, and continuous learning.
+
+
+ABOUT THE ROLE
+
+Building the next generation of humanoid robots takes an unprecedented volume of high-quality, multimodal data. We're moving beyond basic teleoperation to leverage massive datasets of in-the-wild egocentric video combined with dense sensor streams (IMU, haptics, kinematics, and high-fidelity force profiles).
+
+As a Data Collection Engineering Intern, you'll work directly alongside our data and robotics engineering teams to support the infrastructure that feeds our foundation models. You'll get hands-on experience with real multimodal data challenges, from sensor stream processing and video pipeline optimization to force analysis and kinematic retargeting. You'll own real work and ship real code.
+
+
+WHAT YOU WILL BE DOING
+
+ - Rebuild and extend pipelines that ingest and synchronously process egocentric video alongside rich sensor streams (IMU, force-torque, tactile, proprioception).
+
+ - Own post-processing algorithms for force analysis and hidden state inference, including contact force estimation, occlusion handling, and inverse kinematics gap-filling.
+
+ - Bridge kinematic retargeting work that translates human hand tracking into humanoid end-effector coordinates.
+
+ - Optimize and test data augmentation strategies (spatial, temporal, synthetic viewpoints, sensor noise injection).
+
+ - Tie together work across our Hardware Teleoperation team to help align human-robot play-data across modalities.
+
+
+WHAT WE ARE LOOKING FOR:
+
+ - Currently pursuing a BS, MS, or PhD in Computer Science, Data Engineering, Machine Learning, Robotics, or a related field.
+
+ - Solid Python skills and exposure to PyTorch, particularly around data loading or multimodal datasets.
+
+ - Coursework or project experience with computer vision, time-series data, or sensor processing.
+
+ - Genuine curiosity and a strong desire to learn quickly in a fast-paced startup environment.
+
+
+BONUS SKILLS:
+
+ - Familiarity with video processing tools (OpenCV, FFmpeg) or pose estimation frameworks (MediaPipe).
+
+ - Awareness of imitation learning, VLA architectures, or human-to-robot transfer concepts.
+
+ - Experience with NVIDIA's robotics stack (Isaac, Cosmos, GR00T).
+
+ - Exposure to distributed computing (Ray, Spark) or simulation environments (Omniverse, MuJoCo).
+
+ - Project work involving synthetic data generation or tactile/spatial data representations.
+
+
+OUR INTERNSHIP PROGRAM
+
+At Persona, our internship program gives you direct, hands-on experience building cutting-edge humanoid robotics alongside industry experts. We offer full-time term opportunities across three upcoming cohorts:
+
+ - Spring 2027: January – May
+
+ - Summer 2027: May – August
+
+ - Fall 2027: August – December
+
+As an intern, you’ll be paired 1:1 with a senior engineer mentor to accelerate your growth and guide your technical contributions. You will bond with your cohort through intern group lunches, gain cross-functional perspective during company-wide learning lunches, and unwind with fun team activities throughout the term. Whether you're working on advanced motion planning or real-world system testing, you'll tackle meaningful engineering challenges while immersing yourself in our collaborative startup culture.
+
+Persona is an Equal Opportunity Employer.
+
+All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, age, disability, veteran status, or any other characteristic protected by applicable federal, state, or local law."
+2026-12-09 14:00,Needs review,Notion,"Data Scientist, Growth Marketing","San Francisco, California",United States,FullTime,Level not stated,Data Science,Not stated,Not stated,Not stated (unverified),2026-12-09,https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4,"Data Science role; skills in posting: Python, SQL, agentic AI, data analysis, data visualization","relevant role, experience level not stated",saved,2026-12-09,"WHO WE ARE
+
+Notion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.
+
+
+
+Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work.
+
+
+
+
+ABOUT US:
+
+We're on a mission to make it possible for every person, team, and company to be able to tailor their software to solve any problem and take on any challenge. Computers may be our most powerful tools, but most of us can't build or modify the software we use on them every day. At Notion, we want to change this with focus, design, and craft.
+
+We've been working on this together since 2016, and have customers like Pixar, Mitsubishi, Figma, Plaid, Match Group, and thousands more on this journey with us. Today, we're growing fast and excited for new teammates to join us who are the best at what they do. We're passionate about building a company as diverse and creative as the millions of people Notion reaches worldwide.
+
+This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. 
+
+
+
+
+ABOUT THE ROLE:
+
+You will be a key business partner to our Growth Marketing team. Your work will be instrumental in setting what our data strategy looks like as we design and implement a best-in-class Go-to-Market motion. There will be significant variation from one day to the next, but whether you’re identifying opportunities to optimize performance across our growth and marketing funnels or architecting marketing measurement frameworks, you'll absolutely be having impact on the direction of the business.
+
+
+
+
+WHAT YOU'LL ACHIEVE:
+
+ - You will partner with Marketing and Growth leads, driving forward data science and analytics work in their functional areas
+
+ - You will transform complex data into compelling insights, synthesizing them into crisp narratives for senior leadership that drive measurable business change and impact on roadmaps (Insights are useful. Impact is even better!)
+
+ - You will build trusted, reusable datasets, dashboards, and AI agents that teams rely on to monitor marketing and growth metrics, assess funnel health, track campaign performance, and investigate anomalies and trends.
+
+ - You will model and analyze the end-to-end user lifecycle to identify where users experience value, where they drop off, and which behaviors best predict long-term engagement, expansion, and monetization. You will help resolve friction points and guide users throughout the lifecycle, from first impression to sales-assisted customer.
+
+ - You will own and refine how Growth Marketing measures the return on its programs, including marketing incremental analysis, LTV, CAC, and payback. You will connect marketing activity to pipeline, revenue, and product usage, and make budget and channel recommendations.
+   
+
+
+SKILLS YOU'LL NEED TO BRING:
+
+ - You've spent meaningful time as data scientist partnering with Marketing and Growth teams. You have experience with marketing analytics, including lead funnels and attribution
+
+ - You have expertise in SQL, and least one scripting language (Python or R)
+
+ - You bring strong product sense and business judgment, including the ability to frame the right question and take a position with incomplete information
+
+ - You can effectively communicate data insights and transform them into stories that drive business impact
+
+ - You have strong communication and collaboration skills while working in cross-functional environments
+
+ - You are comfortable transforming raw data to build your own data sets if they don't exist yet
+
+ - You have a bias for using the right tools to get a job done with maximum efficiency. You have experience making tradeoffs between speed and accuracy
+
+
+NICE TO HAVES:
+
+ - Experience partnering with related functions like Finance, Revenue Operations, Sales, and Customer Success
+
+ - Background at a high-growth B2B SaaS startup, working on product-led growth or product-led sales
+
+ - Familiarity with our product (being a current Notion user would be great!)
+
+We hire talented and passionate people from a variety of backgrounds because we want our global employee base to represent the wide diversity of our customers. If you’re excited about a role but your past experience doesn’t align perfectly with every bullet point listed in the job description, we still encourage you to apply. If you’re a builder at heart, share our company values, and enthusiastic about making software toolmaking ubiquitous, we want to hear from you.
+
+Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.
+
+Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco or New York City, the estimated base salary range for this role is $170,000 - $230,000 per year.
+
+#LI-Onsite
+
+
+
+
+By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy https://notion.notion.site/Notion-Global-Recruiting-Privacy-Policy-fc3eb4e829354a26a2bb6fd5e289b550?pvs=74 and NYLL 144 https://notion.notion.site/Ashby-AI-Bias-Audit-2b0efdeead05803bbbfae159ec86c528.
+
+
+
+#LI-Onsite
+
+
+
+
+A NOTE ON AI
+
+You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on.
+
+
+
+
+EQUAL OPPORTUNITY & ACCOMMODATIONS
+
+We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know.
+
+
+
+Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know."
+2026-12-09 14:00,Needs review,Northrop Grumman,Orbital Analyst Level 3/4 - Systems Engineer - Colorado Springs,United States-Colorado-Colorado Springs,United States,Full time,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-09,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/Orbital-Analyst-Level-3-4---Systems-Engineer---Colorado-Springs_R10263505,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-09,"RELOCATION ASSISTANCE: Relocation assistance may be available 
+
+CLEARANCE REQUIRED FOR START: Yes 
+
+CLEARANCE TYPE: Top Secret 
+
+TRAVEL: Yes, 10% of the Time Description 
+
+At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. 
+
+ Expand your horizons, advance your career, and contribute to a secure future for generations. Northrop Grumman’s Space Sector invites you to bring your pioneering spirit to our collaborative teams. As a Orbital Analyst – Level 3 or Level 4 located in Colorado Springs, CO, you’ll be a linchpin in missions of paramount importance, defining the art of the possible from day one. This position is 100% onsite and cannot accommodate telecommute work.
+
+ This position will work a 9/80 schedule and require occasional shift work including swing or night shift, and/or 12-hr shifts
+
+ Job responsibilities include, but are not limited to, the following:
+ • Supports on-orbit RPO operations through planning, execution and debrief phases
+• Provides Space Operations expertise to ensure spacecraft/payload and ground system health, status, anomaly troubleshooting, and resolution
+• Creates initial and post maneuver orbit determination
+• Executes Kalman Filter monitoring/analysis and manipulation
+• Development and improvement of operations procedures or processes
+• Development and improvement of operational scripts, including unit testing and system testing
+• Investigation and diagnosis of unexpected system signatures
+• Supporting the coordination and execution of system maintenance tasks and coordinating across multiple contractor organizations including customer and external system partners to diligently accomplish all tasks
+• Perform demonstrations and conduct briefings explaining how to utilize mission systems to accomplish task-based objectives
+• Performing quantitative risk analysis
+• Develops RPO tactics, techniques and procedures 
+• Performs Space Domain Awareness (SDA) planning and analysis
+• Providing 24x7on-call support rendezvous and proximity operations (RPO) missions and the resolution of system issues and anomalies.
+• Other duties as assigned
+
+ If this job description reads like it was written specifically for you, consider joining our team!
+
+ This position is contingent upon the candidate obtaining final clearances and program access(es) within a reasonable period of time as determined by the company.
+
+ This position can be filled at either a Level 3 or Level 4.
+
+ Basic Qualifications for Level 3: 
+ • Bachelor’s degree with 5 years of professional experience – OR – Master’s degree with 3 years of professional experience – OR – PhD with 1 year of professional experience. 
+• Requires an active U.S. Government DoD Top-Secret security clearance at time of application, current and within scope, with the ability to obtain and maintain SCI approval/access
+• Technical background in orbital mechanics/astrodynamics
+• Knowledge and experience in satellite operations engineering disciplines to include attitude control, power management, thermal control, propulsion, command and data handling, flight and ground software, and anomaly determination and resolution
+• Ability to conduct a range of modeling, simulation and analysis in orbital maneuvers, orbit estimation
+• Expertise in the following technical disciplines: orbital propagation and perturbations, orbit estimation, orbital maneuvers, modeling and simulation and analysis
+• Familiar with a variety of astrodynamics tools (FreeFlyer, System Tool Kit (STK), NASA General Mission Analysis Tool (GMAT), Orbit Determination Toolbox (ODTBX))
+• Experience with developing and presenting briefing slides to senior leaders and executive level personnel
+• Ability and willingness to work odd and/or extended hours covering a 24/7 period and rotating shifts
+• Be able to make decisions under high pressure environments and maintain composure in stressful situations
+• Ability to troubleshoot and correct problems in a dynamic environment
+
+ Basic Qualifications for Level 4: 
+ • Bachelor’s degree with 8 years of professional experience – OR – Master’s degree with 6 years of professional experience – OR – PhD with 4 years of professional experience. 
+• Requires an active U.S. Government DoD Top-Secret security clearance at time of application, current and within scope, with the ability to obtain and maintain SCI approval/access
+• Technical background in orbital mechanics/astrodynamics
+• Knowledge and experience in satellite operations engineering disciplines to include attitude control, power management, thermal control, propulsion, command and data handling, flight and ground software, and anomaly determination and resolution
+• Ability to conduct a range of modeling, simulation and analysis in orbital maneuvers, orbit estimation
+• Expertise in the following technical disciplines: orbital propagation and perturbations, orbit estimation, orbital maneuvers, modeling and simulation and analysis
+• Familiar with a variety of astrodynamics tools (FreeFlyer, System Tool Kit (STK), NASA General Mission Analysis Tool (GMAT), Orbit Determination Toolbox (ODTBX))
+• Experience with developing and presenting briefing slides to senior leaders and executive level personnel
+• Ability and willingness to work odd and/or extended hours covering a 24/7 period and rotating shifts
+• Be able to make decisions under high pressure environments and maintain composure in stressful situations
+• Ability to troubleshoot and correct problems in a dynamic environment
+
+ Preferred Qualifications: 
+ • Ability to develop and maintain operational procedures, products, and training materials
+• Previous experience with troubleshooting, anomaly resolution and performing analysis on operational systems
+• Support mission simulation, scripting, and verification activities.
+• Proficiency with one or more of the following programming languages/tools: MATLAB, Python, SIMULINK, Fortran, Java, C/ C++
+• Have an extensive comprehension of different astrodynamics coordinate frames such as ECI and RIC
+• Experience with optimization techniques and their application to trajectory optimization and/or multi-objective optimization
+• Prior aerospace-related work experience for a U.S Government Agency or Contractor
+• Background/fundamental understand of performing statistical analysis
+
+ Curious about all the exciting developments with the Northrop Grumman Space Sector? Click the link below: 
+ https://www.northropgrumman.com/space 
+
+ Working at Northrop Grumman is more than just a paycheck. We offer a comprehensive Total Rewards and benefits package designed to help you thrive at work and in life. For more information on our Total Rewards package, please visit our Total Rewards site.
+
+ Northrop Grumman Total Rewards 
+
+Primary Level Salary Range: $103,600.00 - $155,400.00 
+
+Secondary Level Salary Range: $129,300.00 - $193,900.00 
+
+The above salary range represents a general guideline; however, Northrop Grumman considers a number of factors when determining base salary offers such as the scope and responsibilities of the position and the candidate's experience, education, skills and current market conditions. 
+
+Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results. Employees in Vice President or Director positions may be eligible for Long Term Incentives. In addition, Northrop Grumman provides a variety of benefits including health insurance coverage, life and disability insurance, savings plan, Company paid holidays and paid time off (PTO) for vacation and/or personal business. 
+
+The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. 
+
+Northrop Grumman is an Equal Opportunity Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO and pay transparency statement, please visit http://www.northropgrumman.com/EEO. U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
+2026-12-09 14:00,Confirmed,Nasdaq,Business Analyst Intern - 2027 Summer Internship,Atlanta,Atlanta metro,Internship,Internship,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-09,https://job-boards.greenhouse.io/nasdaq/jobs/4536640009,"Analytics role; skills in posting: Python, SQL, machine learning, agentic AI, data visualization, Spark",,saved,2026-12-09,"Nasdaq’s Internship Program is a 10-week summer experience designed to give students real exposure to how global markets and technology come together. Our interns work on meaningful projects alongside Nasdaq teams, gaining hands-on skills that make an impact on the business. We believe the best way to learn is by doing — that’s why you’ll be paired with a mentor, connected with senior leaders, and included in professional development sessions. You’ll also join a diverse global intern community, sharing experiences and building networks that last beyond the program. Our goal is to provide a supportive, engaging, and fun environment where your work feels valued and your growth comes first. Check out our Nasdaq Internship Program page to learn more and hear directly from past interns about their journeys. At Nasdaq, you’ll have the chance to start your career in an environment where learning, teamwork, and innovation come first. We are seeking a highly motivated and analytically driven&nbsp; Business Analyst Intern to join our Capital Access Platform eVestment Client team for the summer. This is an exceptional opportunity for a student to gain hands-on experience at a leading financial services firm, working at the intersection of finance, data engineering, and artificial intelligence. The intern will play an active role in transforming key business processes through automation and AI-powered solutions, contributing to initiatives that directly impact the growth, efficiency, and scalability of the Nasdaq eVestment business. You don’t need to know everything on day one — we’ll help you build the skills, confidence, and network to grow your career. What You’ll Do Help design and build AI-ready data capabilities with the Revenue and Research teams to accelerate how Nasdaq eVestment clients scale their use of data and insights. Assist in developing and improving Nasdaq eVestment’s AI agents that perform critical tasks for clients, such as market research, fund analysis, and development. Collaborate across Revenue, Marketing, and Operations to identify workflow bottlenecks and propose improvements. Partner with Sales and Marketing leaders on pipeline building initiatives, campaigns, and events. Collaborate with teammates across different functions and regions, including Product, Marketing, Revenue Operations, and Technology. What You’ll Bring Currently pursuing a degree in Business, Finance, Marketing, Data Science, or a related field. Strong interest in AI, capital markets, and modern financial technology. Ability to work collaboratively with cross-functional teams in a fast-paced environment. Solid communication and organizational skills, with a willingness to ask questions and solve problems. Nice-to-Have Experience with AI/ML frameworks (OpenAI, ChatGPT, Claude, MCP, etc.) Familiarity with cloud platforms (AWS, Azure, GCP, Snowflake, or Databricks) Experience or interest in SQL, Python, R, PowerBI, Snowflake, Databricks or similar toolsets This position will be located in Atlanta and offers the opportunity for a hybrid work environment at least 3 days a week in-office , subject to change, providing flexibility and accessibility for qualified candidates. Come as You Are Nasdaq is an equal opportunity employer. We welcome applications from candidates of all backgrounds and identities. We are committed to fostering an inclusive workplace where diverse perspectives, experiences, and identities are valued and celebrated. We ensure that individuals with disabilities are provided with reasonable accommodation throughout the hiring process. To learn how Nasdaq collects and uses your personal data during the recruitment process, please review our Job Applicant Data Protection Notice ."
+2026-12-09 14:00,Needs review,Motorola Solutions,Federal Cyber Tools Development & Support,"Schaumburg, IL",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-09,https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Federal-Cyber-Tools-Development---Support_R68927-1,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-09 14:00,Needs review,Micron Technology,New College Grad - Photolithography Process Engineer,"Boise, ID - ID1",United States,Not stated,New Graduate,Other technical,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-09,https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/New-College-Grad---Photolithography-Process-Engineer_JR101714,"title not specific; some technical skills: statistics, data analysis",title; relevance uncertain,saved,2026-12-09,"Our vision is to transform how the world uses information to enrich life for all . Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever. Micron’s Boise High‑Volume Manufacturing (HVM) team is responsible for delivering stable, high‑yield semiconductor manufacturing to support Micron’s long‑term DRAM production strategy. The photolithography organization partners closely with operations, equipment engineering, and integration to maintain safe, efficient, and repeatable manufacturing. The Photolithography Process Engineer supports day‑to‑day health and capability of assigned, non‑critical lithography processes and tools. This role executes established control plans and standard work, monitors manufacturing signals, and supports issue resolution and continuous improvement activities with guidance from more experienced engineers. Responsibilities Execute established control plans and standard work to support stable lithography manufacturing. Monitor SPC, metrology, defect, and tool health indicators and escalate risks appropriately. Support excursion response activities, including containment, data collection, and documentation. Partner with shift operations and equipment engineering to support tool recovery and daily priorities. Complete well‑defined improvement tasks related to yield, output, cycle time, or cost with guidance. Minimum Qualifications B.S or M.S in Electrical/Electronics Engineering, Materials Science, Physics, Chemistry, Chemical Engineering, Computer Engineering, or a related technical field.. Understanding of high‑volume manufacturing execution, including SPC monitoring and response. Foundational knowledge of lithography processes, photo materials, and defect mechanisms. Ability to follow standard work, analyze data, and document results clearly. Preferred Qualifications Experience supporting semiconductor lithography processes in an HVM environment. Familiarity with 365 nm, 248 nm, or 193 nm lithography materials and processes. Exposure to data analysis tools, statistics, or DOE methods. Experience collaborating with operations or equipment engineering teams. This posting is part of our ongoing talent pipeline efforts and may not represent an immediate open position. By applying, you are expressing interest in future opportunities with Micron that align with your skills and experience. Our recruiting team will review applications and may contact qualified candidates as relevant positions become available . As a world leader in the semiconductor industry, Micron is dedicated to your personal wellbeing and professional growth. Micron benefits are designed to help you stay well, provide peace of mind and help you prepare for the future. We offer a choice of medical, dental and vision plans in all locations enabling team members to select the plans that best meet their family healthcare needs and budget. Micron also provides benefit programs that help protect your income if you are unable to work due to illness or injury, and paid family leave. Additionally, Micron benefits include a robust paid time-off program and paid holidays. For additional information regarding the Benefit programs available, please see the Benefits Guide posted on micron.com/careers/benefits . Micron is proud to be an equal opportunity workplace and is an affirmative action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, citizenship status, disability, protected veteran status, gender identity or any other factor protected by applicable federal, state, or local laws. To learn about your right to work click here. To learn more about Micron, please visit micron.com/careers For US Sites Only: To request assistance with the application process and/or for reasonable accommodations, please contact Micron’s People Organization at hrsupport_na@micron.com or 1-800-336-8918 (select option #3) Micron Prohibits the use of child labor and complies with all applicable laws, rules, regulations, and other international and industry labor standards. Micron does not charge candidates any recruitment fees or unlawfully collect any other payment from candidates as consideration for their employment with Micron. AI alert : Candidates are encouraged to use AI tools to enhance their resume and/or application materials. However, all information provided must be accurate and reflect the candidate's true skills and experiences. Misuse of AI to fabricate or misrepresent qualifications will result in immediate disqualification. Fraud alert: Micron advises job seekers to be cautious of unsolicited job offers and to verify the authenticity of any communication claiming to be from Micron by checking the official Micron careers website in the About Micron Technology, Inc."
+2026-12-09 14:00,Other software,Life Fitness,Software Engineer 1,"Schaumburg, IL",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-09,https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Schaumburg-IL/Software-Engineer-I_JR-025378,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-09 14:00,Needs review,KLA,System Engineering Intern,"Milpitas, CA",United States,Internship,Internship,Other technical,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),(no date),https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/System-Engineering-Intern_2642445-1,"title not specific, but the work is technical: Python, machine learning, deep learning, computer vision, data analysis, databases",metadata facet=Intern (Fixed Term); title does not name a data/AI/software role; feed gives no posting date,saved,2026-12-09,"To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology. Group/Division The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics. The Broadband Plasma (BBP) division is the market-leading optical inspection system used by logic, foundry, and memory customers to detect critical defects at advanced nodes. These tools combine broadband plasma technology with unmatched sensitivity and speed to support high-volume manufacturing. What You'll Do In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise. Required Qualifications: - Background in engineering or physics (With experience in Optics is best) - Strong python experience with ability to parse data, organize into database, visualize and ability to develop web based visualization tools - Ability to parse data from a variety of data sources such as text files, html, csv and other file formats. Preferred Qualifications: - Good understanding of Optics and Image Processing - Experience with Matlab/JMP/Excel and other scripting or analysis SW - Experience with imaging systems / Semiconductor Wafer inspection tools - Experience in developing / implementing deep learning applications - Experience in system engineering, prototyping, image analysis, digital signal processing, control systems Minimum Qualifications Requires less than 1 year of related experience About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Total Rewards Base Pay Range: $35.00 - $56.00 per hour based on pursuit of a Bachelor’s, Master’s, or Ph.D.&#xa;Primary Location: USA-CA-Milpitas-KLA KLA’s total rewards package for employees may also include participation in performance incentive programs and eligibility for additional benefits including but not limited to: medical, dental, vision, life, and other voluntary benefits, 401(K) including company matching, employee stock purchase program (ESPP), student debt assistance, tuition reimbursement program, development and career growth opportunities and programs, financial planning benefits, wellness benefits including an employee assistance program (EAP), paid time off and paid company holidays, and family care and bonding leave. Interns are eligible for some of the benefits listed. Our pay ranges are determined by role, level, and location. The range displayed reflects the pay for this position in the primary location identified in this posting. Actual pay depends on several factors, including state minimum pay wage rates, location, job-related skills, experience, and relevant education level or training. We are committed to complying with all applicable federal and state minimum wage requirements where applicable. If applicable, your recruiter can share more about the specific pay range for your preferred location during the hiring process. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible AI, and we value candidates who share this mindset. Equal Opportunity Statement KLA is proud to be an Equal Opportunity Employer. We will ensure that qualified individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us at talent.acquisition@kla.com or at +1-408-352-2808 to request accommodation. For additional information, view the US Know Your Rights poster on the U.S. Equal Employment Opportunity Commission website."
+2026-12-09 14:00,Needs review,KLA,Operations Research & Simulation Intern,"Ann Arbor, MI",United States,Internship,Internship,Other technical,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),(no date),https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502-1,"title not specific, but the work is technical: Python, machine learning, data analysis, data visualization",metadata facet=Intern (Fixed Term); title does not name a data/AI/software role; feed gives no posting date,saved,2026-12-09,"To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology. What You'll Do In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise. Join KLA Services as an Operations Research & Simulation Intern for Summer 2027 and gain hands-on experience applying quantitative modeling and simulation to real-world challenges in semiconductor manufacturing! As an Operations Research & Simulation Intern, you will develop discrete-event simulation and quantitative models to evaluate how equipment downtime impacts semiconductor fab cycle time, WIP recovery, and wafer output. Preferred background in Operations Research or Industrial Engineering with experience in queueing theory, simulation, Python, and data visualization. Minimum Qualifications Currently pursuing an M.S. or Ph.D in Operations Research, Industrial Engineering, or a closely related quantitative field with strong analytical/problem-solving skills and proficiency in Python. About KLA We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us. Total Rewards Base Pay Range: $40.00 - $50.00 based on pursuit of a Masters and Ph.D.&#xa;Primary Location: USA-MI-Ann Arbor-KLA KLA’s total rewards package for employees may also include participation in performance incentive programs and eligibility for additional benefits including but not limited to: medical, dental, vision, life, and other voluntary benefits, 401(K) including company matching, employee stock purchase program (ESPP), student debt assistance, tuition reimbursement program, development and career growth opportunities and programs, financial planning benefits, wellness benefits including an employee assistance program (EAP), paid time off and paid company holidays, and family care and bonding leave. Interns are eligible for some of the benefits listed. Our pay ranges are determined by role, level, and location. The range displayed reflects the pay for this position in the primary location identified in this posting. Actual pay depends on several factors, including state minimum pay wage rates, location, job-related skills, experience, and relevant education level or training. We are committed to complying with all applicable federal and state minimum wage requirements where applicable. If applicable, your recruiter can share more about the specific pay range for your preferred location during the hiring process. Use of AI Statement At KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews—whether virtual or in person—is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible AI, and we value candidates who share this mindset. Equal Opportunity Statement KLA is proud to be an Equal Opportunity Employer. We will ensure that qualified individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment. Please contact us at talent.acquisition@kla.com or at +1-408-352-2808 to request accommodation. For additional information, view the US Know Your Rights poster on the U.S. Equal Employment Opportunity Commission website."
+2026-12-09 14:00,Confirmed,General Motors,Summer Intern - Research and Development - Connected Experience and Agentic Systems Research,"Warren, MI",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-09,https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-09 14:00,Confirmed,Esri,"Software Development Engineer I – AI Assistant, ArcGIS Enterprise","Redlands, CA",United States,Not stated,Early-Career Full-Time,Machine Learning / AI,1+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-09,https://www.esri.com/careers/5309833007?gh_jid=5309833007,"Machine Learning / AI role; skills in posting: Python, machine learning, PyTorch, TensorFlow, NLP, LLMs",,saved,2026-12-09,"Overview ArcGIS AI Assistant is a powerful geographic information system (GIS) software that is used to analyze, visualize, and share spatial data, helping to understand real-world problems. We’re on a mission to improve the accessibility of these spatial analysis tools through Natural Language-based AI assistant functionality. As a team committed to innovation, you’ll have a unique opportunity to bring your expertise in AI and machine learning to the world’s leading GIS software. In this role, you’ll collaborate with our cross-functional global team of software engineers, product engineers, designers, product managers, and release engineers committed to delivering a host of cutting-edge capabilities. Bring your passion for AI and natural language processing and apply today! Responsibilities Contribute to the design and implementation of an AI Assistant framework and framework-based skills for ArcGIS Enterprise and Online Design, develop, and implement AI models, prompts, algorithms and agents in Python, particularly focusing on natural language generation and understanding using LLMs and embedding models Write scalable, robust, testable, efficient, and easily maintainable code in Python Build software that follows the latest industry-standard design patterns, development methodologies, and deployment models Collaborate with cross-functional teams to understand user needs and devise possible solutions Translate software requirements into stable, working, high-performance software Stay up to date with the latest advancements in AI and machine learning technologies like LLMs, multimodal models, text/embedding models, frameworks like LangChain and Semantic Kernel Requirements 1+ years of demonstrated experience in developing robust code and exceptional problem-solving skills using the Python programming language Experience with large language model tools like Semantic Kernel or LangChain Experience with AI agent orchestration tools like Langgraph Experience with machine learning frameworks like TensorFlow, PyTorch, or similar Familiarity with AI and Machine Learning concepts, strong knowledge of data structures and algorithms, and knowledge of REST APIs and HTTP-based web services Strong knowledge of GIT and excellent communication skills, with the ability to explain complex concepts to non-technical team members; demonstrated ability to self-direct, with an eagerness to learn and grow Bachelor’s degree in computer science, GIS, Mathematics, or related field Recommended Qualifications Master’s degree in computer science, GIS, Mathematics, or related field Experience with natural language processing and generative models Knowledge of Python and&nbsp;Java Experience with cloud services like AWS, Google Cloud, or Azure #LI-TA1 #LI-Onsite Total Rewards Esri’s competitive total rewards strategy includes industry-leading health and welfare benefits: medical, dental, vision, basic and supplemental life insurance for employees (and their families), 401(k) and profit-sharing programs, minimum accrual of 80 hours of vacation leave, twelve paid holidays throughout the calendar year, and opportunities for personal and professional growth. Base salary is one component of our total rewards strategy. Compensation decisions and the base range for this role take into account many factors including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. A reasonable estimate of the base salary range is $79,040 &mdash; $133,016 USD The Company At Esri, diversity is more than just a word on a map. When employees of different experiences, perspectives, backgrounds, and cultures come together, we are more innovative and ultimately a better place to work. We believe in having a diverse workforce that is unified under our mission of creating positive global change. We understand that diversity, equity, and inclusion is not a destination but an ongoing process. We are committed to the continuation of learning, growing, and changing our workplace so every employee can contribute to their life’s best work. Our commitment to these principles extends to the global communities we serve by creating positive change with GIS technology. For more information on Esri’s Racial Equity and Social Justice initiatives, please visit our website here . If you don’t meet all of the preferred qualifications for this position, we encourage you to still apply! Esri is an equal opportunity employer (EOE) and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status, or any other characteristic protected by law. If you need reasonable accommodation for any part of the employment process, please email askcareers@esri.com and let us know the nature of your request and your contact information. Please note that only those inquiries concerning a request for reasonable accommodation will be responded to from this e-mail address. Esri Privacy Esri takes our responsibility to protect your privacy seriously. We are committed to respecting your privacy by providing transparency in how we acquire and use your information, giving you control of your information and preferences, and holding ourselves to the highest national and international standards, including CCPA and GDPR compliance."
+2026-12-09 14:00,Needs review,Cerebras,Power Validation Engineer New Grad,"Sunnyvale, CA",United States,Intern,Internship,Other technical,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-09,https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490,"title not specific; some technical skills: Python, agentic AI, data analysis, Linux, Go/Rust/C#",metadata employment type=Intern; relevance uncertain,saved,2026-12-09,"Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.
+
+This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.
+
+About the Role
+
+Cerebras Systems is seeking motivated New College Graduates to join our System Hardware team.
+
+You will work alongside experienced engineers on real engineering problems involving power delivery circuits and system, system integration, validation, and testing. The role is designed for someone early in their engineering career who has strong fundamentals, enjoys working directly with hardware, and wants to learn how complex power delivery systems and computing systems are designed, built, tested, and improved.
+
+What You'll Do
+
+ - Work on system power validation, characterization, bring-up, and debugging
+
+ - Develop and execute comprehensive system power validation plans, test procedures, and pass/fail criteria for prototype and production hardware.
+
+ - Investigate power delivery circuits and system failures and unexpected system power behavior.
+
+ - Develop or improve repeatable test setups with oscilloscopes, power supplies, data acquisition systems, electronic loads, thermal measurement equipment, and other tools.
+
+ - Perform thorough validation and data analysis and work with cross-functional team (design, firmware, software, manufacturing, and reliability teams) to root cause and resolve issues.
+
+ - Document test conditions, configurations, results, failure reproduction steps, and technical conclusions and insights clearly.
+
+What We're Looking For
+
+ - BS or preferred MS in Electrical Engineering, Computer Engineering, or a related technical field.
+
+ - A solid foundation in power electronics and circuit fundamentals, including DC-DC conversion, switching devices, passive components, control loop analysis, and power loss.
+
+ - Hands-on experience developing, testing or debugging power delivery circuits through coursework, lab research, internships, personal projects, robotics, or similar activities.
+   Comfort using oscilloscopes, digital multimeters, power supplies, and electronic loads to troubleshoot hardware safely and systematically.
+
+ - Good proficiency in programming, preferably with Python or a similar language.
+
+ - Ability to analyze data and approach technical problems systematically.
+
+ - Strong written and verbal communication skills.
+
+ - Curiosity and willingness to ask questions, investigate unfamiliar problems, and learn from experienced engineers.
+
+ - Ability to work collaboratively in a multidisciplinary engineering environment.
+
+Nice to Have
+
+Experience in one or more of the following is helpful but not required:
+
+ - Experience with high-current, low-voltage power delivery, multiphase converters, digital power controllers, or GaN power stages.
+
+ - System architecture, PCB design, bring-up, or debugging
+
+ - Familiarity with I2C/PMBus and high-speed interfaces
+
+ - Embedded systems, microcontrollers, or Linux-based test environments
+
+ - Thermal characterization, environmental testing, reliability testing, or hardware failure analysis.
+
+ - Experience with server, datacenter, or high-performance computing power systems.
+
+Why Join Cerebras
+
+People who are serious about software make their own hardware. At Cerebras, we have built a breakthrough architecture that is unlocking new opportunities for the AI industry. With dozens of model releases and rapid growth, we’ve reached an inflection point in our business. Members of our team tell us there are five main reasons they joined Cerebras:
+
+ 1. Build a breakthrough AI platform beyond the constraints of the GPU.
+
+ 2. Publish and open source their cutting-edge AI research.
+
+ 3. Work on one of the fastest AI supercomputers in the world.
+
+ 4. Enjoy job stability with startup vitality.
+
+ 5. Our simple, non-corporate work culture that respects individual beliefs.
+
+Find out more about what it's like to work at Cerebras here https://www.cerebras.ai/join-us! 
+
+Apply today and become part of the forefront of groundbreaking advancements in AI!
+
+Cerebras Systems is committed to creating an equal and diverse environment and is proud to be an equal opportunity employer. We celebrate different backgrounds, perspectives, and skills. We believe inclusive teams build better products and companies. We try every day to build a work environment that empowers people to do their best work through continuous learning, growth and support of those around them.
+
+This website or its third-party tools process personal data. For more details, click here https://www.cerebras.net/privacy/ to review our CCPA disclosure notice."
+2026-12-09 14:00,Confirmed,Boeing,Associate Digital Engineering (DE) Process Engineer,"USA - Berkeley, MO",United States,Not stated,Entry-Level,Digital Transformation,Not stated,Not stated,Not stated (unverified),2026-12-09,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Digital-Engineering--DE--Process-Engineer_JR2026529540-1,Digital Transformation role; skills in posting: none listed,,pending,,
+2026-12-09 14:00,Other software,Applied Materials,Automation Software Engineer (E2),"Austin,TX",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-09,https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Automation-Software-Engineer--E2-_R2634212,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-09 14:00,Confirmed,Alarm.com,Customer Solutions Engineer,"Liberty Lake, Washington",United States,Not stated,Entry-Level,IT / Technical Analyst,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-09,https://job-boards.greenhouse.io/alarmcom/jobs/8976735002,"IT / Technical Analyst role; skills in posting: data analysis, Go/Rust/C#",,saved,2026-12-09,"Who We Are OpenEye delivers intelligent cloud video technology to help people live, work, and learn. Combining powerful cloud-managed video with AI-based video analytics, OpenEye Web Services (OWS) uncovers insights that strengthen security and improve operations. See the next opportunity to secure and scale smart environments and enhance experiences for businesses and organizations everywhere with an intelligent and aware cloud video platform. OpenEye’s solutions are available globally through a trusted network of certified service providers. OpenEye is a subsidiary of Alarm.com. Learn more at www.openeye.net . OpenEye is seeking a Customer Solutions Engineer to join our growing team.&nbsp;&nbsp; Are you a trusted technical advisor who can walk into any customer environment, quickly assess the situation, and deliver expert guidance with confidence? We are looking for a customer solutions engineer to serve as a shared technical resource embedded within our Customer Success organization - engaged on demand to tackle the technical challenges, solutioning, and expertise needed across our larger customer base. If this sounds like you, apply today! Job Summary As the Customer Solutions Engineer, you serve as the on-demand technical authority within our Customer Success organization. You are not a dedicated account resource — you are a specialist deployed where expertise is needed most. Customer Success Managers engage you through a structured request model, bringing you into customer situations that require deep technical advisory, architecture validation, or complex solutioning and deployment support. Engagements vary widely in scope and duration — from a focused technical session to an extended customer deployment project — but in every case you are the most technically credible person in the room. Your scope spans the full post-sale customer lifecycle, with a technical function across three key areas: hands-on deployment and implementation support, long-term post-deployment technical advisory, and consultative account engagement for customers who need a trusted technical voice. You bring deep expertise in physical security systems, video surveillance, system architecture, and the OpenEye platform, and you apply that knowledge to ensure customers are positioned for long-term technical success at every stage of their journey. Role and Responsibilities On-Demand Technical Advisory: Serve as the primary on-demand technical point of contact and advisor for customers across the post-sale lifecycle, engaged through a structured request model to deliver expert guidance where and when it is needed most. Architecture &amp; Solution Design: Assess technical requirements and consult on system architecture, network configurations, and integrations — providing solution design and configuration recommendations during deployments, site expansions, and complex customer engagements. Deployment &amp; Implementation Support: Provide hands-on technical expertise supporting the Implementation Manager during initial customer deployments, serving as the technical specialist for complex or high-priority implementation engagements, on-site or remote. Technical Engagement &amp; Solutioning: Partner with CSMs to lead technical deep dives, solution workshops, and configuration reviews, bringing specialist-level expertise to evaluate customer environments, identify gaps, and deliver actionable technical recommendations. Customer-Facing Technical Training: Develop and deliver technical training tailored to the customer's environment, use case, and platform configuration, ensuring customers are fully enabled to maximize the value of the OpenEye platform post-deployment. Voice of the Customer: Serve as a technical liaison between customers and OpenEye's Product, Engineering, and Customer Experience teams — surfacing patterns, gaps, and feature needs observed across engagements to inform product direction, CX program development, and continuous platform improvement. Engagement Documentation: Document technical findings, recommendations, and outcomes within the CS platform following each customer engagement, ensuring continuity and visibility across the Customer Success team. Perform all other duties/responsibilities as necessary or assigned. Qualifications 5+ years in a technical, customer-facing role such as a Sales Engineer, Solutions Architect, Technical Account Manager, or Implementation/Field Solutions Engineer. Bachelor’s degree in a technical field strongly preferred. 2+ years of additional related experience can be considered in lieu of a degree. Deep technical expertise in the physical security and video surveillance industry, including hardware, VMS/SaaS platforms, and system design. Familiarity with cloud-based video management or SaaS platform architecture and deployment models. Strong understanding of networking principles (TCP/IP, routing, firewalls, bandwidth management). Proven ability to communicate complex technical concepts to both technical and non-technical audiences. Demonstrated ability to develop and deliver technical training or enablement tailored to customer environments and use cases. Exceptional problem-solving skills with the ability to quickly assess unfamiliar customer environments and deliver confident, actionable guidance. Experience working cross-functionally with Product, Engineering, or Customer Experience teams to surface customer insights and influence outcomes. Ability to travel up to 25% of the time for on-site customer engagements, project kick-offs, or high-priority deployments. &nbsp; Preferred Qualifications Industry certifications (e.g., Network+, CCNA, or security-specific certs). Experience with CRM platforms (e.g., Salesforce). Experience working within a channel-driven or partner-led (B2B2C) go-to-market model. Project management experience or familiarity with managing multi-phase technical engagements. Please note that sponsorship of new applicants for employment authorization, or any other immigration-related support, is not available for this position at this time. The Perks: The base pay range for this opportunity is $90,000 - $120,000 annually. In addition, this position is eligible for on target commission between $10,000 - $20,000 annually. The total on target compensation range for this position, including both base and commission is $100,000 - $135,000. Employees are eligible to purchase company stock at a discounted rate Collaborative, fun, creative culture where idea sharing is encouraged Casual dress (Jeans are welcome!)&nbsp; Medical, dental, vision &amp; prescription benefits starting day 1! Generous medical plan subsidy and health savings account option with company contribution helps keep your costs low. Up to $5,000 annual company match for 401k Company paid short-term/long-term disability, AD&amp;D and life insurance Lifestyle Spending Account (LSA) to get reimbursed for your well-being needs Paid maternity and paternity leave Pet Insurance Free annual membership to Care.com Free access to the Headspace app for you and up to five friends and family members. 15 Days of Paid Vacation accrued per year (increases after year 3) 7 Paid Sick/Wellness days per year 9 Paid Holidays per year Educational Assistance Program covering non-degree support, undergraduate and graduate degrees Employee Equipment Program – Free Alarm.com system for your home! &nbsp; OpenEye is an Equal Opportunity Employer In connection with your application, we collect information that identifies, reasonably relates to or describes you (""Personal Information""). The categories of Personal Information that we may collect include your name, government-issued identification number(s), email address, mailing address, other contact information, emergency contact information, employment history, educational history, criminal record, and demographic information. We collect and use those categories of Personal Information about you for human resources and other business management purposes, including identifying and evaluating you as a candidate for potential or future employment or future positions, recordkeeping in relation to recruiting and hiring, conducting criminal background checks as permitted by law, conducting analytics, and ensuring compliance with applicable legal requirements and Company policies. By submitting your application, you acknowledge that we may retain some of the personal data that you provide in your application for our internal operations such as managing our recruitment system and ensuring that we comply with labor laws and regulations even after we have made our employment decision. Notice To Third Party Agencies: Alarm.com understands the value of professional recruiting services. However, we are not accepting resumes from recruiters or employment agencies for this position. In the event we receive a resume or candidate referral for this position from a third-party recruiter or agency without a previously signed agreement, we reserve the right to pursue and hire those candidate(s) without any financial obligation to you. If you are interested in working with Alarm.com , please email your company information and standard agreement to RecruitingPartnerships@Alarm.com . JR106299 The base salary range of this opportunity is listed below and is determined within a range based on factors including qualifications, location and experience.&nbsp; This allows opportunity for growth and development within the role.&nbsp; The base salary offered is part of a total compensation package.&nbsp;&nbsp; Base Salary Range $90,000 &mdash; $120,000 USD"
+2026-12-09 14:00,Confirmed,Accenture,Data and AI Engineer - Junior,(not listed) [US? unverified],United States,Not stated,Entry-Level,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-09,https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Ebene/Data-and-AI-Engineer---Junior_R00332685,Machine Learning / AI role; skills in posting: none listed,,pending,,
 2026-12-09 11:00,Needs review,Systems Planning and Analysis,Full Stack AI Developer Intern,"Alexandria, VA",United States,Internship,Internship,Machine Learning / AI,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-09,https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",not available,2026-12-09,
 2026-12-09 11:00,Other software,Schneider Electric,Firmware/Software Engineer Intern,"Cedar Rapids, IA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-09,https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-09,
 2026-12-09 11:00,Confirmed,Salesforce,AI Builder New Grad - Emerging Talent,"SF; Chicago, IL; NYC",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-09,https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-09,"To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. 
