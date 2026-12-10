@@ -1,4 +1,483 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-10 17:00,Other software,Zoox,Software Systems Engineer - Software Health and Complexity,"Foster City, CA",United States,Full-time,Entry-Level,Software Engineering,1+ yrs required,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-10,https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3,software role without AI/ML focus,requires 1 yrs experience,saved,2026-12-10,"The Software Health and Complexity (SWHC) team, part of Software Systems Engineering, is responsible for defining SW development processes and ensuring that all safety-critical software meets a high safety bar for production vehicles.
+In this role, you will design and implement methodologies, tools, and processes for safety-critical software that will revolutionize transportation in the 21st century. Borrowing principles from avionics, automotive, and other safety-critical industries, you will work with software engineers throughout the Zoox software org, ranging from state-of-the-art AI Autonomy software, all the way to highly-critical RTOS and middleware components. You will use LLMs to scale formal methods across the software org, and use formal methods to check the output of LLMs.
+ Develop and employ formal languages and models to describe intended software/system behaviors. Build tools that check LLM output with formal tools such as model checkers, SMT solvers, and static analyzers. Define and enforce guardrails for AI coding agents: tool-call policies, permission scopes, and hooks that keep agents from changing safety artifacts such as ASIL allocations, requirement links, frozen tests, CI gates, and ownership and approval rules. Measure the correctness and completeness of LLM-generated specs, code, reviews, and findings; run evals and audits of agent behavior, and report the error rates. Define the criteria that let AI-developed code earn more autonomy by risk tier, and the triggers that return it to human review. Integrate analysis and verification, including LLM-assisted analysis, into existing processes, workflows, tools, and other infrastructure. Lead various systems engineering activities that are essential for a successful launch of safety-critical software on a self-driving vehicle. Advanced degree (MS or PhD) in computer science, electrical engineering, robotics, aerospace, or related fields and 1+ year of experience. Strong problem-solving, leadership, and mentoring skills in a fast-paced, safety-focused environment. Strong formal methods background with good understanding of logic, formal languages, automata theory, and model checking. Hands-on experience with LLMs and coding agents, such as prompting, agents, tool use, hooks and skills, MCP, fine-tuning, or evaluation. Strong programming skills in Python and C++ in real-time safety-critical applications and programming language fundamentals, object-oriented programming, memory management, performance, etc. Built AI governance or assurance systems, such as policy-as-code for agent actions (Cedar, OPA), agent eval/red-teaming harnesses (Inspect, Promptfoo), trace auditing, or quality gates for AI-generated code. Familiar with AI governance frameworks (ISO/PAS 8800, ISO/IEC 42001, NIST AI RMF, EU AI Act) and software tool qualification (ISO 26262-8, DO-330). Contributed to formal methods research and/or implementations, with publications at venues such as CAV, TACAS, FMCAD, PLDI, POPL, OOPSLA, ICSE, FSE, NeurIPS, ICLR, or ICML, in either direction: LLMs that make formal methods easier to apply, such as spec synthesis, autoformalization, proof generation, or invariant inference. Formal methods that make LLM output correct or safe, such as solver-backed answer validation, constrained decoding, verified code generation (Dafny, Lean, Verus), or guardrails for LLM agents. Shipped software products to market in production automobiles, aircraft, spacecraft, or other systems that require safety-critical software in embedded hardware. Eg. experience with standards such as DO178, ISO26262, SPICE or ASPICE, ISO12207, IEC61508, EN50128, etc."
+2026-12-10 17:00,Other software,Twilio,Software Engineer (L3),Remote - US,United States,Not stated,Level not stated,Software Engineering,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-10,https://job-boards.greenhouse.io/twilio/jobs/8470849,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-10,"Who we are&nbsp; At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to &nbsp;hundreds of thousands of businesses&nbsp; and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp; Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Senior Software Engineer About the job This position is needed to build the backend systems and APIs that capture, store, and serve a real-time timeline of customer interactions across Twilio’s data platform. As a Senior Software Engineer on our Timeline team, you’ll help build a new product from the ground up. You’ll ingest high-volume events from across Twilio, resolve them to customer profiles, store them durably, and serve them through APIs that power personalized customer experiences and AI agents. You’ll drive designs through RFCs, balance speed, reliability, and cost, and mentor teammates while shipping with modern AI tooling. Responsibilities In this role, you’ll: Design and build scalable Go services and APIs that ingest, resolve, and store customer event data, serve it in near real time, and land it in our data lake for batch analytics. Drive technical designs from RFC through review, making and communicating trade-offs among performance, reliability, cost, and long-term architecture. Collaborate with product, architecture, and neighboring domain teams, including data platform and analytics consumers, to define clear contracts and deliver them on time. Operate and improve production services and data pipelines: debug incidents, strengthen observability and tooling, and participate in an on-call rotation. Mentor engineers through design and code review, and apply AI-assisted development practices to raise team velocity and quality. Qualifications&nbsp; Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table! *Required: 5+ years writing production-grade backend code, with proficiency in Go. Bachelor’s degree in Computer Science or a related field, or equivalent practical experience. Experience operating large-scale distributed systems on AWS, including handling production incidents, and shipping services through CI/CD. Experience building event-driven, asynchronous pipelines (queues or streams such as SQS or Kafka) with at-least-once delivery, idempotency, and failure handling such as retries and dead-letter queues. Experience designing data models and APIs on high-scale NoSQL or key-value datastores such as DynamoDB, with a strong grasp of building scalable, extensible systems. Excellent written and verbal technical communication, and comfort taking initiative on ambiguous problems where you have to “draw the owl.” Desired: Experience building systems that handle PII with retention, deletion, and compliance requirements (GDPR, HIPAA). Familiarity with data lake tooling (Spark, Iceberg, S3), infrastructure as code (Terraform), containers (ECS, Kubernetes), and observability tools (Grafana, Datadog, Prometheus). Experience mentoring engineers or working with customer data platforms, identity resolution, or a geographically distributed team. Location This role will be remote, but is not eligible to be hired in San Francisco, CA, Oakland, CA, San Jose, CA, or the surrounding areas. Travel&nbsp; We prioritize connection and opportunities to build relationships with our customers and each other. For this role, approximately &lt;XX%&gt; travel is anticipated to help you connect in-person in a meaningful way.&nbsp; What We Offer Working at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location. Compensation [OPTION A: NON OTE ROLES] *Please note the salary range information provided applies only to candidates residing in California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont, Washington D.C., and Washington State due to local requirements. Compensation for candidates in other locations will be discussed during the hiring process. Please note that hiring for this role is not restricted to the locations listed above. The estimated pay ranges for this role are as follows: Based in Colorado, Hawaii, Illinois, Maryland (outside of the DC area), Massachusetts, Minnesota, or Vermont: $144,800 - $181,000 Based in New York (outside of the New York City area), New Jersey (outside of the New York City area), Washington State (outside of the Seattle area), Washington D.C., Washington D.C. area, Maryland, or California (outside of the San Francisco Bay area): $153,280-$191,600 Based in California (within the San Francisco Bay area), New York (within the New York City area), New Jersey (within the New York City area), or Washington State (within the Seattle area): $170,320 - 212,900 This role may be eligible to participate in Twilio’s equity plan and corporate bonus plan. All roles are generally eligible for the following benefits: health care insurance, 401(k) retirement account, paid sick time, paid personal time off, paid parental leave. The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location. Application deadline information (required for ALL US jobs) Applications for this role are intended to be accepted until Dec 24, 2026&nbsp; but may change based on business needs.&nbsp; . Twilio thinks big. Do you? We like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call Twilio Magic . Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts. So, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions. . Stay alert to recruitment fraud We care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @ twilio.com email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps. . Twilio is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law."
+2026-12-10 17:00,Needs review,Stryker,Data Analyst (Hybrid),"San Jose, California",United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-10,https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/San-Jose-California/Data-Analyst--Hybrid-_R579146,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-10 17:00,Other software,SpaceX,Integration & Test Engineer (Starship),"Starbase, TX",United States,Regular,Entry-Level,Software Engineering,1+ yrs required,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-12-10,https://boards.greenhouse.io/spacex/jobs/8970096002?gh_jid=8970096002,software role without AI/ML focus,requires 1 yrs experience; work-authorization wording needs review,saved,2026-12-10,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. INTEGRATION &amp; TEST ENGINEER (STARSHIP) As an Integration &amp; Test Engineer you will be responsible for establishing requirements and developing tooling and processes to enable at-rate production of the most powerful rocket ever made. Your role will focus on integration of avionics, propulsion, and structural assemblies, and you will work with both design engineering and technician teams daily. You will be well-positioned to influence overall vehicle architecture, with a focus on design for reliability and manufacturability. RESPONSIBILITIES Operate as a systems level engineer to collect production requirements then plan and execute the build, integration, and validation of flight hardware to those requirements Design and implement tooling solutions to eliminate assembly error, improve quality, and accelerate build Automate novel processes to ensure repeatability on a large scale production line Prove that a subsystem work center meets cycle time requirements, or own the design change required to meet target cycle time Become a subject matter expert for the build of a vehicle level system like aero control surfaces, propellant feed systems, actuation systems, thermal protection systems, secondary structures, avionics, primary structure, etc. Generate and maintain design for manufacturing requirements for the processes used to build Starships and Super Heavy Boosters BASIC QUALIFICATIONS Bachelor's or advanced degree in aerospace engineering, manufacturing engineering, materials engineering, mechanical engineering, or other engineering discipline 1+ years of manufacturing and process design experience (internship and academic experience is applicable) PREFERRED QUALIFICATIONS Master's degree in an engineering discipline 1+ year of system level acceptance test exposure 2+ years of professional experience in the field of aerospace/mechanical engineering 2+ years of experience with GD&amp;T concepts Experience with large steel structure construction (civil, naval, or mechanical) Experience in process development, facility and line layouts, error-proofing, factory optimization, and lean principles Experience with Siemens NX and Teamcenter CAD, PLM, Process Simulate, and other automation systems Prior experience with developing, maintaining and improving welding processes Strong interpersonal and organizational skills ADDITIONAL REQUIREMENTS Flight hardware typically is built in tight quarters and physical dexterity is required Ability to perform job duties that require standing, kneeling, crouching, twisting upper body, working in cramped positions in small openings and climbing hand over hand Typically exposed to work in extreme outdoor environments – heat, cold, rain Work performed in an environment requiring exposure to fumes, odors, and noise Schedule varies depending on site operational needs; flexibility required Flexibility to travel to remote build sites, up to 10% Stand: Up to 6 hours per day Sit: Up to 6 hours per day Push/Pull: Up to 50lbs. (unassisted) 30 minutes to 1 hour per day Overhead reach: Up to 1 hour per day Walk: Up to 1 hour per day Lift/Carry: Up to 25lbs. (unassisted) 30 minutes to 1 hour per day Climb (ladder/stairs): Up to 6 hours per day Kneel/Crouch: Up to 6 hours per day Upper body twist: Up to 6 hours per day Ability to work in temperatures over 80 degrees 6 hours or greater per day Candidate must be capable of safely working at heights (up to 500ft), in confined spaces, using an air purifying respirator, operating heavy equipment and machinery, and performing the physical requirements of the job listed in the job description Candidate may be required to complete a pre-employment questionnaire and/or physical to confirm these capabilities, which may include a medical history review ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;"
+2026-12-10 17:00,Needs review,Northrop Grumman,Cyber Security Engineer,United States-New York-Rome,United States,Full time,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-10,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Rome/Cyber-Security-Engineer_R10263770,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-10,"RELOCATION ASSISTANCE: No relocation assistance available 
+
+CLEARANCE REQUIRED FOR START: Yes 
+
+CLEARANCE TYPE: Top Secret 
+
+TRAVEL: Yes, 10% of the Time Description 
+
+At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. 
+
+ Northrop Grumman Defense Systems (NGDS) is seeking a Cloud Security Engineer to secure and enhance capabilities in support of DAF CLOUDworks at the Air Force Research Laboratory (AFRL) at Griffiss Air Force Base. DAF CLOUDworks is a rapidly growing secure cloud program that encompasses 10+ teams supporting information security, infrastructure development, and cloud migration. Along with operations and sustainment, DAF CLOUDworks focuses on securing and enhancing offerings to implement new requirements, enhance functionality, increase efficiency, and lower operating/deployment overhead. Successful candidates should have a track record as an effective communicator and problem solver who is able to develop and maintain good working relationships with internal and external stakeholders.
+
+ Basic Qualifications: 
+ • One of the following: • A high school diploma or equivalent with 6 years of relevant experience
+• A bachelor’s degree with a minimum of 2 years of relevant experience
+• A master’s degree with 0 years of experience
+
+• An active Top Secret clearance with Sensitive Compartmented Information (SCI) eligibility
+• Able to obtain IAT Level II or IAT Level II certification per DoD 8140 requirements such as CompTIA SecurityX (formerly CASP+) or CompTIA Security+ within 60 days of start date
+• Experience with Linux command line interface (CLI), including scripting in Bash, Python, PowerShell and automating tasks
+• Technical knowledge of infrastructure components, including network, storage, Linux/Windows, and IT security concepts
+• Working knowledge and/or familiarity with Cloud-based technologies (AWS Platform, Azure Platform, Google Cloud)
+• Experience with NIST Risk Management Framework or other similar control framework
+• Knowledge of vulnerability assessment tools including Nessus, Wireshark, Kali Linux, Nmap, Metasploit, and Lin/WinPEAS
+
+ Preferred Qualifications: 
+ • CompTIA SecurityX or CompTIA Security+ certification or IAT Level II equivalent per DoD 8570.01
+• CompTIA Pentest+
+• Fundamental cloud certifications such as: • AWS Platform (Cloud Practitioner or higher certification)
+• Azure Platform (Azure Fundamentals or higher certification)
+
+• Experience with VMware Tanzu Kubernetes Grid (TKG), Rancher, or similar DevOps architectures
+• Knowledgeable of vulnerabilities found in CI/CD Pipelines
+• Expertise leveraging git for code management (ArgoCD, Flux, Gitlab)
+• Experience with administering cloud-based networking (ACL, Security Groups, WAF)
+• Demonstrated experience in cloud adoption, environment prototyping, and data migration
+• Knowledge of account management solutions (RBAC, AWS IAM, Azure AD)
+
+Primary Level Salary Range: $94,000.00 - $141,500.00 
+
+The above salary range represents a general guideline; however, Northrop Grumman considers a number of factors when determining base salary offers such as the scope and responsibilities of the position and the candidate's experience, education, skills and current market conditions. 
+
+Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results. Employees in Vice President or Director positions may be eligible for Long Term Incentives. In addition, Northrop Grumman provides a variety of benefits including health insurance coverage, life and disability insurance, savings plan, Company paid holidays and paid time off (PTO) for vacation and/or personal business. 
+
+The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. 
+
+Northrop Grumman is an Equal Opportunity Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO and pay transparency statement, please visit http://www.northropgrumman.com/EEO. U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
+2026-12-10 17:00,Other software,Medtronic,IT Forward Deployed Engineer Global Supply Management,"Minneapolis, Minnesota, United States of America",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-10,https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/IT-Forward-Deployed-Engineer-Global-Supply-Management_R80167-1,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-10,"We anticipate the application window for this opening will close on - 20 Dec 2026 
+
+ Careers that change lives start here. Medtronic is a global leader in healthcare technology with a Mission to alleviate pain, restore health, and extend life. Our 95,000 employees work across more than 150 countries to put patients first — developing innovative medical technologies that improve the lives of 72+ million patients each year. Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact.
+
+ A Day in the Life 
+The IT Forward Deployed Engineer Global Supply Management is a hands-on technology professional who works directly with business and IT teams to rapidly translate complex business challenges into practical, scalable technology solutions. Designing and building across multiple IT platforms and applications, this role works close to the business, moving from problem discovery through solution design, prototyping, integration, and implementation. 
+
+ IT Global Supply Management (GSM) partners with Medtronic’s Global Operations & Supply Chain organization to enable and improve the technology, data, and digital capabilities supporting procurement and supply management. The portfolio includes enterprise platforms, applications, data and integration capabilities, and emerging technology solutions that support procurement and supply management processes.
+
+ The Forward Deployed Engineer will connect business processes, enterprise applications, data, APIs, automation, AI, and emerging technologies to accelerate meaningful outcomes while ensuring solutions align with Medtronic's enterprise architecture, security, data, and technology standards.
+
+ This position will work onsite in Minnesota.
+
+ Primary Responsibilities: 
+ • Partner directly with Global Supply Management business leaders, product teams, architects, data teams, and technology partners to understand business problems and translate them into actionable technical solutions.
+• Rapidly design, prototype, and deliver solutions using APIs, integrations, automation, data platforms, AI capabilities, and modern application development approaches.
+• Develop proofs of concept and minimum viable solutions that allow teams to quickly test business value, technical feasibility, user experience, and scalability before broader implementation.
+• Integrate solutions across enterprise platforms and data sources while supporting reliable, secure, and maintainable architecture patterns.
+• Evaluate emerging technologies and vendor capabilities and determine how they can be practically applied to Global Supply Management business problems.
+• Troubleshoot complex technical and process challenges across applications, integrations, data flows, and business workflows, working across organizational boundaries to drive resolution.
+• Transition successful prototypes and solutions into sustainable enterprise capabilities by collaborating with architecture, cybersecurity, infrastructure, data, application support, and product teams.
+• Create reusable technical patterns, documentation, and solution approaches that accelerate future delivery across the Global Supply Management portfolio.
+
+ Required Qualifications: 
+ • Bachelor's degree in Computer Science, Information Technology, Engineering, Data Science, or a related technical field, with 4+ years of relevant IT/software engineering experience, or an advanced degree with 2+ years of relevant experience.
+• Demonstrated experience designing or delivering enterprise technology solutions involving software development, APIs, system integration, automation, or data platforms.
+• Hands-on technical experience with modern programming or scripting languages and experience working with cloud-based or enterprise technology platforms.
+
+ Preferred Qualifications: 
+ • Demonstrated ability to translate ambiguous business problems into technical requirements, prototypes, and scalable solutions.
+• Experience working collaboratively across business, engineering, architecture, data, cybersecurity, and technology teams.
+• Experience supporting procurement, sourcing, supplier management, supply chain, or Source-to-Pay business processes and technologies.
+• Experience with technologies such as SAP S/4, SAP Ariba, Snowflake, Microsoft Azure, Power Platform, APIs/integration platforms, AI/GenAI, or intelligent automation.
+• Experience rapidly developing proofs of concept, prototypes, or minimum viable products and transitioning successful concepts into production solutions.
+• Understanding of enterprise architecture, cybersecurity, data governance, DevSecOps/CI-CD, and software lifecycle practices.
+• Strong communication skills with the ability to work directly with business stakeholders, understand complex operational problems, and communicate technical concepts in practical business terms.
+
+ For Baccalaureate degrees earned outside of the United States, a degree that satisfies the requirements of 8 C.F.R. § 214.2(h)(4)(iii)(A) is required.
+
+ Physical Job Requirements 
+
+ The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position, but they are not an exhaustive list of all the required responsibilities and skills of this position. 
+
+ The physical demands described within the Responsibilities section of this job description are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. For Office Roles: While performing the duties of this job, the employee is regularly required to be independently mobile. The employee is also required to interact with a computer, and communicate with peers and co-workers. Contact your manager or local HR to understand the Work Conditions and Physical requirements that may be specific to each role.
+
+ U.S. Work Authorization & Sponsorship 
+ At Medtronic, we are committed to fostering an environment where employees can thrive and make a meaningful impact. In alignment with our enterprise-wide workforce planning approach, U.S. work authorization sponsorship (H-1B, TN, J, etc.) is offered exclusively for Principal-level roles and above, where specialized expertise aligns with long-term business needs. Roles below the Principal level require candidates to possess unrestricted U.S. work authorization at the time of hire and for the duration of employment. 
+ ‌
+ Recruitment Fraud Alert 
+ We are aware of phishing scams targeting job seekers. Please keep the following in mind: 
+
+ Apply only through official Medtronic channels. All legitimate Medtronic recruiting communications come from approved Medtronic platforms and official @medtronic.com email addresses. 
+
+ Medtronic will never ask for payment or sensitive personal information (such as bank account or Social Security details) during early stages of the hiring process. Any such requests are not legitimate. 
+
+ If you receive a suspicious message claiming to be from Medtronic, do not respond, click links, or open attachments. 
+
+ If you have any questions, concerns regarding the authenticity of a communication alleged to have been made by or on behalf of Medtronic, please contact us immediately at AskHR@medtronic.com . 
+ ‌
+ Benefits & Compensation 
+
+ Medtronic offers a competitive Salary and flexible Benefits Package 
+A commitment to our employees lives at the core of our values. We recognize their contributions. They share in the success they help to create. We offer a wide range of benefits, resources, and competitive compensation plans designed to support you at every career and life stage.
+
+Salary ranges for U.S (excl. PR) locations (USD):$106,400.00 - $159,600.00 
+
+ ‌
+
+This position is eligible for a short-term incentive called the Medtronic Incentive Plan (MIP). 
+
+The base salary range is applicable across the United States, excluding Puerto Rico and specific locations in California. The offered rate complies with federal and local regulations and may vary based on factors such as experience, certification/education, market conditions, and location. Compensation and benefits information pertains solely to candidates hired within the United States (local market compensation and benefits will apply for others). 
+
+ The following benefits and additional compensation are available to those regular employees who work 20+ hours per week: Health, Dental and vision insurance , Health Savings Account , Healthcare Flexible Spending Account , Life insurance, Long-term disability leave , Dependent daycare spending account , Tuition assistance/reimbursement , and Simple Steps (global well-being program). 
+
+ The following benefits and additional compensation are available to all regular employees: Incentive plans, 401(k) plan plus employer contribution and match , Short-term disability , Paid time off , Paid holidays , Employee Stock Purchase Plan , Employee Assistance Program , Non-qualified Retirement Plan Supplement (subject to IRS earning minimums) , and Capital Accumulation Plan (available to Vice Presidents and above, or subject to IRS earning minimums). 
+
+ Regular employees are those who are not temporary, such as interns. Temporary employees are eligible for paid sick time, as required under applicable state law, and the Employee Stock Purchase Plan. Please note some of the above benefits may not apply to workers in Puerto Rico. 
+
+ Further details are available at the link below: 
+ Medtronic benefits and compensation plans 
+
+ It is the policy of Medtronic to provide equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state or local law. In addition, Medtronic will provide reasonable accommodations for qualified individuals with disabilities.
+
+ If you are applying to perform work for Medtronic, Inc. (“Medtronic”) in any position which will involve performing at least two (2) hours of work on average each week within the unincorporated areas of Los Angeles County, you can find here a list of all material job duties of the specific job position which Medtronic reasonably believes that criminal history may have a direct, adverse and negative relationship potentially resulting in the withdrawal of a conditional offer of employment. Medtronic will consider for employment qualified job applicants with arrest or conviction records in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act."
+2026-12-10 17:00,Needs review,Federal Reserve Bank of Atlanta,Business Operations Analyst,"Dallas, TX",United States,Not stated,Level not stated,Analytics,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-10,https://rb.wd5.myworkdayjobs.com/FRS/job/Dallas-TX/Business-Operations-Analyst_R-0000034344,"Analytics role; skills in posting: SQL, data analysis, data visualization","relevant role, experience level not stated",saved,2026-12-10,"Company Federal Reserve Bank of Dallas We are dedicated to serving the public by promoting a strong financial system and a healthy economy for all. These efforts take a team of dedicated individuals doing many different jobs. Together we’re creating a workplace where Aptos talented people can thrive, and we welcome your unique background and perspective to help present the best possible solutions for our partners. Location: #LI-Onsite. If you need assistance or a reasonable accommodation, please notify your Talent Acquisition Consultant About the Role: Seeking a versatile Business Operations Analyst II to directly support Dallas Banking Supervision Vice Presidents and as part of a team other department business lines. This hybrid role blends operational support with technical analysis. You'll partner with operations and systems analysts to manage projects, events, and day-to-day tasks across the Bank. Responsibilities include analyzing data and workflows, building reports or dashboards, identifying process improvements, and recommending solutions that increase efficiency and reduce costs. The ideal candidate is adaptable, comfortable switching between strategic and hands-on work, and proficient with data and systems tools (e.g., Excel, Power BI, SQL, or workflow automation). You Will: Provide executive support to Vice Presidents, including calendar management, travel, and meeting coordination Plan and execute large events and department projects Analyze data and workflows, and build reports or dashboards that recommend process improvements Manage office operations, including technology ordering, equipment setup, onboarding/offboarding, and supply needs Process purchase orders, reconcile invoices, and track spending Document standard procedures and train employees in administrative processes You Have: Bachelor's degree in business, operations management, logistics, or a related field Three to five years of experience providing administrative, analytical, and operations support in an office environment Advanced Excel skills (pivot tables, complex formulas, data analysis) Experience building reports or dashboards (e.g., Power BI, SQL) (if truly needed) Experience creating executive-level presentations and written procedures Equivalent education and/or experience may be substituted for any of the above requirements Our Benefits: Our total rewards program offers benefits that are the best fit for you at every stage of your career: · Comprehensive healthcare options (Medical, Dental, and Vision) · 401K match, and a fully funded pension plan · Paid vacation, holidays, and volunteer hours; flexible work environment · Generously subsidized public transportation and free parking · Annual tuition reimbursement · Professional development programs, training and conferences · And more… Notes: This position may be filled at various levels based on candidate's qualifications as determined by the department. This position requires access to confidential supervisory information and/or FOMC information, which is limited to ""Protected Individuals"" as defined in the U.S. federal immigration law. Protected Individuals include, but are not limited to, U.S. citizens, U.S. nationals, and U.S. permanent residents who either are not yet eligible to apply for naturalization or who have applied for naturalization within the requisite timeframe. Candidates who are permanent residents may be eligible for the information access required for this position if they sign a declaration of intent to become a U.S. citizen and pursue a path to citizenship and meet other eligibility requirements. In addition, all candidates must undergo an enhanced background check and comply with all applicable information handling rules. The Federal Reserve Bank of Dallas is proud to be an Equal Opportunity Employer and is committed to ensuring equal employment opportunity to all applicants. If you need assistance or an accommodation due to a disability, please notify your Talent Acquisition Consultant. Full Time / Part Time Full time Regular / Temporary Regular Job Exempt (Yes / No) Yes Job Category Operations Family Group Work Shift First (United States of America) The Federal Reserve Banks are committed to equal employment opportunity for employees and job applicants in compliance with applicable law and to an environment where employees are valued for their differences. Always verify and apply to jobs on Federal Reserve System Careers ( https://rb.wd5.myworkdayjobs.com/FRS ) or through verified Federal Reserve Bank social media channels. Privacy Notice"
+2026-12-10 17:00,Needs review,Caterpillar,Technical Support Analyst,"Peoria, Illinois",United States,Not stated,Entry-Level,Other technical,2+ yrs required,Not stated,Included — No Sponsorship (does not offer visa sponsorship),2026-12-10,https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peoria-Illinois/Technical-Support-Analyst_R0000409231,"title not specific; some technical skills: statistics, data analysis",requires 2 yrs experience; relevance uncertain,saved,2026-12-10,"Career Area: Technology, Digital and Data Job Description: Your Work Shapes the World at Caterpillar Inc. When you join Caterpillar, you're joining a global team who cares not just about the work we do – but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here – we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it. Cat Digital is the digital and technology arm of Caterpillar Inc., leveraging the latest technologies to build industry leading digital solutions for our customers and dealers. With over 1.5 million connected assets worldwide, our teams use data, technology, advanced analytics, telematics and AI capabilities to help our customers build a better, more sustainable world. Job Summary: The Technical Support Analyst is responsible for Providing Worldwide support for all assigned digital products and handling customer issues through resolution including on-board and off-board Telematics Connectivity issues. What You Will Do: Serve as a Telematics Subject Matter Expert (SME), maintaining current knowledge of digital products, Telematics solutions, and supporting applications to effectively assist customers, dealers, and internal Caterpillar teams. Manage support cases, service tickets, and inbound inquiries to deliver a secure, efficient, and customer-focused support experience Perform technical triage and troubleshooting activities to identify, Drive timely resolution of customer and dealer concerns by adhering to established Service Level Agreements (SLAs), while ensuring proactive communication and follow-up throughout the support process. Identify and document issues reported by customers, dealers, industry representatives, and Caterpillar subsidiaries, ensuring accurate capture of impact and business requirements .Conduct issue investigations through basic testing, statistical analysis, system reviews, and application failure analysis to determine root causes and corrective actions. Maintain formal documentation of issues, corrective actions, and resolutions while providing regular status updates to customers, dealers, and internal stakeholders. Support continuous improvement initiatives by identifying recurring issues, recommending process enhancements, and contributing to operational excellence across digital support functions. What You Will Have: Customer Focus: Knowledge of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and ability to leverage that information in creating customized customer solutions. Effective Communications: Understanding of effective communication concepts, tools and techniques; ability to effectively transmit, receive, and accurately interpret ideas, information, and needs through the application of appropriate communication behaviors. Systems Thinking: Knowledge of the critical interdependencies among individual system elements that help and hinder performance; ability to plan and design solutions that synchronize resources to achieve business results. Technical Troubleshooting: Knowledge of technical troubleshooting approaches, tools and techniques; ability to anticipate, recognize, and resolve technical issues on hardware, software, UI functionality. Considerations For Top Candidates: 2+ Year of experience in Telematics or technology-based Customer Service and Support Strong understanding of Telematics systems; Product Link Hardware and Software Experience working with tools such as Salesforce, ServiceNow and Dynamics 365 Knowledge of Cat Digital products such as VisionLink, Dealer Service Portal, Service Information System, etc. Knowledge of Construction Industries (CI) Resource Industries (RI) and Power & Energy (P&E) segments Summary Pay Range: $89,210.00 - $133,810.00 Compensation and benefits offered may vary depending on multiple individualized factors, job level, market location, job-related knowledge, skills, individual performance and experience. Please note that salary is only one component of total compensation at Caterpillar. Benefits: Subject to plan eligibility, terms, and guidelines. This is a summary list of benefits. Medical, dental, and vision benefits* Paid time off plan (Vacation, Holidays, Volunteer, etc.)* 401(k) savings plans* Health Savings Account (HSA)* Flexible Spending Accounts (FSAs)* Health Lifestyle Programs* Employee Assistance Program* Voluntary Benefits and Employee Discounts* Career Development* Incentive bonus* Disability benefits Life Insurance Parental leave Adoption benefits Tuition Reimbursement * These benefits also apply to part-time employees Visa Sponsorship is not available for this position. Posting Dates: December 10, 2026 - December 17, 2026 Any offer of employment is conditioned upon the successful completion of a drug screen. Caterpillar is an Equal Opportunity Employer, Including Veterans and Individuals with Disabilities. Qualified applicants of any age are encouraged to apply. Not ready to apply? Join our Talent Community ."
+2026-12-10 17:00,Needs review,Booz Allen Hamilton,Financial Management Data Engineer,"Arlington, VA",United States,Not stated,Level not stated,Data Engineering,Not stated,Not stated,Not stated (unverified),2026-12-10,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Arlington-VA/Financial-Management-Data-Engineer_R0255112,Data Engineering role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-10,"Financial Management Data Engineer The Opportunity: 
+ Ever-expanding technology like IoT, machine learning, and artificial intelligence means that there’s more structured and unstructured data available today than ever before. As a data engineer, you know that organizing data can yield pivotal insights when it’s gathered from disparate sources. We need a data professional like you to help our clients find answers in their data to impact important missions, from fraud detection to cancer research to national intelligence. 
+
+ As a data engineer at Booz Allen, you’ll use your skills and experience to help build advanced technology solutions and implement data engineering activities on some of the most mission-driven projects in the industry. You’ll develop and deploy the pipelines and platforms that organize and make disparate data meaningful.
+
+ Here, you’ll work with a multi-disciplinary team of analysts, data engineers, developers, and data consumers in a fast-paced, agile environment. You’ll sharpen your skills in analytical exploration and data examination while you support the assessment, design, development, and maintenance of scalable platforms for your clients.
+
+ Work with us to use data for good.
+
+ Join us. The world can’t wait. 
+
+ You Have:   
+ • 3+ years of experience using SQL, Python, or R to support data manipulation, ETL, or analytics workflows 
+• Experience with Army, DoW, and federal financial system data, including SQL Server, DataBricks, SSIS, SSRS, and Power BI
+• Experience in stakeholder engagement, requirements gathering, and process improvement for financial reporting and audit remediation
+• Ability to resolve complex variances, manage large datasets, and deliver critical audit documentation
+• Ability to define requirements, map business processes, and analyze system enhancements
+• Ability to define, develop, and implement requirements for financial system data and reconciliation tools
+• Secret clearance 
+• Bachelor’s degree 
+
+ Nice If You Have:   
+ • Experience with DoW mission and associated datasets
+• Experience building and managing products relied upon for financial audit
+• Experience with Agile engineering practices  
+• TS/SCI clearance with a polygraph 
+• CompTIA Security+, Certified Scrum Master (CSM), and Microsoft SQL Certifications
+• Completion of an Advanced Training in Government Auditing, Managerial Accounting, Project Management, and Agile Transformation
+
+ Clearance:  
+ Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; Secret clearance is required.
+
+ Compensation 
+ At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen’s benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
+
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual’s particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $62,000.00 to $141,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen’s total compensation package for employees. This posting will close within 90 days from the Posting Date. 
+ Identity Statement 
+ As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+ Candidate AI Usage Policy 
+ AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided . 
+
+ Work Model 
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+ • Remote : If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid : If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite : If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+ Commitment to Non-Discrimination 
+ All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
+2026-12-10 17:00,Needs review,Booz Allen Hamilton,Cybersecurity Analyst,"Lorton, VA",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-10,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lorton-VA/Cybersecurity-Analyst_R0255105,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-10,"Cybersecurity Analyst The Opportunity: 
+ Assist with designing, implementing, and managing policies and procedures to ensure database and sof tware security. Apply advanced consult ing skills and extensive technical expertise, including full industry knowledge. Develop innovative solutions to complex problems. Work without considerable direction, and mentor and may supervise team members.
+
+ You Have: 
+ • 5+ years of experience performing DoD cybersecurity authorization or cybersecurity engineering activities
+• Experience with DoD and Army cybersecurity policies and regulations, and authorization processes, including the planning and execution of test events
+• Experience providing Information Assurance ( IA ) architecture support, certification and accreditation processes, and support to security scans and test events
+• Experience with IA design, development and implementation support in identity and access management, cyber situational comprehension, Public Key Infrastructure ( PKI ) , and defensive cyber infrastructure and operations
+• Experience ensuring RMF subsystems comply with Federal Information Security Management Act ( FISMA ) provisions and DoD and Army policies and regulations for operational readiness
+• Experience preparing documentation required by the individual network Authorization Offi cia l ( AO ) for Authority to Operate ( ATO ) to their networks
+• Experience identifying and analyzing vulnerabilities, ensuring systems meet STIG and security requirements, and troubleshooting complex system and network issues
+• Secret clearance
+• Bachelor's degree
+• CISSP, CISM, CAP, or CeH Certification 
+
+ Nice If You Have: 
+ • Experience performing IA and cybersecurity monitoring and review reporting to ensure compliance, including the development and maintenance of POA & M documents in accordance with the RMF A & A continuous monitoring process
+• Experience with tools such as Tenable Security Center Plus or ACAS, to perform vulnerability assessments, investigate findings, and provide actionable solutions to reduce security risks
+• Experience with system configuration, security remediation, and the development, testing, and validation of DoD baseline operating system images and devices
+
+ Clearance: 
+ Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; Secret clearance is required. 
+
+ Compensation 
+ At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen’s benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
+
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual’s particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $77,600.00 to $176,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen’s total compensation package for employees. This posting will close within 90 days from the Posting Date. 
+ Identity Statement 
+ As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+ Candidate AI Usage Policy 
+ AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided . 
+
+ Work Model 
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+ • Remote : If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid : If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite : If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+ Commitment to Non-Discrimination 
+ All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
+2026-12-10 17:00,Needs review,Booz Allen Hamilton,AI Adoption Specialist,"Fort Meade, MD",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-10,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fort-Meade-MD/AI-Adoption-Specialist_R0255103,Machine Learning / AI role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-10,"AI Adoption Specialist The Opportunity: 
+ Support strategic operational design and capability development, and apply critical and creative thinking to define the nature of complex national security problems. Analyze the client’s mission and intent, organizational relationships, and purpose of proposed operations to develop strategic knowledge of the operational environment and frame mission analysis. Conceptualize and construct frameworks to explain the operational environment through visual effects and tools to better inform assigned mission areas. Design and shape your knowledge of assigned environments to develop applicable approaches to exercises and wargaming, crises and contingencies, and offensive, defensive, and combat operations. Conduct capability assessments on newer technologies such as Artifi cia l Intelligence ( AI ) and Machine Learning ( ML ) , including risks, vulnerabilities, and adversarial para met ers.
+
+ You Have: 
+ • 5+ years of experience with data analysis or data science, including within cyberspace or signals intelligence ( SIGINT ) mission environments
+• Experience working with industry e nga gements, academia, or technical universities to advance capabilities through research, innovation, and technology partnerships
+• Knowledge of Department of Defense ( DoD ) Information Technology ( IT ) environments, including within the Department of Defense Information Network ( DoDIN ) , defensive cyber operations (DCO), offensive cyber operations ( OCO ) , or SIGINT tactical architectures
+• Knowledge of AI / ML and advanced data management techniques, tools, and platforms to visualize mission‑critical information
+• Ability to assess organizational AI readiness and contribute to AI roadmap design and development, constructing mission‑aligned frameworks, standards, and implementation guidelines
+• Ability to scope, present, and interpret AI solutions and their implications to management, collaborating across the organization to foster adoption and successful implementation of mission AI capabilities
+• Ability to conduct mission‑focused demonstrations, developing practical use case applications for clients, and drafting executive‑level summaries with data‑driven recommendations
+• Active TS/SCI clearance; willingness to take a polygraph exam
+• Bachelor’s degree in an Applied Science field such as Cybersecurity, CS, Data Science, or Intelligence Studies
+
+ Nice If You Have: 
+ • Experience preparing project charters, and leading and organizing working groups to address data analytics
+• Experience analyzing operational assessment met hodologies and decision criteria, and preparing and presenting briefings to senior leadership
+• Experience working with the Defense Industrial Base ( DIB ) 
+• Knowledge of operations in mission areas such as network operations, network defense, SIGINT, information operations, space, or electronic warfare
+• Ability to create and maintain KM solutions and use Power BI tools to create dashboards and visual displays
+• Ability to communicate and visualize complex data in an actionable and effective way for a given project or study
+• Ability to work independently and with team members from different backgrounds
+• TS/SCI clearance with a polygraph
+• Master’s degree
+
+ Clearance: 
+ Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; TS/SCI clearance is required. 
+
+ Compensation 
+ At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen’s benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
+
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual’s particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $99,000.00 to $225,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen’s total compensation package for employees. This posting will close within 90 days from the Posting Date. 
+ Identity Statement 
+ As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+ Candidate AI Usage Policy 
+ AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided . 
+
+ Work Model 
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+ • Remote : If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid : If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite : If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+ Commitment to Non-Discrimination 
+ All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
+2026-12-10 17:00,Needs review,Anduril Industries,"Research Scientist, Path Planning","Waltham, Massachusetts, United States",United States,Full-time,Level not stated,Research,Not stated,BS/MS accepted (PhD also mentioned),Needs review — work-authorization wording: clearance mentioned as preferred,2026-12-10,https://boards.greenhouse.io/andurilindustries/jobs/5323757007?gh_jid=5323757007,"Research role; skills in posting: Python, machine learning, computer vision, statistics, C++, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-10,"Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM Anduril’s Research Scientists excel at developing state-of-the art algorithms and software that solve scientific problems with real-world applications. Working in small innovative teams, our research scientists build solutions that make a difference. Our research endeavors don’t end once we’ve written a journal or conference paper describing our technology; rather, our work is complete when our technology has been deployed in mission-critical systems and our customers within government and industry are successful. Within Battlespace Awareness, our path planning work gives autonomous systems the ability to decide where to go and how to get there: planning routes and trajectories through contested, dynamic, and uncertain environments in real time. We are looking for a researcher who is equally comfortable deriving an algorithm and shipping it as production-quality code. As science fiction writer Arthur Clarke wrote, “Any sufficiently advanced technology is indistinguishable from magic.” Therefore, Anduril is seeking talented “magicians” to join in our common struggle of expanding the boundary of what’s possible. WHAT YOU WILL DO: Contribute to the direction of a talented small team with your expertise and ideas; Design and develop path and motion planning algorithms for autonomous platforms operating in complex, dynamic, and contested environments; Create mathematically principled solutions to some of the world’s most challenging information science problems; Prototype state-of-the-art algorithms in an agile development environment, and carry them through to high-performance, production-quality software spanning the spectrum from tactical systems to web applications; Use high-fidelity modeling and simulation environments, innovative analysis tools, and flexible compute clusters to quantify the benefit of our technology; Engage with our customers, to ensure successful outcomes for their mission-critical needs; Help your colleagues and customers understand what you’re doing and why. REQUIRED QUALIFICATIONS: A Research Scientist at Anduril should possess an M.S. or Ph.D. in Applied or Computational Mathematics, Electrical Engineering, Computer Science, Robotics, Controls and Dynamical Systems, Aerospace Engineering, Statistics and Probability, or a related field. A Research Scientist should have a record of academic excellence, including demonstrated experience in most of the following areas: Applied Mathematics: differential equations, linear algebra, numerical analysis, and continuous or discrete optimization; Engineering: controls, estimation theory, digital signal processing, and machine learning; Scientific Computing: software design, algorithm implementation, and software analysis, testing, and optimization; Probability: statistics and random processes. Demonstrated experience with motion planning, path planning, or trajectory optimization (e.g., sampling-based planners, graph search, optimization-based or model predictive approaches). Strong software engineering skills, with the ability to write clean, tested, performant code (e.g., C++, Rust, or Python) that moves from research prototype to deployed system. A Research Scientist should have effective written and verbal communication skills, with the demonstrated ability to convey salient details about advanced technology in a compelling manner to both experts and non-experts alike. Eligible to obtain and maintain an active U.S. Top Secret SCI security clearance PREFERRED QUALIFICATIONS: Experience planning under uncertainty or in adversarial settings, including multi-agent or multi-vehicle planning; Experience with kinodynamic planning, vehicle dynamics, or collision and threat avoidance for air, ground, or maritime autonomous systems; Experience deploying planning or autonomy software on real robotic or autonomous platforms, or in high-fidelity simulation; Publications or open-source contributions in motion planning, robotics, optimization, or related areas. We request transcripts as part of the early application process to understand your academic background and how your coursework supports the skills deemed critical for the role. Transcripts help us assess your technical and analytical abilities, complementing our interview process in which we also evaluate practical experience and cultural fit. If you choose not to share your transcripts, you will need to provide detailed information regarding your academic performance in relevant courses, including projects and coursework specifics, to ensure we evaluate your academic accomplishments properly. If you do provide academic transcripts, feel free to redact non-technical information (e.g., student ID, dates, non-technical coursework, etc.). Unofficial transcripts obtained online acceptable for this assessment. US Salary Range $167,000 &mdash; $222,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: &nbsp; &nbsp; Benefits At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you’re supported in health, recovery, and whatever comes next.&nbsp; For more information, Explore Our Benefits . &nbsp; Protecting Yourself from Recruitment Scams Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information. To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind: No Financial Requests:&nbsp; Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates. Please always verify communications: Direct from Anduril: If you receive an email from one of our recruiters, it will only come from an @anduril.com address. Some candidates may be contacted by our virtual recruiter andi@recruiting.anduril.com .&nbsp; Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to contact@anduril.com .&nbsp; Exercise Caution with Unsolicited Outreach: &nbsp;If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links. What to Do If You Suspect Fraud: &nbsp;Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to&nbsp; contact@anduril.com . Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts. &nbsp; Data Privacy To view Anduril's candidate data privacy policy, please visit https://anduril.com/applicant-privacy-notice/ . &nbsp; &nbsp; By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security."
+2026-12-10 17:00,Needs review,American Electric Power,SOAR Cybersecurity Specialist,"Columbus, OH",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-10,https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/SOAR-Cybersecurity-Specialist_R21455,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-10,"Job Posting End Date 
+12-21-2026 Please note the job posting will close on the day before the posting end date.
+
+ Job Summary 
+
+The SOAR Specialist is responsible for the administration, development, maintenance, and optimization of the Security Orchestration, Automation, and Response (SOAR) platform and its integrations across the security ecosystem. This role serves as the primary technical resource for security automation, ensuring the platform supports efficient detection, investigation, response, and reporting processes while reducing manual analyst workload. The SOAR Specialist works closely with CIRC analysts, incident responders, identity and access management, insider threat, engineering teams, and technology owners to design and implement automations that improve operational effectiveness, increase scalability, and enhance the organization's security posture. This position is critical to maintaining the reliability, performance, and strategic evolution of a foundational CIRC capability. 
+ Job Description 
+
+ What You'll Do: 
+
+ Key Responsibilities: 
+ • Administer, maintain, and support the SOAR platform and associated infrastructure.
+• Design, develop, test, and deploy automated workflows, playbooks, and response actions.
+• Integrate security tools, services, APIs, and data sources into the SOAR platform to improve operational efficiency and visibility.
+• Monitor platform health, troubleshoot issues, and ensure the reliability of automations and integrations.
+• Partner with CIRC analysts, incident responders and insider threat analysts to identify automation opportunities and eliminate manual processes.
+• Develop and maintain automation standards, documentation, runbooks, and operational procedures.
+• Perform content tuning and optimization to improve workflow effectiveness, accuracy, and response times.
+• Support incident response activities by developing and enhancing automated investigation and remediation capabilities.
+• Evaluate new technologies, integrations, and use cases to expand SOAR capabilities and improve security operations.
+• Track automation metrics and platform performance to demonstrate operational value and identify improvement opportunities.
+• Ensure security, compliance, and governance requirements are incorporated into SOAR workflows and integrations.
+• Provide technical guidance and training to CIRC personnel on SOAR capabilities and automation best practices.
+• Coordinate with security engineering, infrastructure, cloud, and application teams to support enterprise-wide automation initiatives.
+• Continuously assess and improve automation coverage to keep pace with evolving threats, business requirements, and security technologies.
+• Lead the development, maintenance, and continuous improvement of automated phishing response capabilities, including email triage, malicious email analysis, user-reported phishing investigations, containment actions, and remediation workflows to reduce response times and analyst workload.
+
+ Certifications: 
+ • SANS GYPC, GMLE, GCSA
+• Splunk SOAR Certified Automation Developer
+• UiPath Certified Professional Automation Developer
+• Palo Alto Networks Certified XSOAR Engineer
+• Swimlane Certified Turbine Engineer
+• PCAP: Certified Associate Python Programmer
+
+ What We're Looking For: 
+
+ Security Spec Sr (SG7) 
+
+Education requirements are listed below:
+ • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience.
+• High School Diploma/GED plus 3 years of relevant experience
+• Graduation from an approved cybersecurity, software development, or technical program; OR equivalent demonstrated technical ability through assessment/interview.
+
+ Work Experience requirement listed below:
+ • 2 or more years of IT, software development, systems engineering, or automation experience;.
+• 1 or more year of cybersecurity experience. Relevant experience may include SOAR, scripting with Python/PowerShell, REST APIs, security tool integrations, workflow automation, SIEM, incident response, or security operations.
+
+ Security Spec Prin (SG8) 
+
+Education requirements are listed below:
+ • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience
+• High School Diploma/GED plus 4 years of relevant experience.
+• Approved cybersecurity/software development program; OR equivalent demonstrated technical ability.
+
+ Work Experience requirement listed below:
+ • 4 or more years of IT, software development, systems engineering, or automation experience; OR 2 or more years of cybersecurity experience. Preference for hands-on development of SOAR playbooks, Python/PowerShell automation, API integrations, security tooling integrations, or automated incident-response workflows.
+
+ Security Spec Lead (SG9) 
+
+Education requirements are listed below:
+ • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience.
+• High School Diploma/GED plus 4 years of relevant experience; OR equivalent demonstrated technical qualifications.
+
+ Work Experience requirement listed below:
+ • 7 or more years of IT/software/automation experience.
+• 5 or more years of cybersecurity experience. Relevant experience should include designing and maintaining complex security automation, SOAR workflows, API-based integrations, reusable automation components, CI/CD practices, and automated response capabilities.
+
+ Security Spec Staff (SG10) 
+
+Education requirements are listed below:
+ • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience.
+• High School Diploma/GED plus 4 years of relevant experience; OR equivalent demonstrated technical qualifications.
+
+ Work Experience requirement listed below:
+ • 10 or more years of IT/software/automation experience.
+• 8 or more years of cybersecurity experience. Relevant experience should include architecture and technical leadership of enterprise security orchestration, SOAR platforms, complex integrations, automation frameworks, secure software development, and large-scale automated security-response capabilities.
+
+ What You’ll Get: 
+
+ In addition to a competitive compensation, AEP offers a unique comprehensive benefits package that aims to support and enhance the overall well-being of our employees.
+
+ Where Putting the Customer First Powers Everything We Do! 
+
+ At AEP, we’re more than just an energy company — we’re a team of dedicated professionals committed to delivering safe, reliable, and innovative energy solutions. Guided by our mission to put the customer first, we strive to exceed expectations by listening, responding, and continuously improving the way we serve our communities. If you're passionate about making a meaningful impact and being part of a forward-thinking organization, this is the company for you!
+
+ Compensation Data 
+ Compensation Grade: 
+
+SP20-009 
+ Compensation Range: 
+
+$87,633.00 - $177,503.00 
+ The Physical Demand Level for this job is: S – Sedentary Work: Exerting up to 10 pounds of force occasionally (Occasionally: activity or condition exists up to 1/3 of the time) and/or a negligible amount of force frequently. (Frequently: activity or condition exists from 1/3 to 2/3 of the time) to lift, carry, push, pull or otherwise move objects, including the human body. Sedentary work involves sitting most of the time but may involve walking or standing for brief periods of time. Jobs are sedentary if walking and standing are required only occasionally, and all other sedentary criteria are met. 
+
+ Hear about it first! Get job alerts by email. Log in to your Candidate Home Account today! If you don't have an account, you can create one.
+It is hereby reaffirmed that it is the policy of American Electric Power (AEP) to provide Equal Employment Opportunity in all respects of the employer-employee relationship including recruiting, hiring, upgrading and promotion, conditions and privileges of employment, company sponsored training programs, educational assistance, social and recreational programs, compensation, benefits, transfers, discipline, layoffs and termination of employment to all employees and applicants without discrimination because of race, color, religion, sex (including pregnancy, gender identity, and sexual orientation), national origin, age, veteran or military status, disability, genetic information, or any other basis prohibited by applicable law. When required by law, we might record certain information or applicants for employment may be invited to voluntarily disclose protected characteristics."
+2026-12-10 17:00,Needs review,American Electric Power,AI Cybersecurity Specialist,"Columbus, OH",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-10,https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/AI-Cybersecurity-Specialist_R21457,Machine Learning / AI role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-10,"Job Posting End Date 
+12-21-2026 Please note the job posting will close on the day before the posting end date.
+
+ Job Summary 
+
+Responsible for integrating, optimizing, and operationalizing artificial intelligence (AI) capabilities within security operations. This role bridges cybersecurity operations and advanced analytics, leveraging AI-driven tools to enhance threat detection, automate response workflows, and improve overall security posture. The analyst will work closely with SOC analysts, detection engineering, security automation specialists, and data teams to ensure AI solutions are effectively deployed, tuned and aligned with real-world security use cases. 
+ Job Description 
+
+ What You'll Do:
+
+ • Design and enhance fusion center capabilities by integrating cross-domain intelligence, improving visibility, and enabling enterprise-wide situational awareness and decision making.
+• Develop and deploy AI models to support alert triage, prioritization and anomaly detection.
+• Design, implement and maintain AI driven detection and response capabilities within the SOC.
+• Analyze large scale security telemetry to identify patterns, threats and opportunities for detection improvement.
+• Collaborate with SOC analysts and engineers to identify and implement AI-assisted decision making.
+• Integrate AI-driven enrichment and correlation into existing security tooling.
+• Automate repetitive SOC tasks using AI and scripting.
+• Create dashboard and metrics to measure SOC performance improvements.
+• Support development of AI assisted investigation workflows and SOC copilots.
+• Apply a creative, analytical mindset to SOC operations, intelligence, and physical/cyber security data, developing new approaches to identify trends, risks, and actionable insights.
+• Monitor model performance, reduce false positives/negatives, and continuously improve detection quality.
+• Partner with data engineers to ensure proper data ingestion, normalization, and feature engineering.
+• Document AI use cases, workflows and operational playbooks.
+• Stay current on emerging threats, adversary tactics and advancements in AI for cybersecurity.
+
+ Nice-to-have 
+
+ • Advanced experience with machine learning, data science or AI applications in security.
+• Ability to analyze threat patterns and assess enterprise impact.
+• Hands on experience with SIEM platforms.
+• Experience with scripting or programming.
+• Familiarity with MITRE ATT&CK, MITRE ATLAS and common adversary tactics and techniques.
+• Exposure to SOAR platforms and security automation workflows.
+• Experience working with large datasets, log analysis, or telemetry pipelines.
+• Strong interpersonal, investigative, and critical thinking skills.
+• Adaptable to changing priorities and high-pressure environments.
+• Active or eligible for SECRET DoD clearance.
+
+ Certifications: 
+
+ • SANS GCIA, GCIH, GAIPS, GASAE, GOAA
+• CAISP
+• Google Professional Machine Learning Engineer
+• AWS Certified Machine Learning
+• IBM Certified AI Engineer
+
+ What We're Looking For: 
+
+ • Security Spec Sr (SG7) 
+Education requirements are listed below: • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience.
+• High School Diploma/GED plus 3 years of relevant experience
+• Graduation from an approved cybersecurity, software development, or technical program; OR equivalent demonstrated technical ability through assessment/interview.
+
+ Work Experience requirement listed below:
+ • 2 or more years of IT, software development, systems engineering, or automation experience;.
+• 1 or more year of cybersecurity experience. Relevant experience may include SOAR, scripting with Python/PowerShell, REST APIs, security tool integrations, workflow automation, SIEM, incident response, or security operations.
+
+ Security Spec Prin (SG8) 
+
+Education requirements are listed below:
+ • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience
+• High School Diploma/GED plus 4 years of relevant experience.
+• Approved cybersecurity/software development program; OR equivalent demonstrated technical ability.
+
+ Work Experience requirement listed below:
+ • 4 or more years of IT, software development, systems engineering, or automation experience; OR 2 or more years of cybersecurity experience. Preference for hands-on development of SOAR playbooks, Python/PowerShell automation, API integrations, security tooling integrations, or automated incident-response workflows.
+
+ Security Spec Lead (SG9) 
+
+Education requirements are listed below:
+ • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience.
+• High School Diploma/GED plus 4 years of relevant experience; OR equivalent demonstrated technical qualifications.
+
+ Work Experience requirement listed below:
+ • 7 or more years of IT/software/automation experience.
+• 5 or more years of cybersecurity experience. Relevant experience should include designing and maintaining complex security automation, SOAR workflows, API-based integrations, reusable automation components, CI/CD practices, and automated response capabilities.
+
+ Security Spec Staff (SG10) 
+
+Education requirements are listed below:
+ • Bachelor’s degree; OR Associate’s degree plus 2 years of relevant experience.
+• High School Diploma/GED plus 4 years of relevant experience; OR equivalent demonstrated technical qualifications.
+
+ Work Experience requirement listed below:
+ • 10 or more years of IT/software/automation experience.
+• 8 or more years of cybersecurity experience. Relevant experience should include architecture and technical leadership of enterprise security orchestration, SOAR platforms, complex integrations, automation frameworks, secure software development, and large-scale automated security-response capabilities.
+ What You’ll Get: 
+
+ In addition to a competitive compensation, AEP offers a unique comprehensive benefits package that aims to support and enhance the overall well-being of our employees.
+
+ Where Putting the Customer First Powers Everything We Do! 
+
+ At AEP, we’re more than just an energy company — we’re a team of dedicated professionals committed to delivering safe, reliable, and innovative energy solutions. Guided by our mission to put the customer first, we strive to exceed expectations by listening, responding, and continuously improving the way we serve our communities. If you're passionate about making a meaningful impact and being part of a forward-thinking organization, this is the company for you!
+
+ Compensation Data 
+ Compensation Grade: 
+
+SP20-009 
+ Compensation Range: 
+
+$87,633.00 - $177,503.00 
+ The Physical Demand Level for this job is: S – Sedentary Work: Exerting up to 10 pounds of force occasionally (Occasionally: activity or condition exists up to 1/3 of the time) and/or a negligible amount of force frequently. (Frequently: activity or condition exists from 1/3 to 2/3 of the time) to lift, carry, push, pull or otherwise move objects, including the human body. Sedentary work involves sitting most of the time but may involve walking or standing for brief periods of time. Jobs are sedentary if walking and standing are required only occasionally, and all other sedentary criteria are met. 
+
+ Hear about it first! Get job alerts by email. Log in to your Candidate Home Account today! If you don't have an account, you can create one.
+It is hereby reaffirmed that it is the policy of American Electric Power (AEP) to provide Equal Employment Opportunity in all respects of the employer-employee relationship including recruiting, hiring, upgrading and promotion, conditions and privileges of employment, company sponsored training programs, educational assistance, social and recreational programs, compensation, benefits, transfers, discipline, layoffs and termination of employment to all employees and applicants without discrimination because of race, color, religion, sex (including pregnancy, gender identity, and sexual orientation), national origin, age, veteran or military status, disability, genetic information, or any other basis prohibited by applicable law. When required by law, we might record certain information or applicants for employment may be invited to voluntarily disclose protected characteristics."
 2026-12-10 14:00,Confirmed,Walmart,Corporate Intern: APD Automation Engineer,"Bentonville, AR",United States,Internship,Internship,AI Automation,Not stated,Master's,Not stated in the list entry - check the posting,2026-12-10,https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213,AI Automation role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-10,"Position Summary... 
 
  What you'll do... 
@@ -774,7 +1253,55 @@ The listed salary range reflects base salary. Variable incentives may also be of
 
  All legitimate job opportunities will come through official company channels, and candidates are responsible for verifying the credentials of any third party claiming to represent the company. Any reliance on fraudulent communication is at the individual’s own risk, and HPE disclaims legal liability for any resulting damages. If you suspect recruitment fraud, do not share personal information or make any payments and report the incident to your local authorities immediately."
 2026-12-10 14:00,Needs review,Citi,Apps Support Intermediate Analyst,Tampa Florida United States,United States,Not stated,Entry-Level,Other technical,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-10,https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Apps-Support-Intermediate-Analyst_261011795,"title not specific; some technical skills: Python, Linux, databases",requires 2 yrs experience; relevance uncertain,saved,2026-12-10,"Citi, the leading global bank, has approximately 200 million customer accounts and does business in more than 160 countries and jurisdictions. Citi provides consumers, corporations, governments, and institutions with a broad range of financial products and services, including consumer banking and credit, corporate and investment banking, securities brokerage, transaction services, and wealth management. As a bank with a brain and a soul, Citi creates economic value that is systemically responsible and in our clients’ best interests. As a financial institution that touches every region of the world and every sector that shapes your daily life, our Enterprise Operations & Technology teams are charged with a mission that rivals any large tech company. Our technology solutions are the foundations of everything we do from keeping the bank safe, managing global resources, and providing the technical tools our workers need to be successful to designing our digital architecture and ensuring our platforms provide a first-class customer experience. We reimagine client and partner experiences to deliver excellence through secure, reliable, and efficient services. Our commitment to diversity includes a workforce that represents the clients we serve from all walks of life, backgrounds, and origins. We foster an environment where the best people want to work. We value and demand respect for others, promote individuals based on merit, and ensure opportunities for personal development are widely available to all. Ideal candidates are innovators with well-rounded backgrounds who bring their authentic selves to work and complement our culture of delivering results with pride. If you are a problem solver who seeks passion in your work, come join us. We’ll enable growth and progress together. About the Team: Data Solutions Technology strives to provide measurable competitive advantage to our business by delivering high quality, innovative and cost-effective reference data technology and operational; solutions in order to meet the needs of the business, our clients, our regulators and stakeholders. Our team ERU is a critical reconciliation system consisting of two applications (~20+ instances) that manage a large volume of reconciliations, including Consent Order coverage, for over 20,000 Operations and Data Integrity users. The role involves supporting both the vendor platform SmartStream TLM and the in-house Reconciliation Tool – Recon Portal while also contributing to the onboarding of our next-generation reconciliation platform, ONEREC and Strategic Reporting. We would mostly be using technologies such as Hadoop, Unix, ORAAS, Hive, Python, Kafka, MQ, TIBCO and be comfortable working in a complex, high-impact environment. Our team interfaces with a vast client base and works in close partnership with Operations, Development and other technology counterparts running the application production platform, providing quick resolutions and timely communications to their issues, and driving improvements to stability and efficiency practices to help us and the business succeed. Working as an Apps Sup Intermediate Analyst, you will play an integral role in running and maintaining the production environment for reconciliation applications so that the our Operations and Risk & Control users can confidently service their clients. You will be a member of a highly efficient team which is focused on building a robust Production Support platform through utilizing the latest technologies and SRE disciplines. The role sits within the Data Engineering Production Management team, Which aims to be the best for our clients by creating a Service-Centric organization focused on digitizing SMBF’s products/services, driving out manual work and delivering world-class Client experience and enabling growth via scalability. If you can demonstrate an appetite to learn technical concepts, have strong problem-solving skills and an ability to build excellent working relationships then we want to hear from you! You will be working closely with colleagues in APAC, EMEA and NAM to ensure perfect 24/7 support of our franchise critical applications. In addition, you will also partner with Level 1 Support teams, Application Technology Development teams, Infrastructure teams and the Business Product owners. Responsibilities: Provide technical and business support for users of Citi's enterprise applications, resolving issues quickly to minimize disruption. Support controls reconciliations across high-volume, fast-growing data sets to maintain accuracy and stability. Partner with technology teams during application releases, covering development, testing, and deployment into production. Analyze applications to identify risks, vulnerabilities, and security gaps, then recommend practical fixes. Act as a liaison between business users and internal technology teams to translate issues into clear action plans. Participate in disaster recovery testing to confirm application resilience and continuity. Create and maintain technical support documentation to capture solutions and standardize procedures. Collaborate with development teams to prioritize bug fixes and improve support tooling . Qualifications: 2-5 years of experience in applications support or a related technology environment. Experience in supporting reconciliation application (including vendor product SMARTSTREAM TLM) is preferable. Working knowledge of issue tracking, problem management, and other support tools. Foundational understanding of financial markets and products. Clear, confident communication skills to explain technical issues in business-friendly terms. Strong organizational skills to plan and manage a varied daily workload. Good Unix/Linux and Python skills Good Experience with Monitoring tools such as ITRS Geneos, AppDynamics Good Experience with Log Aggregation tools such as ELK, Splunk, Grafana(GEM) is preferred Experience working with Oracle Database Education: Bachelor's degree or equivalent practical experience . ------------------------------------------------------ Job Family Group: Technology ------------------------------------------------------ Job Family: Applications Support ------------------------------------------------------ Time Type: Full time ------------------------------------------------------ Primary Location: Tampa Florida United States ------------------------------------------------------ Primary Location Full Time Salary Range: $69,050.00 - $96,350.00 In addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire. ------------------------------------------------------ Most Relevant Skills Please see the requirements listed above. ------------------------------------------------------ Other Relevant Skills For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------ Anticipated Posting Close Date: Dec 17, 2026 ------------------------------------------------------ Automated Processing and AI We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi. Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details. Illinois residents – AI Notice and Right ------------------------------------------------------ Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi . View Citi’s EEO Policy Statement and the Know Your Rights poster."
-2026-12-10 14:00,Other software,Booz Allen Hamilton,Forward Deployed Engineer,"Arlington, VA",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-10,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Arlington-VA/Forward-Deployed-Engineer_R0254318,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-10 14:00,Other software,Booz Allen Hamilton,Forward Deployed Engineer,"Arlington, VA",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-10,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Arlington-VA/Forward-Deployed-Engineer_R0254318,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-10,"Forward Deployed Engineer The Opportunity: 
+ Our team develops and delivers commercial-grade AI platforms and applications that support critical missions across the Department of Defense, Intelligence Community, civilian agencies, and commercial organizations. Working at the intersection of cyber and AI, team members build solutions for defensive cyber operations, counter-AI, intelligence, agentic AI, and cyber defense. Day to day, this work may include shaping strategy, architecting solutions, integrating Booz Allen and commercial products into customer environments, supporting presales and customer success, and playing a leading role across forward deployed engineering activities that ensure successful integration of AI solutions with production settings. Team members also have opportunities to partner with industry leaders, including leading cyber companies, frontier model providers, and defense technology startups, through strategic collaborations and go-to-market initiatives. Through this work, the team establishes reusable, gold-standard approaches that allow government customers to adopt secure, scalable AI capabilities as shared services.
+
+ Our Forward Deployed Engineers will deploy and configure an enterprise defense against AI attackers with precise alerts of agentic threats and extreme denial of AI capabilities. This role will work directly with customers to understand their technical environments, implement containerized components and playbooks, and integrate with existing security tools. The engineer will also troubleshoot deployments, validate system performance, and help translate customer feedback into product and operational improvements.
+
+ Join us. The world can’t wait.
+
+ You Have: 
+ • 4+ years of experience designing, deploying, and troubleshooting DevOps infrastructure across cloud service providers such as AWS, Azure, GCP, or on-premises environments
+• 4+ years of experience with container technologies such as Docker, container orchestration, virtual machines, and Infrastructure-as-Code (IaC) environments
+• 3+ years of experience with DevOps and automation platforms such as GitLab, GitHub, Jenkins, ArgoCD, or Flux
+• Experience designing, implementing, and maintaining CI/CD workflows and DevOps automation platforms
+• Experience with network and system troubleshooting across UNIX or Linux environments
+• Experience in front-facing or forward-deployed engineering roles
+• Knowledge of Python, SDLC, Bash scripting, and basic cybersecurity concepts
+• Ability to travel up to 20% of the time
+• Ability to obtain a Secret clearance
+• Bachelor’s degree in a CS or Engineering field and 2+ years of experience in software engineering, or 6+ years of experience in software engineering in lieu of a degree
+
+ Nice If You Have: 
+ • Experience developing enterprise cloud-native solutions involving Kubernetes, Docker, AWS, Jenkins, or Azure
+• Experience creating and improving continuous automation across multiple technical stacks
+• Experience creating and improving continuous deployment tools built on Kubernetes
+• Experience triaging and resolving issues related to both open-source and commercial tools in public cloud environments
+• Knowledge of scripting languages such as Python and Linux Shell Script
+• TS/SCI clearance
+• Master’s degree 
+
+ Clearance: 
+Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information.
+
+ Compensation 
+ At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen’s benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
+
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual’s particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $77,600.00 to $176,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen’s total compensation package for employees. This posting will close within 90 days from the Posting Date. 
+ Identity Statement 
+ As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+ Candidate AI Usage Policy 
+ AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided . 
+
+ Work Model 
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+ • Remote : If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid : If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite : If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+ Commitment to Non-Discrimination 
+ All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
 2026-12-10 14:00,Needs review,Booz Allen Hamilton,AI/ML Engineer,"Alexandria, VA",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-10,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Alexandria-VA/AI-ML-Engineer_R0255068,Machine Learning / AI role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-10,"AI/ML Engineer The Opportunity: 
 Develop a multimodal knowledge management solution leveraging agentic artificial intelligence (AI) and large language models (LLMs) on cloud-based infrastructure. Build capabilities that allow AI agents to discover and explore complex documents, including text, images, and tabular data, to directly support mission-specific inquiries. Collaborate with data scientists, data engineers, and clients to enhance data pipelines and analytic capabilities.
 
@@ -7036,7 +7563,88 @@ BENEFITS
  - EV charging
 
  - Housing stipend assistance (depending on role eligibility)"
-2026-12-08 20:00,Other software,RTX,Software Engineer 1 - Mission Systems,"Fullerton, CA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-08,https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685,software role without AI/ML focus (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",pending,,
+2026-12-08 20:00,Other software,RTX,Software Engineer 1 - Mission Systems,"Fullerton, CA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-08,https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-FULLERTON-675--1801-Hughes-Dr--BLDG-675/Software-Engineer-I--Mission-Systems--Onsite-_01893685,software role without AI/ML focus (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",saved,2026-12-10,"Date Posted: 
+2026-12-08
+
+ Country: 
+United States of America
+
+ Location: 
+US-CA-FULLERTON-675 ~ 1801 Hughes Dr ~ BLDG 675
+
+ Position Role Type: 
+Onsite
+
+ U.S. Citizen, U.S. Person, or Immigration Status Requirements: 
+Active and transferable U.S. government issued security clearance is required prior to start date.​ U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance​
+
+ Security Clearance Type: 
+DoD Clearance: Secret
+
+ Security Clearance Status: 
+Ability to obtain INTERIM U.S. government issued security clearance is required prior to start date 
+
+ At RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world’s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world.
+
+ Raytheon brings the strength of more than 100 years of experience and renowned engineering expertise to meet the needs of today’s mission and stay ahead of tomorrow’s threat. We deliver solutions that help our nation and allies defend freedoms and deter aggression, creating a safer, more secure world. Join us and help shape the future of aerospace and defense.
+
+ At Raytheon, the foundation of everything we do is rooted in our values and a higher calling – to help our nation and allies defend freedoms and deter aggression. We bring the strength of more than 100 years of experience and renowned engineering expertise to meet the needs of today’s mission and stay ahead of tomorrow’s threat. Our team solves tough, meaningful problems that create a safer, more secure world.
+
+ Our Software Department in Fullerton, CA is looking to hire a Software Engineer I, Mission Systems, to work onsite in Fullerton, CA.
+
+ What You Will Do 
+ • This role is for an entry level Software Engineer in developing and deploying software for real-time mission-critical systems.
+• Design, implement, and maintain software applications using C/C++ and Python.
+• Work within an Agile team to design, develop, test, and deploy software components that support real-time data collection, processing, and user interaction across distributed systems.
+• Participate in design and code reviews, configuration management activities, and automated testing within a mature CI/CD environment.
+• Collaborate closely with systems, test, and data engineering teams to ensure software components integrate smoothly and support overall system objectives.
+• Develop and maintain technical documentation and contribute to formal design reviews.
+
+ Qualifications You Must Have 
+ • Typically requires a degree in Science, Technology, Engineering or Mathematics (STEM) and less than 2 years of prior experience unless prohibited by local laws/regulations.
+• Demonstrated proficiency in C/C++ and Python for application development, data processing, and automation.
+• Knowledge or experience with software design, code, integration, and testing principles.
+• Exposure to requirements-based development and software lifecycle processes.
+• Exposure to system or subsystem Integration, Verification, and Validation (IV&V) activities.
+• The ability to obtain and maintain a Secret U.S. government issued security clearance. U.S. citizenship is required, as only U.S. citizens are eligible for a security clearance.
+
+ Qualifications We Prefer 
+ • Familiarity with Agile lifecycle process including Scrum, Continuous Integration, and Test-Driven Development Methodologies.
+• Working knowledge of Linux, VxWorks, or other Real Time Operating Systems (RTOS).
+• Familiarity with radar-domain software development, signal processing, and/or system integration.
+• Exposure to software debugging and lab environment with physical hardware (e.g., test benches, simulators, etc).
+• Knowledge of integration and testing of air, land or sea-based mission systems from SIL through flight test.
+• Exposure to data pipelines, AI/ML concepts, or integration across multiple software domains.
+• Familiarity with test automation practices and CI/CD tools such as Jenkins or GitLab CI/CD.
+• Well-developed communication, documentation, and problem-solving skills.
+• Ability to travel to customer sites for the purpose of testing and deployment.
+• Current transferable DoD Secret security clearance.
+
+ What We Offer 
+ • Our values drive our actions, behaviors, and performance with a vision for a safer, more connected world. At RTX we value: Trust, Respect, Accountability, Collaboration, and Innovation.
+• Relocation Eligible – Relocation assistance available.
+
+ Learn More & Apply Now! 
+ Please consider the following role type definition as you apply for this role.
+ • Onsite: Employees who are working in Onsite roles will work primarily onsite. This includes all production and maintenance employees, as they are essential to the development of our products.
+• Clearance Information: This position requires a security clearance. DCSA Consolidated Adjudication Services (DCSA CAS) , an agency of the Department of Defense, handles and adjudicates the security clearance process. More information about Security Clearances can be found on the US Department of State government website here: https://www.state.gov/m/ds/clearances/c10978.htm 
+
+ As part of our commitment to maintaining a secure hiring process, candidates may be asked to attend select steps of the interview process in-person at one of our office locations, regardless of whether the role is designated as on-site, hybrid or remote. 
+
+The salary range for this role is 62,900 USD - 119,700 USD. The salary range provided is a good faith estimate representative of all experience levels. RTX considers several factors when extending an offer, including but not limited to, the role, function and associated responsibilities, a candidate’s work experience, location, education/training, and key skills. 
+
+Hired applicants may be eligible for benefits, including but not limited to, medical, dental, vision, life insurance, short-term disability, long-term disability, 401(k) match, flexible spending accounts, flexible work schedules, employee assistance program, Employee Scholar Program, parental leave, paid time off, and holidays. Specific benefits are dependent upon the specific business unit as well as whether or not the position is covered by a collective-bargaining agreement. 
+
+Hired applicants may be eligible for annual short-term and/or long-term incentive compensation programs depending on the level of the position and whether or not it is covered by a collective-bargaining agreement. Payments under these annual programs are not guaranteed and are dependent upon a variety of factors including, but not limited to, individual performance, business unit performance, and/or the company’s performance. 
+
+This role is a U.S.-based role. If the successful candidate resides in a U.S. territory, the appropriate pay structure and benefits will apply. 
+
+RTX anticipates the application window closing approximately 40 days from the date the notice was posted. However, factors such as candidate flow and business necessity may require RTX to shorten or extend the application window. 
+
+ RTX is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or veteran status, or any other applicable state or federal protected class. RTX provides affirmative action in employment for qualified Individuals with a Disability and Protected Veterans in compliance with Section 503 of the Rehabilitation Act and the Vietnam Era Veterans’ Readjustment Assistance Act. 
+
+ Privacy Policy and Terms: 
+ Click on this link to read the Policy and Terms"
 2026-12-08 20:00,Other software,Rocket Lab Corporation,Flight Software Engineer 1,"Littleton, CO",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-08,https://job-boards.greenhouse.io/rocketlab/jobs/7785980003,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-09,"ABOUT ROCKET LAB 
 
  Rocket Lab is the end-to-end space company building rockets, spacecraft, and critical subsystems that keep the world connected, protected, expand humanity’s reach to the Moon, Mars, and beyond. We move fast, build real hardware for meaningful missions, and make the impossible routine. Come shape the future with us.
