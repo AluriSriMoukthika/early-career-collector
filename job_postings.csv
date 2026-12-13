@@ -657,7 +657,106 @@ Part-Time Intermittent Positions (classified as intermittent and less than 30 st
  This is an official Veradigm Job posting. To avoid identity theft, please only consider applying to jobs posted on our official corporate site.
 
  Thank you for reviewing this Veradigm opportunity. Does this look like a great match for your skill set? If so, scroll on down and tell us more about yourself!"
-2026-12-11 20:00,Confirmed,University of Wisconsin-Madison,Data Engineer,"Madison, WI",United States,Not stated,New Graduate,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-11 20:00,Confirmed,University of Wisconsin-Madison,Data Engineer,"Madison, WI",United States,Not stated,New Graduate,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/CCANDL-Data-Engineer_JR10017126,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-13,"Current Employees: If you are currently employed at any of the Universities of Wisconsin, log in to Workday to apply through the internal application process. 
+
+ Job Category: 
+Academic Staff 
+
+ Employment Type: 
+Regular 
+
+ Job Profile: 
+Data Engineer I 
+
+ Job Summary: 
+ The Cognitive-Communication in Aging and Neurogenic Disorders Lab (CCANDL) is seeking a highly motivated individual to join our growing team as a Data Engineer to further our Alzheimer’s disease and related dementias research. 
+
+ Our lab highly values team science, a positive work environment, and a range of backgrounds, experiences, perspectives, approaches, and competencies of coworkers and the populations we serve. Dr. Kimberly Mueller is the lab principal investigator, an associate professor with the Department of Communication Sciences and Disorders (CSD), and an investigator with the Wisconsin Registry for Alzheimer’s Prevention (WRAP) and Wisconsin Alzheimer’s Disease Research Center (ADRC). Her lab focuses on understanding the neural mechanisms and behavioral aspects of communication changes (e.g., speech, language and hearing) across the spectrum of normal aging, preclinical Alzheimer’s disease, Mild Cognitive Impairment (MCI), Alzheimer’s disease (AD) dementia, and other forms of dementia. Dr. Mueller’s lab is also interested in the design and testing of identification methods of early cognitive change in the presence of AD biomarkers, and multimodal therapeutic interventions to address cognitive communication difficulties in MCI and dementia due to neurodegenerative disease.
+
+ The Research Data Engineer will contribute to the investigative agenda of federally funded research focused on identifying and harmonizing early markers of cognitive change associated with Alzheimer’s disease and related dementias. Under the direction of the Principal Investigator, this role will design, construct, and maintain scalable data management architectures and automated pipelines for cleaning, harmonizing, and analyzing complex multi-modal longitudinal datasets, including neuropsychological, speech and language, biomarker and other multimodal research data from multiple cohort studies. Working closely with investigators, statisticians, and research staff, the Data Engineer will translate specialized analytical methods into reproducible R and Python workflows and support development, documentation, and public dissemination of open-source software tools and web-based resources for the broader research community. The incumbent will regularly work with colleagues from the Department of Communication Sciences and Disorders (CSD), School of Medicine and Public Health (SMPH), other UW schools, colleges, divisions, and centers, and outside institutions/organizations/corporations. 
+
+ • This position may require some work to be performed in-person, onsite, at a designated campus work location. Some work may be performed remotely, at an offsite, non-campus work location.
+
+ Candidates who demonstrate the following knowledge, skills, and abilities will be given first consideration:
+ • Strong interpersonal and cross-disciplinary communication skills
+• Ability to author clear, accessible technical documentation
+• High attention to detail, organizational rigor, and commitment to data integrity, reproducibility, and responsible stewardship of sensitive human-subject’s data
+• Self-directed with strong project management skills
+
+ Key Job Responsibilities: 
+ • Develops, constructs, tests, and maintains architectures for large-scale data management and analysis
+ • Implements data analysis steps in collaboration with data scientists, statisticians, and/or other researchers and may use technologies that support data at scale
+ • Creates technical documentation, user guides, training materials, and workflow specifications to support adoption and reproducibility of project resources.
+ • Develops and maintains software tools and user interfaces that support implementation and dissemination of project results.
+ • Organizes both data preparation and analysis steps into reproducible pipelines that can process similar data sets automatically
+ • Selects appropriate technologies and optimizes pipelines for performance
+ • Prepares data sets for current and future analysis including cleaning/quality assurance, transformations, restructuring, and integration of multiple data sources and may use technologies that support data at scale
+
+ Department: 
+ School of Medicine and Public Health, Department of Medicine, Division of Geriatrics and Gerontology, Cognitive-Communication in Aging and Neurogenic Disorders Laboratory (CCANDL)
+
+ Fueled by innovation yet grounded in kindness, the Department of Medicine empowers leaders to transform medicine and improve lives everywhere. We are committed to professional fulfillment and health equity. We strive to ensure that everyone in our department understands the importance of social impact and belonging—and is empowered to champion it in all they do. Join us and be a part of supporting our nationally recognized faculty, innovative medical education programs and exceptional clinical care as we work towards our vision of healthy people and healthy communities!
+
+ At the Division of Geriatrics and Gerontology , we help older adults live their healthiest lives. We lead comprehensive education, research and clinical programs—in partnership with our world-class university, remarkable health system and regional Veterans hospital. We are innovative, collaborative and compassionate. We strive for excellence and health equity. And we make an impact in Wisconsin and beyond.
+
+ Compensation: 
+ The starting salary for the position is $55,000 annually; but is negotiable based on experience and qualifications.
+
+ Employees in this position can expect to receive benefits such as generous vacation, holidays, and sick leave; competitive insurances and savings accounts; retirement benefits. For more information, refer to the campus benefits webpage and the 2027 FAASLI Recruitment Flyer .
+
+ Required Qualifications: 
+ • Proficiency using Python or R to perform data processing tasks and exploratory data analysis.
+• Experience using Git for version control, code management, and collaborative development of research tools.
+• Experience designing and maintaining reproducible data pipelines and automating workflows.
+• Experience cleaning, transforming, and integrating disparate data sources into analysis-ready formats.
+• Familiarity with research data management best practices, including maintaining structured data storage, enforcing data lineage/provenance, and authoring data dictionaries and documentation.
+
+ Preferred Qualifications: 
+ • Experience developing interactive web applications or data dashboards (e.g., R Shiny or Shiny for Python).
+• Familiarity managing and analyzing longitudinal or repeated-measures datasets.
+• Prior experience working in aging research, behavioral health, or clinical human-subjects studies.
+• Familiarity with statistical modeling, harmonization methods, psychometrics, or machine learning workflows.
+• Background in speech analytics, acoustic/linguistic feature extraction, natural language processing, or audio signal processing.
+• Experience contributing to or maintaining open-source software packages, including writing unit tests and user-facing technical documentation.
+• Experience working with PHI and other sensitive data.
+
+ Education: 
+ Bachelor’s Degree preferred; focus in Communication Sciences and Disorders, biological and/or social sciences, or other health-related field preferred.
+
+ How to Apply: 
+ For the best experience completing your application, we recommend using Chrome or Firefox as your web browser.
+
+ To apply for this position, select either “I am a current employee” or “I am not a current employee” under Apply Now. You will then be prompted to upload your application materials.
+
+ Important: The application has only one attachment field. Upload the following documents in that field, either as a single combined file or as multiple files in the same upload area. Failure to submit the required documents will result in no longer being considered for the position.
+
+ • Cover letter required
+• Resume required
+
+ Your cover letter should address how your training and experience aligns with the required and preferred qualifications listed above. Application reviewers will rely on these written materials to determine which applicants move forward in the process. References will be requested from final candidates. All applicants will be notified once the search concludes and a candidate is selected.
+
+ University sponsorship is not available for this position, including transfers of sponsorship and TN visas. The selected applicant will be responsible for ensuring their continuous eligibility to work in the United States (i.e. a citizen or national of the United States, a lawful permanent resident, a foreign national authorized to work in the United States without the need of an employer sponsorship) on or before the effective date of appointment. This position is an ongoing position that will require continuous work eligibility. If you are selected for this position you must provide proof of work authorization and eligibility to work. 
+
+ Contact Information: 
+ Leah Sanson-Miles, Lsanson@wisc.edu , 608-262-7467
+
+ Relay Access (WTRS): 7-1-1. See RELAY_SERVICE for further information. 
+
+ Institutional Statement on Diversity: 
+ Diversity is a source of strength, creativity, and innovation for UW-Madison. We value the contributions of each person and respect the profound ways their identity, culture, background, experience, status, abilities, and opinion enrich the university community. We commit ourselves to the pursuit of excellence in teaching, research, outreach, and diversity as inextricably linked goals.
+
+The University of Wisconsin-Madison fulfills its public mission by creating a welcoming and inclusive community for people from every background - people who as students, faculty, and staff serve Wisconsin and the world.
+
+ The University of Wisconsin-Madison is an Equal Opportunity Employer. 
+ Qualified applicants will receive consideration for employment without regard to, including but not limited to, race, color, religion, sex, sexual orientation, national origin, age, pregnancy, disability, or status as a protected veteran and other bases as defined by federal regulations and UW System policies. We promote excellence by acknowledging skills and expertise from all backgrounds and encourage all qualified individuals to apply. For more information regarding applicant and employee rights and to view federal and state required postings, visit the Human Resources Workplace Poster website .
+
+ To request a disability or pregnancy-related accommodation for any step in the hiring process (e.g., application, interview, pre-employment testing, etc.), please contact the Divisional Disability Representative (DDR) in the division you are applying to. Please make your request as soon as possible to help the university respond most effectively to you.
+
+ Employment may require a criminal background check. It may also require your references to answer questions regarding misconduct, including sexual violence and sexual harassment. 
+
+The University of Wisconsin System will not reveal the identities of applicants who request confidentiality in writing, except that the identity of the successful candidate will be released. See Wis. Stat. sec. 19.36(7). 
+
+The Annual Security and Fire Safety Report contains current campus safety and disciplinary policies, crime statistics for the previous 3 calendar years, and on-campus student housing fire safety policies and fire statistics for the previous 3 calendar years. UW-Madison will provide a paper copy upon request; please contact the University of Wisconsin Police Department ."
 2026-12-11 20:00,Other software,University of Chicago,Software Engineer,"Chicago, IL",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,pending,,
 2026-12-11 20:00,Confirmed,Trinzic,Entry-Level Research Engineer - AI/ML Assurance,"Mountain View, CA",United States,Not stated,Entry-Level,Machine Learning / AI,Not stated,Master's,Not stated in the list entry - check the posting,2026-12-11,https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-12,"Title: 
 Entry-Level Research Engineer - AI/ML Assurance
