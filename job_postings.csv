@@ -757,7 +757,103 @@ The University of Wisconsin-Madison fulfills its public mission by creating a we
 The University of Wisconsin System will not reveal the identities of applicants who request confidentiality in writing, except that the identity of the successful candidate will be released. See Wis. Stat. sec. 19.36(7). 
 
 The Annual Security and Fire Safety Report contains current campus safety and disciplinary policies, crime statistics for the previous 3 calendar years, and on-campus student housing fire safety policies and fire statistics for the previous 3 calendar years. UW-Madison will provide a paper copy upon request; please contact the University of Wisconsin Police Department ."
-2026-12-11 20:00,Other software,University of Chicago,Software Engineer,"Chicago, IL",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,pending,,
+2026-12-11 20:00,Other software,University of Chicago,Software Engineer,"Chicago, IL",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Software-Engineer_JR36052,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,saved,2026-12-13,"Department 
+SSD Development Economics Center: Staff and Temporary Employees 
+ About the Department 
+The Development Innovation Lab at the University of Chicago uses the tools of economics to develop innovations with the potential to benefit millions of people in low- and middle-income countries. It was founded and is led by Nobel laureate Michael Kremer. 
+ Job Summary 
+The job performs routine assignments related to software support and/or development. Provides analysis, design, development, debugging, and modification of computer code for end user applications, beta general releases, web pages, and production support. Troubleshoots problems using existing procedures to find a possible solution.
+
+The Development Innovation Lab seeks a Software Engineer to support the design, development, and deployment of an AI-based mobile application for assessing product quality from photographic inputs, in support of the Lab's research program in Kenya and other program locations. 
+
+The position is responsible for supporting the full application stack, including the front-end interface, image processing pipeline, integration with large language model APIs, and the evaluation infrastructure used to benchmark model outputs against expert human assessment. The Software Engineer will work under the direction of the project's principal investigators and in coordination with research staff and field teams, and will contribute to product scoping and requirements definition in addition to implementation. 
+
+The successful candidate will demonstrate substantial proficiency in AI-assisted software development, including the use of agentic coding tools to rapidly prototype, iterate, and revise applications in response to user testing and research needs. Required qualifications include demonstrated experience developing and refining prompts for vision-based tasks, constructing labeled evaluation datasets, and assessing model performance under real-world input conditions. Candidates should be prepared to work within technical constraints typical of low-resource settings, including mid-range Android devices, intermittent network connectivity, and per-query cost ceilings.
+
+This position requires periodic international travel to DIL project locations, currently anticipated at several trips per year, for the purposes of user testing, field validation, and consultation with local stakeholders and domain experts. 
+ Responsibilities 
+ • Supports the design, development, testing, and maintenance of an AI-based mobile web application for photographic product quality assessment, including front-end interface, image handling, and back-end services.
+• Integrate and maintain large language model API calls supporting vision-based assessment tasks; develop, document, and iteratively refine prompts.
+• Support with prototype and revising features in response to user testing and research team feedback, using AI-assisted and agentic coding tools.
+• Performs code testing on components and works to ensure that appropriate implementation standards are met.
+• Contribute to product scoping, requirements definition, and technical documentation in coordination with principal investigators and research staff.
+• Conduct user testing and field validation during periodic travel to Kenya; consult with local stakeholders and domain experts and incorporate findings into the product.
+• Support deployment, monitoring, data storage, and version control, and ensure compliance with applicable University data security and research protocols.
+• Investigates and resolves day-to-day technical problems using standard procedures.
+• Works with stakeholders to gather and analyze requirements for developmental programs. Receives a moderate/high level of guidance to design applications to meet University and business requirements.
+• Performs other related work as needed.
+
+ Minimum Qualifications 
+ Education: 
+Minimum requirements include a college or university degree in related field. 
+ Work Experience: 
+Minimum requirements include knowledge and skills developed through 
+ Certifications: 
+ --- 
+
+ Preferred Qualifications 
+
+ Education: 
+
+ • Bachelor's degree in computer science, engineering, or a related field, or equivalent practical experience.
+
+ Experience: 
+
+ • Prior work in a research, academic, or applied policy setting.
+
+ Preferred Competencies 
+
+ • Demonstrated proficiency with AI-assisted and agentic coding tools for rapid application development.
+• Full-stack web or mobile development experience, including responsive interfaces for mobile devices.
+• Strong written and verbal communication skills, including the ability to explain technical concepts to non-technical collaborators.
+• Prior experience in a research environment and the ability to work proactively.
+• Background in economics.
+
+ Working Conditions 
+
+ • Candidates must be willing to travel as needed for their respective responsibilities.
+
+ Application Documents 
+
+ • Resume/CV (required)
+• GitHub username (required)
+• Cover Letter (required)
+• Professional References Contact Information (3)(required)
+
+The University of Chicago uses AI-assisted tools to streamline and augment some recruitment processes; however, AI is not used to make hiring decisions.
+
+When applying, the document(s) MUST be uploaded via the My Experience page, in the section titled Application Documents of the application.
+
+ Job Family 
+Information Technology 
+ Role Impact 
+Individual Contributor 
+ Scheduled Weekly Hours 
+37.5 
+ Drug Test Required 
+No 
+ Health Screen Required 
+No 
+ Motor Vehicle Record Inquiry Required 
+No 
+ Pay Rate Type 
+Salary ​
+ FLSA Status 
+Exempt ​
+ Pay Range 
+$64,947.00 - $84,049.00 The included pay rate or range represents the University’s good faith estimate of the possible compensation offer for this role at the time of posting. 
+
+ Benefits Eligible 
+Yes The University of Chicago offers a wide range of benefits programs and resources for eligible employees, including health, retirement, and paid time off. Information about the benefit offerings can be found in the Benefits Guidebook . 
+
+ Posting Statement 
+ The University of Chicago is an equal opportunity employer and does not discriminate on the basis of race, color, religion, sex, sexual orientation, gender, gender identity, or expression, national or ethnic origin, shared ancestry, age, status as an individual with a disability, military or veteran status, genetic information, or other protected classes under the law. For additional information please see the University's Notice of Nondiscrimination. 
+
+ Job seekers in need of a reasonable accommodation to complete the application process should call 773-702-5800 or submit a request via Applicant Inquiry Form. 
+
+ All offers of employment are contingent upon a background check that includes a review of conviction history. A conviction does not automatically preclude University employment. Rather, the University considers conviction information on a case-by-case basis and assesses the nature of the offense, the circumstances surrounding it, the proximity in time of the conviction, and its relevance to the position. 
+
+ The University of Chicago's Annual Security & Fire Safety Report (Report) provides information about University offices and programs that provide safety support, crime and fire statistics, emergency response and communications plans, and other policies and information. The Report can be accessed online at: http://securityreport.uchicago.edu . Paper copies of the Report are available, upon request, from the University of Chicago Police Department, 850 E. 61st Street, Chicago, IL 60637."
 2026-12-11 20:00,Confirmed,Trinzic,Entry-Level Research Engineer - AI/ML Assurance,"Mountain View, CA",United States,Not stated,Entry-Level,Machine Learning / AI,Not stated,Master's,Not stated in the list entry - check the posting,2026-12-11,https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-12,"Title: 
 Entry-Level Research Engineer - AI/ML Assurance
  At KBR, we deliver science, technology and engineering solutions to governments and companies around the world. KBR employs approximately 37,000 people worldwide with customers in more than 85 countries and operations in over 28 countries. KBR is proud to work with its customers across the globe to provide technology, value-added services, and long-term operations and maintenance services to ensure consistent delivery with predictable results.
@@ -1768,7 +1864,73 @@ With a connected network of providers, care teams, and services across primary a
 Artificial Intelligence Disclosure 
 
  Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person."
-2026-12-11 20:00,Confirmed,Duly Health and Care,Data Scientist 1,"Downers Grove, IL",United States,Not stated,Entry-Level,Data Science,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-11,https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988,Data Science role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-11 20:00,Confirmed,Duly Health and Care,Data Scientist 1,"Downers Grove, IL",United States,Not stated,Entry-Level,Data Science,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-11,https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988,Data Science role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-13,"Information and Transform If you are a current Duly/SBC/QMG employee, please apply through the Internal Career Site. 
+
+ At Duly Health and Care , you are supported to do your best work and make a meaningful impact every day. You will be part of a collaborative, physician-led team that works as one and puts patients at the center of everything we do.
+
+With a connected network of providers, care teams, and services across primary and specialty care, surgery centers, imaging, lab, and therapy, you are part of a system designed to deliver high-quality, coordinated care. Together, we create an environment where you can grow, contribute, and help improve the experience and outcomes for every patient we serve.
+
+ Benefits: 
+
+• Comprehensive medical, dental, and vision benefits that include healthcare navigation assistance.
+• Access to a mental health benefit at no cost.
+• Employer provided life and disability insurance.
+• $5,250 Tuition Reimbursement per year.
+• Immediate 401(k) match.
+• 40 hours paid volunteer time off.
+• A culture committed to community engagement and social impact.
+• Up to 12 weeks parental leave at 100% pay and a financial benefit for adoption and surrogacy for non-physician team members once eligibility requirements are met.
+
+ Primary Purpose 
+ The Data Scientist I is an early-career role within the Data & Analytics team, working with the AI/ML team to build predictive models and generative AI solutions that improve patient care, operations, and the colleague experience. This position supports the full lifecycle of data science work, from exploring data and developing models to testing, deploying, and monitoring them, with a growing emphasis on large language model (LLM) applications. The role is well suited to someone with strong quantitative and programming skills who is eager to apply machine learning and GenAI in a healthcare setting. No prior healthcare or Epic experience is required; we will train you. 
+
+ Major Responsibilities 
+ Predictive modeling and machine learning (40%) 
+ • Develop, validate, and document predictive models (e.g., classification, regression, forecasting, risk stratification) using enterprise data 
+ • Perform exploratory data analysis, feature engineering, and model evaluation 
+ • Support deployment, monitoring, and retraining of models using the organization's ML platform and MLOps practices 
+ • Translate model results into clear findings, visualizations, and recommendations for stakeholders 
+
+ Generative AI and LLM solutions (40%) 
+ • Help design, prototype, and test LLM-powered applications such as document summarization, text extraction, question answering, and retrieval-augmented generation (RAG) solutions 
+ • Develop and refine prompts, and evaluate output quality, accuracy, bias, and safety 
+ • Support the creation of evaluation frameworks and testing datasets for GenAI use cases 
+ • Follow organizational standards for responsible AI, data privacy, and the protection of PHI/PII 
+ • Document model designs, assumptions, limitations, and release notes 
+
+ Collaboration and continuous improvement (20%) 
+ • Partner with data engineers, architects, analysts, and business stakeholders to define problems and identify high-value AI/ML use cases 
+ • Communicate technical concepts to non-technical audiences, including clinical and operational leaders 
+ • Learn from senior data scientists through code reviews and mentoring 
+ • Stay current with advances in machine learning and generative AI and share learnings with the team 
+ • All other duties as assigned 
+
+ Minimum Education and Experience 
+ • Bachelor's degree in data science, statistics, mathematics, computer science, engineering, or a related quantitative field; or 2 years of related experience; or an equivalent combination of education and experience 
+ • 0-2 years of experience applying machine learning or statistical modeling (internships, research, capstone projects, and academic coursework count) 
+ • Proficiency in Python (e.g., pandas, scikit-learn) and SQL 
+ • Experience with LLMs, prompt engineering, or GenAI frameworks beneficial 
+ • Experience with Databricks, MLflow, or other cloud ML platforms (Azure preferred) beneficial 
+ • Master's degree in a quantitative field a plus 
+ • Healthcare or Epic experience not required; training provided 
+
+ Minimum Knowledge, Skills, and Abilities (KSA) 
+ • Solid foundation in statistics, probability, and machine learning concepts 
+ • Ability to build and evaluate models and avoid pitfalls such as overfitting and data leakage 
+ • Understanding of how LLMs work, including their strengths and limitations 
+ • Strong analytical, organizational, and problem-solving skills 
+ • Strong communication skills and the ability to explain results to all levels of the organization 
+ • Ability to work both independently and in a team-oriented environment 
+ • Intellectual curiosity and a desire to learn and adopt new AI techniques 
+ • Awareness of ethical AI, model bias, and data privacy considerations helpful 
+
+ If you are committed to putting our patients first and helping shape the future of care, you belong at Duly. 
+
+ The compensation for this role includes a base pay range of $53,950 - $85,000 , with the actual pay determined by factors such as skills, experience, education, certifications, geographic location, and internal equity. Additional compensation may be available through shift differentials, bonuses, and other incentives. Base pay is only a portion of the total rewards package. 
+
+Artificial Intelligence Disclosure 
+
+ Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person."
 2026-12-11 20:00,Confirmed,Duly Health and Care,Data Engineer 1,"Downers Grove, IL",United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-13,"Information and Transform If you are a current Duly/SBC/QMG employee, please apply through the Internal Career Site. 
 
  At Duly Health and Care , you are supported to do your best work and make a meaningful impact every day. You will be part of a collaborative, physician-led team that works as one and puts patients at the center of everything we do.
@@ -2805,7 +2967,57 @@ Atoms accepts applications on an ongoing basis.
  Ready to join us as we serve those who serve others? 
 
  #LI-Onsite"
-2026-12-11 20:00,Other software,ASML,EUV Software Engineer Intern,"San Diego, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-11,https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-11 20:00,Other software,ASML,EUV Software Engineer Intern,"San Diego, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-11,https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-13,"Introduction to the job 
+ ASML US brings together the most creative minds in science and technology to develop lithography machines that are key to producing faster, cheaper, more energy-efficient microchips. We design, develop, integrate, market and service these advanced machines, which enable our customers - the world’s leading chipmakers - to reduce the size and increase the functionality of their microchips, which in turn leads to smaller, more powerful consumer electronics. Our headquarters are in Veldhoven, the Netherlands, and we have 18 office locations around the United States including main offices in Chandler, Arizona, San Jose and San Diego, California, Wilton, Connecticut, and Hillsboro, Oregon.
+ You will work with software architects and control system engineers as you develop software in response to the software and controls requirement and design documents. You will get to participate in designing for excellence, keeping in mind reusability, modularity, simplicity, maintainability. You will use UML to capture your design and work with projects of small to medium size where you can analyze complex issues, determine the best test methodologies, and contribute in all aspects of the software development, build, test and release cycle
+
+ Role and responsibilities 
+ • Understand the software response to system and controls requirements, develop software based on software requirements and design, create Test Specification Documents, and deliver software solutions of highest quality
+• Work in hard and soft real time domain with complex hardware interfaces and various communication protocols (TCP/IP, Ethercat)
+• Ability to develop code for a distributed control system. The coding will require programming in different languages (C, C++, Python) on different OS environments (VxWorks, Linux).
+• Conform to the approved Software Development Process and the Program Development Process, and be an active champion of process improvement.
+• Utilize knowledge to design software for large complex multi-processor systems.
+• Articulate (verbal and written) the design decisions and implementations made to management at ASML, its development partners and the customer.
+
+ Education and experience 
+ • Requires Minimum of at least 2 years completed in pursuit of BS in Computer Science, or other related Engineering or Science fields. Pursuit of a Graduate MS or Ph.D in relevant field is a plus.
+• Previous experience in a Technical Development role is a plus.
+• Experience in leadership or designing software for a complex multi-processor distributed control system is a plus.
+
+ Skills 
+ Working at the cutting edge of tech, you’ll always have new challenges and new problems to solve – and working together is the only way do that. You won’t work in a silo. Instead, you’ll be part of a creative, dynamic work environment where you’ll collaborate with supportive colleagues. There is always space for creative and unique points of view. You’ll have the flexibility and trust to choose how best to tackle tasks and solve problems.
+ To thrive in this job, you’ll need the following skills:
+ • Can observe and respond to people and situations and interact with others encountered in the course of work. 
+• Can learn and apply new information or skills.
+• Must be able to read and interpret data, information, and documents.
+• Strong customer focus and commitment to customer satisfaction through prioritization, quality, efficiency and professionalism.
+• Ability to complete assignments with attention to detail and high degree of accuracy.
+• Proven ability to perform effectively in a demanding environment with changing workloads.
+• Result driven-demonstrate ownership and accountability.
+• Identifies bottlenecks and drives improvements.
+• Work independently or as part of a team and follow through on assignments with minimal supervision.
+• Demonstrate open, clear, concise and professional communication.
+• Ability to establish and maintain cooperative working relationships with co-workers and customer.
+• Work according to a strict set of procedures within the provided timelines.
+
+ Other information 
+ PHYSICAL DEMANDS AND WORK ENVIRONMENT
+ The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.
+ • This position is located on-site in San Diego, California. It requires onsite presence to attend in-person work-related events, trainings and meetings and to further ensure teamwork, collaboration and innovation. This is a 12 week internship.
+• Routinely required to sit; walk; talk; hear; use hands to keyboard, finger, handle and feel; stoop, kneel, crouch, twist, reach and stretch
+• Occasionally required to move around the campus
+• Occasionally lift and/or move up to 20 pounds
+• Specific vision abilities required by this job include close vision, color vision, peripheral vision, depth perception and ability to adjust focus
+• Must be willing to work in a clean room environment, wearing coveralls, hoods, booties, safety glasses and gloves for entire duration of shift
+
+ Potential candidates will meet the education and experience requirements provided on the above job description and excel in completing the listed responsibilities for this role. All candidates receiving an offer of employment must successfully complete a background check and any other tests that may be required. 
+
+ The current base annual salary range for this role is currently $17.00 - $53.00. Pay scales are determined by role, level, location and alignment with market data. Individual pay is determined through interviews and an assessment of several factors that that are unique to each candidate, including but not limited to job-related skills, relevant education and experience, certifications, abilities of the candidate and pay relative to other team members. Our recruiters can share more information about our bonus program, benefits and equity during the hiring process.
+
+ Inclusion and diversity 
+ ASML is an Equal Opportunity Employer that values and respects the importance of a diverse and inclusive workforce. It is the policy of the company to recruit, hire, train and promote persons in all job titles without regard to race, color, religion, sex, age, national origin, veteran status, disability, sexual orientation, or gender identity. We recognize that inclusion and diversity is a driving force in the success of our company.
+
+ Need to know more about applying for a job at ASML? Read our frequently asked questions ."
 2026-12-11 20:00,Other software,APEX Analytix,Application Developer Intern,"Greensboro, NC",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-11,https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-12,
 2026-12-11 20:00,Needs review,Anduril Industries,Talent Sourcer,"Costa Mesa, California, United States",United States,Not stated,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-11,https://boards.greenhouse.io/andurilindustries/jobs/5325040007?gh_jid=5325040007,"title not specific, but the work is technical: computer vision, data analysis, Git, databases","relevant role, experience level not stated",saved,2026-12-12,"Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB We are seeking a driven, curious, and experienced Sourcer to join our Talent Acquisition team. In this role you will proactively identify, engage, and nurture top-tier talent across critical functional areas, which may include Software Engineering, Hardware Engineering, Production, or SG&amp;A. You will partner closely with recruiters and hiring teams to build robust, diverse pipelines for high-impact roles, helping us scale our organization and deliver on our core mission. WHAT YOU’LL DO Talent Identification: Utilize advanced sourcing strategies, market mapping, and talent intelligence to uncover high-caliber passive candidates across specialized domains. Candidate Engagement: Initiate and nurture meaningful relationships with prospective talent through personalized, compelling outreach, effectively conveying our mission, culture, and technical/business impact. Pipeline Development: Build and maintain continuous, high-quality pipelines of qualified candidates for both immediate hiring needs and strategic future growth. Strategic Partnership: Collaborate seamlessly with recruiters and hiring managers to calibrate on role requirements, understand market constraints, and align sourcing strategies with business priorities. Market Intelligence &amp; Analytics: Track pipeline metrics, deliver actionable talent market insights to stakeholders, and continuously refine sourcing workflows and channel strategies. REQUIRED QUALIFICATIONS Experience: Minimum of 2+ years of dedicated sourcing or full-cycle recruiting experience, with a proven track record of delivering specialized talent within fast-paced, high-growth, or complex tech environments. Domain Adaptability: Demonstrated ability to quickly learn, adapt to, and map out new, technically complex or niche talent markets (technical or non-technical). Communication Skills: Exceptional written and verbal communication skills, with the ability to engage, build rapport with, and influence passive talent and internal stakeholders. Analytical Mindset: Proficient in using a data-driven approach to evaluate funnel health, track sourcing effectiveness, and make informed strategic pivots. Tool Proficiency: Deep experience using modern ATS platforms, CRMs, LinkedIn Recruiter, advanced Boolean search techniques, and talent intelligence tools. Collaborative Spirit: High emotional intelligence and strong interpersonal skills, with the ability to thrive in a mission-driven, highly collaborative environment. PREFERRED QUALIFICATIONS Industry Expertise: Proven experience sourcing in high-growth startups, defense, aerospace, deep tech, robotics, or high-volume hardware/software environments. Modern Sourcing Tech Stack: Expertise leveraging modern tools such as Greenhouse, Gem, AI-assisted sourcing platforms, and specialized search engines/communities (e.g., GitHub, clearance networks, patent databases). Functional Acumen: Broad curiosity and foundational knowledge of modern engineering, manufacturing, or business operations principles. Independent &amp; Proactive: Highly self-sufficient with the ability to work autonomously, prioritize competing demands, and take initiative without requiring close supervision. Resilient &amp; Creative Problem Solver: Demonstrates grit and flexibility when untangling hard-to-crack searches, quickly troubleshooting bottlenecks, and testing creative outreach angles. Exceptional Communication: Communicates directly and succinctly, sharing information promptly to foster collaboration. Practices active listening and engages thoughtfully. Strong Sense of Ownership: Takes full accountability for pipeline outcomes and stays deeply aligned with the overarching business mission. Low Ego, High Curiosity: Values continuous learning over being right, actively incorporates feedback, and views hiring challenges as opportunities for innovation and growth. US Salary Range $113,000 &mdash; $149,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: &nbsp; &nbsp; Benefits At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you’re supported in health, recovery, and whatever comes next.&nbsp; For more information, Explore Our Benefits . &nbsp; Protecting Yourself from Recruitment Scams Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information. To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind: No Financial Requests:&nbsp; Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates. Please always verify communications: Direct from Anduril: If you receive an email from one of our recruiters, it will only come from an @anduril.com address. Some candidates may be contacted by our virtual recruiter andi@recruiting.anduril.com .&nbsp; Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to contact@anduril.com .&nbsp; Exercise Caution with Unsolicited Outreach: &nbsp;If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links. What to Do If You Suspect Fraud: &nbsp;Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to&nbsp; contact@anduril.com . Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts. &nbsp; Data Privacy To view Anduril's candidate data privacy policy, please visit https://anduril.com/applicant-privacy-notice/ . &nbsp; &nbsp; By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security."
 2026-12-11 20:00,Needs review,Anduril Industries,Talent Sourcer,"Washington, District of Columbia, United States",United States,Not stated,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-11,https://boards.greenhouse.io/andurilindustries/jobs/5325042007?gh_jid=5325042007,"title not specific, but the work is technical: computer vision, data analysis, Git, databases","relevant role, experience level not stated",saved,2026-12-12,"Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE JOB We are seeking a driven, curious, and experienced Sourcer to join our Talent Acquisition team. In this role you will proactively identify, engage, and nurture top-tier talent across critical functional areas, which may include Software Engineering, Hardware Engineering, Production, or SG&amp;A. You will partner closely with recruiters and hiring teams to build robust, diverse pipelines for high-impact roles, helping us scale our organization and deliver on our core mission. WHAT YOU’LL DO Talent Identification: Utilize advanced sourcing strategies, market mapping, and talent intelligence to uncover high-caliber passive candidates across specialized domains. Candidate Engagement: Initiate and nurture meaningful relationships with prospective talent through personalized, compelling outreach, effectively conveying our mission, culture, and technical/business impact. Pipeline Development: Build and maintain continuous, high-quality pipelines of qualified candidates for both immediate hiring needs and strategic future growth. Strategic Partnership: Collaborate seamlessly with recruiters and hiring managers to calibrate on role requirements, understand market constraints, and align sourcing strategies with business priorities. Market Intelligence &amp; Analytics: Track pipeline metrics, deliver actionable talent market insights to stakeholders, and continuously refine sourcing workflows and channel strategies. REQUIRED QUALIFICATIONS Experience: Minimum of 2+ years of dedicated sourcing or full-cycle recruiting experience, with a proven track record of delivering specialized talent within fast-paced, high-growth, or complex tech environments. Domain Adaptability: Demonstrated ability to quickly learn, adapt to, and map out new, technically complex or niche talent markets (technical or non-technical). Communication Skills: Exceptional written and verbal communication skills, with the ability to engage, build rapport with, and influence passive talent and internal stakeholders. Analytical Mindset: Proficient in using a data-driven approach to evaluate funnel health, track sourcing effectiveness, and make informed strategic pivots. Tool Proficiency: Deep experience using modern ATS platforms, CRMs, LinkedIn Recruiter, advanced Boolean search techniques, and talent intelligence tools. Collaborative Spirit: High emotional intelligence and strong interpersonal skills, with the ability to thrive in a mission-driven, highly collaborative environment. PREFERRED QUALIFICATIONS Industry Expertise: Proven experience sourcing in high-growth startups, defense, aerospace, deep tech, robotics, or high-volume hardware/software environments. Modern Sourcing Tech Stack: Expertise leveraging modern tools such as Greenhouse, Gem, AI-assisted sourcing platforms, and specialized search engines/communities (e.g., GitHub, clearance networks, patent databases). Functional Acumen: Broad curiosity and foundational knowledge of modern engineering, manufacturing, or business operations principles. Independent &amp; Proactive: Highly self-sufficient with the ability to work autonomously, prioritize competing demands, and take initiative without requiring close supervision. Resilient &amp; Creative Problem Solver: Demonstrates grit and flexibility when untangling hard-to-crack searches, quickly troubleshooting bottlenecks, and testing creative outreach angles. Exceptional Communication: Communicates directly and succinctly, sharing information promptly to foster collaboration. Practices active listening and engages thoughtfully. Strong Sense of Ownership: Takes full accountability for pipeline outcomes and stays deeply aligned with the overarching business mission. Low Ego, High Curiosity: Values continuous learning over being right, actively incorporates feedback, and views hiring challenges as opportunities for innovation and growth. US Salary Range $113,000 &mdash; $149,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: &nbsp; &nbsp; Benefits At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you’re supported in health, recovery, and whatever comes next.&nbsp; For more information, Explore Our Benefits . &nbsp; Protecting Yourself from Recruitment Scams Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information. To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind: No Financial Requests:&nbsp; Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates. Please always verify communications: Direct from Anduril: If you receive an email from one of our recruiters, it will only come from an @anduril.com address. Some candidates may be contacted by our virtual recruiter andi@recruiting.anduril.com .&nbsp; Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to contact@anduril.com .&nbsp; Exercise Caution with Unsolicited Outreach: &nbsp;If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links. What to Do If You Suspect Fraud: &nbsp;Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to&nbsp; contact@anduril.com . Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts. &nbsp; Data Privacy To view Anduril's candidate data privacy policy, please visit https://anduril.com/applicant-privacy-notice/ . &nbsp; &nbsp; By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security."
