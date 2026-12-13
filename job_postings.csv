@@ -1670,7 +1670,74 @@ Artificial Intelligence Disclosure
 
  Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person."
 2026-12-11 20:00,Confirmed,Duly Health and Care,Data Scientist 1,"Downers Grove, IL",United States,Not stated,Entry-Level,Data Science,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-11,https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Scientist-I_JR119988,Data Science role; skills in posting: none listed (via SimplifyJobs list),,pending,,
-2026-12-11 20:00,Confirmed,Duly Health and Care,Data Engineer 1,"Downers Grove, IL",United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-11 20:00,Confirmed,Duly Health and Care,Data Engineer 1,"Downers Grove, IL",United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://dulyhealthandcare.wd1.myworkdayjobs.com/Duly/job/Downers-Grove-Illinois/Data-Engineer-I_JR119990,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-13,"Information and Transform If you are a current Duly/SBC/QMG employee, please apply through the Internal Career Site. 
+
+ At Duly Health and Care , you are supported to do your best work and make a meaningful impact every day. You will be part of a collaborative, physician-led team that works as one and puts patients at the center of everything we do.
+
+With a connected network of providers, care teams, and services across primary and specialty care, surgery centers, imaging, lab, and therapy, you are part of a system designed to deliver high-quality, coordinated care. Together, we create an environment where you can grow, contribute, and help improve the experience and outcomes for every patient we serve.
+
+ Benefits: 
+
+• Comprehensive medical, dental, and vision benefits that include healthcare navigation assistance.
+• Access to a mental health benefit at no cost.
+• Employer provided life and disability insurance.
+• $5,250 Tuition Reimbursement per year.
+• Immediate 401(k) match.
+• 40 hours paid volunteer time off.
+• A culture committed to community engagement and social impact.
+• Up to 12 weeks parental leave at 100% pay and a financial benefit for adoption and surrogacy for non-physician team members once eligibility requirements are met.
+
+ Primary Purpose 
+ The Data Engineer I is an early-career role within the Data & Analytics team, responsible for helping build, operate, and improve the data pipelines that feed analytics, reporting, and AI across the enterprise. Working alongside senior engineers and architects, this position contributes to the organization's cloud data platform, including data ingestion, transformation, orchestration, and pipeline monitoring. This role is a strong fit for someone with solid SQL and programming fundamentals who wants to grow into a data engineering career in a healthcare setting. No prior healthcare or Epic experience is required; we will train you. 
+
+ Major Responsibilities 
+ Pipeline development and data integration (50%) 
+ • Build, test, and maintain batch and incremental data pipelines that ingest data from source systems, databases, APIs, and files into the enterprise lakehouse 
+ • Develop transformations in SQL and Python to move data through layered (e.g., bronze/silver/gold) structures 
+ • Support orchestration and scheduling of pipelines using the organization's data platform tools 
+ • Apply version control, code review, and testing practices to all pipeline code 
+ • Optimize queries and pipeline performance for reliability, reusability, and cost 
+
+ Data quality, monitoring, and platform support (30%) 
+ • Monitor pipeline runs, troubleshoot failures, and help resolve data issues in a timely manner 
+ • Implement data quality rules, validation checks, and alerting within pipelines 
+ • Follow organizational standards for data privacy and the protection of PHI/PII, including support for access control and security practices 
+ • Assist in evaluating the impact of source system changes on downstream pipelines, models, and reports 
+ • Document pipelines, data flows, runbooks, and release notes as required by our project delivery methodology 
+
+ Collaboration and continuous improvement (20%) 
+ • Partner with architects, analysts, BI developers, and data scientists to understand data needs and deliver trusted, well-structured data sets 
+ • Work with business stakeholders to understand data definitions and requirements 
+ • Learn from senior engineers through code reviews, design reviews, and mentoring 
+ • Identify opportunities to improve data engineering standards, automation, and documentation 
+ • All other duties as assigned 
+
+ Minimum Education and Experience 
+ • Bachelor's degree in computer science, information systems, data science, engineering, or a related field; or 2 years of related experience; or an equivalent combination of education and experience 
+ • 0-2 years of experience working with relational databases, data engineering, or software development (internships, co-ops, and academic projects count) 
+ • Proficiency in SQL for data analysis and transformation 
+ • Experience with Python or another scripting language beneficial 
+ • Experience with Databricks, Spark, Delta Lake, Azure Data Factory, or other cloud data platforms (Azure preferred) beneficial 
+ • Experience with Git and CI/CD practices beneficial 
+ • Healthcare or Epic Clarity experience not required; training provided 
+
+ Minimum Knowledge, Skills, and Abilities (KSA) 
+ • Understanding of relational database concepts, data modeling, and ETL/ELT patterns 
+ • Strong SQL skills, including joins, CTEs, and window functions 
+ • Strong analytical, organizational, and problem-solving skills 
+ • Strong written and verbal communication skills, including the ability to explain technical work to non-technical audiences 
+ • Attention to detail and a commitment to documentation and testing 
+ • Ability to work both independently and in a team-oriented environment 
+ • Curiosity and a desire to learn modern data engineering practices 
+ • Familiarity with data governance, data security, or privacy concepts helpful 
+
+ If you are committed to putting our patients first and helping shape the future of care, you belong at Duly . 
+
+ The compensation for this role includes a base pay range of $53,950 - $85,000 , with the actual pay determined by factors such as skills, experience, education, certifications, geographic location, and internal equity. Additional compensation may be available through shift differentials, bonuses, and other incentives. Base pay is only a portion of the total rewards package. 
+
+Artificial Intelligence Disclosure 
+
+ Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person."
 2026-12-11 20:00,Other software,DMC Engineering,Entry Level Software Engineer - University of Dayton,"Seattle, WA; Chicago, IL",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-11,https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509058008,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-12,"(Hybrid) 
 Description 
  As a Software Engineer on DMC's Digital Workplace Solutions team, you will help clients streamline operations using platforms such as SharePoint, Microsoft Power Platform and more. Our Software Engineers also collaborate with internal stakeholders to develop and maintain DMC's in-house tools and workflows. This role combines a software development background with a customer-first approach to solving business challenges and delivering value through the right mix of custom, low-code, and no-code solutions. 
@@ -2217,7 +2284,66 @@ Due to U.S. export control regulations, we can only hire U.S. Persons (U.S. citi
 
 
 Beacon AI is an equal opportunity employer and does not discriminate based on race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, genetic information, disability, veteran status, or any other protected characteristic. We prohibit harassment or discrimination of any kind in the workplace and comply with all applicable federal, state, and local employment laws."
-2026-12-11 20:00,Confirmed,Barry-Wehmiller,Market Data and Product Value Intern,"Green Bay, WI",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-11,https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-11 20:00,Confirmed,Barry-Wehmiller,Market Data and Product Value Intern,"Green Bay, WI",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-11,https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-13,"About Us: 
+BW Converting is a strategic alliance of resources and services that bring together several Barry-Wehmiller companies — Paper Converting Machine Company (PCMC), Winkler + Dünnebier (W+D), STAX Technologies, Hudson-Sharp, Baldwin Technologies and Northern Engraving and Machine. These industry leaders offer trusted brands and innovative technologies in the design, manufacture, and service of high-performance converting and packaging machinery for the tissue, nonwovens, hygiene, bag-converting, mailing, and printing industries. 
+
+Barry-Wehmiller is a diversified global supplier of engineering consulting and manufacturing technology for the packaging, corrugating, sheeting and paper-converting industries. By blending people-centric leadership with disciplined operational strategies and purpose-driven growth, Barry-Wehmiller has become a $3 billion organization with nearly 12,000 team members united by a common belief: to use the power of business to build a better world. 
+
+ Job Description: 
+ The Market Data and Product Value Intern works under guided supervision within the PLCM Team, supporting machinery product lines for tissue converting, packaging, personal care, and wet wipes. The intern helps turn market, competitor, and customer data into actionable insights, builds value-selling calculations and simulations that quantify the benefits of our solutions for customers, and supports New Product Development (NPD) Stage-Gate documentation and management presentations.
+
+ ESSENTIAL FUNCTIONS: 
+
+ • Market Data Analysis – Collects, cleans, and consolidates market data (e.g., installed base, production capacity, consumption and demand trends, regional growth, customer segments) from internal sources (CRM, sales history, service data) and external sources (industry reports, trade associations, public data) for the tissue, packaging, personal care, and wet wipes markets.
+• Competitor Analysis – Builds and maintains competitor benchmarks covering product portfolios, key technical performance data (speed, format range, changeover time, efficiency, footprint), pricing positioning, and market presence; monitors competitor news, product launches, and trade-show activity.
+• Product Value Selling – Supports the development and maintenance of value-selling tools such as Total Cost of Ownership (TCO), Return on Investment (ROI), and payback calculators that quantify customer benefits including OEE, uptime, waste reduction, energy, labor, and changeover savings.
+• Simulations and Scenario Modeling – Runs what-if and sensitivity analyses comparing our machine solutions against competitor or installed-base alternatives to support pricing, product positioning, and sales proposals.
+• Excel Models and Automation – Develops structured, well-documented Excel models and dashboards; where beneficial, automates recurring analyses and data updates using programming and Power BI.
+• NPD Stage-Gate Support – Assists in preparing Stage-Gate documentation, including market and customer requirements, voice-of-customer summaries, competitive positioning, business case inputs, and gate review materials; tracks deliverables and action items.
+• Presentations – Prepares clear and visually effective presentations and summaries of findings for the PLCM Team, Sales, Engineering, and senior leadership.
+• Data Integrity – Ensures accuracy, consistency, and traceability of data sources and assumptions, and maintains a shared repository of market and competitor information.
+• Performs other duties as assigned.
+
+ EDUCATION & EXPERIENCE: 
+ • Currently enrolled in an accredited 4-year college or university (Bachelor’s or Master’s program) in Business Administration, Engineering (Mechanical, Industrial, or Management), Economics, Data Analytics, or a related field.
+• Previous internship or project experience in market research, data analytics, product management, or business analysis is a plus.
+• Interest in or exposure to industrial machinery, manufacturing, or consumer goods industries (tissue, hygiene, packaging) is a plus.
+
+ KNOWLEDGE, SKILLS, ABILITIES: 
+ • Strong analytic skills with the ability to extract, collect, organize, analyze, and interpret trends or patterns in complex data sets.
+• Advanced Microsoft Excel skills (formulas, lookups, pivot tables, charts).
+• Basic programming knowledge and/or experience with Power BI is desirable.
+• Solid understanding of basic financial concepts such as cost structures, ROI, payback, and Total Cost of Ownership.
+• Proficiency in Microsoft PowerPoint, with the ability to turn complex data into clear, concise visual stories.
+• Curiosity for technical products and willingness to learn how converting and packaging equipment creates value for customers.
+• Structured and detail-oriented work style, with the ability to manage multiple requests and deadlines.
+• Fluent written and spoken English; additional languages are a plus.
+• Ability to handle confidential commercial and competitive information with discretion.
+
+ COMPETENCES: 
+ • Customer Focus – Building strong customer relationships and delivering customer-centric solutions.
+• Instills Trust – Gaining the confidence and trust of others through honesty, integrity, and authenticity.
+• Drives Results - Consistently achieving results, even under tough circumstances.
+• Communicates Effectively - Developing and delivering multi-mode communications that convey a clear understanding of the unique needs of different audiences.
+• Optimizes Work Processes - Knowing the most effective and efficient processes to get things done, with a focus on continuous improvement.
+
+ LEADERSHIP RESPONSIBILITY: 
+ This position does not directly supervise other associates.
+
+ WORK ENVIRONMENT/PHYSICAL DEMANDS: 
+ • Typically sits, grasps items, and performs keyboarding for frequent operation of a computer.
+• Stand, walk, bend, reach, or otherwise move about occasionally.
+• Lift, move, or otherwise transfer items up to 30 lbs. occasionally.
+• Occasional visits to assembly and test areas to learn about machines, with exposure to typical machine shop physical hazards (PPE required).
+
+ At Barry-Wehmiller we recognize that people come with a wealth of experience and talent beyond just the technical requirements of a job. If your experience is close to what you see listed here, please still consider applying. We know that our differences often can bring about innovation, excellence and meaningful work—therefore, people from all backgrounds are encouraged to apply to our positions. Please let us know if you require reasonable accommodations during the interview process. ​ 
+
+Barry-Wehmiller is an equal opportunity employer. M/F/D/V This organization uses E-Verify. 
+
+Applicants may be subject to pre-employment screening which may include drug screening, reference checks, employment verifications, background screening and/or skills assessments. 
+
+ Company: 
+BW Converting"
 2026-12-11 20:00,Confirmed,Atoms,AI Researcher New Grad,"SF; Mountain View, CA",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-11,https://job-boards.greenhouse.io/cssmerge/jobs/8980549002,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-12,"Who we are 
 
  Atoms is building the machines that power the next era of progress.
