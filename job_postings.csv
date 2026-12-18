@@ -1,4 +1,291 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-18 08:00,Other software,Tesla,"Software Engineer Intern - Module Infrastructure, Terafab","Austin, TX",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://www.tesla.com/careers/search/job/293401,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Tesla,Software Engineer Intern - Cell Data Engineering,"Palo Alto, CA",United States,Internship,Internship,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://www.tesla.com/careers/search/job/293227,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Needs review,RTX,AI Engineer (P2) - AI Accelerator,US-CT-EAST HARTFORD-RTRC L ~ 411 Silver Ln ~ RTRC L,United States,Full time,Entry-Level,Machine Learning / AI,2+ yrs required,Not stated,"Needs review — work-authorization wording: U.S. person / export control, clearance mentioned as preferred",2026-12-17,https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-RTRC-L--411-Silver-Ln--RTRC-L/AI-Engineer--P2----AI-Accelerator_01894759,"Machine Learning / AI role; skills in posting: Python, SQL, machine learning, deep learning, PyTorch, TensorFlow",requires 2 yrs experience; work-authorization wording needs review,saved,2026-12-18,"Date Posted: 2026-12-17&#xa;&#xa; Country: United States of America&#xa;&#xa; Location: US-CT-EAST HARTFORD-RTRC L ~ 411 Silver Ln ~ RTRC L&#xa;&#xa; Position Role Type: Hybrid&#xa;&#xa; U.S. Citizen, U.S. Person, or Immigration Status Requirements: This job requires a U.S. Person. A U.S. Person is a lawful permanent resident as defined in 8 U.S.C. 1101(a)(20) or who is a protected individual as defined by 8 U.S.C. 1324b(a)(3). U.S. citizens, U.S. nationals, U.S. permanent residents, or individuals granted refugee or asylee status in the U.S. are considered U.S. persons. For a complete definition of “U.S. Person” go here. https://www.ecfr.gov/current/title-22/chapter-I/subchapter-M/part-120/subpart-C/section-120.62&#xa;&#xa; Security Clearance Type: None/Not Required&#xa;&#xa; Security Clearance Status: Not Required At RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world’s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. Join us and help shape the future of aerospace and defense. Role Summary The AI Accelerator works across RTX to mature early-stage AI prototypes and deploy them as secure, scalable applications on the AI Factory, RTX’s common AI infrastructure. This role is designed for fast-learning, high-potential early-career engineers who already have solid software engineering and AI/ML fundamentals and want to grow by building real production systems with support from experienced teammates. This is a hands-on engineering position focused on turning AI/ML pilots into reliable, production-ready services. You will spend most of your time coding, testing, integrating, deploying, and debugging real systems while learning the practices required to operate them securely and at scale. We are looking for candidates who learn quickly, solve problems with curiosity and discipline, and know the basics well. Your experience may come from industry, internships, co-ops, research labs, startups, open-source contributions, or substantial academic projects. A degree with a specific focus on AI/ML is helpful, but demonstrated ability to build, explain, and improve working software matters most. What You Will Do Build and improve AI/ML microservices and data pipelines for the AI Factory with guidance from experienced engineers. Implement model-serving components for LLMs, classical ML models, perception models, and retrieval-augmented generation workflows. Develop focused LLM-based workflows that use tools, enterprise data, and services through well-defined interfaces. Connect models and AI applications to enterprise systems through REST APIs, events, and data pipelines. Develop and support cloud-based AI/ML services on AWS and/or Azure while following established security and reliability standards. Contribute to CI/CD workflows and observability through automated builds, tests, deployments, logging, metrics, dashboards, and alerts. Containerize applications with Docker and support Kubernetes-based deployments using established patterns. Turn notebooks and prototype code into readable, maintainable, tested services and libraries. Partner with data scientists, researchers, and software engineers to clarify requirements, troubleshoot issues, and improve solutions. Write unit and integration tests for data pipelines, model-serving components, and service integrations. Participate in design and code reviews, ask thoughtful questions, and apply feedback to strengthen your work. Qualifications You Must Have Typically requires a degree in Science, Technology, Engineering or Mathematics(STEM) and a minimum of 2 years of prior relevant experience unless prohibited by local laws/regulations. Solid understanding of core AI/ML concepts, including supervised and unsupervised learning, training and evaluation, overfitting and regularization, and data preprocessing. Proficiency in Python and experience using common libraries such as NumPy, Pandas, scikit-learn, or similar tools. Experience building a working backend application, API, or service using a framework such as FastAPI, Flask, Django, or Node.js/Express. Familiarity with at least one ML or deep learning framework, such as PyTorch, TensorFlow, or JAX, gained through professional, research, internship, or substantial academic project work. Working knowledge of Git, automated testing, and basic CI/CD concepts. Experience consuming or building REST APIs and working with SQL databases. Ability to explain technical decisions, break down ambiguous problems, seek feedback, and learn new tools quickly. Qualifications We Prefe r Degree focused on AI/ML, data science, computer science, software engineering, or a related area. Internship, co-op, research, open-source, startup, or project experience delivering software used by others. Exposure to LLM applications, tool or function calling, retrieval-augmented generation, vector search, or agent workflows. Familiarity with MLOps concepts such as model packaging, registries, monitoring, and reproducible pipelines. Exposure to AWS and/or Azure services and cloud deployment concepts. Hands-on experience with Docker; familiarity with Kubernetes concepts such as pods, deployments, services, and namespaces. Basic understanding of distributed systems and microservices concepts, including resiliency, scaling, and service boundaries. Experience working in regulated, safety-critical, or security-conscious environments. Evidence of strong problem-solving, curiosity, sound fundamentals, and a bias toward hands-on experimentation. Clear written and verbal communication and a collaborative approach to giving and receiving feedback. What We Offer: Whether you’re just starting out on your career journey or are an experienced professional, we offer a robust total rewards package with compensation; healthcare, wellness, retirement and work/life benefits; career development and recognition programs. Some of the benefits we offer include parental (including paternal) leave, flexible work schedules, achievement awards, educational assistance and child/adult backup care. Please ensure the role type defined below is appropriate for your needs before applying to this role. This position is classified as: Hybrid: Employees who are working in Hybrid roles will work regularly both onsite and offsite. Ratio of time working onsite will be determined in partnership with your leader. As part of our commitment to maintaining a secure hiring process, candidates may be asked to attend select steps of the interview process in-person at one of our office locations, regardless of whether the role is designated as on-site, hybrid or remote. The salary range for this role is 68,900 USD - 131,100 USD. The salary range provided is a good faith estimate representative of all experience levels. RTX considers several factors when extending an offer, including but not limited to, the role, function and associated responsibilities, a candidate’s work experience, location, education/training, and key skills. Hired applicants may be eligible for benefits, including but not limited to, medical, dental, vision, life insurance, short-term disability, long-term disability, 401(k) match, flexible spending accounts, flexible work schedules, employee assistance program, Employee Scholar Program, parental leave, paid time off, and holidays. Specific benefits are dependent upon the specific business unit as well as whether or not the position is covered by a collective-bargaining agreement. Hired applicants may be eligible for annual short-term and/or long-term incentive compensation programs depending on the level of the position and whether or not it is covered by a collective-bargaining agreement. Payments under these annual programs are not guaranteed and are dependent upon a variety of factors including, but not limited to, individual performance, business unit performance, and/or the company’s performance. This role is a U.S.-based role. If the successful candidate resides in a U.S. territory, the appropriate pay structure and benefits will apply. RTX anticipates the application window closing approximately 40 days from the date the notice was posted. However, factors such as candidate flow and business necessity may require RTX to shorten or extend the application window. RTX is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or veteran status, or any other applicable state or federal protected class. RTX provides affirmative action in employment for qualified Individuals with a Disability and Protected Veterans in compliance with Section 503 of the Rehabilitation Act and the Vietnam Era Veterans’ Readjustment Assistance Act. Privacy Policy and Terms: Click on this link to read the Policy and Terms"
+2026-12-18 08:00,Confirmed,Prosper Global,Geospatial Analytics & Mapping Intern,Remote in USA,United States,Internship,Internship,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,NVIDIA,"Developer Technology Engineer, AI - New College Grad 2026","US, CA, Santa Clara; US, TX, Austin; US, NC, Durham; US, CO, Boulder; US, WA, Redmond; US, UT, Salt Lake City",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-17,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1,"Machine Learning / AI role; skills in posting: machine learning, deep learning, computer vision, NLP, C++, software development",,saved,2026-12-18,"Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in a diverse, encouraging environment where everyone is inspired to do their best work. Come join the team and see how we can make a lasting impact on the world. NVIDIA is looking for a passionate, world-class computer scientist to work in its Compute Developer Technology (Devtech) team as an AI Developer Technology Engineer. Artificial intelligence, the dream of computer scientists for over half a century, is no longer science fiction. And in the next few years, it will transform every industry. Soon, self-driving cars will reduce congestion and improve road safety. AI travel agents will know your preferences and arrange every detail of your family vacation. And medical instruments will read and understand patient DNA to detect and treat early signs of cancer. Where engines made us stronger and powered the first industrial revolution, AI will make us smarter and power the next. What will make this intelligent industrial revolution possible? A new computing model — GPU deep learning — that enables computers to learn from data and write software that is too complex for people to code. What you will be doing: Study and develop state of the art techniques in deep learning, machine learning, and perform in-depth analysis and optimization to ensure the best possible performance on current- and next-generation GPU architectures Provide the best AI solutions using GPUs working directly with key customers Collaborate closely with the architecture, research, libraries, tools, and system software teams to influence the design of next-generation architectures, software platforms, and programming models What we need to see: Pursuing or recently completed a MS or PhD in an engineering or Computer Science related discipline or equivalent experience You'll possess strong knowledge of C/C++, software design, programming techniques, and AI algorithms Experience with parallel programming, ideally CUDA C/C++ Excellent communication and organization skills, with a logical approach to problem solving, time management, and task prioritization skills Ways to stand out from the crowd: A background that includes low-level performance optimizations and computer architecture. Expertise in parallelization and performance optimization of Deep Learning models arising from Natural Language Processing, Computer Vision, Recommender Systems, etc. NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you! Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 120,000 USD – 247,000 USD for Level 2; and 157,500 USD – 299,000 USD for Level 3. You will also be eligible for equity and benefits . Applications for this job will be accepted at least until December 21, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
+2026-12-18 08:00,Needs review,Northrop Grumman,Software Digital Engineering Intern,"Buffalo, NY",United States,Internship,Internship,Digital Transformation,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-18,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805,Digital Transformation role; skills in posting: none listed (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",saved,2026-12-18,"RELOCATION ASSISTANCE: No relocation assistance available 
+
+CLEARANCE REQUIRED FOR START: No 
+
+CLEARANCE TYPE: Secret 
+
+TRAVEL: No Description 
+
+At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. 
+
+ Northrop Grumman Mission Systems is a trusted provider of mission-enabling solutions for global security. We have a wide portfolio of secure, affordable, integrated, and multi-domain systems and technologies. Our differentiated battle management and cyber solutions deliver timely, mission-enabling information and provide superior situational awareness and understanding to protect the U.S. and its global allies. 
+
+ An internship at Northrop Grumman is unique. Sure, you’ll learn new skills, explore our enterprise, network with experts, connect with thought leaders, and finish with a resume that opens doors. But you’ll gain something even more valuable: pride in what you’ve done. Join us and launch your career. We’ll support you with training, professional development and networking opportunities, and our shared vision of global security. 
+
+ Northrop Grumman is seeking S/W Digital Engineering Interns for an internship opportunity. This position will be located at our Mission Systems sector in Buffalo, NY. 
+
+ The qualified candidate will become part of Northrop Grumman’s location in Buffalo, NY which is seeking S/W Digital Engineers for an internship opportunity. 
+
+ Roles and Responsibilities 
+ You’ll Have an Opportunity to: 
+ • Design and development digital circuits and systems, including FPGAs based designs 
+ • Generate and update digital system requirements and select components and equipment based on analysis of specifications and reliability 
+ • Use modeling and simulation tools to expedite development and testing of firmware prior to hardware availability 
+ • Develop test plans and implement rigorous testing and validation processes for digital designs to ensure functionality, performance and security requirements are met. 
+ • Adhere to coding standards, revision control practices, and peer review procedures 
+ • Conduct tests using high-speed oscilloscopes, signal generators, signal analyzers, and FPGA debugging tools, and analyze test data 
+ • Providing support for Systems Integration and Test operations 
+ • Use interpersonal skills to work effectively with cross-functional teams, and other technical and support personnel 
+
+ Basic Qualifications 
+ • A candidate must meet ALL of the below criteria. The candidate must: 
+ • Be a student who is enrolled full-time and pursuing an undergraduate or graduate degree from an accredited college/university and will be enrolled full time in Fall 2027 
+ • Be majoring in Computer Engineering, Electrical Engineering, or a closely related STEM (Science, Technology, Engineering or Math) degree 
+ • Be available to work full-time (40 hours per week) for at least 10 weeks during summer 2027. 
+ • Be able to obtain and maintain a U.S. Government security clearance (U.S. citizenship is a pre-requisite) as well as Program Special access within a reasonable period of time, as determined by the company to meet its business needs (U.S. citizenship is a pre-requisite) 
+
+ Preferred Qualifications: 
+ • Have an overall cumulative GPA of 3.00/4.0 or higher 
+ • A current/active US Government Secret clearance  
+ • Relevant coursework in circuit design, digital system design, or control systems design 
+ • Experience in FPGA design and development using VHDL or Verilog 
+ • Experience with FPGA design verification using simulation, hardware verification and debugging tools 
+ • Experience in the use of lab equipment such as oscilloscopes, logic analyzers, spectrum analyzers, and power meters 
+
+ Intern Pay Range: 
+ Bachelor’s: $19.50 to $35.50 per hour 
+ Master’s: $27.50 to $43.50 per hour 
+
+ At Northrop Grumman, our internship pay rates are standardized and take into account three main factors: the anticipated graduation date of the individual, the cost of labor of the geographic location, and whether the internship is considered technical or administrative. 
+ #campusjobs 
+
+Primary Level Salary Range: $19.50 - $35.50 
+
+The above salary range represents a general guideline; however, Northrop Grumman considers a number of factors when determining base salary offers such as the scope and responsibilities of the position and the candidate's experience, education, skills and current market conditions. 
+
+Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results. Employees in Vice President or Director positions may be eligible for Long Term Incentives. In addition, Northrop Grumman provides a variety of benefits including health insurance coverage, life and disability insurance, savings plan, Company paid holidays and paid time off (PTO) for vacation and/or personal business. 
+
+The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. 
+
+Northrop Grumman is an Equal Opportunity Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO and pay transparency statement, please visit http://www.northropgrumman.com/EEO. U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
+2026-12-18 08:00,Other software,Northrop Grumman,Embedded Software Engineer Intern,"Buffalo, NY",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-18,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765,software role without AI/ML focus (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",saved,2026-12-18,"RELOCATION ASSISTANCE: No relocation assistance available 
+
+CLEARANCE REQUIRED FOR START: No 
+
+CLEARANCE TYPE: Secret 
+
+TRAVEL: No Description 
+
+At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. 
+
+ Northrop Grumman Mission Systems is a trusted provider of mission-enabling solutions for global security. We have a wide portfolio of secure, affordable, integrated, and multi-domain systems and technologies. Our differentiated battle management and cyber solutions deliver timely, mission-enabling information and provide superior situational awareness and understanding to protect the U.S. and its global allies. 
+
+ An internship at Northrop Grumman is unique. Sure, you’ll learn new skills, explore our enterprise, network with experts, connect with thought leaders, and finish with a resume that opens doors. But you’ll gain something even more valuable: pride in what you’ve done. Join us and launch your career. We’ll support you with training, professional development and networking opportunities, and our shared vision of global security. 
+
+ Northrop Grumman is seeking S/W Embedded Engineering Interns for an internship opportunity. This position will be located at our Mission Systems sector in Buffalo, NY. 
+
+ The qualified candidate will become part of Northrop Grumman’s location in Buffalo, NY which is seeking S/W Embedded Engineers for an internship opportunity. 
+
+ Roles and Responsibilities 
+ You’ll Have an Opportunity to:  
+ • Design, develop, test, operate, and maintain software and firmware components and computing systems software to be applied to, and integrated with, engineering, scientific and manufacturing requirements 
+ • Apply the appropriate Software Engineering standards, processes, procedures, and tools throughout the system development life cycle to support the generation of such engineering applications and products such as laboratory simulation systems, and display systems 
+ • Interface with customers, suppliers, application users, and other technical and support personnel 
+ • Potentially travel to customer sites for installation of our software applications upon completion (dependent on program phase) 
+ • Responsible for the full software lifecycle: requirements, design, coding, testing, and integration 
+
+ Basic Qualifications 
+ • A candidate must meet ALL of the below criteria. The candidate must: 
+ • Be a student who is enrolled full-time and pursuing an undergraduate or graduate degree from an accredited college/university and will be enrolled full time in Fall 2027 
+ • Be majoring in Computer Science, Software Engineering, Computer Engineering, Electrical Engineering, or a closely related STEM (Science, Technology, Engineering or Math) degree. 
+ • Be available to work full-time (40 hours per week) for at least 10 weeks during summer 2027. 
+ • Be able to obtain and maintain a U.S. Government security clearance (U.S. citizenship is a pre-requisite) as well as Program Special access within a reasonable period of time, as determined by the company to meet its business needs (U.S. citizenship is a pre-requisite) 
+
+ Preferred Qualifications: 
+ • Have an overall cumulative GPA of 3.00/4.0 or higher 
+ • A current/active US Government Secret clearance  
+ • Experience with development languages such as C/C++, Python, Java, or Ada 
+ • Experience with RedHat Linux Operating Systems 
+ • Experience with Qt 
+ • Experience with Jira and GitHub 
+ • Experience with hardware test equipment such as O-Scopes, Spectrum Analyzers, or power meters 
+
+ Intern Pay Range: 
+ Bachelor’s: $19.50 to $35.50 per hour 
+ Master’s: $27.50 to $43.50 per hour 
+
+ At Northrop Grumman, our internship pay rates are standardized and take into account three main factors: the anticipated graduation date of the individual, the cost of labor of the geographic location, and whether the internship is considered technical or administrative. 
+
+ #campusjobs 
+
+Primary Level Salary Range: $19.50 - $35.50 
+
+The above salary range represents a general guideline; however, Northrop Grumman considers a number of factors when determining base salary offers such as the scope and responsibilities of the position and the candidate's experience, education, skills and current market conditions. 
+
+Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results. Employees in Vice President or Director positions may be eligible for Long Term Incentives. In addition, Northrop Grumman provides a variety of benefits including health insurance coverage, life and disability insurance, savings plan, Company paid holidays and paid time off (PTO) for vacation and/or personal business. 
+
+The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. 
+
+Northrop Grumman is an Equal Opportunity Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO and pay transparency statement, please visit http://www.northropgrumman.com/EEO. U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
+2026-12-18 08:00,Other software,Nationwide,Specialist Software Engineer - Fullstack,(not listed) [US? unverified],United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),(no date),https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist-Software-Engineer---Fullstack_101664,software role without AI/ML focus,"relevant role, experience level not stated; feed gives no posting date",saved,2026-12-18,"If you’re passionate about being part of a dynamic organization that enables a Fortune 100 company with nearly $70 billion in annual sales to drive innovation and adopt new technologies that deliver business results, then Nationwide’s Technology team could be the place for you! At Nationwide®, “on your side” goes beyond just words. Our customers are at the center of everything we do and we’re looking for associates who are passionate about delivering extraordinary care. 
+
+ Java Developer — Platform Engineering, NF Retirement Solutions 
+ NF Retirement Solutions is seeking a hands-on Java Developer to join the Platform Engineering team. This role develops and supports secure, reliable applications while contributing to platform hardening, vulnerability mitigation, container image currency, and platform-impacting changes requested by Security and Infrastructure teams. The developer will also deliver small projects, support release management, and address unplanned development needs.
+
+ Key responsibilities 
+ • Develop, enhance, test, and maintain Java applications and services using secure coding practices, automated testing, and peer reviews.
+• Mitigate vulnerabilities and maintain image currency through dependency, base image, runtime, and configuration updates; validate changes through testing.
+• Assess and implement security- and infrastructure-driven platform changes, coordinating application impacts, testing, and deployment with partner teams.
+• Deliver small projects and unplanned development work, including urgent fixes and technical enhancements, while communicating priorities and delivery impacts.
+• Support release management, CI/CD workflows, deployment readiness, and troubleshooting using GitHub, GitHub Actions, Harness, Rancher, and Harbor.
+• Use New Relic and Splunk to investigate application issues, diagnose performance problems, identify root causes, and implement lasting fixes.
+• Apply GitHub Copilot and AI integrations to improve development workflows while validating accuracy, security, and code quality.
+
+ Required skills and experience 
+ • Expert-level Java development skills, including application design, coding, debugging, testing, and maintaining existing codebases.
+• Hands-on experience with GitHub Copilot and practical experience integrating AI capabilities into applications, services, or engineering workflows.
+• Intermediate working experience with GitHub, GitHub Actions, Harness, Rancher, and Harbor for source control, build automation, application delivery, and container workflows.
+• Expert-level proficiency with New Relic and Splunk for application observability, log and telemetry analysis, and troubleshooting.
+• Strong analytical and problem-solving skills, with the ability to isolate issues across application code, integrations, configurations, and deployments.
+• Ability to apply secure development practices to vulnerability remediation and platform hardening.
+• Effective communication, collaboration, and documentation skills, with the flexibility to balance planned delivery and unplanned requests.
+
+ It is our intention to fill this role in Columbus on a hybrid basis with in-office days: Monday and Tuesday. However, on occasion, applications from internal candidates working remotely who bring critical industry skills and relevant experience may be considered. 
+
+ ** This role does not qualify for employer-sponsored work authorization. Nationwide does not participate in the Stem OPT Extension program.** 
+
+ #LI-AZ1 
+
+ Job Description Summary 
+If you’re enthusiastic about delivering secure technology solutions to support a company providing extraordinary care to its customers, then Nationwide Technology is the place for you. Nationwide's industry-leading technology workforce embraces an agile work environment and a collaborative culture to deliver outstanding solutions and results. If that sounds like something you aspire to, we want to hear from you!
+
+As a Software Engineer, you will focus primarily on providing high-quality, efficient technology solutions to business partners by crafting new software applications or modifying and/or supporting existing packaged or custom-built applications. In this capacity, you’ll analyze, code, configure, test, debug, document, and maintain applications. 
+ Job Description 
+ Key Responsibilities: 
+ • Analyze solutions, develop, test, debug, document, and deploy software according to standards and best practices in an agile environment.
+
+• Apply secure software and systems engineering practices throughout the delivery lifecycle to ensure our data and technology solutions are protected from threats and vulnerabilities.
+
+• Use DevSecOps practices, tooling, and techniques.
+
+• Drive continuous improvement and learning through ongoing training, practice, and innovation.
+
+• Manage medium to large project priorities, deadlines, and deliverables proactively.
+
+• Provides technical guidance to others.
+
+• May perform other responsibilities as assigned.
+
+• Reporting Relationships: Reports to a Technology Manager/Director.
+
+ Typical Skills and Experiences: 
+
+ Education : Completion of undergraduate studies in computer science, management information systems, or other related degrees. Technology experience or non-traditional technology certificates can be substituted for an undergraduate degree.
+
+ Experience : Four or more years of software engineering, analysis, or related technology experience.
+
+ Knowledge, Abilities and Skills: Proficiency in one or more programming languages such as Java, C++, Python, and JavaScript. Strong knowledge of the software development lifecycle. Proven ability to tackle complex business and development problems. Ability to thrive in a team environment. Insurance/financial services industry knowledge is a plus.
+
+Other criteria, including leadership skills, competencies, and experiences may take precedence.
+
+Staffing exceptions to the above must be approved by the hiring manager’s leader and Human Resources Business Partner.
+
+ Values : Regularly and consistently demonstrates Nationwide Values.
+
+ Job Conditions:
+
+Overtime Eligibility : Not Eligible (Exempt)
+
+ Working Conditions: Hybrid to normal office environment. Associates may have on-call responsibility after normal working hours and/or on weekends.
+
+ ADA : The above statements cover what are generally believed to be principal and essential functions of this job. Specific circumstances may allow or require some people assigned to the job to perform a somewhat different combination of duties.
+
+ Benefits 
+ We have an array of benefits to fit your needs, including: medical/dental/vision, life insurance, short and long term disability coverage, paid time off with newly hired associates receiving a minimum of 18 days paid time off each full calendar year pro-rated quarterly based on hire date, nine paid holidays, 8 hours of Lifetime paid time off, 8 hours of Unity Day paid time off, 401(k) with company match, company-paid pension plan, business casual attire, and more. To learn more about the benefits we offer, click here .
+
+ Nationwide is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive culture where everyone feels challenged, appreciated, respected and engaged. Nationwide prohibits discrimination and harassment and affords equal employment opportunities to employees and applicants without regard to any characteristic (or classification) protected by applicable law.
+
+Smoke-Free Iowa Statement: Nationwide Mutual Insurance Company, its affiliates and subsidiaries comply with the Iowa Smokefree Air Act. Smoking is prohibited in all enclosed areas on or around company premises as well as company issued vehicles. The company offers designated smoking areas in which smoking is permitted at each individual location. The Act prohibits retaliation for reporting complaints or violations. For more information on the Iowa Smokefree Air Act, individuals may contact the Smokefree Air Act Helpline at 888-944-2247. 
+
+ NOTE TO EMPLOYMENT AGENCIES: 
+
+ We value the partnerships we have built with our preferred vendors. Nationwide does not accept unsolicited resumes from employment agencies. All resumes submitted by employment agencies directly to any Nationwide employee or hiring manager in any form without a signed Nationwide Client Services Agreement on file and search engagement for that position will be deemed unsolicited in nature. No fee will be paid in the event the candidate is subsequently hired as a result of the referral or through other means.
+
+Nationwide pays on a geographic-specific salary structure and placement within the actual starting salary range for this position will be determined by a number of factors including the skills, education, training, credentials and experience of the candidate; the scope, complexity and location of the role as well as the cost of labor in the market; and other conditions of employment. If a Sales job, Sales Incentives, based on performance goals are possible in addition to this range. Note on Compensation for Part-Time Roles: Please be aware that the salary ranges listed below reflect full-time compensation. Actual compensation may be prorated based on the number of hours worked relative to a full-time schedule. 
+
+The national salary range for Specialist, Software Engineer : $98,000.00-$182,000.00 
+
+The expected starting salary range for Specialist, Software Engineer : $98,000.00 - $147,000.00"
+2026-12-18 08:00,Needs review,Micron Technology,"Engineer, DPG Embedded PE","Manassas, VA -  Fab 6",United States,Full time,Level not stated,Other technical,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-17,https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Engineer--DPG-Embedded-PE_JR120500,"title not specific, but the work is technical: Python, statistics, data analysis, C++","relevant role, experience level not stated",saved,2026-12-18,"Our vision is to transform how the world uses information to enrich life for all . Micron Technology is a world leader in innovating memory and storage solutions that accelerate the transformation of information into intelligence, inspiring the world to learn, communicate and advance faster than ever. Collaborate with various engineering and manufacturing teams to develop and validate process conditions and product testing programs, ensuring flawless execution. Identify product-specific testing requirements and build specialized testing for newly identified fail modes to maintain exceptionally high standards: Work on already running High Volume Manufacturing (HVM). Ensure the product is hitting the key yield and quality metrics in High Volume Manufacturing. Lead HVM products by doing analysis to see if the backend fallout is driven by hot or cold drives, doing the analysis to find optimized drive target/window and work with process teams to make sure process is adjusted for optimized yield. Using Hardware Equipment/tools to debug issues impacting the product; JMP for data analysis. Supporting SDR/DDR/DDR2/DDR3/DDR4/Low Power Mobile products specifically LP/LP2/LP4/LP5. Responsible to make sure that probe test (wafer test), packaged part burn test and packaged part speed test program have proper coverage based on datasheet spec. Responsible to code up tests on the bench tester to match probe test in the parts native uncompressed mode, which is very critical for the process teams to do EFA/PFA in a timely manner to address yield issues. Responsible to make sure any yield or quality issues arising out of the probe test or burn test or speed test programs are addressed. Act as the point of contact for your product, serving as a liaison between various technical teams to ensure seamless integration and communication. Evaluate and collaborate on data sheets and product specifications with Applications Engineering to refine and improve product operation. Ensure product quality and reliability by partnering with Quality Assurance to confirm that products meet strict industry standards. Build and update user documentation to ensure that all documentation for the product is up-to-date and detailed, supporting outstanding product development. Debug and identify root causes for failures, analyzing failures from customer returns and testing yield issues to determine corrective actions. Supervise and project product yields, monitoring product yields and implementing corrective actions when necessary. Develop data analysis software and methods, crafting tools to make technical product data more accessible and useful for continuous improvement Employer will accept a Bachelor’s degree in Electrical Engineering, Computer Engineering, Electrical and Computer Engineering or related field. Position requires: 1. VLSI and semiconductor device physics 2. Electrical Circuits 3. Digital Logic 4. Analog Circuits 5. Statistics and Data Analysis 6. Programming concepts and writing simple programs in at least one programming language such as C, C++, or Python The US base salary range that Micron Technology, Inc. estimates it could pay for this full-time position is $96,000.00 - $150,000.00. For additional pay & benefits information, please refer to the requisition at Micron.com/careers. As a world leader in the semiconductor industry, Micron is dedicated to your personal wellbeing and professional growth. Micron benefits are designed to help you stay well, provide peace of mind and help you prepare for the future. We offer a choice of medical, dental and vision plans in all locations enabling team members to select the plans that best meet their family healthcare needs and budget. Micron also provides benefit programs that help protect your income if you are unable to work due to illness or injury, and paid family leave. Additionally, Micron benefits include a robust paid time-off program and paid holidays. For additional information regarding the Benefit programs available, please see the Benefits Guide posted on micron.com/careers/benefits . Micron is proud to be an equal opportunity workplace and is an affirmative action employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, age, national origin, citizenship status, disability, protected veteran status, gender identity or any other factor protected by applicable federal, state, or local laws. To learn about your right to work click here. To learn more about Micron, please visit micron.com/careers For US Sites Only: To request assistance with the application process and/or for reasonable accommodations, please contact Micron’s People Organization at hrsupport_na@micron.com or 1-800-336-8918 (select option #3) Micron Prohibits the use of child labor and complies with all applicable laws, rules, regulations, and other international and industry labor standards. Micron does not charge candidates any recruitment fees or unlawfully collect any other payment from candidates as consideration for their employment with Micron. AI alert : Candidates are encouraged to use AI tools to enhance their resume and/or application materials. However, all information provided must be accurate and reflect the candidate's true skills and experiences. Misuse of AI to fabricate or misrepresent qualifications will result in immediate disqualification. Fraud alert: Micron advises job seekers to be cautious of unsolicited job offers and to verify the authenticity of any communication claiming to be from Micron by checking the official Micron careers website in the About Micron Technology, Inc."
+2026-12-18 08:00,Other software,Lux Aeterna,Software Engineer Intern - Ground & Operations,"Denver, CO",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
+2026-12-18 08:00,Other software,Infleqtion,Quantum Software Engineer - Compiler & Control Systems,"Chicago, IL",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-18,https://apply.workable.com/infleqtion/j/DA0D4B3975/apply,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,not available,2026-12-18,
+2026-12-18 08:00,Needs review,GitLab,"Intermediate Backend Engineer (Python), AI Platform: Evaluations","Remote, Canada; Remote, United States",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-18,https://job-boards.greenhouse.io/gitlab/jobs/8973357002,"Machine Learning / AI role; skills in posting: Python, LLMs, statistics, data visualization, data pipelines, cloud","relevant role, experience level not stated",saved,2026-12-18,"GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role You'll build the Python systems GitLab uses to decide which models power GitLab Duo Agent Platform and whether new features are ready to ship. On the Evaluations team in GitLab's AI Platform stage, you'll develop the Centralized Evaluation Framework (CEF) and the datasets, pipelines, and methods that turn model runs into evidence teams can trust. You'll work with AI Model Services to benchmark new vendor models and with GitLab Duo feature teams to test agents on real software development tasks. The challenge is to make evaluations fast enough to guide day-to-day decisions and reproducible enough that teams can tell whether a change actually improved the product. What you’ll do Build and maintain CEF's Python service and command-line interface. Design interfaces and data contracts that stay backward compatible, and use pytest and other automated tests to protect the pipelines that depend on them. Evaluate GitLab Duo agents and workflows before and after release, from quick prompt checks to full end-to-end runs. Benchmark new vendor models with AI Model Services and explain what the results mean for model selection, defaults, routing, and releases. Curate evaluation datasets, including private datasets drawn from real GitLab development work. Check data quality, coverage, and benchmark contamination, and follow legal guidance. Automate evaluation runs, reduce intermittent failures, and make results faster to reproduce. Use traces to investigate individual results. Build dashboards and alerts to track run success rates, duration, and cost. Use sound experimental methods to distinguish meaningful changes from run-to-run variation. Keep up with new models and benchmarks and share evaluation practices across AI Engineering. Work with Product Management, GitLab Duo feature teams, and other engineers to agree on evaluation criteria and ship improvements in small iterations. Join the on-call rotation for GitLab Duo Agent Platform and related AI features. Help restore service, investigate root causes, and follow through on fixes. What you’ll bring Experience building and maintaining production Python applications, such as command-line tools, services, application programming interfaces, and data pipelines that process work asynchronously or in batches. Experience evaluating large language model (LLM) systems, such as benchmarking agents or workflows, using a model as a judge, or measuring the quality of prompt outputs. You can separate the effect of the model from the effect of the evaluation setup. Working knowledge of experimental design and statistics. You can use repeated runs to assess variability and confidence, recognize bias from contamination or model self-judging, and reason about what A/B tests can establish. Hands-on experience with LLM-powered systems, such as model provider interfaces, routing layers, agent frameworks, tool use, or prompt management. You can explain trade-offs between recent models and providers. Experience running code in containers or sandboxes, reproducing flaky failures, and using metrics, logs, and traces to investigate run quality, token usage, latency, and cost. Experience curating evaluation datasets with attention to labeling, coverage, contamination, and licensing. Hands-on experience using AI coding agents for software development tasks such as working on GitLab issues and merge requests. You can verify changes the agents generate, even in unfamiliar codebases. Clear written and verbal communication. You can explain technical proposals and evaluation results and document decisions for a remote team that works asynchronously. Familiarity with Ruby on Rails, Kubernetes, Google Cloud, Amazon Web Services, GraphQL, gRPC, Harbor, or SWE-bench-style evaluations is a plus. About the team GitLab builds an AI-powered platform for software development, security, and operations. Our mission is to enable everyone to contribute to and co-create the software that powers our world. AI Platform provides the infrastructure and model services that GitLab's AI features run on, so feature teams don't have to build those foundations themselves. The Evaluations team owns CEF and the datasets, benchmark pipelines, and methods built on it. We work asynchronously across Europe, the Middle East, and Africa; the Americas; and Asia-Pacific. &nbsp; Remote-Global The base salary range for this role’s listed level is currently for residents of the&nbsp;United States only. This range is intended to reflect the role's base salary rate in locations throughout the US.&nbsp;Grade level and salary ranges are determined through interviews and a review of education, experience, knowledge, skills, abilities of the applicant, equity with other team members, alignment with market data,&nbsp;and geographic location.&nbsp;The base salary range does not include any bonuses, equity, or benefits. See more information on our benefits and equity . Sales roles are also eligible for incentive pay targeted at up to 100% of the offered base salary. United States Salary Range $115,200 &mdash; $194,400 USD How GitLab Supports Full-Time Employees Benefits to support your health, finances, and well-being Flexible Paid Time Off&nbsp; Team Member Resource Groups Equity Compensation &amp; Employee Stock Purchase Plan Growth and Development Fund Parental Leave &nbsp; Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application. Country Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp; Privacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us. GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp; GitLab’s EEO Policy &nbsp;and&nbsp; EEO is the Law . If you have a disability or special need that requires&nbsp; accommodation , please let us know during the&nbsp; recruiting process ."
+2026-12-18 08:00,Confirmed,Corsair,Systems Analytics Intern,"Milpitas, CA",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Other software,Corsair,Software Engineering: Ecommerce Platform Intern,"Milpitas, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
+2026-12-18 08:00,Other software,Corsair,Software Engineer Intern: Web Platform,"Milpitas, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
+2026-12-18 08:00,Other software,Corsair,Software Engineer Intern,"Milpitas, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
+2026-12-18 08:00,Other software,Corsair,Junior Front-End Developer Intern,"Milpitas, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Corsair,E-commerce Data Analytics Intern,"Milpitas, CA",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Corsair,Data Scientist Intern,"Milpitas, CA",United States,Internship,Internship,Data Science,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Corsair,Data Scientist Intern,"Milpitas, CA",United States,Internship,Internship,Data Science,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Corsair,Data Scientist Intern,"Milpitas, CA",United States,Internship,Internship,Data Science,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Corsair,Data Scientist Intern,"Milpitas, CA",United States,Internship,Internship,Data Science,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Corsair,AI Innovation Intern,"Milpitas, CA",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Corsair,AI & Automation Intern,"Milpitas, CA",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's, PhD, Associate's",Not stated in the list entry - check the posting,2026-12-18,https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,Computational Physics,Research Scientist,"Washington, DC",United States,Not stated,New Graduate,Research,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-18,https://ats.rippling.com/cpi/jobs/b4d46b83-68f3-4966-a406-da68c1f02017,Research role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-18 08:00,Confirmed,CME Group,Cyber Defense Analyst I,Chicago - 20 S. Wacker,United States,Not stated,Entry-Level,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-18,https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Cyber-Defense-Analyst-I_35073,IT / Technical Analyst role; skills in posting: none listed,,saved,2026-12-18,"The Cyber Defense Engineer I position is responsible for performing the triage of escalated security events while building foundational skills in security engineering and automation. You will serve as the front line of defense in safeguarding our information systems, monitoring and analyzing security events, and identifying potential threats. 
+
+ Unlike a traditional analyst role, this position requires an engineering mindset. In addition to daily SOC operations, you will actively look for opportunities to improve processes, assist in writing and maintaining automation scripts, and support the development of automated playbooks. This role is a stepping stone for bridging core cyber defense operations with modern automation and engineering practices. 
+
+ Position Responsibilities 
+ • Continuously monitor and respond to security events escalated through the Security Information and Event Management System (SIEM). 
+• Perform initial triage and classification of security incidents, escalating high-priority incidents to senior analysts or the incident response team. 
+• Perform analysis of security events involving data collected from the network, host systems, and application log data. 
+• Maintain and document detailed records of security incidents, actions taken, and lessons learned for future reference within the Incident Management System. 
+• Interface with CME Group employees that are reporting security issues through established communication channels. 
+• Support and contribute to the development of new detections and documentation to enhance security posture of CME. 
+• Continuous Learning - Stay updated on the latest cybersecurity threats, vulnerabilities, and security best practices. 
+• Identify, design, and prototype AI agent use cases to address SOC operational gaps (alert triage, threat severity assessment, incident enrichment, etc.). 
+
+ Position Requirements: 
+ • Strong customer-service orientation. 
+• Strong analytical and troubleshooting skills. 
+• High level critical thinking skills. 
+• Excellent written and oral communication skills. 
+• Excellent listening and interpersonal skills. 
+• Ability to communicate ideas in both technical and user-friendly language. 
+• Ability to conduct research into network/security issues and products. 
+• Comfortable working in a dynamic environment with multiple goals. 
+• Highly self-motivated and directed, with keen attention to detail. 
+• Able to prioritize and execute tasks in a high-pressure environment. 
+• Experience working in a team-oriented, collaborative environment. 
+• Working knowledge of Python, Rust, Java, or related language. 
+• Ability to deal diplomatically and effectively at all levels of the organization including both technical and non-technical, management and senior leadership. 
+
+ Experience & Technical Skills 
+ • Entry-level to 1 year of experience in a cybersecurity, IT, or related technical role. 
+• Working knowledge of Python (preferred for scripting/automation), Rust, Java, or a related programming language. 
+• Basic understanding of APIs, scripting, and how automation can be applied to operational workflows. 
+• Familiarity with networking concepts, operating system internals, and basic security principles. 
+• Ability to conduct basic research into network/security issues, vulnerabilities, and security products. 
+
+ Formal Education & Certifications 
+ • BA/BS in Engineering, Computer Science, Information Security, Information Systems, or equivalent related work experience. 
+• Foundational cybersecurity certifications preferred (e.g., CompTIA Network+, Security+, CySA+). 
+• Strongly Preferred : Proven, demonstrable experience or skills in cybersecurity and scripting via Capture the Flag (CTF) competitions, hacking platforms (e.g., HackTheBox, TryHackMe), or personal home lab environments. 
+
+ Work Schedule 
+ • 2nd shift: Wednesday - Sunday
+• 2 days on-site
+
+ #LI-DD1
+
+CME Group is committed to offering a competitive total rewards package for our employees that recognizes their contributions to the business and reflects our long-term investment in their future. The pay range for this role is $77,200-$128,600. Actual salary offered will be dependent on a wide array of factors including but not limited to: relevant experience, skills, education and comparison to internal employees (where relevant). Our compensation program also includes an annual target bonus opportunity for all employees, as well as the opportunity to become an owner in the company through our broad-based equity program. Through our benefits program, we strive to offer flexibility, value and choice. From comprehensive health coverage, to a retirement package that includes both a 401(k) and an active pension plan, to highly competitive education reimbursement provisions, paid time off and a mental health benefit, CME Group offers a holistic benefits package for our team and their dependents. 
+
+ CME Group: Where Futures are Made 
+
+ CME Group is the world’s leading derivatives marketplace. But who we are goes deeper than that. Here, you can impact markets worldwide. Transform industries. And build a career by shaping tomorrow. We invest in your success and you own it – all while working alongside a team of leading experts who inspire you in ways big and small. Problem solvers, difference makers, trailblazers. Those are our people. And we’re looking for more. 
+
+ At CME Group, we embrace our employees' unique experiences and skills to ensure that everyone’s perspectives are acknowledged and valued. As an equal-opportunity employer, we consider all potential employees without regard to any protected characteristic. 
+
+ Important Notice: Recruitment fraud is on the rise, with scammers using misleading promises of job offers and interviews to solicit money and personal information from job seekers. CME Group adheres to established procedures designed to maintain trust, confidence and security throughout our recruitment process. Learn more here ."
+2026-12-18 08:00,Confirmed,Barracuda Networks,Marketing Data Intern,"Campbell, CA",United States,Internship,Internship,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
 2026-12-17 20:00,Confirmed,Wawa,Associate Data Engineer,United States,United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"Job Description 
  Job Title : Associate Engineer Location: Corporate
  Department: Information Technology 
@@ -109,7 +396,57 @@ Information provided on your resume may be shared with authorized USAA personnel
 Applications for this position are accepted on an ongoing basis, this posting will remain open until the position is filled. Thus, interested candidates are encouraged to apply the same day they view this posting.
 
 USAA is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran."
-2026-12-17 20:00,Confirmed,Tyson Foods,Data Engineer 1,"Springdale, AR",United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-17 20:00,Confirmed,Tyson Foods,Data Engineer 1,"Springdale, AR",United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"Job Details: 
+ Job Summary 
+ Tyson Foods is seeking a motivated and curious Data Engineer I to join the Inventory Optimization organization. Inventory Optimization brings together Enterprise Asset Management (EAM), Enterprise Inventory Management (EIM), and Maintenance, Repair, and Operations (MRO) into one department focused on improving inventory visibility, data quality, operational efficiency, working capital performance, and enterprise value creation. 
+ This is a foundational career-development position designed for individuals who are eager to learn, solve problems, and build expertise across business, technology, finance, operations, and data management disciplines. Successful candidates are not expected to enter the role with expertise in every area of responsibility. Instead, they will be provided opportunities to learn through hands-on execution, mentorship, project participation, and exposure to multiple business functions. 
+ The Data Engineer I will support data, systems, reporting, governance, and business process activities associated with assets, direct materials, work-in-process, finished goods, packaging, spare parts, operational supplies, and related financial information. This role works closely with Operations, Engineering, Maintenance, Supply Chain, Finance, Procurement, and Information Technology teams to ensure enterprise data remains accurate, reliable, and actionable. 
+ Why This Role Exists 
+ Our department believes that great solutions begin by understanding the problem. We encourage team members to ask questions, challenge assumptions, improve processes, automate repetitive work, and connect data to measurable business value. We are building a culture where curiosity, learning, and continuous improvement are just as important as technical capability. 
+ This role is ideal for someone who enjoys learning, seeks diverse experiences, and wants to build a career at the intersection of operations, inventory management, engineering, finance, analytics, and technology. 
+ --- 
+ Essential Duties and Responsibilities 
+ · Support inventory, asset, and operational data management activities across EAM, EIM, and MRO business processes. 
+ · Assist with data validation, reconciliation, correction, and reporting activities. 
+ · Maintain master data records in SAP and connected systems according to established standards. 
+ · Support business users with reporting, system questions, issue resolution, and application support activities. 
+ · Participate in inventory optimization, data quality, governance, analytics, and process improvement initiatives. 
+ · Help document business processes, system configurations, standards, and procedures. 
+ · Assist with dashboard creation, report development, and analysis that support operational and financial decision-making. 
+ Collaboration and Development 
+ · Collaborate with team members and business partners to complete assigned projects, support day-to-day operations, and communicate findings effectively. 
+ · Learn and apply data, systems, and business knowledge to support inventory optimization initiatives across Finance, Operations, Maintenance, Engineer, and IT 
+ · Contribute to a culture of collaboration, continuous learning, and improvement through curiosity, clear communication, and reliable execution. 
+
+ Requirements: 
+ Education/Certifications: Bachelor’s degree preferred in Supply Chain, Engineering, Information Systems, Computer Science, Data Analytics, Finance, Accounting, or a related field. An equivalent combination of education and relevant work experience will also be considered. 
+ Experience: 0–2 years of relevant work experience. College projects will be considered. 
+ Computer Skills: Above-standard computer skills needed. Prior SAP experience is not required, and candidates are not expected to arrive fluent in asset accounting, maintenance operations, or inventory management. A demonstrated willingness to learn SAP S/4HANA and the business processes behind it is essential. Foundational data handling skills such as advanced Excel, introductory SQL, or exposure to Python, with genuine interest in analytics platforms including Power BI, Palantir, or Tableau. AI platforms exposure preferred. 
+ Special Skills: Interest in manufacturing, supply chain, or asset-intensive environments, and a desire to understand how fixed assets, direct materials, and spare parts drive cost, cash, and capital decisions. Strong attention to detail, disciplined follow-through, and the judgment to escalate a question early rather than proceed on an assumption. 
+ Supervisory: none 
+ Open to travel to manufacturing sites and project locations as needed up to 50% of the year. 
+
+ This position does not offer any sponsorship benefits. Resume must be included to be considered for the role. This position will not offer any relocation benefits. Will look at candidates that are local to the NWA area (within 50 miles) first. This is not a remote position and the selected candidate will be working on-site. 
+
+All professional team members are expected to demonstrate responsible use of approved AI tools, including safeguarding sensitive information, adhering to company policies, and validating AI-generated outputs. Individual Contributors should demonstrate the ability to integrate AI into daily work, improve efficiency through AI-enabled solutions, evaluate outputs critically, and apply professional judgment when using AI. People Leaders should demonstrate the ability to drive responsible AI adoption, enable effective use of approved solutions, identify opportunities to improve team performance through AI, and ensure accountability for the quality and accuracy of AI-supported outcomes. 
+ Relocation Assistance Eligible: 
+No 
+ Work Shift: 
+1ST SHIFT (United States of America) 
+
+ Certain roles at Tyson require background checks. If you are offered a position that requires a background check you will be provided additional documentation to complete once an offer has been extended. 
+
+ Hourly Applicants ONLY -You must complete the task after submitting your application to provide additional information to be considered for employment.
+
+ The successful candidate(s) must be willing and able to perform the physical requirements of the job with or without a reasonable accommodation.
+
+ Tyson is an Equal Opportunity Employer. All qualified applicants will be considered without regard to race, national origin, color, religion, age, genetics, sex, sexual orientation, gender identity, disability or veteran status.
+
+ We provide our team members and their families with paid time off; 401(k) plans; affordable health, life, dental, vision and prescription drug benefits; and more.
+
+ If you would like to learn more about your data privacy rights and how you may use that information, please read our Job Applicant Privacy Notice here . 
+
+ Unsolicited Assistance: Tyson Foods and its subsidiaries do not accept unsolicited support from external recruitment vendors for open positions within the United States. Any resumes or candidate profiles submitted by recruitment vendors or headhunters to any employee or applicant tracking system at Tyson Foods or its subsidiaries, without a valid written request and search agreement approved by HR, will be considered the property of Tyson Foods. No fees will be paid if the candidate is hired due to an unsolicited referral."
 2026-12-17 20:00,Other software,SPS Commerce,Software Engineer Intern,"Minneapolis, MN",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-18,"Description: 
 
  SPS Commerce is a leading provider of cloud-based supply chain management solutions, serving a global network of retail trading partners. We foster a collaborative and inclusive work environment where innovation and continuous improvement are highly valued. Join SPS Commerce and be part of a dynamic team that's transforming the global retail supply chain!
@@ -236,7 +573,44 @@ You will join a cohort of other interns and participate in programming to develo
 2026-12-17 20:00,Other software,Rocket Companies,Marketing Application Developer Intern,"Detroit, MI",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
 2026-12-17 20:00,Confirmed,Roblox,[2027] Analytics Data Product Intern,"San Mateo, CA, United States",United States,Intern,Internship,Analytics,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-17,https://careers.roblox.com/jobs/8347779?gh_jid=8347779,"Analytics role; skills in posting: Python, machine learning, agentic AI, statistics, data analysis, data visualization",,saved,2026-12-18,"Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp; At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp; A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. The Data Engineering and Data Science &amp; Analytics organization's mission is to increase our speed, frequency and acumen of making decisions at scale by instilling a data-influenced approach to building products. We cover a wide area of the data spectrum including analytical data engineering, product analytics, causal inference, economics, statistical modeling and machine learning. Aligned and partnering with product verticals, we use this extensive tool belt to discover new opportunities and unmet use cases, influence and shape the product roadmap and prioritization, build data products and measure impact on our community of players and developers.&nbsp; &nbsp; You Will: Design and build AI agents that automate analytics workflows, including scanning, validating, and reconciling downstream dashboard metrics against upstream log data. Develop and maintain agentic data solutions that improve the health, correctness, and reliability of data infrastructure used across teams. Support pipeline health checks and correctness validation to ensure data quality end-to-end, from raw engineering logs through to consumer-facing dashboards. Collaborate with Data Scientists, Data Engineers, and Analytics Data Platform (ADP) team members to scope, prototype, and ship real-world tooling solutions. Contribute to dashboard and data visualization tooling, helping teams better consume and act on data insights. Work on scoped, high-impact projects guided by full-time employees, bringing fresh perspective and technical velocity to DSA productivity initiatives. You Have: Possess or&nbsp; pursuing a Bachelor's or Master's degree in Computer Science, Statistics, Data Science, or a closely related field. Agent programming &amp; building: Demonstrated experience (coursework, projects, or internships) building AI agents or working with agentic frameworks, or a strong ability and eagerness to ramp up quickly. Foundational stats &amp; data training: Solid grounding in statistics and data analysis; comfort working with, querying, and reasoning about data at scale. CS/engineering fundamentals: Strong programming skills (Python preferred) with experience building scalable systems, pipelines, or automation tooling. AI fluency: Familiarity with modern AI/ML concepts and tools; curiosity about how agent-based systems work and where they're headed. Ability to work independently on scoped deliverables while collaborating effectively in a cross-functional team environment. You may redact age, date of birth, and dates of attendance/graduation from your resume if you prefer For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the&nbsp;actual hourly rate&nbsp;could fall outside of this expected range. This pay range is subject to change and may be modified in the future.&nbsp; Please note that not all benefits shown on this page are applicable to internship opportunities. Hourly Pay Range $62 &mdash; $62 USD Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted). Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process. For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time."
 2026-12-17 20:00,Confirmed,RBC Bearings,Business Intelligence Analyst,"Tucson, AZ",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://recruiting.ultipro.com/rol1001rbcai/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=f0126fd9-1ce3-477d-af18-c4022f6bc475,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
-2026-12-17 20:00,Needs review,NVIDIA,Technical Product Analyst,"US, CA, Santa Clara",United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-17,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Product-Analyst_JR2031571,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-17 20:00,Needs review,NVIDIA,Technical Product Analyst,"US, CA, Santa Clara",United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-17,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Product-Analyst_JR2031571,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-18,"NVIDIA leads the AI revolution — and inside NVIDIA IT, we are reshaping leadership decision processes. Strategic Intelligence in NVIDIA IT develops data solutions and AI agents that assist IT leaders in making smarter decisions. We integrate work, planning, and product data into one dependable view. Leaders can then identify where work originates, how capacity is distributed, and the next steps to take. These products use NVIDIA’s internal AI agent platform, supported by Databricks as the data base.
+
+ We're seeking a dedicated Technical Product Analyst with strong data analysis skills, a foundation in data science, and a product-focused approach. You will transform raw data into insights, metrics, and AI agent features that influence leadership decisions. You will take full ownership of your work, from raw data to the decisions it supports.
+
+ What you'll be doing: 
+ • Examine work, planning, and product usage data to identify trends, risks, and opportunities. Transform insights into clear recommendations: what changed, why it is important, and what leaders should do next.
+• Define, measure, and monitor important indicators. Partner with data engineering, AI engineering, and reporting teams to keep metric definitions consistent and trusted across platforms.
+• Develop conversational analytics and AI agent features that respond to inquiries from enterprise data, linked to data platforms via the Model Context Protocol (MCP) or comparable standards.
+• Build checks and evaluation sets that catch incorrect, unsupported, or hallucinated agent answers before they reach leaders.
+• Apply prescriptive analytics, such as trend detection, anomaly flagging, and forecasting, to support planning, prioritization, and trade-off decisions.
+• Maintain data pipelines, models, and dashboards on a lakehouse platform like Databricks.
+• Instrument events and telemetry for agent and dashboard usage, measure adoption and impact, and recommend which features to prioritize.
+• Build scheduled and event-driven delivery of insights in Slack and Microsoft Teams, using data storytelling and UX principles to frame each insight for its audience.
+• Partner with product, engineering, and business teams to turn open-ended questions into detailed analyses and requirements. Share guidelines and mentor peers.
+
+ What we need to see: 
+ • A bachelor's or master's degree in Computer Science, Data Science, Statistics, Mathematics, Operations Research, Engineering, or a related field, or equivalent experience.
+• 5+ years of experience in product analytics, data analysis, data science, or business intelligence.
+• Proficiency in SQL and solid Python abilities are needed for data analysis, automation, and simple statistical or machine learning models using pandas, NumPy, scikit-learn, or similar tools. Experience working with a modern lakehouse platform like Databricks, including catalog-governed tables, is required.
+• Experience building or evaluating AI agent features. This includes spotting failure modes like fabricated tool calls or contradictory output. It also involves verifying AI-generated answers against the underlying data before sharing them with business audiences.
+• Proven ability to turn data into practical business recommendations, not just dashboards, and to communicate clearly with VP and CIO audiences.
+• A product perspective: you analyze user problems, produce clear requirements, coordinate with engineers to deliver, progress from prototype to production, and work autonomously in a large, matrixed organization.
+
+ Ways to stand out from the crowd: 
+ • Background with enterprise work and portfolio management data, such as Jira, ServiceNow, or GitLab, especially for capacity or annual planning.
+• Experience replacing manual reporting with automated or AI agent-based alternatives.
+• Experience partnering with VP- or C-level leaders on recurring executive reports.
+• Background with agent frameworks such as LangChain or LangGraph, or building reusable agent capabilities.
+• Experience crafting and analyzing experiments or pilots and turning the results into launch decisions.
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 123,750 USD – 234,000 USD. 
+ You will also be eligible for equity and benefits . 
+
+Applications for this job will be accepted at least until December 21, 2026. 
+ This posting is for an existing vacancy. 
+ NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
 2026-12-17 20:00,Confirmed,Northwestern Medicine,Solutions Engineer Associate,"Chicago, IL",United States,Not stated,Entry-Level,IT / Technical Analyst,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919,IT / Technical Analyst role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"At Northwestern Medicine, every patient interaction makes a difference in cultivating a positive workplace. This patient-first approach is what sets us apart as a leader in the healthcare industry. As an integral part of our team, you'll have the opportunity to join our quest for better health care, no matter where you work within the Northwestern Medicine system. We pride ourselves on providing competitive benefits: from tuition reimbursement and loan forgiveness to 401(k) matching and lifecycle benefits, our goal is to take care of our employees. Ready to join our quest for better?
 
 The Solutions Engineer Associate , reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and accreditation standards.
@@ -389,7 +763,83 @@ Northwestern Medicine is an equal opportunity employer (disability, VETS) and do
  If sign-on bonus is included in a job posting eligibility is as followed: Internal employees and rehires who left Northwestern Medicine within 1 year are not eligible for the sign-on bonus. Exception: New graduate internal employees seeking their first licensed clinical position as a Registered Nurse at NM may be eligible."
 2026-12-17 20:00,Needs review,NewsBreak,"Trust & Safety Specialist, Short Drama & AI-Generated Content","Mountain View, California, United States",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-17,https://job-boards.greenhouse.io/newsbreak/jobs/4737355006,"Machine Learning / AI role; skills in posting: SQL, LLMs, agentic AI, data visualization","relevant role, experience level not stated",saved,2026-12-18,"About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.Powered by our proprietary Local Life Large Language Model, we are expanding from local and national news into “local everything”—jobs, events, safety and more—as well as next-generation entertainment spanning online creator videos and AI-generated short dramas. Building on this foundation, we are also launching two ambitious agentic AI businesses: NDot AI, an agentic AI growth platform helping content creators build owned audiences through apps and agentic experiences, and Nearby AI, an agentic local marketplace that helps people find, book and pay for local services, starting with home services. Join us to build agentic consumer experiences that help people stay informed, stay connected and get things done. The Role We build a portfolio of consumer content apps spanning news, entertainment and short drama, including&nbsp; NewsBreak and Reelbee , used by millions of people across the US and beyond. As we grow into serialized short drama and AI-generated content, we're expanding our Trust &amp; Safety team to keep these new formats safe, well-rated and compliant from day one. What you'll do Set content standards for short drama and AI-generated content. Draw red lines on sexual content, violence, hate and other harmful material. Balance three things: US law, Apple App Store and Google Play policies, and a good experience for our users. Keep short drama safe. Review titles at intake and rate episodes. Decide what can be distributed freely, what goes behind a paywall or age gate, and what can't ship. Shape AI-generated content policy. Define rules for disclosure and labeling, for synthetic sexual or violent content, and for how AI content is ranked and surfaced. Run outsourced review. Write the playbooks, train vendor teams, run regular audits and calibration, and own quality metrics such as leakage and over-moderation rates. Bring quality monitoring in-house. Take over the policy-quality oversight that vendors handle today, so standards stay consistent across our apps. Make review smarter with AI. Find where AI agents and automation can replace repetitive manual review. Work with product and engineering to build them, improving quality while relying less on large vendor teams. What we're looking for 3–7 years in Trust &amp; Safety or content moderation at a content, streaming or entertainment platform; large-platform experience strongly preferred. Strong judgment on content red lines, and an understanding of how safety decisions affect user experience and engagement. Working knowledge of US content law and of app store content and rating requirements. Hands-on experience managing outsourced moderation teams: policy writing, training, quality audits and metrics. A builder's mindset: you take ownership, question existing processes and look for ways to improve them with AI tools. Clear written communication for policy documents and stakeholder updates. Nice to have Experience with short drama, streaming or AI-generated content. Comfort with data (SQL or dashboards). Bilingual English/Mandarin. The US base salary range for this full-time position is listed below. Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or training. At NewsBreak, we design our overall rewards package to attract top talents. Depending on the position, the role may also be eligible for discretionary bonus and options. Your recruiter can share more details during the hiring process. Annual Base Pay Range $120,000 &mdash; $155,000 USD CPRA Privacy Notice for California Candidates &nbsp;"
 2026-12-17 20:00,Confirmed,Meta,Research Scientist Intern - Multimodal Sensor Foundation Models,"Burlingame, CA",United States,Internship,Internship,Research,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://www.metacareers.com/jobs/1559676779328422,Research role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
-2026-12-17 20:00,Confirmed,Lozier,Enterprise Analytics Intern,"Omaha, NE",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-17 20:00,Confirmed,Lozier,Enterprise Analytics Intern,"Omaha, NE",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"ABOUT LOZIER 
+
+ Every day, millions of people interact with Lozier products without even realizing it. From the shelving in retail stores to the storage systems powering warehouses and online fulfillment, our products keep retail moving. If you’ve shopped in a store or ordered online, chances are you’ve experienced what we build. 
+ For 70 years and counting, Lozier Corporation has been the industry leader trusted by top brands across the country. Headquartered in Omaha, Nebraska, with facilities nationwide, we combine innovation, advanced manufacturing, and a people-centric culture to shape the future of retail. At Lozier, you’ll join a team that designs industry-leading solutions, builds products retailers and warehouses depend on, and be part of a company that prioritizes growth and development of its workforce. 
+
+ WHY INTERN AT LOZIER? 
+ • Competitive pay with benefits (paid weekly). 
+ • Networking & volunteer opportunities. 
+ • Social events. 
+ • Housing stipend (as applicable). 
+ • Mentorship program. 
+ • $1,000 hiring bonus at 90 days or end of internship. 
+ • Paid holidays. 
+
+ Enterprise Analytics Intern: 
+ • Assist in collecting, organizing, analyzing, and visualizing data from various business functions to identify trends, patterns, and opportunities for improvement
+• Research data sources, reporting requirements, and business processes by reviewing existing documentation and working with business stakeholders.
+• Participate in data validation and quality assurance activities to ensure the accuracy, consistency, and reliability of business information.
+• Assist with Enterprise Analytics initiatives, including data governance, exploratory analysis, reporting optimization, data quality analysis, predictive analytics, system or report migrations and others as needed.
+• Document findings, business requirements, data definitions, data workflows, and recommended follow-up actions in a clear and organized manner.
+
+ POSITION SUMMARY: 
+
+The Intern role offers a unique opportunity to apply classroom knowledge to real-world business scenarios. This internship is designed to provide practical exposure to various aspects of manufacturing, production, and corporate department functions while contributing to the health and success of our company. 
+
+ ESSENTIAL JOB FUNCTIONS – (based on area of assignment) 
+ • Champion Lozier’s Mission, Vision, and Core Values by demonstrating the behaviors that contribute to Lozier’s success.
+• Collaborate with interdisciplinary teams to support day-to-day activities and projects.
+• Research competitors, industry and market trends to provide insight and recommendations.
+• Collect and analyze data, and generate reports to support decision-making.
+• Provide general support, including organizing meetings, managing schedules, and maintaining documents.
+• Interact with team and external partners, both verbally and in writing, to ensure effective collaboration.
+• Participate in training sessions and workshops to enhance your skills and knowledge.
+• Take part in various special projects and/or assignments and ad-hoc tasks as needed.
+• Demonstrate regular attendance and timeliness in reporting to work, meetings, and completing assignments.
+• Ability to work and interact well with others.
+
+ Administrative: 
+ • Assist in scheduling appointments, meetings, and conference calls. Help manage shared calendars for team members.
+• Organize and maintain digital and physical files, ensuring easy retrieval of important documents.
+• Greet and assist visitors, clients, and guests. Ensure a positive experience for all.
+• Assist in the planning and coordination of company events, meetings, and workshops.
+
+ Finance/Accounting: 
+ • Contribute to the preparation of financial statements and reports. Ensure compliance with accounting standards and company policies.
+• Assist in internal and external audit preparations. Ensure all necessary documentation and records are maintained accurately.
+• Monitor and track expenses, ensuring accuracy and adherence to budgetary guidelines.
+
+ Information Technology: 
+ • Assist in the installation, configuration, and maintenance of software applications, including operating systems and productivity tools.
+• Create and update IT documentation, including user guides, knowledge base articles, and system configurations.
+• Participate in testing of software, hardware, processes to ensure functionality and meeting of requirements.
+• Support IT projects such as system upgrades, hardware deployments, and software rollouts.
+
+ Technical: 
+ • Provide technical support to engineers and technical professionals. Assist in troubleshooting technical issues and finding solutions.
+• Participate in testing and quality assurance processes to ensure functionality and reliability.
+• Assist in the development and testing of prototypes or proof-of-concept projects; may require going to the production floor to resolve any issues that may arise.
+• Adhere to all safety guidelines and protocols in the technical work environment.
+
+ JOB QUALIFICATIONS 
+ Education: Current enrollment or recent graduate in a related degree program.
+ Experience: No previous experience required.
+ Required Skills 
+ · Strong communication skills, both written and verbal.
+ · Detail-oriented with excellent organizational skills.
+ · High sense of urgency.
+ · Eagerness to take initiative and work on challenging technical projects.
+ · Ability to work independently and in a team.
+ · Strong problem-solving and analytical skills.
+ · Basic technical knowledge and the ability to learn and adapt quickly.
+ · Basic math and computer skills.
+
+ SPECIAL DEMANDS 
+ • None at this time.
+
+ The above job description is meant to describe the general nature and level of work being performed. It is not intended to be an exhaustive list of all responsibilities, duties and skills required for the position. Employees will be required to follow any other job-related instructions and to perform other job-related duties as assigned by their supervisor. Lozier reserves the right to modify, interpret, or apply this job description in any way desired and the essential job functions may be modified to reasonably accommodate qualified individuals with a disability. Requirements are representative of minimum levels of knowledge, skills and/or abilities. To perform this job successfully, the employee must possess the abilities or aptitudes to perform each duty proficiently. Successful completion of pre-hire drug screen and post offer background screen is required to obtain employment. Continued employment remains on an “at-will” basis."
 2026-12-17 20:00,Confirmed,Honeywell,Cybersecurity Data Engineering & AI/Analytics Intern,"Charlotte, NC",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
 2026-12-17 20:00,Confirmed,Hitachi,Industrial VLM & Knowledge AI Intern,"Novi, MI",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-17,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
 2026-12-17 20:00,Confirmed,Goaly,AI Infra Engineer New Grad,"Palo Alto, CA",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"ABOUT US
@@ -570,7 +1020,109 @@ $66,900.00 - $94,575.00
 12-18-2026 
  Want the latest money news and views shaping how we live, work and play? Stay in the know with The Currency and sign up for Empower’s free newsletter."
 2026-12-17 20:00,Confirmed,Dominion Energy,Data Platform Engineer Intern,"Richmond, VA",United States,Internship,Internship,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
-2026-12-17 20:00,Other software,Citi,"Java Software Engineer, Risk Technology",Irving Texas United States,United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Java-Software-Engineer--Risk-Technology_261011562,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-17 20:00,Other software,Citi,"Java Software Engineer, Risk Technology",Irving Texas United States,United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Java-Software-Engineer--Risk-Technology_261011562,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-18,"As a Java Development Engineer , you will be a hands-on developer on the team that builds Citi's credit risk monitoring and early-warning platforms. These platforms help Citi manage exposure across Financial Institutions, Corporates and Sovereign entities worldwide.
+
+ You will design, code, test and support microservices, batch jobs, event-streaming components and workflow-driven applications. These cover Limit Monitoring, Exposure Aggregation, Limit Breach/Excess Management and Early Warning Indicators (EWI). You will work within an established team and architecture. You will receive technical guidance from senior engineers and own the quality of the tasks and components assigned to you.
+
+ We are looking for an engineer who is comfortable using AI developer tools such as GitHub Copilot and Devin to write better code faster and to improve application performance.
+
+ Responsibilities: 
+ • 1. Java Development • Design, develop, unit-test and deliver production-quality features and fixes using Java 11/17+, Spring Boot, Spring Data/JPA and J2EE patterns.
+ • Build and maintain RESTful microservices and backend components for high-volume credit risk processing, following the team's design standards and API contracts (OpenAPI/Swagger).
+ • Write clean, readable, well-tested code following Test-Driven Development (TDD) practices. Maintain strong unit and integration test coverage (JUnit, Mockito).
+ • Analyse requirements and technical specifications, ask clarifying questions, and estimate the effort for your assigned tasks.
+ • Debug and resolve defects, and support UAT and production issues in your area of the codebase.
+
+• 2. Workflow Development • Develop and maintain workflow-driven features for the limit lifecycle. These include limit approval, breach/excess handling, waiver and exception requests, escalations and sign-offs.
+ • Implement processes and rules using BPMN 2.0 and DMN on a workflow engine such as Flowable (or Camunda, jBPM or Activiti). Build service tasks, user tasks, timers, listeners and delegates within Spring Boot microservices.
+ • Implement SLA timers, escalations and audit-trail requirements, and integrate workflows with REST services and Kafka events.
+ • Write tests for workflow processes and troubleshoot process-instance and task issues.
+
+• 3. Event-Driven & Batch Development • Develop Kafka producers and consumers for real-time risk events, limit breach alerts and topic-based messaging.
+ • Build and enhance Spring Batch jobs for high-volume data processing. Schedule them with AutoSys and support them using Linux/Unix shell scripts and Python.
+ • Write and tune SQL queries, stored procedures and indexes on Oracle / PostgreSQL databases.
+
+• 4. AI-Assisted Engineering • Use AI coding tools such as GitHub Copilot and Devin , and LLM assistants (Claude, GPT or similar), in daily development. Examples are code generation, refactoring, unit-test creation, documentation and code explanation.
+ • Use AI tools to help find and fix performance problems. Examples include reading profiler output and thread/heap dumps, reviewing slow SQL and execution plans, spotting inefficient code patterns, and suggesting JVM or connection-pool tuning for review by senior engineers.
+ • Carefully review and validate all AI-generated code for correctness, security, performance and compliance before committing it.
+ • Follow Citi's rules for responsible AI use, including not sharing confidential data with unapproved tools.
+
+• 5. Quality, Security & Delivery Practices • Take part in code reviews, design discussions and Agile ceremonies (planning, stand-ups, retrospectives).
+ • Follow Citi's security, vulnerability management and quality standards. Resolve findings from SonarQube, Checkmarx and Snyk scans on your code.
+ • Use CI/CD pipelines (Jenkins/Tekton, Artifactory) and deploy containerized applications to OpenShift/Kubernetes with support from the DevOps team.
+ • Keep technical documentation, runbooks and Jira tickets current.
+
+• 6. Application Performance & Support • Help monitor application health using logs, metrics and dashboards. Investigate performance issues and propose fixes.
+ • Take part in production support and incident resolution within your assigned scope.
+ • Contribute ideas for improving performance, reliability and automation.
+
+ Qualifications: 
+ Core Engineering
+ • 2+ years of hands-on software development experience in Java 8/11/17+ .
+ • Solid experience with Spring Boot , Spring Data/JPA and RESTful microservices.
+ • Working knowledge of Apache Kafka (producers, consumers, topics, consumer groups).
+ • Good SQL skills on Oracle and/or PostgreSQL, including writing and tuning queries and stored procedures.
+ • Experience with Spring Batch or similar batch processing, and with Linux/Unix shell scripting. Python scripting and AutoSys (or an equivalent scheduler) are a plus.
+ • Experience with unit and integration testing (JUnit, Mockito) and with Git-based version control.
+ • Familiarity with CI/CD tools (Jenkins/Tekton, SonarQube, Artifactory) and with Docker/Kubernetes or OpenShift.
+ Workflow Tools
+ • Hands-on experience with at least one workflow/BPM engine. Flowable is preferred. Camunda, jBPM, Activiti or Pega are acceptable.
+ • Working knowledge of BPMN 2.0 and DMN , and of integrating a workflow engine into Spring Boot applications.
+ • Experience with workflow tasks, timers, listeners, delegates and REST/Java APIs of the workflow engine.
+ AI Tools (Must-Have)
+ • Practical, hands-on use of AI coding tools such as GitHub Copilot and Devin (or comparable tools).
+ • Ability to give examples of how you used these tools to speed up development (code generation, refactoring, tests, documentation) and to help improve application performance (query tuning, finding bottlenecks, profiling analysis).
+ • Good judgement in reviewing and validating AI-generated code for correctness, security and compliance.
+ Skills & Attributes
+ • Strong problem-solving and debugging skills.
+ • Clear written and verbal communication, and the ability to work with business analysts, testers and other developers.
+ • A willingness to learn quickly, accept feedback and deliver reliably on assigned tasks.
+ • Comfort working in an Agile team.
+ Preferred Qualifications 
+ • Exposure to credit risk, Limit Monitoring, exposure calculation or other financial-risk applications.
+ • Exposure to the limit lifecycle, such as limit setup, utilization, breach/excess handling and approval workflows.
+ • Knowledge of observability tools (Grafana, Prometheus, ELK/Splunk).
+ • Familiarity with profiling and performance-testing tools (VisualVM, Java Flight Recorder, JMeter).
+ • Familiarity with Domain-Driven Design, 12-factor application principles or event-driven patterns.
+ • Experience with workflow UI frameworks (Flowable Work/Forms or Angular/React front ends).
+
+ Education: 
+ • Bachelor’s degree/University degree or equivalent experience
+
+This job description provides a high-level review of the types of work performed. Other job-related duties may be assigned as required.
+
+ ------------------------------------------------------ 
+ Job Family Group: 
+Technology ------------------------------------------------------ 
+ Job Family: 
+Applications Development ------------------------------------------------------ 
+ Time Type: 
+Full time ------------------------------------------------------ 
+ Primary Location: 
+Irving Texas United States ------------------------------------------------------ 
+ Primary Location Full Time Salary Range: 
+$84,580.00 - $118,020.00 
+In addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire.
+ ------------------------------------------------------ 
+ Most Relevant Skills 
+Please see the requirements listed above. ------------------------------------------------------
+ Other Relevant Skills 
+For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------
+ Anticipated Posting Close Date: 
+Dec 31, 2026 ------------------------------------------------------
+ Automated Processing and AI 
+
+ We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi.
+
+ Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details.
+
+ Illinois residents – AI Notice and Right 
+ ------------------------------------------------------
+ Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. 
+
+ If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi .
+
+View Citi’s EEO Policy Statement and the Know Your Rights poster."
 2026-12-17 20:00,Confirmed,Citi,Data Engineer,Irving Texas United States,United States,Not stated,Entry-Level,Data Engineering,1+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-17,https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Data-Engineer_261015618,"Data Engineering role; skills in posting: Python, SQL, statistics, data analysis, Spark, data pipelines",,saved,2026-12-18,"The Data Engineer is a developing professional role. Applies specialty area knowledge in monitoring, assessing, analyzing and/or evaluating processes and data. Identifies policy gaps and formulates policies. Interprets data and makes recommendations. Researches and interprets factual information. Identifies inconsistencies in data or results, defines business issues and formulates recommendations on policies, procedures or practices. Integrates established disciplinary knowledge within own specialty area with basic understanding of related industry practices. Good understanding of how the team interacts with others in accomplishing the objectives of the area. Develops working knowledge of industry practices and standards. Limited but direct impact on the business through the quality of the tasks/services provided. Impact of the job holder is restricted to own team. Responsibilities: Data Pipeline & ETL Development: Design, develop, test, and support scalable ETL/data-processing pipelines using Python/PySpark, Microsoft BI/SSIS, SQL, and related technologies. SQL Server Development: Develop and optimize complex SQL queries, stored procedures, functions, data transformations, and database objects for high-volume applications. Job Scheduling & Automation: Develop and support enterprise batch-processing workflows using scheduling/orchestration platforms such as AutoSys.ithin own specialty area with basic understanding of related industry practices. Big Data Platforms: Work with Hadoop ecosystem technologies including HDFS, Hive and related distributed-processing technologies. Data Quality & Reconciliation: Implement validation, reconciliation, exception handling, logging, monitoring, and data-quality controls within data pipelines. Continuous Improvement & AI: Evaluate new technologies and leverage approved AI-assisted development tools to improve code quality, troubleshooting, refactoring, and developer productivity. Qualifications: 1-3 years experience using tools for statistical modeling of large data sets. 1+ years of experience as a python developer with expertise in automation testing to design, develop, and automate robust software solutions and testing frameworks like Pytest, Behave etc. relevant experience as Big Data Engineer to develop, optimize, and manage large-scale data processing systems and analytics platforms. Education: Bachelor’s/University degree or equivalent experience This job description provides a high-level review of the types of work performed. Other job-related duties may be assigned as required. ------------------------------------------------------ Job Family Group: Technology ------------------------------------------------------ Job Family: Data Analytics ------------------------------------------------------ Time Type: Full time ------------------------------------------------------ Primary Location: Irving Texas United States ------------------------------------------------------ Primary Location Full Time Salary Range: $59,200.00 - $82,600.00 In addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire. ------------------------------------------------------ Most Relevant Skills Please see the requirements listed above. ------------------------------------------------------ Other Relevant Skills For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------ Anticipated Posting Close Date: Dec 24, 2026 ------------------------------------------------------ Automated Processing and AI We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi. Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details. Illinois residents – AI Notice and Right ------------------------------------------------------ Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi . View Citi’s EEO Policy Statement and the Know Your Rights poster."
 2026-12-17 20:00,Confirmed,Boeing,Spacecraft Systems Engineer (Early Career) - Millennium Space Systems,"USA - El Segundo, CA",United States,Not stated,Early-Career Full-Time,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-17,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Spacecraft-Systems-Engineer--Early-Career----Millennium-Space-Systems_JR2026523814-1,IT / Technical Analyst role; skills in posting: none listed,,saved,2026-12-18,"Spacecraft Systems Engineer (Early Career) - Millennium Space Systems 
 
@@ -1338,7 +1890,74 @@ Depending on the position, employees may be eligible for overtime, shift differe
 The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. 
 
 Northrop Grumman is an Equal Opportunity Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO and pay transparency statement, please visit http://www.northropgrumman.com/EEO. U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
-2026-12-17 17:00,Other software,Northrop Grumman,Flight Software Engineer - Level 3/4 (AHT),United States-California-Redondo Beach,United States,Full time,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/Flight-Software-Engineer---Level-3-4--AHT-_R10264809,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-17 17:00,Other software,Northrop Grumman,Flight Software Engineer - Level 3/4 (AHT),United States-California-Redondo Beach,United States,Full time,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/Flight-Software-Engineer---Level-3-4--AHT-_R10264809,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-18,"RELOCATION ASSISTANCE: Relocation assistance may be available 
+
+CLEARANCE REQUIRED FOR START: Yes 
+
+CLEARANCE TYPE: SCI 
+
+TRAVEL: Yes, 10% of the Time Description 
+
+At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. 
+
+ Northrop Grumman’s Space Sector is seeking a Flight Software Engineer - Level 3/4 to join our Western Region Software Engineering team. This position is located onsite in Redondo Beach, CA.
+
+ The Western Region Software Engineering organization comprises over 800 highly skilled professionals, including Software Engineers, DevOps Engineers, Database Administrators, and Network Engineers, at all levels—ranging from early-career engineers to senior chief engineers and architects. This engineering organization supports numerous programs, and we have plenty of opportunities for career advancement into higher level technical roles or leadership positions. Our culture promotes cross-program collaboration, continuous professional development, and a strong sense of community.
+
+ *Please be aware that this position is contingent upon capturing program award(s) and obtaining and maintaining associated business and/or customer funding. Furthermore, this position is contingent upon the candidate obtaining final clearances and program access(es) within a reasonable period of time as determined by the company. Continued employment thereafter will be subject to maintenance at the level of clearance and program access required for the position in the future. 
+
+ Job responsibilities include, but are not limited to, the following:
+ • Design, develop, integrate, and verify/test flight software solutions for embedded and real-time systems.
+• Collaborate with multidisciplinary teams—including Systems Engineering, Digital Engineering, Hardware, and Integration & Test—within an Agile development environment.
+• Understand system requirements, how they apply to system design, and implement and debug software to meet defined completion criteria.
+
+The Flight Software Engineer will work in a rapid, fast-paced program environment and must be a self-starter who can operate efficiently in a team setting. Existing engineering and systems specialists will be available to assist with any activities associated with executing primary tasking. However, the selected individual will be expected to prioritize and make recommendations to Technical Leads, as required, to implement assigned tasking.
+
+ This position can be filled at either a level 3 or a level 4. 
+
+ Basic Qualifications for Flight Software Engineer - Level 3: 
+ • Bachelor's degree in a STEM discipline with 5 years of relevant engineering experience; Master's degree in a STEM discipline with 3 years of stated experience; PhD in a STEM discipline with 1 year of stated experience
+• Active U.S. Government Top Secret security clearance required at the time of application, and the ability and willingness to obtain SCI access
+• Strong background in embedded C/C++ development with emphasis in object-oriented and thread-safe programming
+• Strong background in integrating and troubleshooting embedded software in a lab environment
+• Proficiency with Python
+• Experience writing driver-level software for serial or networking applications (UART, TCP, UDP)
+• Experience developing in a Linux environment
+• Experience working in Agile software development using the Atlassian Tool Suite (Bitbucket, Jira, Confluence) and Git version control
+
+ Basic Qualifications for Flight Software Engineer - Level 4: 
+ • Bachelor's degree in a STEM discipline with 8 years of relevant engineering experience; Master's degree in a STEM discipline with 6 years of stated experience; PhD in a STEM discipline with 4 years of stated experience
+• Active U.S. Government Top Secret security clearance required at the time of application, and the ability to obtain SCI access
+• Strong background in embedded C/C++ development with emphasis in object-oriented and thread-safe programming
+• Strong background in integrating and troubleshooting embedded software in a lab environment
+• Proficiency with Python
+• Experience writing driver-level software for serial or networking applications (UART, TCP, UDP)
+• Experience developing in a Linux environment
+• Experience working in Agile software development using the Atlassian Tool Suite (Bitbucket, Jira, Confluence) and Git version control
+
+ Preferred Qualifications: 
+ • Experience with software development in Docker containerized environment
+• Experience with Shell scripting
+• Experience with CCSDS Space Packet Protocol
+• Experience with software development leveraging CI/CD pipeline tools such as Jenkins
+• Experience developing or interfacing with Optical, RF, or IR payloads
+• Ability and willingness to obtain a Top Secret clearance and/or SCI Access
+
+ #LosAngelesSpace
+ #SpaceEngJobs
+#SpaceSoftwareJobs
+
+Primary Level Salary Range: $118,000.00 - $176,500.00 
+
+Secondary Level Salary Range: $147,500.00 - $221,000.00 
+
+The above salary range represents a general guideline; however, Northrop Grumman considers a number of factors when determining base salary offers such as the scope and responsibilities of the position and the candidate's experience, education, skills and current market conditions. 
+
+Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results. Employees in Vice President or Director positions may be eligible for Long Term Incentives. In addition, Northrop Grumman provides a variety of benefits including health insurance coverage, life and disability insurance, savings plan, Company paid holidays and paid time off (PTO) for vacation and/or personal business. 
+
+The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. 
+
+Northrop Grumman is an Equal Opportunity Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO and pay transparency statement, please visit http://www.northropgrumman.com/EEO. U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
 2026-12-17 17:00,Confirmed,Nokia,Applied AI/ML Research Solutions Intern,"New Providence, NJ",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-17,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-17,
 2026-12-17 17:00,Confirmed,Nokia,AI-RAN Systems Intern,New Jersey,United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-17,https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-17,
 2026-12-17 17:00,Other software,Motorola Solutions,Android Platform Software Engineer Intern,"Schaumburg, IL; Plantation, FL",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-17,"Company Overview 
@@ -1959,10 +2578,189 @@ RTX anticipates the application window closing approximately 40 days from the da
 
  Privacy Policy and Terms: 
  Click on this link to read the Policy and Terms"
-2026-12-17 14:00,Needs review,RTX,OSCQ Data Science and Analytics Engineer,US-TX-REMOTE,United States,Full time,Level not stated,Data Science,Not stated,Not stated,Not stated (unverified),2026-12-17,https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-REMOTE/OSCQ-Data-Science-and-Analytics-Engineer_01895066,Data Science role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-17 14:00,Needs review,RTX,OSCQ Data Science and Analytics Engineer,US-TX-REMOTE,United States,Full time,Level not stated,Data Science,Not stated,Not stated,Not stated (unverified),2026-12-17,https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-REMOTE/OSCQ-Data-Science-and-Analytics-Engineer_01895066,Data Science role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-18,"Date Posted: 
+2026-12-17
+
+ Country: 
+United States of America
+
+ Location: 
+US-TX-REMOTE
+
+ Position Role Type: 
+Remote
+
+ U.S. Citizen, U.S. Person, or Immigration Status Requirements: 
+U.S. citizenship is required, as only U.S. citizens are authorized to access information under this program/contract.
+
+ Security Clearance Type: 
+None/Not Required
+
+ Security Clearance Status: 
+Not Required 
+
+ At RTX, the world’s largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world’s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. 
+
+ Raytheon brings the strength of more than 100 years of experience and renowned engineering expertise to meet the needs of today’s mission and stay ahead of tomorrow’s threat. We deliver solutions that help our nation and allies defend freedoms and deter aggression, creating a safer, more secure world. Join us and help shape the future of aerospace and defense. 
+
+ The OSCQ Data Science and Analytics Engineer as a part of the OSCQ Supply Chain Data Insights and Analytics (SC DIA) team, supports the delivery of data and analytics solutions including dashboards, reports, and metrics to Raytheon programs and functional organizations. The successful candidate will develop, implement, and support data & analytics, data science prediction & AI, operational reports, and other evaluations to drive operational efficiencies.
+
+ What You Will Do: 
+ • Support Supply Chain data requirements by assisting with the development of accurate, compliant data products and collaborating with team members to meet project objectives.
+• Perform data extraction, basic analysis, and data quality checks to identify trends, issues, and improvement opportunities.
+• Assist in developing and maintaining data pipelines, validation routines, and documentation.
+• Contribute to projects aligned with Supply Chain and DIA goals, ensuring consistency and reliability of data and reporting outputs.
+• Work with team members and stakeholders to gather requirements and support system or data enhancements.
+• Support maintenance of data accuracy by partnering with Digital Technology, programs, and functional teams as needed.
+• Participate in Agile Release Train (ART) activities and team ceremonies within the Scaled Agile Framework (SAFe).
+
+ Qualifications You Must Have: 
+ • Typically requires a university degree in Science, Technology, Engineering, or Mathematics (STEM) and a minimum 8 years prior relevant experience, or an advanced degree in a related field and minimum 5 years’ experience. 
+• Working Experience with Structured Query Language (SQL)
+• Experience working with databases, including query writing, data mining, and data model interpretation.
+• Working Experience using dashboard applications such as Power BI or Tableau.
+• Working Experience evaluating and reviewing data for issues.
+• Experience designing, developing, validating, and deploying data products and dashboards for stakeholders.
+• Experience with data science techniques, using R for predictive analysis, including routine model updates.
+• U.S. citizenship is required, as only U.S. citizens are authorized to access information under this program/contract.
+
+ Qualifications We Prefer: 
+ • Experience using Alteryx or other data preparation / ETL tools
+• Experience with Enterprise Resource Planning (ERP) systems and reporting tools (e.g., PRISM, SAP, Business Warehouse)
+• Experience producing data visualizations for varied audiences
+• Experience with AI‑enabled tools or automation
+• Experience working with earned value principles
+• Experience supporting program activities
+• Experience working within the Scaled Agile Framework (SAFe)
+• Experience preparing written or verbal communications for stakeholders or review teams
+• Experience collaborating in a team environment, adapting to changing priorities, and working with both technical and non‑technical stakeholders.
+
+ What We Offer : 
+ • Our values drive our actions, behaviors, and performance with a vision for a safer, more connected world. At RTX we value: Trust, Respect, Accountability, Collaboration, and Innovation.
+
+ Learn More & Apply Now! 
+ • Please consider the following role type definition as you apply for this role: Remote : Employees who are working in Remote roles will work primarily offsite (from home). An employee may be expected to travel to the site location as needed. 
+
+ Whether you’re just starting out on your career journey or are an experienced professional, we offer a total rewards package that goes above and beyond with compensation; healthcare, wellness, retirement, and work/life benefits; career development and recognition programs. Some of the benefits we offer include parental (including paternal) leave, flexible work schedules, achievement awards, educational assistance, and child/adult backup care.
+
+ As part of our commitment to maintaining a secure hiring process, candidates may be asked to attend select steps of the interview process in-person at one of our office locations, regardless of whether the role is designated as on-site, hybrid or remote. 
+
+The salary range for this role is 107,500 USD - 204,500 USD. The salary range provided is a good faith estimate representative of all experience levels. RTX considers several factors when extending an offer, including but not limited to, the role, function and associated responsibilities, a candidate’s work experience, location, education/training, and key skills. 
+
+Hired applicants may be eligible for benefits, including but not limited to, medical, dental, vision, life insurance, short-term disability, long-term disability, 401(k) match, flexible spending accounts, flexible work schedules, employee assistance program, Employee Scholar Program, parental leave, paid time off, and holidays. Specific benefits are dependent upon the specific business unit as well as whether or not the position is covered by a collective-bargaining agreement. 
+
+Hired applicants may be eligible for annual short-term and/or long-term incentive compensation programs depending on the level of the position and whether or not it is covered by a collective-bargaining agreement. Payments under these annual programs are not guaranteed and are dependent upon a variety of factors including, but not limited to, individual performance, business unit performance, and/or the company’s performance. 
+
+This role is a U.S.-based role. If the successful candidate resides in a U.S. territory, the appropriate pay structure and benefits will apply. 
+
+RTX anticipates the application window closing approximately 40 days from the date the notice was posted. However, factors such as candidate flow and business necessity may require RTX to shorten or extend the application window. 
+
+ RTX is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability or veteran status, or any other applicable state or federal protected class. RTX provides affirmative action in employment for qualified Individuals with a Disability and Protected Veterans in compliance with Section 503 of the Rehabilitation Act and the Vietnam Era Veterans’ Readjustment Assistance Act. 
+
+ Privacy Policy and Terms: 
+ Click on this link to read the Policy and Terms"
 2026-12-17 14:00,Confirmed,Paccar,Data Analyst Intern,"McKinney, TX",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-17,
-2026-12-17 14:00,Other software,NVIDIA,Software Verification Engineer - New College Grad 2027,"US, MA, Westford",United States,Not stated,New Graduate,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657,software role without AI/ML focus,metadata facet=New College Graduate,pending,,
-2026-12-17 14:00,Needs review,Northrop Grumman,Systems Engineer - Level 3 or 4 (AHT),United States-Colorado-Boulder,United States,Full time,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-17,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/Systems-Engineer---Level-3-or-4--AHT-_R10264761,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-17 14:00,Other software,NVIDIA,Software Verification Engineer - New College Grad 2027,"US, MA, Westford",United States,Not stated,New Graduate,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657,software role without AI/ML focus,metadata facet=New College Graduate,saved,2026-12-18,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world!
+
+ NVIDIA seeks an entry-level BlueField Verification Engineer to enhance our SmartNIC OS and software stack team! You will partner with team members in designing and developing automated tests for our pioneering Data Processing Unit Software. This role offers a chance to influence a fast-paced technology company and its products that empower top data centers globally. We have assembled a worldwide team of outstanding professionals whose goal is to advance what is possible today and establish the platform for tomorrow’s computing.
+
+ What you'll be doing: 
+ • Develop an understanding of BlueField SoC architecture, build, and implementation while contributing to verification strategies, test coverage, and product quality.
+• Collaborate with expert engineers to define, document, and complete comprehensive verification plans for BlueField SoC platform functionality.
+• Build, develop, and complete automated and manual test cases to validate system functionality, reliability, and stability.
+• Contribute to the development, maintenance, and improvement of verification infrastructure, automation frameworks, and regression test suites.
+• Analyze test results, investigate failures, reproduce issues, and assist in identifying root causes across hardware, firmware, and software components.
+• Document defects, communicate findings, and collaborate with cross-functional engineering teams to drive issues to resolution.
+• Participate in Agile development processes, including daily stand-ups, sprint planning, reviews, and retrospectives.
+• Continuously develop technical expertise in new technologies, system architecture, and verification methodologies.
+
+ What we need to see: 
+ • Bachelor's degree or equivalent practical experience in Computer Engineering, Electrical Engineering, Computer Science, or a related technical field.
+• Strong programming fundamentals, including object-oriented programming, data structures, and problem-solving techniques as well as analytical and debugging skills.
+• Applied programming or scripting skills in Python, Bash, C/C++, or other applicable programming languages developed through coursework, internships, or personal projects.
+• Basic understanding of computer architecture, operating systems, IP networking, and virtualization technologies, familiarity with Linux operating systems and command-line environments.
+• Familiarity with software development lifecycles, testing methodologies, and fundamental verification concepts.
+• Self-motivated with a strong desire to learn, explore new technologies, and take ownership of technical assignments.
+
+ Ways to stand out from the crowd: 
+ • Verified experience in preparing test plans, test cases, or automated testing approaches through academic projects, internships, or personal projects.
+• Familiarity with embedded systems, SoC architecture, firmware, or hardware-software interactions.
+• Knowledge of networking, storage, virtualization, or system-level performance testing.
+• Familiarity with Git, CI/CD pipelines, and Agile development methodologies.
+
+ With competitive salaries and a generous benefits package, we are widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us and, due to unprecedented growth, our best-in-class engineering teams are rapidly growing. If you're a creative and autonomous engineer with a real passion for technology, we want to hear from you!
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+108,750 USD – 214,500 USD for Level 1; and 120,000 USD – 247,000 USD for Level 2. 
+ You will also be eligible for equity and benefits . 
+
+Applications for this job will be accepted at least until December 21, 2026. 
+ This posting is for an existing vacancy. 
+ NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
+2026-12-17 14:00,Needs review,Northrop Grumman,Systems Engineer - Level 3 or 4 (AHT),United States-Colorado-Boulder,United States,Full time,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-17,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/Systems-Engineer---Level-3-or-4--AHT-_R10264761,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-18,"RELOCATION ASSISTANCE: Relocation assistance may be available 
+
+CLEARANCE REQUIRED FOR START: Yes 
+
+CLEARANCE TYPE: Secret 
+
+TRAVEL: Yes, 10% of the Time Description 
+
+At Northrop Grumman, our employees have incredible opportunities to work on revolutionary systems that impact people's lives around the world today, and for generations to come. Our pioneering and inventive spirit has enabled us to be at the forefront of many technological advancements in our nation's history - from the first flight across the Atlantic Ocean, to stealth bombers, to landing on the moon. We look for people who have bold new ideas, courage and a pioneering spirit to join forces to invent the future, and have fun along the way. Our culture thrives on intellectual curiosity, cognitive diversity and bringing your whole self to work — and we have an insatiable drive to do what others think is impossible. Our employees are not only part of history, they're making history. 
+
+ Northrop Grumman Space Systems is seeking a Systems Engineer – Level 3 or 4 located in Boulder, CO. 
+
+ What you’ll get to do? 
+ As a Systems Engineer, you will work with a team of engineers providing system integration for the definition, development, decomposition analysis, verification, and validation of requirements for an antenna ground system in development. In this dynamic role, you will work closely with program leadership and the customer to ensure the technical aspects are continuously adapted and aligned, guiding the program through its critical milestones to achieve mission success. Ultimately, you will support the program through maturity and milestones including acceptance testing, initial operational capacity, and final operational capacity to achieve the mission. 
+ Additionally, this position will span across exciting new programs, on contract to provide the system integration for delivering ground segments for a diverse set of space programs. This work will span system integration of future systems, antenna systems, and system infrastructure. We have anticipated future growth to deliver additional ground capabilities.
+
+ *Please be aware that this position is contingent upon capturing program award(s) and obtaining and maintaining associated business and/or customer funding. Furthermore, this position is contingent upon the candidate obtaining final clearances and program access(es) within a reasonable period of time as determined by the company. Continued employment thereafter will be subject to maintenance at the level of clearance and program access required for the position in the future* 
+
+ This requisition may be filled with a higher job grade based on the qualifications listed below. 
+
+ This requisition may be filled as either a level 3 or level 4.
+
+ Basic Qualifications for a Level 3: 
+ • Bachelor’s degree in a STEM discipline with 5 years of relevant experience – OR – Master’s degree with 3 years of relevant experience – OR – PhD with 1 year of relevant experience. 
+ • Active Secret clearance required at time of application
+• Working knowledge of systems engineering principles and processes
+• Demonstrated experience quickly learning new concepts and approaches
+• Demonstrated leadership experience
+
+ Basic Qualifications for a Level 4: 
+ • Bachelor’s degree in a STEM discipline with 8 years of relevant experience – OR – Master’s degree with 6 years of relevant experience – OR – PhD with 4 years of relevant experience. 
+ • Active Secret clearance required at time of application
+• Working knowledge of systems engineering principles and processes
+• Demonstrated experience quickly learning new concepts and approaches
+• Demonstrated leadership experience
+
+ Preferred Qualifications :
+ • Familiarity with space vehicle ground segment design
+• Experience in the design, development, and integration of antennas and shelter systems.
+• Proven ability to iterate quickly on design and development processes, incorporating feedback and making improvements
+ • Proficiency in conducting environmental, MILSTD, and factory-acceptance testing to ensure the robustness and resilience of ground systems under various conditions.
+ • Experience with Agile development processes, including rapid iteration cycles to incorporate feedback and improve systems with speed and efficiency.
+• Effectively communicate and present to project and program management, other technical managers and customers
+• Experience with Model-Based Systems Engineering (MBSE) languages (SysML/UML) and concepts
+• Demonstrated experience with networking concepts, including TCP/IP, secure network communications, network infrastructure design to meet operational security standards (e.g., firewalls, VPNs, and system hardening).
+• Excellent technical writing and team building skills
+• Proven success in agile project execution, faster iteration cycles, and rapid prototype development.
+• Proven track record working on programs that deliver ground system solutions capable of accessing and integrating data from space, aerial, and terrestrial sensors.
+
+ #COSpace#SpaceSysEngJobs
+
+Primary Level Salary Range: $118,000.00 - $176,500.00 
+
+Secondary Level Salary Range: $147,500.00 - $221,000.00 
+
+The above salary range represents a general guideline; however, Northrop Grumman considers a number of factors when determining base salary offers such as the scope and responsibilities of the position and the candidate's experience, education, skills and current market conditions. 
+
+Depending on the position, employees may be eligible for overtime, shift differential, and a discretionary bonus in addition to base pay. Annual bonuses are designed to reward individual contributions as well as allow employees to share in company results. Employees in Vice President or Director positions may be eligible for Long Term Incentives. In addition, Northrop Grumman provides a variety of benefits including health insurance coverage, life and disability insurance, savings plan, Company paid holidays and paid time off (PTO) for vacation and/or personal business. 
+
+The application period for the job is estimated to be 20 days from the job posting date. However, this timeline may be shortened or extended depending on business needs and the availability of qualified candidates. 
+
+Northrop Grumman is an Equal Opportunity Employer, making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. For our complete EEO and pay transparency statement, please visit http://www.northropgrumman.com/EEO. U.S. Citizenship is required for all positions with a government clearance and certain other restricted positions."
 2026-12-17 14:00,Confirmed,Northrop Grumman,Associate Computer Systems Security Analyst - Roy Utah,United States-Utah-Roy,United States,Full time,Entry-Level,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-17,https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/Associate-Computer-Systems-Security-Analyst---Roy-Utah_R10264585,IT / Technical Analyst role; skills in posting: none listed,,saved,2026-12-17,"RELOCATION ASSISTANCE: No relocation assistance available 
 
 CLEARANCE REQUIRED FOR START: No 
@@ -2781,7 +3579,51 @@ This job is responsible for completion of standard operations processes related 
 40"
 2026-12-17 11:00,Confirmed,Appian,Sales Operations Analyst,"Charlotte, North Carolina",United States,Not stated,Entry-Level,Analytics,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-17,https://job-boards.greenhouse.io/appian/jobs/8498173,"Analytics role; skills in posting: statistics, data analysis, data visualization",,saved,2026-12-17,"Here at Appian, our values of Intensity and Excellence define who we are. We set high standards and live up to them, ensuring that everything we do is done with care and quality. We approach every challenge with ambition and commitment, holding ourselves and each other accountable to achieve the best results. When you join Appian, you’ll be part of a passionate team dedicated to accomplishing hard things, together. Sales Operations Analyst Location: Remote | Work Model: Remote Transform sales data into actionable insights through AI-powered analysis and automation, and own sales performance reporting to drive strategic decision-making across the enterprise sales organization. &nbsp; ABOUT THE TEAM The Sales Operations team enables reporting and analytics for Appian's global sales organization, delivering the insights that fuel revenue growth in AI-Powered Process Automation. This team owns the full analytics lifecycle from pipeline visibility to quota attainment tracking, partnering directly with sales leadership to optimize performance. You will have autonomy to architect reporting frameworks and deploy AI-driven automation that accelerates decision-making for a high-growth enterprise software company. THE OPPORTUNITY Appian is scaling its enterprise sales motion as demand for AI-Powered Process Automation surges across financial services, government, and healthcare sectors. This role exists to transform how our sales organization leverages data by implementing advanced analytics, hypothesis-driven insights, and AI-enabled workflows that eliminate manual reporting overhead. You will become the trusted analytics partner to sales leadership, directly influencing territory planning, forecasting accuracy, and revenue optimization strategies. WHAT YOU'LL DO Architect and own sales performance reporting systems that deliver real-time visibility into pipeline health, bookings trends, and quota achievement across all segments and geographies. Execute hypothesis-driven analysis to uncover sales productivity patterns, conversion bottlenecks, and opportunity trends that inform strategic decisions on resource allocation and go-to-market optimization. Lead the deployment of AI automation and workflow enablement solutions that reduce manual reporting cycles and accelerate access to actionable insights for field sales teams and executives. Partner with sales leadership to design and maintain executive dashboards and analytics frameworks that support quarterly business reviews, forecasting processes, and territory planning initiatives. Transform raw Salesforce data into standardized metrics and KPIs using advanced spreadsheet modeling and data manipulation techniques to ensure consistency and accuracy across all reporting. REQUIRED QUALIFICATIONS Education: Hold a Bachelor's degree or higher in Business Administration, Finance, Data Analytics, Economics, Statistics, or a related quantitative field. Experience: 2+ years of experience in sales operations, sales analytics, revenue operations, or business intelligence roles supporting enterprise sales organizations. Advanced Spreadsheet Proficiency: Expert-level skills in Google Sheets and Microsoft Excel including pivot tables, advanced formulas, macros, and complex data modeling for large datasets. Salesforce Expertise: Demonstrated proficiency using Salesforce for data extraction, report building, and pipeline analysis to support sales performance management. Analytical Rigor: Proven ability to conduct data analysis and hypothesis testing to generate actionable business insights that drive measurable improvements in sales outcomes. AI Automation: Experience implementing AI-powered automation and workflow enablement tools to streamline reporting processes and enhance operational efficiency. Sales Metrics Mastery: Deep understanding of sales pipeline mechanics, performance analytics, bookings forecasting, and quota attainment tracking methodologies. PREFERRED QUALIFICATIONS Visualization Tools: Hands-on experience with Tableau or Looker to build interactive dashboards and self-service analytics capabilities for sales stakeholders. Cross-Functional Leadership: Track record of partnering with finance, marketing, and customer success teams to deliver integrated revenue analytics and business intelligence. Ecosystem Experience: We value experience with Salesforce, as these skills translate well into our Enterprise-Grade Orchestration environment. #SaaS #SalesOperations #Salesforce #CRM #GTMStrategy #LI-MB1 The base salary range per provided represents a good faith and reasonable estimate of the range at the time of posting. Actual compensation will be dependent on a number of factors including, but not limited to, the candidate’s relevant work experience, qualifications, internal peer equity, and market and business conditions that exist when extending an offer. Sales roles may be eligible to participate in a commission plan subject to the terms of the applicable plans and policies.&nbsp; In addition, Appian provides generous benefits offerings that include a 401(k) plan with company match, flexible time off, paid parental leave, medical, dental, and vision plans, life insurance, disability insurance, wellness programs, flexible spending accounts, health savings account contributions, an employee referral bonus program, and learning and development resources. Certain positions may be eligible for equity awards.&nbsp; Pay and benefits are subject to change at any time, consistent with the terms of any applicable compensation, commission, bonus, or benefit plans. Base Salary Range $100,000 &mdash; $135,000 USD Tools and Resources&nbsp; Training and Development: During onboarding, we focus on equipping new hires with the skills and knowledge for success through department-specific training. Continuous learning is a central focus at Appian, with dedicated mentorship and the First-Friend program being widely utilized resources for new hires.&nbsp; Growth Opportunities: Appian provides a diverse array of growth and development opportunities, including our leadership program tailored for new and aspiring managers, a comprehensive library of specialized department training through Appian University, skills based training, and tuition reimbursement for those aiming to advance their education. This commitment ensures that employees have access to a holistic range of development opportunities. Community: We’ll immerse you into our community rooted in respect starting on day one. Appian fosters inclusivity through our 8 employee-led affinity groups . These groups help employees build stronger internal and external networks by planning social, educational, and outreach activities to connect with Appianites and larger initiatives throughout the company. Benefits Appian offers a comprehensive benefits package designed to support your health, wellbeing, and financial future. Benefits may include health coverage, Employee Assistance Program (EAP) with free mental health support, life and disability insurance, an Employee Stock Purchase Program (ESPP), a retirement/pension plan, wellness dollars, tuition reimbursement, family-forming benefits and more. Benefits vary by country—please ask your Talent Acquisition contact for details specific to the location you are applying to. About Appian Appian provides AI automation for the most important business processes at the world’s largest organizations. Our platform is known for its unique power, reliability, and scale. We’ve been automating processes for more than 25 years and have proven expertise in enterprise operations. For more information, visit appian.com .&nbsp; Follow Appian: LinkedIn , YouTube , Instagram , Facebook , and X .&nbsp; Appian is an equal opportunity employer that strives to attract and retain the best talent. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable federal, state, or local law.&nbsp; Appian provides reasonable accommodations to applicants in accordance with all applicable laws. If you need a reasonable accommodation for any part of the employment process, please contact us by email at&nbsp; ReasonableAccommodations@appian.com . Please note that only inquiries concerning a request for reasonable accommodation will be responded to from this email address. Appian's Applicant &amp; Candidate Privacy Notice &nbsp;&nbsp;"
 2026-12-17 11:00,Confirmed,Appian,Sales Operations Analyst,"Atlanta, Georgia",Atlanta metro,Not stated,Entry-Level,Analytics,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-17,https://job-boards.greenhouse.io/appian/jobs/8498199,"Analytics role; skills in posting: statistics, data analysis, data visualization",,saved,2026-12-17,"Here at Appian, our values of Intensity and Excellence define who we are. We set high standards and live up to them, ensuring that everything we do is done with care and quality. We approach every challenge with ambition and commitment, holding ourselves and each other accountable to achieve the best results. When you join Appian, you’ll be part of a passionate team dedicated to accomplishing hard things, together. Sales Operations Analyst Location: Remote | Work Model: Remote Transform sales data into actionable insights through AI-powered analysis and automation, and own sales performance reporting to drive strategic decision-making across the enterprise sales organization. &nbsp; ABOUT THE TEAM The Sales Operations team enables reporting and analytics for Appian's global sales organization, delivering the insights that fuel revenue growth in AI-Powered Process Automation. This team owns the full analytics lifecycle from pipeline visibility to quota attainment tracking, partnering directly with sales leadership to optimize performance. You will have autonomy to architect reporting frameworks and deploy AI-driven automation that accelerates decision-making for a high-growth enterprise software company. THE OPPORTUNITY Appian is scaling its enterprise sales motion as demand for AI-Powered Process Automation surges across financial services, government, and healthcare sectors. This role exists to transform how our sales organization leverages data by implementing advanced analytics, hypothesis-driven insights, and AI-enabled workflows that eliminate manual reporting overhead. You will become the trusted analytics partner to sales leadership, directly influencing territory planning, forecasting accuracy, and revenue optimization strategies. WHAT YOU'LL DO Architect and own sales performance reporting systems that deliver real-time visibility into pipeline health, bookings trends, and quota achievement across all segments and geographies. Execute hypothesis-driven analysis to uncover sales productivity patterns, conversion bottlenecks, and opportunity trends that inform strategic decisions on resource allocation and go-to-market optimization. Lead the deployment of AI automation and workflow enablement solutions that reduce manual reporting cycles and accelerate access to actionable insights for field sales teams and executives. Partner with sales leadership to design and maintain executive dashboards and analytics frameworks that support quarterly business reviews, forecasting processes, and territory planning initiatives. Transform raw Salesforce data into standardized metrics and KPIs using advanced spreadsheet modeling and data manipulation techniques to ensure consistency and accuracy across all reporting. REQUIRED QUALIFICATIONS Education: Hold a Bachelor's degree or higher in Business Administration, Finance, Data Analytics, Economics, Statistics, or a related quantitative field. Experience: 2+ years of experience in sales operations, sales analytics, revenue operations, or business intelligence roles supporting enterprise sales organizations. Advanced Spreadsheet Proficiency: Expert-level skills in Google Sheets and Microsoft Excel including pivot tables, advanced formulas, macros, and complex data modeling for large datasets. Salesforce Expertise: Demonstrated proficiency using Salesforce for data extraction, report building, and pipeline analysis to support sales performance management. Analytical Rigor: Proven ability to conduct data analysis and hypothesis testing to generate actionable business insights that drive measurable improvements in sales outcomes. AI Automation: Experience implementing AI-powered automation and workflow enablement tools to streamline reporting processes and enhance operational efficiency. Sales Metrics Mastery: Deep understanding of sales pipeline mechanics, performance analytics, bookings forecasting, and quota attainment tracking methodologies. PREFERRED QUALIFICATIONS Visualization Tools: Hands-on experience with Tableau or Looker to build interactive dashboards and self-service analytics capabilities for sales stakeholders. Cross-Functional Leadership: Track record of partnering with finance, marketing, and customer success teams to deliver integrated revenue analytics and business intelligence. Ecosystem Experience: We value experience with Salesforce, as these skills translate well into our Enterprise-Grade Orchestration environment. #SaaS #SalesOperations #Salesforce #CRM #GTMStrategy #LI-MB1 The base salary range per provided represents a good faith and reasonable estimate of the range at the time of posting. Actual compensation will be dependent on a number of factors including, but not limited to, the candidate’s relevant work experience, qualifications, internal peer equity, and market and business conditions that exist when extending an offer. Sales roles may be eligible to participate in a commission plan subject to the terms of the applicable plans and policies.&nbsp; In addition, Appian provides generous benefits offerings that include a 401(k) plan with company match, flexible time off, paid parental leave, medical, dental, and vision plans, life insurance, disability insurance, wellness programs, flexible spending accounts, health savings account contributions, an employee referral bonus program, and learning and development resources. Certain positions may be eligible for equity awards.&nbsp; Pay and benefits are subject to change at any time, consistent with the terms of any applicable compensation, commission, bonus, or benefit plans. Base Salary Range $100,000 &mdash; $135,000 USD Tools and Resources&nbsp; Training and Development: During onboarding, we focus on equipping new hires with the skills and knowledge for success through department-specific training. Continuous learning is a central focus at Appian, with dedicated mentorship and the First-Friend program being widely utilized resources for new hires.&nbsp; Growth Opportunities: Appian provides a diverse array of growth and development opportunities, including our leadership program tailored for new and aspiring managers, a comprehensive library of specialized department training through Appian University, skills based training, and tuition reimbursement for those aiming to advance their education. This commitment ensures that employees have access to a holistic range of development opportunities. Community: We’ll immerse you into our community rooted in respect starting on day one. Appian fosters inclusivity through our 8 employee-led affinity groups . These groups help employees build stronger internal and external networks by planning social, educational, and outreach activities to connect with Appianites and larger initiatives throughout the company. Benefits Appian offers a comprehensive benefits package designed to support your health, wellbeing, and financial future. Benefits may include health coverage, Employee Assistance Program (EAP) with free mental health support, life and disability insurance, an Employee Stock Purchase Program (ESPP), a retirement/pension plan, wellness dollars, tuition reimbursement, family-forming benefits and more. Benefits vary by country—please ask your Talent Acquisition contact for details specific to the location you are applying to. About Appian Appian provides AI automation for the most important business processes at the world’s largest organizations. Our platform is known for its unique power, reliability, and scale. We’ve been automating processes for more than 25 years and have proven expertise in enterprise operations. For more information, visit appian.com .&nbsp; Follow Appian: LinkedIn , YouTube , Instagram , Facebook , and X .&nbsp; Appian is an equal opportunity employer that strives to attract and retain the best talent. All qualified applicants will receive consideration for employment without regard to any characteristic protected by applicable federal, state, or local law.&nbsp; Appian provides reasonable accommodations to applicants in accordance with all applicable laws. If you need a reasonable accommodation for any part of the employment process, please contact us by email at&nbsp; ReasonableAccommodations@appian.com . Please note that only inquiries concerning a request for reasonable accommodation will be responded to from this email address. Appian's Applicant &amp; Candidate Privacy Notice &nbsp;&nbsp;"
-2026-12-17 11:00,Needs review,Accenture,Analista de Analytics - Híbrido,(not listed) [US? unverified],United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-17,https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Sao-Paulo-Torre-Paineira/Analista-Pleno-de-Engenharia-de-Dados_R00351665,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-17 11:00,Needs review,Accenture,Analista de Analytics - Híbrido,(not listed) [US? unverified],United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-17,https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Sao-Paulo-Torre-Paineira/Analista-Pleno-de-Engenharia-de-Dados_R00351665,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-18,"Sobre a Accenture
+ A Accenture ajuda as principais empresas do mundo a se reinventarem, construindo seu núcleo digital e liberando o poder da IA para gerar valor com rapidez em organizações de todos os setores. Nossa estratégia é ser o parceiro de reinvenção preferido de nossos clientes, liderar a adoção da IA de maneira segura e em escala, ser a empresa impulsionada por IA mais centrada no cliente, além de ser o melhor lugar para se trabalhar. Reunimos o talento de aproximadamente 786 mil pessoas com ativos e plataformas proprietárias, profundo conhecimento em processos e indústrias e relações líderes no ecossistema para oferecer soluções integradas e resultados mensuráveis em escala. Por meio de nossos Reinvention Services oferecemos ampla expertise em Cybersecurity, Digital Core, Finance, Industry & Enterprise, Song, Supply Chain & Engineering e Talent, com capacidades avançadas em IA e Dados, Indústria & Processos e Tecnologia. Atendemos aproximadamente 9 mil clientes e geramos cerca de US$ 70 bilhões em receita no ano fiscal de 2025.
+
+ O que estamos procurando na pessoa que vai fazer parte do time: 
+
+ • Experiência com análise e manipulação de grandes volumes de dados, utilizando SQL e Python para construção de datasets, tratamento de bases e desenvolvimento de análises;
+• Conhecimento em SQL , incluindo CTEs, Window Functions, subqueries, otimização de consultas e queries analíticas;
+• Conhecimento em Python , especialmente Pandas e NumPy, para tratamento de dados, automação de análises, EDA e aplicação de testes estatísticos;
+• Conhecimentos de estatística aplicada, incluindo testes de hipótese, intervalos de confiança, correlação, regressão linear, distribuições e significância estatística;
+• Perfil analítico, pensamento crítico, boa comunicação e capacidade de transformar dados em recomendações para apoiar decisões de negócio.
+
+ Além disso, é desejável conhecimento:
+ • Databricks, Azure Data Lake, Azure Data Factory, Git e práticas de CI/CD;
+• Experiência com cobrança, recuperação de crédito, carteiras inadimplentes e segmentação de clientes;
+• Conhecimento de estratégias omnichannel e canais como WhatsApp, SMS, discadores e Contact Center;
+• Experiência com testes A/B, grupos de controle, análise de impacto e mensuração de resultados.
+
+ Benefícios: 
+ 🏥 Assistência Médica – 100% subsidiada pela empresa (titular e dependentes)
+🦷 Assistência Odontológica
+🍽️ Vale Refeição ou Alimentação sem desconto
+🛡️ Seguro de vida
+📈 Previdência Privada
+🏋️ Welhub
+📉 Opção de compra de ações da empresa com desconto
+💊 Desconto Farmácia
+👶 Auxílio Creche
+📚 Parceria com escola de idiomas
+👨‍👩‍👧 Licença Maternidade e Paternidade Estendida
+💰 PPR
+ Conforme política vigente. 
+
+ Localidade da vaga:
+ Brasil | 
+
+ #WCO #LI-LATAM
+
+ Buscamos perfis que estejam alinhados aos valores da empresa, entusiastas em trabalhar em um ambiente colaborativo e dinâmico, com excelência na entrega e inovação presentes em seu dia a dia.
+ Valorizamos competências independentemente de raça, idade, gênero, orientação sexual, credo, deficiência e convicção política. A diversidade das nossas pessoas é o que nos permite cumprir a promessa da tecnologia e da criatividade humana.
+
+ About Accenture 
+Accenture is a business reinvention and technology company. We help organizations reinvent how they operate, grow and create value, combining deep industry and functional expertise with technology, data and AI. Our more than 800,000 Reinventors work with more than 9,000 clients around the world to turn reinvention into reality. Our ambition is to be the reinvention partner of choice for our clients and to lead in the safe, widespread adoption of AI. At Accenture, you’ll grow, learn and make a difference, working alongside talented people and with leading technologies to solve some of our clients’ most complex challenges. Visit us at www.accenture.com 
+
+ Equal Employment Opportunity Statement 
+ We believe that no one should be discriminated against because of their differences. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, military veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by applicable law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities."
 2026-12-17 11:00,Confirmed,ABC Fitness,Data Conversion Analyst,Remote in USA,United States,Not stated,New Graduate,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-17,"Join ABC Fitness and become part of a culture that’s as ambitious as it is authentic. Let’s transform the future of fitness—together! 
 
  Our Values 
