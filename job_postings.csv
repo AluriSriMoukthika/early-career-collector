@@ -1,7 +1,934 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-17 20:00,Confirmed,Wawa,Associate Data Engineer,United States,United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"Job Description 
+ Job Title : Associate Engineer Location: Corporate
+ Department: Information Technology 
+
+ Job Summary: 
+ The Associate Engineer is the entry level of Wawa's Data & Analytics Engineering job family. Working under the guidance of more senior engineers, the Associate Engineer builds, tests and supports well-defined components of data pipelines, data products, analytics models and platform services on Wawa's Enterprise Data Platform, while learning Wawa's engineering standards, tools and business domains. Associate Engineers may specialize in Data, Analytics, Data Platform, Machine Learning, Master Data Management (MDM), or Data Governance & Data Quality engineering; specialty skills are defined in the specialty add-on and reflected in the posting title (for example, ""Associate Data Engineer""). The specialty does not change the level or band.
+
+ Principal Duties: 
+ • Build, test and document well-defined components of data pipelines, data models, analytics datasets and platform automation, following team standards and code-review practices.
+• Develop ingestion, transformation and validation logic for structured and semi-structured data in the Raw, Refined and Data Product layers of Wawa's Enterprise Data Platform, under the direction of a senior engineer.
+• Write clear, maintainable SQL and Python (or other team-standard languages), using version control and the team's CI/CD process for every change.
+• Apply defined data quality rules and validations; investigate data issues and summarize findings and likely root causes for review.
+• Support production operations by monitoring jobs, triaging alerts and participating in an on-call rotation with guidance.
+• Translate clearly defined requirements into technical tasks, and provide accurate estimates and status updates.
+• Follow Wawa security, privacy and data-handling standards, including controls for sensitive and personally identifiable information.
+• Use approved AI-assisted development tools responsibly, reviewing and testing all generated code.
+• Contribute to team documentation, runbooks and knowledge sharing; seek feedback and build technical skills continuously.
+
+ Essential Functions : 
+ • Ability to work well individually and in a team environment
+• Strong analytical and problem-solving skills with attention to detail
+• Clear written and verbal communication skills
+• Eagerness to learn new technologies and business domains quickly
+• Ability to manage time and handle multiple tasks with guidance
+• Ability to participate in on-call support when required
+
+ Basic Qualifications: 
+ • Bachelor’s degree in Computer Science, Information Systems, Engineering, Mathematics or a related field preferred, or an equivalent combination of education and experience
+• 0–2 years of experience in data engineering, analytics engineering, software development or a related field; internships, co-ops and project work count
+• Working knowledge of SQL and at least one programming language such as Python
+• Understanding of relational data, basic data modeling and data quality concepts
+• Familiarity with version control (e.g., Git)
+• Exposure to cloud data platforms (e.g., AWS, Snowflake or Databricks)
+• Coursework or project experience in the posting's specialty (e.g., BI and semantic modeling, machine learning, MDM or data governance)
+• Entry-level cloud or data certification
+• Exposure to AI coding assistants or agentic development tools, including reviewing and testing AI-generated work
+
+ Wawa will provide reasonable accommodation to complete an application upon request, consistent with applicable law. If you require an accommodation, please contact our Associate Service Center at asc@wawa.com .
+
+ Wawa, Inc. is an equal opportunity employer. Wawa maintains a work environment in which Associates are treated fairly and with respect and in which discrimination of any kind will not be tolerated. In accordance with federal, state and local laws, we recruit, hire, promote and evaluate all applicants and Associates without regard to race, color, religion, sex, age, national origin, ancestry, familial status, marital status, sexual orientation or preference, gender identity or expression, citizenship status, disability, veteran or military status, genetic information, domestic or sexual violence victim status or any other characteristic protected by applicable law. Unlawful discrimination will not be a factor in any employment decision."
+2026-12-17 20:00,Other software,USAA,Full-Stack Software Engineer,"Plano, TX; San Antonio, TX",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Entry-Level-Full-Stack-Software-Engineer_R0121830,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,saved,2026-12-18,"Why USAA? 
+ At USAA, our mission is to empower our members to achieve financial security through highly competitive products, exceptional service and trusted advice. We seek to be the #1 choice for the military community and their families.
+
+Embrace a fulfilling career at USAA, where our core values – honesty, integrity, loyalty and service – define how we treat each other and our members. Be part of what truly makes us special and impactful.
+
+We are proud to support active-duty military spouses. USAA roles may offer remote or hybrid flexibility for active-duty military spouses consistent with applicable policy and business needs.
+
+ The Opportunity 
+ We are seeking an Entry-Level Full Stack Software Engineer to join our technology team and contribute to the development and delivery of high-quality enterprise technology solutions.
+
+ In this role, you will gain hands-on experience across the full software development lifecycle, collaborating with experienced engineers to design, develop, test, and enhance applications that support critical business operations. You will have the opportunity to strengthen your technical skills, contribute to meaningful projects, troubleshoot technical challenges, and help deliver reliable, scalable technology solutions.
+
+ We offer a flexible work environment that requires working onsite four days per week . This position is available in San Antonio, TX, or Plano, TX .
+
+ Relocation assistance is not available for this position.
+
+ What you'll do: 
+
+ • Develop & Deliver Solutions: Under direct supervision, design, develop, code, and test software solutions that support enterprise applications and business needs.
+• Build & Enhance Applications: Write clean, maintainable code to deliver new features, improve existing functionality, and support ongoing application enhancements.
+• Troubleshoot & Resolve Issues: Investigate, diagnose, and resolve technical challenges, application defects, and production issues to maintain system reliability.
+• Optimize Application Performance: Contribute to improvements in application stability, performance, and scalability.
+• Support Software Quality: Develop and enhance automated tests, identify defects, and apply coding best practices to improve software quality.
+• Document Technical Solutions: Create and maintain clear technical documentation to support application development, maintenance, and knowledge sharing.
+• Collaborate & Learn: Work alongside experienced engineers and cross-functional teams throughout the software development lifecycle, from requirements gathering and design through testing and implementation.
+• Maintain Risk & Compliance Standards: Identify, monitor, and manage risks associated with business activities in accordance with established risk and compliance policies and procedures.
+
+ What You Have: 
+
+ Education & Experience 
+ • Bachelor's degree; OR four years of relevant education and/or experience.
+• Up to two years of software development experience.
+• Foundational understanding of software development principles, practices, and methodologies, with the ability to apply technical knowledge to deliver quality solutions.
+
+ Technical Knowledge & Skills 
+ • Basic understanding of one or more programming languages, frameworks, or technologies, including but not limited to: • Back-End Development: Java (Spring Boot), C# (.NET), Go, or Python or similar technologies.
+• Front-End Development: JavaScript or TypeScript (React), HTML, CSS, or similar technologies.
+• Databases & APIs: SQL, relational databases, RESTful APIs, or similar technologies. 
+
+• Basic understanding of event-driven architecture and messaging technologies, such as Apache Kafka or similar solutions.
+
+ What Sets You Apart 
+ • Familiarity with one or more modern development technologies, such as: • Cloud Platforms: AWS, Microsoft Azure, or similar platforms. 
+• DevOps & Version Control: Git, GitLab, GitHub, or comparable tools. 
+• Container Technologies: Docker, Kubernetes, or similar technologies. 
+
+• Ability to communicate technical challenges, proposed solutions, and implementation approaches clearly and effectively.
+
+ Compensation range: The salary range for this position is: $63,590 -$121,530 . 
+
+ USAA does not provide visa sponsorship for this role. Please do not apply for this role if at any time (now or in the future) you will need immigration support (i.e., H-1B, TN, STEM OPT Training Plans, etc.). 
+ Compensation: USAA has an effective process for assessing market data and establishing ranges to ensure we remain competitive. You are paid within the salary range based on your experience and market data of the position. The actual salary for this role may vary by location.
+
+Employees may be eligible for pay incentives based on overall corporate and individual performance and at the discretion of the USAA Board of Directors.
+
+The above description reflects the details considered necessary to describe the principal functions of the job and should not be construed as a detailed description of all the work requirements that may be performed in the job.
+
+ Benefits: At USAA our employees enjoy best-in-class benefits to support their physical, financial, and emotional wellness. These benefits include comprehensive medical, dental and vision plans, 401(k), pension, life insurance, parental benefits, adoption assistance, paid time off program with paid holidays plus 16 paid volunteer hours, and various wellness programs. Additionally, our career path planning and continuing education assists employees with their professional goals.
+
+For more details on our outstanding benefits, visit our benefits page on USAAjobs.com.
+
+USAA may use artificial intelligence (AI) and other technology-enabled tools to support certain aspects of the recruitment process, including application screening, candidate assessment, candidate job matching, and recruiter workflows. These tools are intended to enhance efficiency, consistency, and the candidate experience throughout the hiring process. AI-generated outputs, assessments, and recommendations may be used as part of the recruitment and hiring process and may inform employment-related decisions. While AI may help inform these decisions, people remain actively involved throughout the hiring process and are ultimately responsible for employment decisions. USAA is committed to equal opportunity in employment, the responsible use of AI, and compliance with applicable laws.
+
+USAA's Privacy terms govern USAA's collection and use of your personal information. USAA also uses a service provider to support this hiring experience. To learn more about how that service provider processes personal information, please review the Eightfold Privacy Notice .
+
+Information provided on your resume may be shared with authorized USAA personnel, as appropriate, to support recruitment and employment-related activities.
+
+Applications for this position are accepted on an ongoing basis, this posting will remain open until the position is filled. Thus, interested candidates are encouraged to apply the same day they view this posting.
+
+USAA is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran."
+2026-12-17 20:00,Confirmed,Tyson Foods,Data Engineer 1,"Springdale, AR",United States,Not stated,Entry-Level,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-on-Thompson---Springdale-Arkansas/Data-Engineer-I_R0501358,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-17 20:00,Other software,SPS Commerce,Software Engineer Intern,"Minneapolis, MN",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-18,"Description: 
+
+ SPS Commerce is a leading provider of cloud-based supply chain management solutions, serving a global network of retail trading partners. We foster a collaborative and inclusive work environment where innovation and continuous improvement are highly valued. Join SPS Commerce and be part of a dynamic team that's transforming the global retail supply chain!
+
+ Position Summary: 
+
+The SPS Commerce Technology Team Succeeds Together by collaboratively developing and advancing the world's largest retail network. Their development supports the latest demands of retail supply chains by providing new capabilities, reliability, and security. The SPS Commerce Tech Team is known for their problem-solving capabilities and ability to find innovative solutions to complex problems. 
+
+An SPS Commerce internship is more than just a summer job. During your 12-week paid internship, you will collaborate with seasoned professionals, take on real-world projects, and contribute to the success of our business. Our success comes from playing as a team, and interns are a valued part of Team SPS from day 1.  
+
+You will join a cohort of other interns and participate in programming to develop you as a professional. Together you will dig deeper into how you work best, learn how to leverage your experience, and strengthen your interpersonal and technical skills. You will do all of this while building strong connections with peers and your SPS team. We strive to develop our interns so that one day, they can lead in their industry. By the end of your summer with us, you will feel more equipped to do just that: lead.  
+
+ What You’ll Learn 
+ • Retail Business Networks 
+ • Software-as-a-service 
+ • Modern development environment 
+ • Intellij IDE 
+ • Test-Driven Development (TDD) 
+ • Amazon Web Services (AWS) – We use many of their services 
+ • Modern software engineering patterns & practice 
+ • Continuous integration and continuous delivery 
+ • Working in a team supporting production systems at a massive scale 
+ • Giving and receiving feedback effectively 
+ • Insights Discovery 
+ • Interviewing Skills 
+ • Resume Best Practices 
+ • Building a Professional Brand 
+
+ Essential Responsibilities / Duties 
+ • Participate in team agile ceremonies, including daily standups and planning sessions. 
+ • Develop, test, deploy, and operate your code to production using modern technologies and practices. 
+ • Gain exposure to products, skills, and technologies used across a global Technology group 
+ • Explore projects and initiatives across multiple technology teams 
+ • Develop solutions to technology needs 
+ • Design and develop applications and solutions to support business requirement 
+ • Create test requirements and execute test cases. 
+ • Ensure timely communication with key stakeholders of milestones and risks 
+ • Other duties as assigned 
+
+ Minimum Requirements 
+ • Student pursuing a degree in Computer Science or related field 
+ • Coursework or experience in Java, Python, JavaScript, React programming languages 
+
+ Preferred Experience 
+ • Prior SPS Commerce internship experience 
+ • Ability to work well in a collaborative setting and be a team player 
+ • Excellent communication skills (verbal & written) and interpersonal skills 
+ • Ability to balance multiple tasks concurrently 
+
+ Location:   
+
+ This role follows a hybrid work model, with regular in-office presence required at our MSP office. 
+
+ What We Offer: 
+
+ At SPS Commerce, we are committed to ensuring that each employee's compensation reflects their unique experiences, performance, and skills in their role. 
+
+ The hourly pay rate for this role is: $27.00 
+
+ Commitment to our Employees: 
+
+ At SPS we power connections that drive the world of commerce forward, and our success depends on making strong decisions, fostering innovation, delivering unparalleled customer solutions, and driving outstanding business performance. We achieve this by creating an environment where every employee feels a true sense of belonging. We embrace diversity, equity, and inclusion, ensuring everyone feels accepted, valued, and empowered to make a meaningful impact. 
+
+ We are committed to affirmative action and equal opportunity in all aspects of employment. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran."
+2026-12-17 20:00,Other software,SpaceX,Software Engineer (Falcon),"Hawthorne, CA",United States,Regular,Entry-Level,Software Engineering,2+ yrs required,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-12-17,https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002,software role without AI/ML focus,requires 2 yrs experience; work-authorization wording needs review,saved,2026-12-18,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SOFTWARE ENGINEER (FALCON) As a Software Engineer on the Falcon team, you will develop, analyze, and verify the mission-critical software that flies our rockets. You will partner cross-functionally to ensure the software is configured to each mission's specifications and needs. You will be responsible for ensuring the vehicle behaves as expected and troubleshooting flight software when necessary. You will have a direct impact on our ability to launch rockets frequently, safely, and reliably. RESPONSIBILITIES: Develop, execute, and analyze the software configuration and state machines for the software systems that fly our rockets Invent new tools that enable more frequent and reliable software deployment, automated data review, and automated configuration verification Analyze test results and bugs that require in-depth investigations Hands-on integration and troubleshooting of flight hardware/software systems Occasional travel to launch sites and customer sites for testing and/or operations Support launch operations by sitting on console in mission control BASIC QUALIFICATIONS: Bachelor's degree in computer science, engineering, math, or science discipline 2+ years of experience in software development with Python, Perl, Ruby, MATLAB, or C/C++ PREFERRED SKILLS AND EXPERIENCE: Fluency in Linux, including bash shell scripting and network troubleshooting Experience building or working with real-time embedded systems Experience with software documentation, creating system diagrams, enumerating software requirements, and state machines ADDITIONAL REQUIREMENTS: Must be available to work extended hours and weekends when needed to meet critical deadlines &nbsp; COMPENSATION AND BENEFITS: Pay Range: Level 1: $135,000.00 - $160,000.00 Level 2: $155,000.00 - $195,000.00 Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;"
+2026-12-17 20:00,Other software,Schonfeld,Software Engineer Intern,"Greenwich, CT",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://job-boards.greenhouse.io/schonfeld/jobs/8498389,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-18,"The Role 
+
+ As a Software Engineering Intern at one of our partner funds, you’ll work on the technology that keeps a systematic trading firm running: the systems that translate alpha signals into live market orders, manage those orders in the market, and the post-trade processes that confirm all trades are booked and settled correctly. Projects span the full stack, from front-end UIs to the back-end SQL Server databases behind them. 
+
+ This internship offers hands-on experience building real software, supported by structured onboarding, a meaningful project of your own, and direct mentorship from senior engineers. The internship runs for about 10 weeks during the summer and is on-site at our office in Greenwich, CT. 
+
+ What You’ll Do 
+
+• Build and improve tools and user interfaces around our order and trade systems, which send orders to exchange auctions and broker algorithms. 
+
+• Develop post-trade reconciliation processes that match our records against broker reports and flag breaks for follow-up. 
+
+• Write and tune SQL Server queries, stored procedures and data pipelines that support trading, research and operations. 
+
+• Automate manual workflows and build monitoring and alerts so issues surface before they become problems. 
+
+• Work alongside experienced developers, traders and operations staff to scope, ship and present your work. 
+
+ What You’ll Bring 
+
+• Pursuing a Bachelor’s or Master’s degree in Computer Science, Computer Engineering or a related field. 
+
+• Strong coding skills in at least one object-oriented language; experience with C#/.NET is preferred. 
+
+• Some front-end development experience is a plus. 
+
+• Experience writing SQL and a good understanding of relational databases is preferred. 
+
+• A solid grasp of data structures and of writing clean, testable code. 
+
+• Interest in financial markets; prior finance experience is not required. 
+
+• The ability to explain technical work clearly and succinctly. 
+
+ What We Offer 
+
+• Experience on a real project the firm will use, not a synthetic exercise. 
+
+• Direct mentorship from senior engineers across trading systems, data infrastructure and operations. 
+
+• A close look at how a systematic trading firm works, from order generation to settlement. 
+
+• Competitive compensation and a path to a full-time role. 
+
+ Our Internship 
+
+ Kick-start your career in finance with the Schonfeld Summer Internship! Over the course of 10 action-packed weeks, you will have the opportunity to build solutions that tackle real-world challenges and leave a lasting impact on the firm. As an intern, you’ll join a close-knit team that is ready to support your growth and accelerate your career. Throughout the program, you will have the chance to connect with senior leaders through a series of learning sessions, attend hands-on skills workshops and get a behind-the-scenes look at how various functions power the firm. We’ll empower you to bring your ideas to life and make an impact. 
+
+ Who We Are 
+
+ Schonfeld is a global multi-manager hedge fund that strives to deliver industry-leading risk-adjusted returns for our investors. We leverage both internal and external portfolio manager teams around the world, seeking to capitalize on inefficiencies and opportunities within the markets. We draw from decades of experience and a significant investment in proprietary technology, infrastructure and risk analytics to invest across four main strategies: Quant, Tactical, Fundamental Equity and Discretionary Macro & Fixed Income. 
+
+ Our Culture 
+
+ At Schonfeld, we’ll invest in you. Attracting and retaining top talent is at the heart of what we do, because we believe that exceptional outcomes begin with exceptional people. We foster a culture where talent is empowered to continually learn, innovate and pursue ambitious goals. We are teamwork-oriented, collaborative and encourage ideas—at all levels—to be shared. As an organization committed to investing in our people, we provide learning and educational offerings and opportunities to make an impact. We encourage community through internal networks, external partnerships and service initiatives that promote inclusion and purpose beyond the firm’s walls. 
+
+ The annual base pay for this role is expected to be between $90,000 and $120,000 which will be prorated based on internship start and end date. The expected base pay range is based on information at the time this post was generated. Actual compensation for the successful candidate will be determined based on a variety of factors such as skills, qualifications and experience and level of education."
+2026-12-17 20:00,Other software,Saab,Associate Integration & Test Engineer,"East Syracuse, NY; Grayling, MI",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/Grayling-MI/Associate-Integration---Test-Engineer_R-03529-1,software role without AI/ML focus (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",pending,,
+2026-12-17 20:00,Other software,Rocket Companies,Marketing Application Developer Intern,"Detroit, MI",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-17 20:00,Confirmed,Roblox,[2027] Analytics Data Product Intern,"San Mateo, CA, United States",United States,Intern,Internship,Analytics,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-17,https://careers.roblox.com/jobs/8347779?gh_jid=8347779,"Analytics role; skills in posting: Python, machine learning, agentic AI, statistics, data analysis, data visualization",,saved,2026-12-18,"Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp; At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp; A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. The Data Engineering and Data Science &amp; Analytics organization's mission is to increase our speed, frequency and acumen of making decisions at scale by instilling a data-influenced approach to building products. We cover a wide area of the data spectrum including analytical data engineering, product analytics, causal inference, economics, statistical modeling and machine learning. Aligned and partnering with product verticals, we use this extensive tool belt to discover new opportunities and unmet use cases, influence and shape the product roadmap and prioritization, build data products and measure impact on our community of players and developers.&nbsp; &nbsp; You Will: Design and build AI agents that automate analytics workflows, including scanning, validating, and reconciling downstream dashboard metrics against upstream log data. Develop and maintain agentic data solutions that improve the health, correctness, and reliability of data infrastructure used across teams. Support pipeline health checks and correctness validation to ensure data quality end-to-end, from raw engineering logs through to consumer-facing dashboards. Collaborate with Data Scientists, Data Engineers, and Analytics Data Platform (ADP) team members to scope, prototype, and ship real-world tooling solutions. Contribute to dashboard and data visualization tooling, helping teams better consume and act on data insights. Work on scoped, high-impact projects guided by full-time employees, bringing fresh perspective and technical velocity to DSA productivity initiatives. You Have: Possess or&nbsp; pursuing a Bachelor's or Master's degree in Computer Science, Statistics, Data Science, or a closely related field. Agent programming &amp; building: Demonstrated experience (coursework, projects, or internships) building AI agents or working with agentic frameworks, or a strong ability and eagerness to ramp up quickly. Foundational stats &amp; data training: Solid grounding in statistics and data analysis; comfort working with, querying, and reasoning about data at scale. CS/engineering fundamentals: Strong programming skills (Python preferred) with experience building scalable systems, pipelines, or automation tooling. AI fluency: Familiarity with modern AI/ML concepts and tools; curiosity about how agent-based systems work and where they're headed. Ability to work independently on scoped deliverables while collaborating effectively in a cross-functional team environment. You may redact age, date of birth, and dates of attendance/graduation from your resume if you prefer For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the&nbsp;actual hourly rate&nbsp;could fall outside of this expected range. This pay range is subject to change and may be modified in the future.&nbsp; Please note that not all benefits shown on this page are applicable to internship opportunities. Hourly Pay Range $62 &mdash; $62 USD Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted). Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process. For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time."
+2026-12-17 20:00,Confirmed,RBC Bearings,Business Intelligence Analyst,"Tucson, AZ",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://recruiting.ultipro.com/rol1001rbcai/JobBoard/323503a8-be53-4e45-a425-31ab5d011434/OpportunityDetail?opportunityId=f0126fd9-1ce3-477d-af18-c4022f6bc475,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-17 20:00,Needs review,NVIDIA,Technical Product Analyst,"US, CA, Santa Clara",United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-17,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Product-Analyst_JR2031571,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,
+2026-12-17 20:00,Confirmed,Northwestern Medicine,Solutions Engineer Associate,"Chicago, IL",United States,Not stated,Entry-Level,IT / Technical Analyst,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762919,IT / Technical Analyst role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"At Northwestern Medicine, every patient interaction makes a difference in cultivating a positive workplace. This patient-first approach is what sets us apart as a leader in the healthcare industry. As an integral part of our team, you'll have the opportunity to join our quest for better health care, no matter where you work within the Northwestern Medicine system. We pride ourselves on providing competitive benefits: from tuition reimbursement and loan forgiveness to 401(k) matching and lifecycle benefits, our goal is to take care of our employees. Ready to join our quest for better?
+
+The Solutions Engineer Associate , reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and accreditation standards.
+ The Solutions Engineer Associate is responsible for designing, developing, and operationalizing custom developed software created by Northwestern Medicine.
+ Northwestern Medicine Information Services drives innovative, high-value solutions to transform health care. 
+ We are committed to supporting the relentless pursuit of better medicine by providing exceptional service to our patients and guests as well as internal clients across the organization. To ensure excellence, our team goes to extraordinary lengths to ensure that our systems work together seamlessly. 
+ Northwestern Medicine understands that technology plays an integral role in shaping the future of health care. Information Services strategically supports the organization by: 
+ • Leveraging AI, automation and rollout of advanced cyber controls that support digital transformation strategies 
+• Implementing advanced technologies in clinical and administrative areas 
+• Furthering development of the end user support model to help enhance modern infrastructure
+ Responsibilities: 
+ • Contributes to design software solutions in a team-based environment by studying information needs, conferring with users, studying systems flow (including, data usage and work processes) investigating problem areas and recognizing opportunities for improvement 
+• Participate in Agile software development from concept, design and testing 
+• Create and demonstrate solutions by developing documentation, flowcharts, layouts, diagrams, charts, and clear code with comments 
+• Stay current on development tools, programming techniques and computing equipment by participating in educational opportunities and reading professional publications 
+• Provide ad hoc project status, participate in meetings and conference calls 
+• Make informed decisions quickly and take ownership of services and applications at scale 
+• Demonstrate a willingness to learn from senior members on the team 
+• Provide operational support and engage in testing performance of custom solutions as needed 
+• Other duties as assigned 
+• Facilitates a culture of collaborative teamwork within NMIS and on the assigned team • Focuses on IS team success and promotes collaborative efforts with others 
+• Shifts easily among different technical and project roles as required by situation 
+• Adapts well to rapid change and multiple priorities 
+• Contributes to the IS Knowledge Repository
+
+Required: 
+ • 0-3 years of experience in software development or healthcare related field 
+• Experience or strong personal curiosity about building products to improve clinical and operational efficiency within a healthcare setting 
+ Preferred: 
+ • Bachelor's Degree in Computer Science or related field 
+• Web development using the .Net Framework,.Net Core, C#,ASP.Net, Web Services (Web API),WCF,REST, JavaScript, JQuery, HTML, CSS 
+• Microsoft SQL Server database design with experience in query optimization 
+• Front-end frameworks (Angular, Razor, React, etc.) 
+• Source Control: TFS, Git, Azure DevOps 
+• Experience working in an agile environment 
+• Excellent written and verbal communication skills 
+• Familiarity with healthcare-specific applications (e.g., Epic)
+
+Northwestern Medicine is an equal opportunity employer (disability, VETS) and does not discriminate in hiring or employment on the basis of age, sex, race, color, religion, national origin, gender identity, veteran status, disability, sexual orientation or any other protected status. 
+ Background Check 
+ Northwestern Medicine conducts a background check that includes criminal history on newly hired team members and, at times, internal transfers. If you are offered a position with us, you will be required to complete an authorization and disclosure form that gives Northwestern Medicine permission to run the background check. Results are evaluated on a case-by-case basis, and we follow all local, state, and federal laws, including the Illinois Health Care Worker Background Check Act. 
+ Artificial Intelligence Disclosure 
+ Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person. 
+ Benefits 
+ We offer a wide range of benefits that provide employees with tools and resources to improve their physical, emotional, and financial well-being while providing protection for unexpected life events. 
+ Click on or copy and paste URL to your browser to view detailed benefits information https://jobs.nm.org/benefits 
+ Please refer to the Benefits Eligibility by Employment Classification to determine benefits eligibility for job postings. 
+ If sign-on bonus is included in a job posting eligibility is as followed: Internal employees and rehires who left Northwestern Medicine within 1 year are not eligible for the sign-on bonus. Exception: New graduate internal employees seeking their first licensed clinical position as a Registered Nurse at NM may be eligible."
+2026-12-17 20:00,Other software,Northwestern Medicine,Software Developer Associate,"Chicago, IL",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167761005,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-18,"At Northwestern Medicine, every patient interaction makes a difference in cultivating a positive workplace. This patient-first approach is what sets us apart as a leader in the healthcare industry. As an integral part of our team, you'll have the opportunity to join our quest for better health care, no matter where you work within the Northwestern Medicine system. We pride ourselves on providing competitive benefits: from tuition reimbursement and loan forgiveness to 401(k) matching and lifecycle benefits, our goal is to take care of our employees. Ready to join our quest for better?
+
+The Software Developer Associate , reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and accreditation standards.
+ The Software Developer Associate is responsible for designing, testing, developing, and deploying applications for Northwestern Medicine.
+ Northwestern Medicine Information Services drives innovative, high-value solutions to transform health care. 
+ We are committed to supporting the relentless pursuit of better medicine by providing exceptional service to our patients and guests as well as internal clients across the organization. To ensure excellence, our team goes to extraordinary lengths to ensure that our systems work together seamlessly. 
+ Northwestern Medicine understands that technology plays an integral role in shaping the future of health care. Information Services strategically supports the organization by: 
+ • Leveraging AI, automation and rollout of advanced cyber controls that support digital transformation strategies 
+• Implementing advanced technologies in clinical and administrative areas 
+• Furthering development of the end user support model to help enhance modern infrastructure
+ Responsibilities: 
+ • Develop software solutions by studying information needs; conferring with users; studying systems flow, data usage and work processes; investigating problem areas
+• Participate in the Agile software development from concept, design to full-stack coding and testing
+• Document and demonstrate solutions by developing documentation, flowcharts, layouts, diagrams, charts, code comments and clear code
+• Stay current on development tools, programming techniques and computing equipment; participating in educational opportunities; reading professional publications;
+• Participate in meetings and conference calls
+• Participate in internal process improvement initiatives within team's toolsets and workflows
+• Provide operational support as needed
+• Assists in problem-solving, seeks guidance from seniors
+• Collaborates within immediate team, seeks assistance when needed
+• Collaborate with senior developers and team members to develop high-quality software solutions.
+• Follow coding standards and best practices to ensure the maintainability and scalability of the codebase.
+• Participate in code reviews to provide and receive constructive feedback.
+• Other duties as assigned
+
+Required: 
+ • 0-2 years of experience as a full stack software developer
+ Preferred: 
+ • Bachelor’s Degree in Computer Science or related field
+• Web development using the .Net Framework, .Net Core, C#, ASP.Net, Web Services (Web API), WCF, REST, JavaScript, JQuery, HTML, CSS
+• Microsoft SQL Server database design with experience in query optimization
+• Front end frameworks (Angular, Razor, React, Blazor etc.)
+• Entity Framework
+• Microsoft Visual Studio
+• Source Control: Git, Azure DevOps Services
+• Exposure to Cloud Computing such as Microsoft Azure
+
+Northwestern Medicine is an equal opportunity employer (disability, VETS) and does not discriminate in hiring or employment on the basis of age, sex, race, color, religion, national origin, gender identity, veteran status, disability, sexual orientation or any other protected status. 
+ Background Check 
+ Northwestern Medicine conducts a background check that includes criminal history on newly hired team members and, at times, internal transfers. If you are offered a position with us, you will be required to complete an authorization and disclosure form that gives Northwestern Medicine permission to run the background check. Results are evaluated on a case-by-case basis, and we follow all local, state, and federal laws, including the Illinois Health Care Worker Background Check Act. 
+ Artificial Intelligence Disclosure 
+ Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person. 
+ Benefits 
+ We offer a wide range of benefits that provide employees with tools and resources to improve their physical, emotional, and financial well-being while providing protection for unexpected life events. 
+ Click on or copy and paste URL to your browser to view detailed benefits information https://jobs.nm.org/benefits 
+ Please refer to the Benefits Eligibility by Employment Classification to determine benefits eligibility for job postings. 
+ If sign-on bonus is included in a job posting eligibility is as followed: Internal employees and rehires who left Northwestern Medicine within 1 year are not eligible for the sign-on bonus. Exception: New graduate internal employees seeking their first licensed clinical position as a Registered Nurse at NM may be eligible."
+2026-12-17 20:00,Confirmed,Northwestern Medicine,Analytics Support Analyst,"Chicago, IL",United States,Not stated,New Graduate,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167763459,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"At Northwestern Medicine, every patient interaction makes a difference in cultivating a positive workplace. This patient-first approach is what sets us apart as a leader in the healthcare industry. As an integral part of our team, you'll have the opportunity to join our quest for better health care, no matter where you work within the Northwestern Medicine system. We pride ourselves on providing competitive benefits: from tuition reimbursement and loan forgiveness to 401(k) matching and lifecycle benefits, our goal is to take care of our employees. Ready to join our quest for better?
+
+The Analytics Support Analyst , reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and accreditation standards.
+ The Analytics Support Analyst , under the direction of the department manager, is responsible for providing analytic support for organizational priorities. This includes monitoring issues that arise on a daily basis, while supporting end users with requests, training/education, and other items. This position also works with Analytics Associates and Analytics Consultants to troubleshoot problems/concerns that arise.
+ Northwestern Medicine Information Services drives innovative, high-value solutions to transform health care.
+ We are committed to supporting the relentless pursuit of better medicine by providing exceptional service to our patients and guests as well as internal clients across the organization. To ensure excellence, our team goes to extraordinary lengths to ensure that our systems work together seamlessly.
+ Northwestern Medicine understands that technology plays an integral role in shaping the future of health care. Information Services strategically supports the organization by:
+ • Leveraging AI, automation and rollout of advanced cyber controls that support digital transformation strategies
+• Implementing advanced technologies in clinical and administrative areas
+• Furthering development of the end user support model to help enhance modern infrastructure
+ Responsibilities: 
+ • Customer Service • Responds thoroughly and promptly to customer needs and meets Service Level Agreements as defined in conjunction with our customers. Manages customer relationships and follows issues through to closure. Includes all aspects of customers across the health system. 
+• Develops a basic understanding of the business and clinical processes within healthcare and the operational environments at NMHC 
+
+• Communication Skills • Communicates clearly, responsively, and purposely with customers and team members. 
+• Develops effective relationships with users and other team members to enhance the timeliness and effectiveness of solutions where appropriate 
+
+• Planning • Seeks to improve talents and skills consistent with overall IS direction 
+• Acts as a resource for members of the department 
+
+• Teamwork • Shifts among different support roles as required by the situation 
+• Adapts to rapid change and manages multiple priorities 
+• Contributes to the Analytics documentation and knowledge bases 
+
+• General Skills • Develops skills necessary to support users and reporting tools while learning the integrations and interactions with the Analytics department 
+• Monitors the Service Now queue and resolves issues while maintaining our Customer Service Level Agreements 
+• Adheres to and enhances quality-assurance standards, development and delivery methodologies 
+• Contributes to analysis relating to build and functionality of reporting tools to ensure reliability for current and/or future use 
+• Develops diagnostic skills and expertise to assist with problem determination and solution across the assigned department and variety of reporting tools. 
+• Works collaboratively with and supports multi-departmental efforts and projects. 
+• Provides training and support throughout the organization for the use of analytics tools.
+
+Required: 
+ • 0-2 years of experience in a role querying and/or analyzing data. 
+• Demonstrated competency with Microsoft Excel, PowerPoint, and/or Access. 
+• Effective problem solving and critical thinking skills. 
+• Ability to communicate complex quantitative analysis in a clear, precise, and actionable manner. 
+• Effective problem solving and multi-tasking skills. 
+• Excellent verbal and written communication skills. 
+ Preferred: 
+ • 1-3 years of experience in a role querying and/or analyzing data 
+• Bachelor’s degree in a relevant field. 
+• Experience using SQL for data extraction, manipulation, and reporting. 
+• Previous healthcare experience, ideally with a health system.
+
+Northwestern Medicine is an equal opportunity employer (disability, VETS) and does not discriminate in hiring or employment on the basis of age, sex, race, color, religion, national origin, gender identity, veteran status, disability, sexual orientation or any other protected status. 
+ Background Check 
+ Northwestern Medicine conducts a background check that includes criminal history on newly hired team members and, at times, internal transfers. If you are offered a position with us, you will be required to complete an authorization and disclosure form that gives Northwestern Medicine permission to run the background check. Results are evaluated on a case-by-case basis, and we follow all local, state, and federal laws, including the Illinois Health Care Worker Background Check Act. 
+ Artificial Intelligence Disclosure 
+ Artificial Intelligence (AI) tools may be used in some portions of the candidate review process for this position, however, all employment decisions will be made by a person. 
+ Benefits 
+ We offer a wide range of benefits that provide employees with tools and resources to improve their physical, emotional, and financial well-being while providing protection for unexpected life events. 
+ Click on or copy and paste URL to your browser to view detailed benefits information https://jobs.nm.org/benefits 
+ Please refer to the Benefits Eligibility by Employment Classification to determine benefits eligibility for job postings. 
+ If sign-on bonus is included in a job posting eligibility is as followed: Internal employees and rehires who left Northwestern Medicine within 1 year are not eligible for the sign-on bonus. Exception: New graduate internal employees seeking their first licensed clinical position as a Registered Nurse at NM may be eligible."
+2026-12-17 20:00,Needs review,NewsBreak,"Trust & Safety Specialist, Short Drama & AI-Generated Content","Mountain View, California, United States",United States,Not stated,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-17,https://job-boards.greenhouse.io/newsbreak/jobs/4737355006,"Machine Learning / AI role; skills in posting: SQL, LLMs, agentic AI, data visualization","relevant role, experience level not stated",saved,2026-12-18,"About NewsBreak NewsBreak is a Francisco Partners-backed Series C unicorn on a mission to become the category-defining AI company for everyday local life. NewsBreak reaches 40 million monthly active users, generates hundreds of millions of dollars in revenue and is highly profitable.Powered by our proprietary Local Life Large Language Model, we are expanding from local and national news into “local everything”—jobs, events, safety and more—as well as next-generation entertainment spanning online creator videos and AI-generated short dramas. Building on this foundation, we are also launching two ambitious agentic AI businesses: NDot AI, an agentic AI growth platform helping content creators build owned audiences through apps and agentic experiences, and Nearby AI, an agentic local marketplace that helps people find, book and pay for local services, starting with home services. Join us to build agentic consumer experiences that help people stay informed, stay connected and get things done. The Role We build a portfolio of consumer content apps spanning news, entertainment and short drama, including&nbsp; NewsBreak and Reelbee , used by millions of people across the US and beyond. As we grow into serialized short drama and AI-generated content, we're expanding our Trust &amp; Safety team to keep these new formats safe, well-rated and compliant from day one. What you'll do Set content standards for short drama and AI-generated content. Draw red lines on sexual content, violence, hate and other harmful material. Balance three things: US law, Apple App Store and Google Play policies, and a good experience for our users. Keep short drama safe. Review titles at intake and rate episodes. Decide what can be distributed freely, what goes behind a paywall or age gate, and what can't ship. Shape AI-generated content policy. Define rules for disclosure and labeling, for synthetic sexual or violent content, and for how AI content is ranked and surfaced. Run outsourced review. Write the playbooks, train vendor teams, run regular audits and calibration, and own quality metrics such as leakage and over-moderation rates. Bring quality monitoring in-house. Take over the policy-quality oversight that vendors handle today, so standards stay consistent across our apps. Make review smarter with AI. Find where AI agents and automation can replace repetitive manual review. Work with product and engineering to build them, improving quality while relying less on large vendor teams. What we're looking for 3–7 years in Trust &amp; Safety or content moderation at a content, streaming or entertainment platform; large-platform experience strongly preferred. Strong judgment on content red lines, and an understanding of how safety decisions affect user experience and engagement. Working knowledge of US content law and of app store content and rating requirements. Hands-on experience managing outsourced moderation teams: policy writing, training, quality audits and metrics. A builder's mindset: you take ownership, question existing processes and look for ways to improve them with AI tools. Clear written communication for policy documents and stakeholder updates. Nice to have Experience with short drama, streaming or AI-generated content. Comfort with data (SQL or dashboards). Bilingual English/Mandarin. The US base salary range for this full-time position is listed below. Pay may vary based on a number of factors including job-related skills, level, experience, geographic location and relevant education or training. At NewsBreak, we design our overall rewards package to attract top talents. Depending on the position, the role may also be eligible for discretionary bonus and options. Your recruiter can share more details during the hiring process. Annual Base Pay Range $120,000 &mdash; $155,000 USD CPRA Privacy Notice for California Candidates &nbsp;"
+2026-12-17 20:00,Confirmed,Meta,Research Scientist Intern - Multimodal Sensor Foundation Models,"Burlingame, CA",United States,Internship,Internship,Research,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://www.metacareers.com/jobs/1559676779328422,Research role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-17 20:00,Confirmed,Lozier,Enterprise Analytics Intern,"Omaha, NE",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-17 20:00,Confirmed,Honeywell,Cybersecurity Data Engineering & AI/Analytics Intern,"Charlotte, NC",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-17 20:00,Confirmed,Hitachi,Industrial VLM & Knowledge AI Intern,"Novi, MI",United States,Internship,Internship,Machine Learning / AI,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-17,https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-17 20:00,Confirmed,Goaly,AI Infra Engineer New Grad,"Palo Alto, CA",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-17,https://jobs.ashbyhq.com/goaly/22f06817-02e4-4e0a-b824-9ac9f6f47265/application?embed=true,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"ABOUT US
+
+We’re building toward a world where every company can become its own AI lab.
+Goaly is a stealth AI startup founded by ex-Meta MSL engineers and researchers. Our mission is to dramatically lower the cost, time, and talent barriers to building proprietary AI — and make each generation of models faster and cheaper to build than the last.
+
+Backed by leading AI investors and endorsed by frontier AI researchers and builders, we’re looking for exceptional new grads who want to work on hard, foundational AI systems problems with outsized ownership from day one.
+
+ 
+
+
+ABOUT THE ROLE
+
+Running modern AI workloads at scale creates systems problems that rarely fit within a single layer of the stack. A slowdown that appears in a training job may originate in a GPU kernel, collective communication, data movement, container runtime, storage path, scheduler, or interaction between model architecture and hardware topology.
+
+You will identify these bottlenecks and build systems that improve the throughput, efficiency, and robustness of our largest distributed workloads. Your scope will span post-training, agentic reinforcement learning, model training, rollout inference, and the GPU cluster platform beneath them. You will work closely with researchers and systems engineers, develop a quantitative understanding of performance, and turn one-off investigations into durable infrastructure improvements.
+
+This role is a strong fit for an exceptional systems or performance engineer who wants to work on frontier AI infrastructure. Deep ML experience is valuable but not required; we care most about a track record of solving difficult systems problems at scale and the ability to become fluent in new parts of the ML stack quickly.
+
+ 
+
+
+WHAT YOU'LL DO
+
+ - Profile end-to-end AI workloads and identify limiting resources across model code, GPU kernels, memory, collective communication, networking, storage, orchestration, and environment execution.
+
+ - Build low-latency, high-throughput sampling and inference systems for large language models, including batching, scheduling, caching, load balancing, and efficient weight updates.
+
+ - Optimize GPU execution through kernel and graph profiling, memory-layout improvements, reduced-precision computation, communication overlap, compilation, and targeted CUDA or Triton work.
+
+ - Improve distributed training and reinforcement-learning performance across heterogeneous GPU and CPU workloads, variable-length rollouts, complex network topologies, and changing model architectures.
+
+ - Design quantitative performance and capacity models that predict bottlenecks, explain scaling behavior, guide hardware and topology choices, and prioritize engineering work.
+
+ - Build scheduling and load-balancing mechanisms that improve accelerator utilization while respecting memory, locality, topology, latency, and fault-domain constraints.
+
+ - Design fault-tolerant distributed systems that detect failures early, isolate their impact, recover efficiently, and preserve correctness during long-running jobs.
+
+ - Investigate difficult production issues such as kernel-level stalls, network-latency spikes, collective timeouts, memory fragmentation, stragglers, and performance regressions in containerized environments.
+
+ - Develop benchmarks, profiling tools, performance dashboards, and regression tests that make system behavior visible and allow improvements to be measured under realistic workloads.
+
+ - Partner with researchers to understand new models and algorithms, remove infrastructure constraints from the experimental loop, and translate successful optimizations into reusable platform capabilities.
+   
+    
+
+
+WHAT SUCCESS LOOKS LIKE
+
+ - Within your first three months, you have built a quantitative understanding of at least one critical workload, identified its dominant bottlenecks, and shipped a measurable performance or reliability improvement.
+
+ - Within six to twelve months, you have delivered sustained gains in throughput, accelerator utilization, latency, scaling efficiency, or cost across real training, rollout, or inference workloads.
+
+ - Performance investigations become faster and more rigorous because the team has better benchmarks, models, profiles, and observability—not just undocumented fixes.
+
+ - Large distributed jobs run predictably across complex hardware and network topologies, and failures or regressions can be detected, explained, and recovered from with minimal researcher intervention.
+   
+    
+
+
+YOU MAY BE A GOOD FIT IF YOU HAVE
+
+ - Significant software-engineering, distributed-systems, high-performance-computing, or ML-infrastructure experience, particularly with performance-critical systems operating at large scale.
+
+ - Exceptional programming and debugging ability in Python and at least one systems language such as C++, Rust, or Go.
+
+ - Strong systems fundamentals, including operating systems, concurrency, memory, networking, storage, scheduling, containerization, and failure handling.
+
+ - A track record of using measurement to solve ambiguous performance problems: forming hypotheses, designing representative benchmarks, reading profiles and traces, identifying root causes, and validating improvements under production conditions.
+
+ - The ability to reason across abstraction boundaries, from model architecture and framework execution to accelerator behavior, distributed runtimes, cluster topology, and infrastructure services.
+
+ - A results-oriented mindset, flexibility about where in the stack to work, and a willingness to take ownership beyond a narrowly defined job description.
+
+ - Strong communication and collaboration skills, including the ability to work directly with researchers, explain complex systems behavior clearly, and turn repeated investigations into maintainable tools and abstractions.
+
+ - Interest in developing deep expertise in machine learning systems, even if your prior work has been primarily in distributed systems, HPC, operating systems, compilers, databases, or networking.
+   
+    
+
+
+STRONG PLUSES
+
+ - Experience building or operating high-performance, large-scale ML training, post-training, or inference systems.
+
+ - Experience with GPU or accelerator programming, including CUDA, Triton, custom kernels, low-precision computation, memory optimization, or compiler stacks.
+
+ - Familiarity with ML framework internals and distributed stacks such as PyTorch, JAX, torch.distributed, FSDP, Megatron, DeepSpeed, Ray, vLLM, SGLang, or TensorRT-LLM.
+
+ - Knowledge of NCCL or RCCL, RDMA, InfiniBand, RoCE, NVLink, collective algorithms, network topology, or topology-aware workload placement.
+
+ - Experience with Linux or operating-system internals, container runtimes, Kubernetes, cluster schedulers, storage systems, or production observability.
+
+ - Familiarity with transformer architectures, language-model training, reinforcement learning, online sampling, or the performance characteristics of mixture-of-experts models.
+
+ - Meaningful contributions to open-source systems, ML frameworks, compilers, kernels, networking software, or performance tooling.
+   
+    
+
+
+HOW WE WORK
+
+ - Mission first. We choose work for its impact on the mission and take responsibility for the outcome, not just our assigned tasks.
+
+ - High agency. We identify what is missing, form a plan, and move without waiting for perfect clarity.
+
+ - Speed with rigor. We ship, measure, and iterate quickly while protecting correctness, safety, and reliability.
+
+ - Flexible scope. We cross team and technical boundaries when that is the fastest way to solve the real problem.
+
+ - Low ego, high standards. We give direct feedback, change our minds when the evidence changes, and help the whole team win.
+
+ - Continuous learning. The stack changes quickly; we are willing to learn unfamiliar systems, methods, and domains as the work demands.
+
+A note on qualifications. We care more about exceptional evidence than a perfect keyword match. If the work excites you and you can show unusual strength, learning speed, or ownership, we encourage you to apply even if your background does not match every preferred qualification.
+
+ 
+
+
+EQUAL OPPORTUNITY
+
+We are an equal opportunity employer. We consider qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, genetic information, or any other characteristic protected by applicable law. We provide reasonable accommodations for candidates who need them during the hiring process."
+2026-12-17 20:00,Other software,Extant Aerospace,Test Engineer Intern,"Melbourne, FL",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://extantaero.bamboohr.com/careers/206/,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
+2026-12-17 20:00,Other software,Empower,Associate Software Engineer,Remote in USA,United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-18,"Our vision for the future is based on the idea that transforming financial lives starts by giving our people the freedom to transform their own. We have a flexible work environment, and fluid career paths. We not only encourage but celebrate internal mobility. We also recognize the importance of purpose, well-being, and work-life balance. Within Empower and our communities, we work hard to create a welcoming and inclusive environment, and our associates dedicate thousands of hours to volunteering for causes that matter most to them.
+ Chart your own path and grow your career while helping more customers achieve financial freedom. Empower Yourself.
+ Applicants must be authorized to work for any employer in the U.S. We are unable to sponsor or take over sponsorship of an employment visa at this time, including CPT/OPT. 
+
+ The Associate Software Engineer will assist in the development, maintenance, and improvement of software applications. This entry-level role will work closely with experienced team members to develop technical skills and apply software development best practices while contributing to coding, testing, debugging, and problem-solving efforts.
+
+ What you will do: 
+ • Collaborate with team members to understand and document software requirements.
+• Assist in developing, debugging, and testing software components and features.
+• Participate in code reviews and provide constructive feedback.
+• Troubleshoot and resolve basic software defects and issues.
+• Continuously learn and adapt to modern technologies and software development practices.
+• Contribute to the improvement of coding standards and development processes.
+• Document technical learnings and create repositories to support team knowledge sharing.
+
+ What you will bring: 
+ • Bachelor's degree in a related field or an equivalent combination of professional experience and/or training.
+• Strong understanding of programming languages such as Java, Python, Swift, JavaScript, or similar languages.
+• Basic knowledge of software development methodologies and practices.
+• Strong problem-solving and analytical skills.
+• Excellent communication and teamwork skills.
+
+ What will set you apart: 
+ • Prior internship or project experience in software development.
+• Familiarity with Agile principles.
+
+ This job operates in a professional office environment.
+
+ This job description is not intended to be an exhaustive list of all duties, responsibilities and qualifications of the job. The employer has the right to revise this job description at any time. You will be evaluated in part based on your performance of the responsibilities and/or tasks listed in this job description. You may be required to perform other duties that are not included on this job description. The job description is not a contract for employment, and either you or the employer may terminate employment at any time, for any reason, as per terms and conditions of your employment contract.
+
+ What we offer you 
+
+ We offer an array of diverse and inclusive benefits regardless of where you are in your career. We believe that providing our employees with the means to lead healthy balanced lives results in the best possible work performance.
+ • Medical, dental, vision and life insurance
+• Retirement savings – 401(k) plan with generous company matching contributions (up to 6%), financial advisory services, potential company discretionary contribution, and a broad investment lineup
+• Tuition reimbursement up to $5,250/year
+• Business-casual environment that includes the option to wear jeans
+• Generous paid time off upon hire – including a paid time off program plus ten paid company holidays and three floating holidays each calendar year
+• Paid volunteer time — 16 hours per calendar year
+• Leave of absence programs – including paid parental leave, paid short- and long-term disability, and Family and Medical Leave (FMLA)
+• Business Resource Groups (BRGs) – BRGs facilitate inclusion and collaboration across our business internally and throughout the communities where we live, work and play. BRGs are open to all.
+
+ Base Salary Range 
+$66,900.00 - $94,575.00 
+ The salary range above shows the typical minimum to maximum base salary range for this position in the location listed. Non-sales positions have the opportunity to participate in a bonus program. Sales positions are eligible for sales incentives, and in some instances a bonus plan, whereby total compensation may far exceed base salary depending on individual performance. Actual compensation offered may vary from posted hiring range based upon geographic location, work experience, education, licensure requirements and/or skill level and will be finalized at the time of offer.
+
+ Equal opportunity employer • Drug-free workplace 
+
+ We are an equal opportunity employer with a commitment to diversity. All individuals, regardless of personal characteristics, are encouraged to apply. All qualified applicants will receive consideration for employment without regard to age (40 and over), race, color, national origin, ancestry, sex, sexual orientation, gender, gender identity, gender expression, marital status, pregnancy, religion, physical or mental disability, military or veteran status, genetic information, or any other status protected by applicable state or local law. 
+
+ ***For remote and hybrid positions you will be required to provide reliable high-speed internet with a wired connection as well as a place in your home to work with limited disruption. You must have reliable connectivity from an internet service provider that is fiber, cable or DSL internet. Other necessary computer equipment, will be provided. You may be required to work in the office if you do not have an adequate home work environment and the required internet connection.***
+
+ Job Posting End Date at 12:01 am on:
+12-18-2026 
+ Want the latest money news and views shaping how we live, work and play? Stay in the know with The Currency and sign up for Empower’s free newsletter."
+2026-12-17 20:00,Confirmed,Dominion Energy,Data Platform Engineer Intern,"Richmond, VA",United States,Internship,Internship,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-17,https://careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000/?ats=successfactors,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
+2026-12-17 20:00,Other software,Citi,"Java Software Engineer, Risk Technology",Irving Texas United States,United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Java-Software-Engineer--Risk-Technology_261011562,software role without AI/ML focus,"relevant role, experience level not stated",pending,,
+2026-12-17 20:00,Confirmed,Citi,Data Engineer,Irving Texas United States,United States,Not stated,Entry-Level,Data Engineering,1+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-17,https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Data-Engineer_261015618,"Data Engineering role; skills in posting: Python, SQL, statistics, data analysis, Spark, data pipelines",,saved,2026-12-18,"The Data Engineer is a developing professional role. Applies specialty area knowledge in monitoring, assessing, analyzing and/or evaluating processes and data. Identifies policy gaps and formulates policies. Interprets data and makes recommendations. Researches and interprets factual information. Identifies inconsistencies in data or results, defines business issues and formulates recommendations on policies, procedures or practices. Integrates established disciplinary knowledge within own specialty area with basic understanding of related industry practices. Good understanding of how the team interacts with others in accomplishing the objectives of the area. Develops working knowledge of industry practices and standards. Limited but direct impact on the business through the quality of the tasks/services provided. Impact of the job holder is restricted to own team. Responsibilities: Data Pipeline & ETL Development: Design, develop, test, and support scalable ETL/data-processing pipelines using Python/PySpark, Microsoft BI/SSIS, SQL, and related technologies. SQL Server Development: Develop and optimize complex SQL queries, stored procedures, functions, data transformations, and database objects for high-volume applications. Job Scheduling & Automation: Develop and support enterprise batch-processing workflows using scheduling/orchestration platforms such as AutoSys.ithin own specialty area with basic understanding of related industry practices. Big Data Platforms: Work with Hadoop ecosystem technologies including HDFS, Hive and related distributed-processing technologies. Data Quality & Reconciliation: Implement validation, reconciliation, exception handling, logging, monitoring, and data-quality controls within data pipelines. Continuous Improvement & AI: Evaluate new technologies and leverage approved AI-assisted development tools to improve code quality, troubleshooting, refactoring, and developer productivity. Qualifications: 1-3 years experience using tools for statistical modeling of large data sets. 1+ years of experience as a python developer with expertise in automation testing to design, develop, and automate robust software solutions and testing frameworks like Pytest, Behave etc. relevant experience as Big Data Engineer to develop, optimize, and manage large-scale data processing systems and analytics platforms. Education: Bachelor’s/University degree or equivalent experience This job description provides a high-level review of the types of work performed. Other job-related duties may be assigned as required. ------------------------------------------------------ Job Family Group: Technology ------------------------------------------------------ Job Family: Data Analytics ------------------------------------------------------ Time Type: Full time ------------------------------------------------------ Primary Location: Irving Texas United States ------------------------------------------------------ Primary Location Full Time Salary Range: $59,200.00 - $82,600.00 In addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire. ------------------------------------------------------ Most Relevant Skills Please see the requirements listed above. ------------------------------------------------------ Other Relevant Skills For complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------ Anticipated Posting Close Date: Dec 24, 2026 ------------------------------------------------------ Automated Processing and AI We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi. Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details. Illinois residents – AI Notice and Right ------------------------------------------------------ Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi . View Citi’s EEO Policy Statement and the Know Your Rights poster."
+2026-12-17 20:00,Confirmed,Boeing,Spacecraft Systems Engineer (Early Career) - Millennium Space Systems,"USA - El Segundo, CA",United States,Not stated,Early-Career Full-Time,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-17,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---El-Segundo-CA/Spacecraft-Systems-Engineer--Early-Career----Millennium-Space-Systems_JR2026523814-1,IT / Technical Analyst role; skills in posting: none listed,,saved,2026-12-18,"Spacecraft Systems Engineer (Early Career) - Millennium Space Systems 
+
+ Company: 
+Millennium Space Systems 
+
+ Millennium Space Systems, a part of Boeing Defense, Space and Security (BDS), is a fast, agile small satellite company focused on national security space. Our missions have direct impact to global security, like missile warning and Earth observation.
+
+ Our team is curious, bold and innovative. We take risks, innovate and explore new techniques and technologies. We influence change because we challenge the status quo. And when we watch our satellites launch, we know each one of us made it happen.
+
+ Job Summary : 
+ As an Early-Career Spacecraft Systems Engineer, you will be responsible for supporting the technical execution for programs and developing spacecraft systems serving a range of missions and customers. This includes creating, monitoring, and guiding requirements definition, spacecraft design, procurement and fabrication, integration and test, and verification and validation of the overall space vehicle system. You will interact with subsystem and unit engineers, manufacturing and test personnel, and program management. You will apply a Model-Based Systems Engineering approach to manage the technical elements of the space vehicle system. Our spacecraft systems engineers create spacecraft -- not just paperwork! 
+
+ This position's inte rnal job code is Systems Engineer . Our team is currently hiring for Levels 1-2 . 
+
+ Position Responsibilities: 
+ • Support all aspects of spacecraft systems engineering including performing preliminary concept development, trade studies, CONOPS definition, requirements decomposition and allocation, interface requirements definition, requirements verification and validation, support to integration and test operations, anomaly resolution, risk management, and schedule execution
+
+• Applies an interdisciplinary, collaborative approach to plan, design, develop and verify a lifecycle balanced solution for space systems
+
+• Understands spacecraft subsystems functions and interfaces. Develops integrated spacecraft system designs and solutions
+
+• Coordinates and communicates with subsystem engineering teams to ensure system execution
+
+• Participates in software integration and test activities to ensure mission functionality prior to deployment into operations
+
+• Performs tasks to analyze technical data, verify and sustain specific systems configurations in accordance with defined constraints and operational requirements
+
+• Performs various analyses to optimize the spacecraft system and/or system architecture
+
+• Resolves cross-functional technical issues
+
+ Basic Qualifications (Required Skills/Experience): 
+ • This position requires the ability to obtain a U.S. Security Clearance for which the U.S. Government requires U.S. Citizenship
+
+• Bachelor's Degree in Aerospace Engineering or other relevant engineering or science discipline
+
+• 1+ years of experience with aerospace systems engineering principles and techniques
+
+• Demonstrated familiarity with requirements analysis and flow-down
+
+• Demonstrated familiarity with design verification and validation processes
+
+• Demonstrated familiarity with satellite level integration and test processes
+
+ Preferred Qualifications (Desired Skills/Experience): 
+ • Master's Degree in Aerospace or other relevant engineering or science discipline
+
+• Greater than 2 years professional experience in space systems engineering
+
+• Demonstrated experience with MBSE softwares and principles (Cameo, SysML, UML, etc.)
+
+• Demonstrated familiarity with configuration management
+
+• Demonstrated familiarity with power, mass, and other system budgets
+
+• Demonstrated leadership and communications skills
+
+• Direct experience with one or more rapid spacecraft development programs and missions
+
+• Demonstrated familiarity with satellite in-orbit operations
+
+• An Active TS/SCI U.S. Security Clearance
+
+ Conflict of Interest: 
+ Successful candidates for this job must satisfy the Company’s Conflict of Interest (COI) assessment process.
+
+ Drug Free Workplace: 
+ Millennium Space Systems, a Boeing Company, is a Drug Free Workplace (DFW) where post offer applicants and employees are subject to testing for marijuana, cocaine, opioids, amphetamines, PCP, and alcohol when criteria is met as outlined in our policies.
+
+ Total Rewards: 
+ At Millennium Space Systems, a Boeing Company, we strive to deliver a Total Rewards package that will attract, engage and retain the top talent. Elements of the Total Rewards package include competitive base pay and variable compensation opportunities. 
+
+ Millennium Space Systems also provides eligible employees with an opportunity to enroll in a variety of benefit programs, generally including health insurance, flexible spending accounts, health savings accounts, retirement savings plans, life and disability insurance programs, and a number of programs that provide for both paid and unpaid time away from work. 
+
+ The specific programs and options available to any given employee may vary depending on eligibility factors such as geographic location, date of hire, and the applicability of collective bargaining agreements.
+
+ Pay is based upon candidate experience and qualifications, as well as market and business considerations.
+
+ Summary pay range : 
+ Level 1: $66,000 - $117,000
+ Level 2: $82,000 - $145,000
+
+ Millennium is DDTC-registered, ITAR-compliant Company. This position is located at a facility that requires special access. Applicants MUST be U.S. citizens and eligible for a security clearance. Additionally, applicants must be willing to apply for and maintain a security clearance. We encourage all interested candidates to apply for any open position for which they feel they are qualified.
+
+ Category = Engineering 
+
+ Language Requirements: 
+Not Applicable 
+
+ Education: 
+Bachelor's Degree or Equivalent 
+
+ Relocation: 
+Relocation assistance is not a negotiable benefit for this position. 
+
+ Export Control Requirement: 
+This position must meet U.S. export control compliance requirements. To meet U.S. export control compliance requirements, a “U.S. Person” as defined by 22 C.F.R. §120.62 is required. “U.S. Person” includes U.S. Citizen, U.S. National, lawful permanent resident, refugee, or asylee. 
+
+ Safety Sensitive: 
+This is not a Safety Sensitive Position. 
+
+ Security Clearance: 
+This position requires the ability to obtain a U.S. Security Clearance for which the U.S. Government requires U.S. Citizenship. An interim and/or final U.S. Top Secret Clearance Post-Start is required. 
+
+ Visa Sponsorship: 
+Employer will not sponsor applicants for employment visa status. 
+
+ Contingent Upon Award Program 
+This position is not contingent upon program award 
+
+ Shift: 
+Shift 1 (United States Of America) 
+
+ Stay safe from recruitment fraud! The only way to apply for a position at Boeing is via our Careers website. Learn how to protect yourself from recruitment fraud - Recruitment Fraud Warning 
+
+ Request an Accommodation 
+
+ Applicant Privacy 
+
+ Boeing Participates in E – Verify 
+ • E-Verify (Spanish and English) 
+
+ Right to Work Statement 
+ • Right to Work (Spanish and English)"
+2026-12-17 20:00,Needs review,Benchling,AI Data Partnerships,"San Francisco, CA",United States,FullTime,Level not stated,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-17,https://jobs.ashbyhq.com/benchling/9237ae3a-a25e-443b-b4f4-d40c40d6cb78,"Machine Learning / AI role; skills in posting: agentic AI, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-18,"We are rebuilding biotech for the AI era.
+
+When a breakthrough is delayed, the world waits. Getting a molecule from discovery to patients, or a crop from lab to field, involves thousands of slow, manual, disconnected steps. AI has the potential to change this, compressing decades of R&D work into years. But that only happens when clean, structured scientific data and AI are built into how science gets done.
+
+Benchling is the AI platform for biotech R&D. Scientists use Benchling to design experiments, capture structured data, and run AI agents and models directly in their workflows. Over 200,000 scientists around the world trust Benchling to power their most important work, from academic labs to Sanofi, Moderna, and more than half of the world's top 50 biopharma.
+
+We’re building an AI scientist for our customers. We can’t do that if we haven’t built the muscle ourselves. AI fluency is the foundation we build on; it's core to how we work, and we're committed to helping every new hire integrate it into their day-to-day. As part of our interview process, you'll complete a brief AI-focused exercise or discussion so we can understand how you think about and use AI to drive impact in your role. Feel free to reference any tools, platforms, or workflows you use today.
+
+
+
+
+
+
+ROLE OVERVIEW
+
+We're hiring a Data Partnerships Lead to help build a new part of Benchling's business. You'll work with biotech companies, research institutions, AI companies, and pharma on partnerships that shape how AI gets built for biology. Most of these deals don't follow a standard template yet so you get to help build a business.
+
+You'll run deals from first conversation to signature. Early on, most of your time will go to sourcing new partners, deciding which opportunities are worth pursuing, and structuring and closing the agreements. You'll also help shape proposals for partners who come to Benchling with specific needs, turning what they ask for into a clear, well-scoped, well-priced offer. You will be working both inbound and outbound opportunities.
+
+This is a hands-on role on a high-agency team. You'll work closely with Benchling's account teams, Legal, Security, Finance, solution architects, and data engineering. You'll also be in regular conversation with founders, executives, and scientists at partner companies and be an integral member of the biotech and AI ecosystems.
+ 
+
+
+RESPONSIBILITIES
+
+ - Sourcing: Build and work a pipeline of partners across biotechs, research institutions, and other R&D organizations through outreach, referrals, and inbound interest
+
+ - Diligence and Valuation: Evaluate each opportunity for scientific quality, uniqueness, rights, and fit and turn that analysis into a clear go or no-go recommendation
+
+ - Deal Execution: Structure, negotiate, and close agreements alongside Legal and Finance
+
+ - Partner Proposals: Help respond to partner requests and RFPs by scoping needs with Benchling's technical teams, developing pricing inputs, and writing proposals that are precise and persuasive
+
+ - Process and Playbook: Turn one off deals into a repeatable motion from target lists and qualification criteria to deal templates and pipeline reporting
+
+ - Cross-functional Coordination: Keep deals moving across account teams, Legal, Security, Finance, and data engineering; make sure what we commit to partners gets delivered
+
+
+QUALIFICATIONS
+
+ - 3+ years in business development, corporate development, partnerships, licensing, consulting, investment banking, or venture capital, ideally with deals you worked on directly at a biotech, pharma company, or startup
+
+ - Working knowledge of how scientific data is generated in biotech R&D (for example assays, screening, omics, or preclinical studies) and what makes a dataset valuable
+
+ - Strong analytical skills and attention to detail; comfortable building a valuation, reviewing a data room, and pressure-testing assumptions
+
+ - Clear, concise writing; able to produce a proposal or recommendation memo that a senior executive can act on quickly
+
+ - Comfort with commercial and contract terms (licensing, IP, data rights) and working through redlines with Legal
+
+ - Strong fluency with AI: you use AI tools in your daily work and can speak credibly about how models are trained and evaluated
+
+ - Flexibility and a bias for action; energized by building process while running live deals
+
+ - A degree in a scientific discipline (biology, chemistry, bioengineering, or similar) is a strong plus
+
+ 
+
+
+HOW WE WORK
+
+This is an in-person team in San Francisco built around collaborating in the office in a fast-paced environment. We’re in the office Monday through Friday.
+
+
+#LI-KW
+
+Benchling welcomes everyone.
+
+We believe diversity enriches our team so we hire people with a wide range of identities, backgrounds, and experiences. 
+
+We are an equal opportunity employer. That means we don’t discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. We also consider for employment qualified applicants with arrest and conviction records, consistent with applicable federal, state and local law, including but not limited to the San Francisco Fair Chance Ordinance."
+2026-12-17 20:00,Needs review,Anthropic,"OT Security Engineer, Physical Security and Building Systems","Remote-Friendly (Travel Required), United States",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Bachelor's accepted,Not stated (unverified),2026-12-17,https://job-boards.greenhouse.io/anthropic/jobs/5513121008,"IT / Technical Analyst role; skills in posting: LLMs, agentic AI, Git","relevant role, experience level not stated",saved,2026-12-18,"About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Claude is trained and served on hardware in data centers Anthropic operates and in sites partners build and run for us. DCSE secures that footprint: the sites, the hardware moving through them, and the people and vendors who touch it. Every site also runs on operational technology (OT): access control, video, and the building systems behind power, cooling and life safety. Whoever controls one of those can open a door, blind a camera or take a hall down without touching a server. You'll be the engineer who owns the cybersecurity of those systems end to end: hardening baselines, network and identity design, the security testing a device passes before it reaches a site, and verification that what was installed is what was specified. The engineering is in the baselines and in the tooling that proves they hold: configuration kept as code and checked against the installed fleet, named, per-person identity for devices and administrators, and telemetry that puts a tampered controller in front of an analyst like any other security event. Where Anthropic runs the site, you harden the systems yourself; where an operator runs it, you set the requirements, review their design and verify the result from evidence. The goal is security that runs itself, with tools and AI agents doing the routine checks. We favor simple, standard controls and tools that can be verified over elaborate ones. We use Claude throughout our engineering workflow and expect you to as well. You'll work with the rest of DCSE, including the physical security systems engineers who specify the site systems this role hardens, with Anthropic's data center operations, networking and procurement teams, and directly with integrators, product vendors and site operators. The role is based in San Francisco, with remote applicants in the US considered, and involves regular travel to data center sites, which are critical infrastructure. Key responsibilities Hardening baselines: write and own the configuration standards for access control, video and building systems, devices and head-ends alike: services and protocols, credentials and keys, firmware and patch policy, logging, fail-safe and fail-secure behavior, kept as code so a site can be checked against them Tools, automation and AI agents: build the tooling that checks installed configuration against the baseline, finds unmanaged devices, reports firmware and support status across the fleet and keeps test results as evidence, and the agents that watch for drift. When a check keeps costing people time, you build the tool or agent that retires it Network and identity architecture: design the segmentation of these systems from corporate and production networks and from each other, device and administrator identity for equipment that cannot run an endpoint agent, custody of card keys, device certificates and service credentials, and controlled, recorded paths for vendor remote access Device and vendor security testing: bench-test controllers, readers, cameras and building controllers at the configuration and protocol level before they reach a site, with deeper firmware and hardware analysis where it matters; assess the vendors and integrators behind them with a repeatable method; and set the pass or fail bar and approved configurations that purchasing and deployment follow Site verification and acceptance: verify security configuration at site acceptance against the baseline and the network design, on site or from an operator's evidence, and keep these devices in the team's hardware inventory so drift and unmanaged devices surface Security telemetry and response: deliver logs and health from these systems to the team's security monitoring platform so tampering with a door controller or a camera network reaches an analyst, work the event with operations teams when it does, and fix what allowed it Minimum qualifications Have secured operational technology or physical security systems hands-on in deployed environments (access control, video surveillance, building automation or industrial control), both the devices and their network Have done that work for data centers, critical infrastructure or a large hardware fleet Read a vendor's product for what it actually does: protocols such as BACnet, Modbus, OSDP and ONVIF, management interfaces, default credentials, firmware versions and update paths, from packet captures and service enumeration rather than the datasheet Design network segmentation and device and administrator identity for equipment that cannot run an endpoint agent, including what contains a controller the vendor no longer patches Read and review code, design the data systems behind configuration and inventory tooling, and build automation (often with AI coding agents) using Git and code review Write hardening standards an integrator or operator can build to and an assessor can test, and have checked the installed result against them yourself rather than trusting the as-built Reason as an attacker about a building: what a compromised reader, a spoofed camera stream or a manipulated cooling setpoint gets them, and which control stops it Preferred qualifications Hands-on hardware and firmware security testing on embedded devices: firmware extraction and analysis, debug interface probing, protocol fuzzing Experience applying a security framework for industrial or building systems such as NIST SP 800-82 or IEC 62443, and producing evidence an assessor accepted Familiarity with data center facility operations: electrical and mechanical plant, fire and life safety, and why cooling must keep running on local control whatever the security layer does Experience at sites you did not fully control: colocation or operator-run facilities where the head-end, the network or the integrator was someone else's Have built configuration compliance, asset discovery or passive OT network monitoring tooling, or brought these systems' logs into a security operations workflow Have built AI agents or automation that replaced recurring manual security work The annual compensation range for this role is listed below.&nbsp; For sales roles, the range provided is the role’s On Target Earnings (""OTE"") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $320,000 &mdash; $405,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study:&nbsp; A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: &nbsp;We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or criminal histories, in a manner consistent with the requirements of applicable state and local laws, including the San Francisco Fair Chance Ordinance, the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act. We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed.&nbsp; Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you're interested in this work. We think AI systems like the ones we're building have enormous social and ethical implications. We think this makes representation even more important, and we strive to include a range of diverse perspectives on our team. Your safety matters to us. To protect yourself from potential scams, remember that Anthropic recruiters only contact you from&nbsp;@anthropic.com&nbsp;email addresses. In some cases, we may partner with vetted recruiting agencies who will identify themselves as working on behalf of Anthropic. Be cautious of emails from other domains. Legitimate Anthropic recruiters will never ask for money, fees, or banking information before your first day. If you're ever unsure about a communication, don't click any links—visit&nbsp; anthropic.com/careers &nbsp;directly for confirmed position openings. How we're different We believe that the highest-impact AI research will be big science. At Anthropic we work as a single cohesive team on just a few large-scale research efforts. And we value impact — advancing our long-term goals of steerable, trustworthy AI — rather than work on smaller and more specific puzzles. We view AI research as an empirical science, which has as much in common with physics and biology as with traditional efforts in computer science. We're an extremely collaborative group, and we host frequent research discussions to ensure that we are pursuing the highest-impact work at any given time. As such, we greatly value communication skills. The easiest way to understand our research directions is to read our recent research. This research continues many of the directions our team worked on prior to Anthropic, including: GPT-3, Circuit-Based Interpretability, Multimodal Neurons, Scaling Laws, AI &amp; Compute, Concrete Problems in AI Safety, and Learning from Human Preferences. Come work with us! Anthropic is a public benefit corporation headquartered in San Francisco. We offer competitive compensation and benefits, optional equity donation matching, generous vacation and parental leave, flexible working hours, and a lovely office space in which to collaborate with colleagues. Guidance on Candidates' AI Usage: &nbsp;Learn about&nbsp; our policy for using AI in our application process."
+2026-12-17 20:00,Other software,Amentum,Software Engineer 1,"Hanover, MD",United States,Not stated,Entry-Level,Software Engineering,Not stated,"Bachelor's, Associate's",Not stated in the list entry - check the posting,2026-12-17,https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0178796-1,software role without AI/ML focus (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",saved,2026-12-18,"If you want to be part of a dynamic team delivering cutting-edge cyber training solutions, this is the place for you. Amentum is seeking a Software Engineer to join the DevOps team in Hanover, MD. The team develops, deploys, and supports mission-focused cyber training solutions used across multiple locations. Team members work in a collaborative, multidisciplinary environment supporting the entire software development lifecycle, including requirements analysis, software development, testing, deployment, infrastructure management, and operational support. Engineers work closely with instructors, developers, and system administrators to deliver reliable, realistic training capabilities. Unlike many software organizations where engineers are assigned to a single product or technology stack, members of the DevOps team contribute across a diverse portfolio of applications, services, and supporting infrastructure. This provides opportunities to build broad technical expertise while collaborating with teammates to deliver integrated solutions throughout the software development lifecycle.
+
+ This position is ideal for software engineers who enjoy solving complex technical challenges, learning new technologies, and applying their skills across a diverse portfolio of software, infrastructure, and operational systems. you.  
+
+ Work Schedule : The courses being supported are active from 0700-1800 M-F. Contract core hours are 1000-1400. The DevOps team is flexible on arrival and departure time however there are occasions where one or more DevOps team members will be needed to support testing and maintenance before or after course hours. 
+
+ Essential Responsibilities: 
+
+ The Software Engineer will assist in the development, testing, deployment, and maintenance of software applications while building experience across the software development lifecycle under the guidance of senior engineers. 
+
+ Responsibilities include: 
+ • Assist in developing, troubleshooting, testing, and maintaining software applications supporting cyber training environments. 
+• Assist with implementing technical solutions based on established requirements. 
+• Develop software components, scripts, APIs, and user interface enhancements under guidance. 
+• Support the operation and maintenance of software development pipelines. 
+• Assist with application deployment and environment configuration. 
+• Contribute to databases, scripts, automation, and data processing solutions. 
+• Support the creation and maintenance of realistic cyber training environments and simulations. 
+• Perform software testing, debugging, validation, and analysis of results. 
+• Document software designs, configurations, processes, and operational procedures. 
+• Collaborate with instructors, developers, system administrators, and other technical teams to improve training capabilities. 
+• Recommend improvements to applications and workflows. 
+• Familiarity with one or more programming languages and object-oriented software development concepts. 
+• Familiarity with Linux or Windows operating systems. 
+• Exposure to Agile software development practices. 
+• Exposure to virtualization or container technologies is desirable. 
+
+ Security Clearance Required : TS/SCI with Poly 
+
+ Minimum Education & Years of Experience: 
+
+ Bachelor's degree Computer Science, Software Engineering, Information Systems, or related field 
+ OR associate’s degree (or 18 semester hours of military coursework/training in a computer-related field) and two (2) years of relevant experience; 
+ OR High school diploma/GED and four (4) years of relevant experience . 
+
+ Preferred Qualifications: 
+
+ The ideal candidate has experience contributing to software development, DevOps, or application support activities and a desire to expand their knowledge across the software development lifecycle. 
+ Team members may initially bring deeper experience in areas such as user interfaces, backend services, infrastructure, automation, or deployment. These areas represent technical strengths rather than separate roles. Engineers are expected to expand their skills across the full software development and deployment lifecycle. 
+
+ Role Expectations 
+ • Develops familiarity with team applications, services, and deployment processes. 
+• Implements software changes with guidance from senior engineers. 
+• Builds foundational skills across development, testing, and deployment activities. 
+• Write maintainable code and supporting documentation, contributing across multiple projects. 
+
+ All team members are expected to develop familiarity with the team's full portfolio of applications, products, services, and supporting infrastructure. 
+
+ Preferred experience includes coursework, internships, personal projects, or professional experience with one or more of the following: 
+ • Developing software using modern programming languages and frameworks such as Python, JavaScript/TypeScript, Node.js, Go, React, Angular, or similar technologies. 
+• Developing or supporting web applications, backend services, APIs, or databases using SQL or NoSQL technologies. 
+• Software development practices including source control, automated testing, and debugging. 
+• Linux or Windows operating systems, scripting, virtualization, container technologies, or cloud-native concepts. 
+• Automation, CI/CD, or DevOps tools through academic, personal, or professional experience. 
+
+ Successful team members will: 
+ • Demonstrate a willingness to learn new technologies. 
+• Collaborate effectively with teammates. 
+• Produce maintainable, well-documented code. 
+• Grow technical knowledge across the software development lifecycle. 
+• Communicate effectively with technical team members. 
+• Adapt to changing priorities and mission needs. 
+
+ Other Responsibilities: 
+
+ Safety - Amentum enforces a safety culture whereby all employees have the responsibility for continuously developing and maintaining a safe work environment. As appropriate, each employee is responsible for completing all training requirements and fulfilling all self-aid/buddy aid responsibilities, participating in emergency response tasks and serving on safety committees and teams.
+
+ Quality - Quality is the foundation for the management of our business and the keystone to our goal of customer satisfaction. It is our policy to consistently provide services that meet customer expectations. Accordingly, each employee must conform to the Amentum Quality Policy and carry out job activities in compliance with applicable Amentum Quality System documents and customer contracts. Each employee must read and understand his/her Quality Management and Customer Satisfaction responsibilities.
+
+ Procedure Compliance - Each employee must read, understand and implement the general and specific operational, safety, quality and environmental requirements of all plans, procedures and policies pertaining to his/her job. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability or protected veteran status.
+
+ #javelin
+
+ Compensation Details: 
+$145k - $155K 
+ The compensation range or hourly rate listed for this position is provided as a good-faith estimate of what the company intends to offer for this role at the time this posting was issued. Actual compensation may vary based on factors such as job responsibilities, education, experience, skills, internal equity, market data, applicable collective bargaining agreements, and relevant laws.
+
+ Benefits Overview: 
+ Our health and welfare benefits are designed to support you and your priorities. Offerings include:
+ • Health, dental, and vision insurance
+
+• Paid time off and holidays
+
+• Retirement benefits (including 401(k) matching)
+
+• Educational reimbursement
+
+• Parental leave
+
+• Employee stock purchase plan
+
+• Tax-saving options
+
+• Disability and life insurance
+
+• Pet insurance
+
+ Note: Benefits may vary based on employment type, location, and applicable agreements. Positions governed by a Collective Bargaining Agreement (CBA), the McNamara-O'Hara Service Contract Act (SCA), or other employment contracts may include different provisions/benefits. 
+
+ Original Posting: 
+12/17/2026 - Until Filled Amentum anticipates this job requisition will remain open for at least three days, with a closing date no earlier than three days after the original posting. This timeline may change based on business needs.
+
+ Amentum is proud to be an Equal Opportunity Employer. Our hiring practices provide equal opportunity for employment without regard to race, sex, sexual orientation, pregnancy (including pregnancy, childbirth, breastfeeding, or medical conditions related to pregnancy, childbirth, or breastfeeding), age, ancestry, United States military or veteran status, color, religion, creed, marital or domestic partner status, medical condition, genetic information, national origin, citizenship status, low-income status, or mental or physical disability so long as the essential functions of the job can be performed with or without reasonable accommodation, or any other protected category under federal, state, or local law. Learn more about your rights under Federal laws and supplemental language at Labor Laws Posters ."
 2026-12-17 17:00,Other software,Twitch,"Software Engineer I, Creator Monetization","San Francisco, CA",United States,Not stated,Entry-Level,Software Engineering,1+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-17,https://job-boards.greenhouse.io/twitch/jobs/8986120002,software role without AI/ML focus,title; 1 yrs stated,saved,2026-12-17,"About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn &nbsp;and&nbsp; X ,&nbsp; and discover the projects we’re solving on our&nbsp; Blog . Be sure to explore our&nbsp; Interviewing Guide &nbsp;to learn how to ace our interview process. About the Role We're looking for a Software Engineer to join our Creator Monetization team - the engine that helps 7+ million creators turn their passion into sustainable careers. Our team’s mission is to empower creators to continue doing what they love by building intuitive, accessible monetization tools, programs, and resources that reward authentic community engagement. You'll work on the engineering systems that directly impact creators’ livelihoods, building and scaling the platforms that enable the Twitch Partner Program, DJ Program, Plus Program, and Extensions Monetization. These are the large-scale distributed systems that allow creators to monetize, calculate creator earnings, and power revenue analytics that help creators understand and grow their income on Twitch. As part of our team, you will take ownership over our services powering creator monetization - architecting, building, and operating mission-critical systems. You will have the autonomy to work across the stack and collaborate closely with engineers throughout our larger Creator Growth organization, partnering with product managers, designers, and data analysts to deliver scalable monetization solutions that make a real difference to creators across the globe. You Will: Build systems that matter: Contribute to experiences and services that power creator earnings, payouts, and monetization programs that directly impact millions of creators’ livelihoods Deliver code with impact : Write and maintain code in Go, TypeScript, or other languages in our stack, with mentorship from senior engineers and tech leads who will help you grow Solve problems that span multiple teams : Collaborate with product managers, designers, and engineers across the organization to understand complex requirements and deliver elegant solutions Shape how we build: Improve engineering processes, participate in design discussions, and contribute to code reviews that raise the bar for the entire team You Have: Minimum of Bachelor’s degree in Computer Science or prior relevant engineering experiences 1+ years of software engineering experience Strong understanding of data structures, algorithms, data modeling and schema design Strong problem-solving skills and eagerness to learn new technologies and systems Demonstrated ability to translate business and product requirements into technical solutions, ideally in monetization or high-traffic consumer products Proficient experience level in one or more of the following language: Go, Typescript, Ruby, Java, C++ Bonus Points You’re a creator or Twitch streamer or have previous experience in the gaming industry or creator space Perks Medical, Dental, Vision &amp; Disability Insurance 401(k) Maternity &amp; Parental Leave Flexible PTO Amazon Employee Discount &nbsp; Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. &nbsp; Job ID: TW9355 The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life &amp; AD&amp;D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, CA, San Francisco $127,100 &mdash; $185,000 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates."
 2026-12-17 17:00,Needs review,SpaceX,Software Engineer (Starshield SI),"Washington, DC",United States,Regular,Entry-Level,Software Engineering,2+ yrs required,Bachelor's accepted,"Needs review — work-authorization wording: U.S. person / export control, security clearance mentioned (not as a requirement)",2026-12-17,https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002,"Software Engineering role; skills in posting: Python, machine learning, LLMs, agentic AI, cloud, Docker/Kubernetes",requires 2 yrs experience; work-authorization wording needs review,saved,2026-12-17,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SOFTWARE ENGINEER (STARSHIELD SI) This team focuses on operating and deploying SI capabilities (models, APIs, tools, and integrations) for U.S. federal agencies. You'll work closely with product, research, infrastructure, and legal/governance teams to make SI and future models maximally useful for missions while upholding SpaceX's standards, transparency, and ethical standards. &nbsp; Starshield Software Engineers are responsible for the health, performance, and stability of the services that power these missions. You own the full end-to-end cycle of service reliability—from responding to outages to improving codebases and building lasting solutions. &nbsp; You will tackle critical issues for key government customers, introduce observability into complex systems, address technical debt in essential codebases, and inform strategic investments in core products. We are looking for engineers who enjoy deep-dive troubleshooting, feel strong ownership over the problems they encounter, and recognize the urgency of customer-facing outages. &nbsp; During periodic on-call shifts, you will respond to automated alerts, investigate issues reported by customers, and share technical expertise with adjacent product teams. &nbsp; RESPONSIBILITIES: Own the health, performance, and stability of integrations between frontier SI models (e.g., Grok family) and government systems, platforms, and data environments Continuously invest in documentation, metrics, monitors, and other troubleshooting tools that keep these services observable and operable Tackle critical issues for key government customers: respond to automated alerts, investigate reported problems, and drive lasting fixes Partner with agency stakeholders and adjacent product teams to understand operational needs, share technical expertise, and iterate based on real-world feedback. Partner with agency stakeholders to understand requirements, prototype solutions, and iterate rapidly based on real-world feedback Address technical debt in essential codebases and inform strategic investments in core products Participate in on-call rotations during business hours and occasional weekends, maintaining resilient, high-uptime production systems BASIC QUALIFICATIONS: &nbsp; &nbsp;Bachelor's degree in computer science, engineering or another STEM discipline; OR 2+ years of professional experience in software development in lieu of a degree PREFERRED SKILLS AND EXPERIENCE: &nbsp; 1+ years of hands-on software engineering experience building scalable systems, APIs, or SI/ML applications (strong Python proficiency, other languages a plus) Experience working with large language models, generative SI, or agentic systems—either in research, production, or applied engineering 1+ years of experience working on enterprise applications that serve &gt;10,000 users distributed across geograp hies and time zones Familiarity with government or public sector technology environments (federal civilian agencies, state/local gov, or regulated industries like healthcare, finance, or infrastructure) Strong product sensibility: ability to translate ambiguous stakeholder needs into concrete technical solutions Demonstrated ability to write clean, maintainable, high-performance code under tight timelines Exceptional problem-solving skills and intellectual curiosity—you thrive on hard, ambiguous challenges Excellent communication skills; you can explain complex technical concepts to non-technical partners clearly and concisely Experience with cloud platforms (AWS, GCP, Azure), containerization (Docker/Kubernetes), API orchestration ADDITIONAL REQUIREMENTS: &nbsp; Must be willing to work extended hours and weekends as needed 20% travel may be required to government sites This position requires successfully obtaining and maintaining a Top Secret Security Clearance as a condition of employment. While the clearance may not be immediately necessary upon hire, we encourage you to initiate the application process promptly upon accepting this offer. Your ability to secure the necessary clearance is essential for fulfilling key responsibilities of the role. Should you be unable to obtain it, SpaceX reserves the right to modify or terminate your employment to align with operational needs COMPENSATION AND BENEFITS: Pay Range: Level 1: $125,000.00 - $160,000.00 Level 2: $145,000.00 - $195,000.00 Your actual level and base salary will be determined on a case-by-case basis and may vary based on the following considerations: job-related knowledge and skills, education, and experience. Base salary is just one part of your total rewards package at SpaceX. You may also be eligible for long-term incentives, in the form of company stock or long-term cash awards, as well as potential discretionary bonuses and the ability to purchase additional stock at a discount through an Employee Stock Purchase Plan. You will also receive access to comprehensive medical, vision, and dental coverage, access to a 401(k) retirement plan, short and long-term disability insurance, life insurance, paid parental leave, and various other discounts and perks. You may also accrue 3 weeks of paid vacation and will be eligible for 10 or more paid holidays per year. Employees accrue paid sick leave pursuant to Company policy which satisfies or exceeds the accrual, carryover, and use requirements of the law. Those with an active clearance will receive a 10% differential, up to an additional $20,000 annually, once officially briefed into a classified program. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;"
-2026-12-17 17:00,Other software,Sierra Nevada Corporation,Test Engineer I,"Sparks, NV",United States,Full time,Entry-Level,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Sparks-NV/Test-Engineer-I_R0031465,software role without AI/ML focus,title,pending,,
+2026-12-17 17:00,Other software,Sierra Nevada Corporation,Test Engineer I,"Sparks, NV",United States,Full time,Entry-Level,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-17,https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Sparks-NV/Test-Engineer-I_R0031465,software role without AI/ML focus,title,saved,2026-12-18,"Do you have an eye for detail and enjoy working with amazing products and tools? Join us in championing and protecting explorers and heroes! As a Test Engineer I, you will be responsible for supporting the test and certification of advanced aerospace and defense products. Your role will involve developing and executing basic test plans and procedures to ensure product requirements are met. This position will also require you to collaborate with cross-functional teams and utilize industry-standard tools to perform tests on components and systems.
+
+Our testing approach evolves with the design maturity, extending from initial stages through to post-production follow-ups on subsequent articles.
+
+The role involves extensive system testing, aimed at assessing a broad spectrum of mission equipment such as communication, computing, navigation, and surveillance systems, to ensure they meet design and functionality standards.
+
+Please note, this role does not require any knowledge or skills related to software or automation testing. 
+
+The Mission Solutions and Technologies (MST) business area provides affordable, turn-key command/control, communications, integrated ISR, force protection and security solutions worldwide. The MST team has a long legacy of supporting the Department of Defense, Department of Homeland Security, commercial and international customers with years of experience in platform operations, engineering and full lifecycle management across domains – air, land, sea, space and cyber. 
+
+ Responsibilities: 
+ • Assist in the development and execution of test plans and procedures.
+• Perform basic testing and validation of components and systems/sub-systems.
+• Record and analyze test data, providing initial reports on test results.
+• Collaborate with engineering teams to ensure test requirements are understood and met.
+• Maintain test equipment and ensure proper calibration and functionality.
+• Participate in internal/external meetings and briefs.
+• Running Anechoic chamber test range and evaluating performance of radar systems.
+
+ Qualifications You Must Have: 
+ • Bachelor's of Science in Engineering or related field, or related technology degree.
+• 0-2+ years of experience in test engineering or a related role.
+• Basic understanding of requirements, testing principles, and methodologies.
+• Conceptual knowledge of engineering principles and practices.
+• Familiarity working in multi-disciplinary design and development teams.
+• Knowledge of requirements management, system design, and systems integration.
+• Exposure to planning, conducting and documenting Verification and Validation (V&V) activities.
+ • Proficiency in Microsoft Excel, including the ability to organize, analyze, and maintain data accurately.
+• Ability to safely lift and move materials weighing up to 50 pounds.
+ • Ability to obtain and maintain United States Secret security clearance
+
+ Qualifications We Prefer: 
+ • Internship or project experience in aerospace or defense industry.
+• Experience with various testing equipment, standards, and methodologies to include manual and automated testing.
+• Ability to prepare complex and professional test plans, test procedures, and test reports in order to demonstrate compliance to system requirements.
+• Ability to read schematics, use service manuals, follow test procedures, and use logical trouble shooting techniques.
+• Knowledge of antenna theory, design, testing, and performance characteristics preferred.
+• Experience working in an RF laboratory environment, including use of RF test equipment and measurement techniques. 
+
+ Essential Functions: 
+ • Ability to work on a computer for extended periods.
+• Ability to lift up to 50 lbs regularly.
+• Occasional travel may be required.
+• Ability to work in an office, lab, hangar, or offsite environment.
+
+ This posting will be open for application for a minimum of 5 days and may be extended based on business needs. 
+
+ SNC offers a generous benefit package, including medical, dental, and vision plans, 401(k) with 150% match up to 6%, life insurance, 3 weeks paid time off, tuition reimbursement, and more . 
+
+ IMPORTANT NOTICE: 
+This position requires the ability to obtain and maintain a Secret U.S. Security Clearance. U.S. Citizenship status is required as this position needs an active U.S. Security Clearance for employment. Non-U.S. citizens may not be eligible to obtain a security clearance. The Department of Defense Consolidated Adjudications Facility (DoD CAF), a federal government agency, handles the adjudicative aspects of the security clearance eligibility process for industry applicants. Adjudicative factors which affect the outcome of the eligibility determination include, but are not limited to, allegiance to the U.S., foreign influence, foreign preference, criminal conduct, security violations and illegal drug use. 
+ Learn more about the background check process for Security Clearances. 
+
+ SNC is a global leader in aerospace and national security committed to moving the American Dream forward. We’re known and respected for our mission and execution focus, agility, and disruptive and rapid innovation. We provide leading edge technologies and transformative solutions that support our nation’s most critical security needs. If you are mission-focused, thrive in collaborative environments, and want to make our country stronger with state-of-the-art technologies that safeguard freedom, join our team! 
+
+ SNC is an Equal Opportunity Employer committed to an environment free of discrimination. Employment decisions are made based on merit without regard to race, color, age, religion, sex, national origin, disability, status as a protected veteran or other characteristics protected by law."
 2026-12-17 17:00,Other software,RTX,Software Engineer Intern,"Cedar Rapids, IA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-17,https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1,software role without AI/ML focus (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",saved,2026-12-17,"Date Posted: 
 2026-12-17
 
