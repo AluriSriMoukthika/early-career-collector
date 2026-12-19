@@ -1,4 +1,63 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-19 11:00,Confirmed,Exowatt,Physical Systems & AI Intern - Austin,"Austin, TX; Miami, FL",United States,Internship,Internship,Machine Learning / AI,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-19,https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-19,"Exowatt is a frontier power company pioneering clean, firm energy to sustainably power the AI era. Its flagship technology, the Exowatt P3, was named one of TIME’s Best Inventions of 2026. The modular system captures solar energy, stores it as heat and dispatches electricity on demand. Founded in 2023 and headquartered in Miami, FL, Exowatt is building energy infrastructure to deliver reliable, scalable power for AI and data centers.
+ 
+We’re hiring mechanical, electrical, or optical engineering interns to join our Software team in Austin for Spring 2027. You’ll work as a pair, join a new team each month, and build AI tools for our engineers.
+ 
+The term runs January 12 to April 16, 2027. This role is in person at our Austin, TX office, with occasional trips to our Miami office. You’ll start alongside our Software & AI interns. 
+
+
+What You Will Do
+Each month, you and your partner join a different hardware or R&D team. With each team, you’ll:
+
+ Learn the hardware.
+
+ Work hands-on with our engineers and find where AI and better tools can save them time.
+
+ Build AI tools. Build agents, bots, and automations with them, such as tools that run tests, sort through test data, or check drawings, using coding agents like Claude Code, Codex, or Cursor every day. See it through.
+
+ Get your work into real use and make sure it works end to end for the engineers relying on it. Teach as you go. Help each team learn to use AI in their own work.
+
+About You
+Currently pursuing a bachelor’s, master’s, or PhD in mechanical, electrical, or optical engineering or a related field, graduating in Spring 2027.
+
+ Available to work in person in Austin, TX from January 12 to April 16, 2027.
+
+ A solid hands-on foundation: you’ve designed, built, or tested real hardware in a lab, on a team, or on your own.
+
+ You love AI. You already automate your work with AI agents and bots and have opinions about which ones work.
+
+ Enough programming to scope a problem, guide a coding agent, and check its work.
+
+ A flexible mindset: you’re eager to learn, adapt quickly, and enjoy moving between teams and problems.
+
+ Clear communication, including with people who don’t write code.
+
+Nice To Have
+Experience building agents, bots, or automations that other people use.
+
+ Experience with CAD, simulation, electrical or optical design, or test and data acquisition.
+
+ A student design team like Formula SAE, Baja, or rocketry, or work in a research lab.
+
+ Hackathons, open source work, or a project with real users.
+
+ Interest in energy, thermal systems, or how hardware gets built and tested at scale.
+
+ Side projects you’re proud of. 
+
+ None of these are required. If you have a few, tell us about them.
+
+ Send us one link to something you built: a GitHub repo, a website, or a CAD model.
+
+How We Work
+We’re a small team that builds a lot, and our interns ship real work.
+
+ You’ll work with engineers across design, testing, manufacturing, and R&D.
+
+ We use AI agents across the company and build much of our own tooling for them.
+
+ We build in-house when it beats buying. Changes are small and ship often."
+2026-12-19 11:00,Other software,Boeing,"Associate/Entry Level Design, Analysis and Test Engineer","St Charles, MO; Berkeley, MO; Mascoutah, IL; Hazelwood, MO",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-19,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Associate-Entry-Level-Design--Analysis-and-Test-Engineer---Sign-on-Bonus-Potential--_JR2026532330,software role without AI/ML focus (via SimplifyJobs list),"title; defense/ITAR employer - list entry has no description, check citizenship/clearance",pending,,
 2026-12-19 08:00,Other software,Uber,Software Engineer Intern,"Seattle, WA; SF; Sunnyvale, CA",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-18,https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-19,
 2026-12-19 08:00,Confirmed,Tesla,"Data Engineer Intern - Fleet Data, Self-Driving","Palo Alto, CA",United States,Internship,Internship,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-19,https://www.tesla.com/careers/search/job/293527,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-19,
 2026-12-19 08:00,Confirmed,JP Morgan Chase,Market Risk Time Series Analytics Analyst,"Jersey City, NJ",United States,Not stated,New Graduate,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-19,https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-19,
@@ -1372,7 +1431,81 @@ Simply put, we hire qualified applicants representing a wide range of background
 
 This organization participates in E-Verify Employment Eligibility Verification. In general, MillerKnoll positions are closed within 45 days and are open for applications for a minimum of 5 days. We encourage our prospective candidates to submit their application(s) expediently so as not to miss out on our opportunities. We frequently post new opportunities and encourage prospective candidates to check back often for new postings. 
  MillerKnoll complies with applicable disability laws and makes reasonable accommodations for applicants and employees with disabilities. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please contact MillerKnoll Talent Acquisition at careers_help@millerknoll.com ."
-2026-12-18 17:00,Confirmed,Leidos,Network Orchestration and Analytics Engineering Intern,(not listed) [US? unverified],United States,Internship,Internship,Data Engineering,Not stated,Not stated,Not stated (unverified),(no date),https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788,Data Engineering role; skills in posting: none listed,,pending,,
+2026-12-18 17:00,Confirmed,Leidos,Network Orchestration and Analytics Engineering Intern,(not listed) [US? unverified],United States,Internship,Internship,Data Engineering,Not stated,Not stated,Not stated (unverified),(no date),https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788,Data Engineering role; skills in posting: none listed,,saved,2026-12-19,"Position Summary 
+ Leidos is seeking a motivated Network Orchestration & Analytics Engineering Intern to support the Army Global Unified Network (AGUN) program. This internship offers hands-on exposure to enterprise network modernization, network monitoring, automation, systems integration, and technical analytics supporting the U.S. Army's global network infrastructure. The selected intern will work alongside experienced engineers and technical professionals to gain practical experience with network management technologies, infrastructure monitoring, data visualization, and network migration activities. This opportunity is ideal for a student interested in developing technical skills in network engineering, systems engineering, automation, or information technology while contributing to a large-scale enterprise modernization program.
+
+ Primary Responsibilities 
+ • Assist engineering personnel with network monitoring, orchestration, and infrastructure modernization activities.
+• Support the development and maintenance of network monitoring dashboards, performance reports, and data visualizations.
+• Assist with collecting, organizing, and analyzing network performance and operational data.
+• Gain exposure to network monitoring and analytics platforms such as Grafana, Elastic Stack (ELK), and similar technologies.
+• Support basic automation activities, including scripting, workflow documentation, and testing under engineering supervision.
+• Assist with documenting legacy network environments, configurations, and migration requirements.
+• Participate in network integration testing, validation activities, and technical reviews.
+• Develop and maintain technical documentation, network diagrams, configuration records, and standard operating procedures.
+• Support tracking and reporting of technical issues, migration activities, and engineering action items.
+• Collaborate with engineering, migration, cybersecurity, and operations teams to gain an understanding of enterprise network modernization activities.
+• Participate in technical meetings, training opportunities, and assigned projects to develop practical engineering skills.
+ Basic Qualifications 
+ • Currently enrolled in an accredited college or university pursuing a degree in Computer Science, Information Technology, Network Engineering, Systems Engineering, Cybersecurity, or a related technical field.
+• U.S. citizenship required.
+• Ability to obtain a Secret security clearance prior to start.
+• Ability to obtain certifications to meet the 8570 requirement (CCNA-Security, CySA+, CND, or Security+ CE).
+• Foundational understanding of computer networking concepts, operating systems, or software development.
+• Interest in network automation, infrastructure monitoring, data analytics, or enterprise network technologies.
+• Strong analytical, organizational, and problem-solving skills.
+• Ability to learn new technologies and work collaboratively with technical teams.
+• Effective written and verbal communication skills.
+
+ Preferred Qualifications 
+ • Academic coursework or project experience involving networking, systems administration, programming, or data analytics.
+• Familiarity with Python, Linux, or basic scripting concepts.
+• Exposure to networking protocols such as TCP/IP, DNS, routing, and switching.
+• Familiarity with data visualization tools, dashboards, or monitoring applications.
+• Exposure to Git, GitLab, Docker, or other development and infrastructure tools.
+• Familiarity with CompTIA Network+, Security+, or CCNA concepts.
+• Interest in supporting Department of Defense technology modernization initiatives.
+ Internship Learning Opportunities 
+ • Gain exposure to large-scale enterprise network infrastructure and modernization activities.
+• Learn how network orchestration and monitoring technologies support operational environments.
+• Develop practical experience in technical analytics, reporting, and automation.
+• Participate in engineering discussions and observe technical problem-solving approaches.
+• Complete an assigned technical project or deliverable under the guidance of an experienced engineering mentor.
+• Present internship accomplishments and lessons learned to the team at the conclusion of the internship.
+
+ Potential summer internship projects: 
+ 1. Network Monitoring & Analytics Dashboard 
+ Assist with developing or enhancing dashboards using Grafana or other approved monitoring tools to visualize network health, performance, and operational trends.
+ Deliverable: Functional dashboard or prototype with supporting documentation.
+
+ 2. Network Orchestration Workflow Improvement 
+ Work with engineers to document an existing orchestration workflow, identify opportunities to reduce manual steps, and help test an approved automation improvement.
+ Deliverable: Workflow documentation, improvement recommendations, and a tested prototype where permitted.
+
+ 3. Legacy Network Discovery & Migration Mapping 
+ Assist with organizing legacy network inventory data, documenting device relationships, and developing visualizations that help engineers understand migration dependencies.
+ Deliverable: Updated network inventory, dependency mapping, or migration visualization.
+
+ 4. Network Telemetry & Performance Analysis 
+ Analyze approved network monitoring data to identify trends in utilization, performance, and system health. Help engineers establish baseline metrics and identify anomalies.
+ Deliverable: Performance analysis report with visualizations and recommendations.
+
+ 5. Post-Migration Validation & Reporting 
+ Support the development of standardized checklists, test result summaries, and reporting templates to help engineers validate network capabilities following migration.
+ Deliverable: Standardized validation checklist and reporting template, potentially with a dashboard.
+
+ 6. Monitoring Data Integration & Quality Improvement 
+ Assist with evaluating how network monitoring data is collected, organized, and presented. Identify inconsistencies, missing data, or opportunities to improve reporting.
+ Deliverable: Data quality assessment and recommended improvements to an existing monitoring process.
+ If you're looking for comfort, keep scrolling. At Leidos, we outthink, outbuild, and outpace the status quo — because the mission demands it. We're not hiring followers. We're recruiting the ones who disrupt, provoke, and refuse to fail. Step 10 is ancient history. We're already at step 30 — and moving faster than anyone else dares.
+
+ Original Posting: 
+December 18, 2026 
+ For U.S. Positions: While subject to change based on business needs, Leidos reasonably anticipates that this job requisition will remain open for at least 3 days with an anticipated close date of no earlier than 3 days after the original posting date as listed above.
+
+ Pay Range: 
+Pay Range $49,550.00 - $89,300.00 
+ The Leidos pay range for this job level is a general guideline only and not a guarantee of compensation or salary. Additional factors considered in extending an offer include (but are not limited to) responsibilities of the job, education, experience, knowledge, skills, and abilities, as well as internal equity, alignment with market data, applicable bargaining agreement (if any), or other law."
 2026-12-18 17:00,Confirmed,Learfield Amplify,Marketing Data & Analyst Intern,"Irvine, CA",United States,Internship,Internship,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-18,https://learfield.wd5.myworkdayjobs.com/en-US/Learfield/job/Irvine-CA/Marketing-Data---Analyst-Intern_R101698-1,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-18,"We are seeking a highly motivated, detail-oriented individual to join PAC Digital, Paciolan’s digital marketing team, as a Marketing Data & Analyst Intern. The intern will standardize and integrate data from multiple list sources, analyze datasets to identify trends and insights, manage CRM audience lists for advertising platforms such as Google Ads and Meta, and turn findings into client-ready presentations and dashboards. This role supports PAC Digital by maintaining accurate datasets and developing clear, data-driven stories for clients. 
 
  The Program 
@@ -1402,7 +1535,89 @@ This organization participates in E-Verify Employment Eligibility Verification. 
 
  Learfield offers a full spectrum of benefits for eligible employees including Medical, Dental, Vision, Health Savings Account, Life Insurance and Other Insurance Plans, Flexible Paid Time Off (minimum 10+ days annually), including Parental Leave, 20 Paid Holidays, 401(k) + Match, and Short/Long Term Disability. Leave benefits are consistent with state and local laws, including the Colorado Health Families and Workplaces Act.
  Learfield is an Equal Opportunity Employer. We provide equal employment opportunities to applicants and employees without regard to race; color; sex; gender identity; sexual orientation; religious practices and observances; national origin; pregnancy, childbirth, or related medical conditions; status as a protected veteran or spouse/family member of a protected veteran; or disability."
-2026-12-18 17:00,Confirmed,Kontoor Brands,Data & Analytics Intern - Analytics & Data Governance,"Greensboro, NC",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-18,https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-18 17:00,Confirmed,Kontoor Brands,Data & Analytics Intern - Analytics & Data Governance,"Greensboro, NC",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-18,https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-19,"Who We Are: 
+ Kontoor Brands is a global apparel company with deep authority in the denim, outdoor and workwear categories. Wrangler® and Helly Hansen® are iconic brands that empower consumers to pursue their passions with confidence and authenticity through innovative design, exceptional products and compelling performance.
+
+ Job Posting: 
+ Find Your Fit at Kontoor Brands! 
+
+ Ready to gain real-world experience with the company behind Wrangler® and Helly Hansen®? 
+
+ At Kontoor Brands, our people are at the heart of what we do. We’re a global apparel company where collaboration, creativity, and fresh perspectives help move our business forward. 
+
+ Our 10-week, paid summer internship program is designed to help you build your skills, make meaningful connections, and explore what's possible for your future career. 
+
+ More than just an internship, it's an opportunity to: 
+ • Make an Impact: Contribute to meaningful work within your team and collaborate with fellow interns to develop solutions to real business challenges. 
+ • Build Connections: Learn from experienced professionals, connect with leaders across Kontoor, and build relationships with fellow interns and employees. 
+ • Explore Your Future: Discover different areas of our business through hands-on learning, professional development, and opportunities to explore career paths in the apparel industry. 
+
+ Whether you're exploring career possibilities or gaining experience in your chosen field, you'll have opportunities to bring your ideas to the table, take on new challenges, and grow along the way. 
+
+ Program Overview 
+ • 10-week, full-time paid internship 
+ • Based in Greensboro, NC (must be local or willing to relocate) 
+ • Meaningful projects and hands-on experience 
+ • Mentorship, networking, and professional development opportunities 
+
+ Find Your Fit if You: 
+ • Are currently enrolled in an accredited undergraduate college or university program and eligible for a paid internship 
+ • Are authorized to work in the U.S. without restrictions 
+ • Have demonstrated leadership through academics, extracurricular activities, or community involvement 
+ • Enjoy solving problems, taking initiative, and working collaboratively 
+ • Bring curiosity, a willingness to learn, and fresh ideas 
+ • Knowledgeable of Microsoft Office (Excel, Word, PowerPoint, Teams, etc.) 
+
+ Your internship could be just the beginning! Opportunities for full-time employment may be available following the program, based on individual performance and business needs. 
+
+ Bring your ideas. Build your experience. Find Your Fit at Kontoor Brands! 
+
+ Summer Intern, Analytics & Data Governance 
+
+ Job Summary 
+ We are looking for a Data & Analytics Intern who is eager to build a career in analytics and data science. The intern will support the team by assisting with descriptive and diagnostic insights, primarily using Power BI and Snowflake, while learning about predictive modelling, machine-learning initiatives, and experiment design in the supply chain domain. This role offers hands-on learning, mentorship, and exposure to real business problems.
+
+ Responsibilities 
+ • Assist in collecting, cleaning, and building report data for the planning organization.
+• Support the translation of business questions into well-defined metrics and visualizations under guidance from senior team members.
+• Partner with Data Engineering to learn about data pipelines and help validate data against certified single sources of truth.
+• Help prepare and present insights to stakeholders across Supply Chain, Finance, and Merchandising.
+• Collaborate with IT and other departments to learn about data infrastructure and technology solutions.
+• Support data governance best practices by documenting and checking the quality, consistency, and accessibility of data.
+• Communicate with planning departments to identify additional reporting needs and training opportunities
+• Assist in troubleshooting Operational Technology systems and networks for improved operational efficiency.
+
+ Experience 
+ • Currently pursuing a bachelor’s or master’s degree in a quantitative field (e.g., analytics, statistics, engineering, supply chain, computer science)
+• Prior internship, coursework, or project experience in an analytics, business-intelligence, or data-centric setting
+• Working knowledge of Power BI, including DAX and data modelling; willingness to learn row-level security
+• Basic SQL skills; exposure to Snowflake or a comparable cloud data-warehouse platform is a plus
+• Ability to turn data into clear observations and business recommendations
+• Effective written and verbal communication with both technical and non-technical audiences
+
+ Preferred qualifications 
+ • Exposure to forecasting or machine-learning methods such as Prophet or ARIMA through coursework or projects
+• Coursework or project experience with Python or R for data wrangling and exploratory analysis
+• Exposure to Snowflake, dbt, or similar transformation frameworks
+• Familiarity with statistical techniques such as A/B testing and regression analysis
+• Familiarity with version control (e.g., Git)
+
+ Education 
+ • Currently enrolled in an accredited bachelor’s or master’s degree program in a quantitative or related field. No certifications required.
+
+ Skills 
+ • Data collection, report building, and data preparation
+• Ability to collaborate with cross-functional groups.
+• Willingness to support special projects involving multiple functional areas.
+• Curiosity and an innovative approach to learning new tools, processes, and problem solving.
+• Strong analytical skills related to data quality issues to determine causes and/or solutions.
+
+ Why Kontoor Brands? 
+ At Kontoor, we offer a comprehensive benefit package to fit your lifestyle. Our benefits are crafted with the same care as our products.
+
+ When our employees are healthy, secure, and well, they bring their best selves to work. Kontoor Brands supports you with a competitive benefits program that provides choice and flexibility to meet your and your family’s needs – now and in the future. We offer resources to support your physical, emotional, social, and financial wellbeing, plus benefits like discounts on our apparel. Kontoor Brands also provides four weeks of Paid Parental Leave to eligible employees who are new parents, Flexible Fridays, and Tuition Reimbursement.
+
+ We are proud to offer a workplace culture centered on equitable opportunities and a sense of belonging for all team members. Here we have a global workforce of high-performing teams that both unlocks our individual uniqueness and harnesses our collaborative talents."
 2026-12-18 17:00,Other software,Johnson Controls,Nextgen Software Engineer,"Milwaukee, WI; Westford, MA",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-18,https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30288273,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,saved,2026-12-18,"Launch your Career with Us! 
  Our 18-month Engineering Training Program offers 3-4 rotational assignments across engineering and business functions, providing hands-on experience, leadership development, and exposure to some of the industry's top talent. 
 
