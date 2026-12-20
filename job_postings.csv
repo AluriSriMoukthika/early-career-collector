@@ -1,4 +1,5 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-20 11:00,Confirmed,Gartner,Associate Data Analyst,"Stamford, CT; Irving, TX",United States,Not stated,Entry-Level,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-20,https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
 2026-12-19 17:00,Needs review,Cerebras,Physical Design Engineer,"Sunnyvale, CA",United States,FullTime,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-19,https://jobs.ashbyhq.com/cerebras/f6d08ff0-97f9-4400-b747-96c17c99523a,"title not specific, but the work is technical: Python, machine learning, agentic AI, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-19,"ABOUT CEREBRAS
 
 Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.
@@ -2295,7 +2296,37 @@ LOCATION -- Cincinnati, Ohio 45202
 2026-12-18 17:00,Confirmed,Dell Technologies,Applied Data Scientist - User Insights,"Austin, TX",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-18,https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
 2026-12-18 17:00,Confirmed,CVS Health,Data Engineer,CT - Hartford,United States,Full time,Entry-Level,Data Engineering,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-18,https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Data-Engineer_R1119744,"Data Engineering role; skills in posting: Python, SQL, machine learning, generative AI, LangChain/LangGraph, Spark",,saved,2026-12-18,"We’re reimagining health care, making it more affordable, accessible, and connected. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. Position Summary We are seeking an experienced Data Engineer – GCP to support the development, modernization, and operation of the Commercial business data Platform. The role will design and maintain scalable data pipelines, integration solutions, and reporting capabilities using GCP, Python, PySpark, SQL, Kafka, MongoDB, and modern DevOps technologies . The position will focus on modernizing legacy data processes, improving data quality and automation, enabling batch and near real-time processing, and ensuring reliable, secure, and scalable production operations Work Environment and Flexibility This is a hybrid/remote position. The successful candidate must be able to commute to the primary office location in Hartford, CT with an expectancy of being in the office a minimum of four (4) days per week for team meetings, planning sessions, and operational oversight. Required Qualifications 2+ years of experience in Data Engineering, Data Integration, or Enterprise Data Platforms. Strong experience with Python, SQL, ETL/ELT, and data pipeline development . Experience with BigQuery, Composer, Dataflow, Dataproc, Pub/Sub, Cloud Storage, Cloud SQL, and GKE . Experience with GCP or another major cloud platform . Experience with Spark/PySpark and distributed data processing. Knowledge of relational and NoSQL databases, data modeling, and data warehousing. Experience with Git, CI/CD , testing, troubleshooting, and production support. Understanding of data quality, security, governance, and compliance . Strong analytical, communication, and cross-functional collaboration skills. Preferred Qualifications Experience with Kafka, CDC, MongoDB, APIs, and event-driven architectures . Experience modernizing legacy ETL/reporting systems to cloud-native solutions. Healthcare, insurance, financial, or regulatory reporting experience. Exposure to API, AI/ML, GenAI, RAG, LangChain, or vector search . Google Cloud certification such as Professional Data Engineer . Degree in Computer Science, Engineering, or a related field. Education Bachelor’s degree or equivalent experience (high school diploma/GED + 4 years of relevant experience). Anticipated Weekly Hours 40 Time Type Full time Pay Range The typical pay range for this role is: $79,310.00 - $158,620.00 This pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls. The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors. This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. This full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility. We anticipate the application window for this opening will close on: 12/24/2026 Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws. Supporting our colleagues, at work and beyond At CVS Health, our greatest strength is our people. Our colleagues fuel our future, and we’re committed to fostering a workplace where everyone feels valued, respected and that they belong. We offer competitive wages and a range of benefits, programs and resources designed to support the physical, emotional, and financial wellness of our colleagues and their families. Benefits and eligibility may vary based on role, location, and employment status. For more information, visit Benefit Moments ."
 2026-12-18 17:00,Other software,Corning,Software Engineer Intern,"Fairport, NY",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-18,https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-18,
-2026-12-18 17:00,Other software,Boston Dynamics,Software Engineer Intern - Multiple Teams,"Waltham, MA",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-18,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-18 17:00,Other software,Boston Dynamics,Software Engineer Intern - Multiple Teams,"Waltham, MA",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-18,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-20,"Software Intern, Controls — Logistics Robotics, Stretch Team 
+ Location: Waltham, MA (Public transportation accessible from Boston/Alewife) Start Date: June 2027 
+
+ Are you a rising junior, rising senior, or graduate student in Robotics, Computer Science, or a related field, motivated and excited to create industry-transforming robotic systems for warehouse logistics? 
+ Boston Dynamics is a world leader in mobile robots, tackling some of the toughest robotics challenges. We are now a recognized leader in automation solutions for warehouse logistics. 
+
+ The Team 
+ Our team builds the software that powers Stretch, Boston Dynamics' robot for warehouse automation. In this role you will be paired with a senior developer who will mentor you as you collaborate on different projects. 
+ Your main role will be as a software developer building and improving the motion planning and control systems that drive warehouse robotic operations. Depending on your skills, there are opportunities to contribute in many areas, such as: 
+ • Motion planning, trajectory optimization, and path planning for robotic manipulation 
+• Control systems design and tuning for real-world warehouse environments 
+• Kinematics, dynamics, and state estimation 
+• Simulation and testing environments for validating robot behavior 
+ Day-to-Day Activities 
+ • Design, write, analyze, and debug code 
+• Work within a team to gather, refine, and document requirements 
+• Communicate designs and progress with the larger team 
+• Hands-on interaction with robotic hardware in active warehouse settings 
+ Desired Skills 
+ • Strong fundamentals in robotics, motion planning, and control theory 
+• At least one robotics course covering classical motion and control 
+• Proficiency in Python, C++, or both 
+• Experience with robotics frameworks (e.g., ROS, MoveIt) or simulation environments (e.g., Gazebo, MuJoCo, Isaac Sim) is a plus 
+• Prior internship or project experience in robotics or warehouse/logistics environments is a plus 
+ Physical Requirements 
+ • Must be able to lift up to 50 pounds 
+
+ Salary 
+ $32-$37 hourly 
+
+ We encourage candidates from all backgrounds to apply. If you're excited about warehouse robotics and meet some but not all of the qualifications listed above, we'd still love to hear from you."
 2026-12-18 17:00,Other software,Boston Dynamics,Software Engineer Intern - Multiple Teams,"Waltham, MA",United States,Internship,Internship,Software Engineering,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-18,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
 2026-12-18 17:00,Other software,Boston Dynamics,Software Engineer Intern - Multiple Teams,"Waltham, MA",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-18,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-19,"Software Intern, AI/ML — Logistics Robotics, Stretch Team 
 
@@ -12181,7 +12212,62 @@ Cobot is an Equal Opportunity Employer. All qualified applicants will receive co
 
 
 To all recruitment agencies: Collaborative Robotics does not accept agency resumes. Please do not forward resumes to our employees. Collaborative Robotics is not responsible for any fees related to unsolicited resumes."
-2026-12-16 08:00,Confirmed,ASML,Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence,"Austin, TX",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-15,https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-16 08:00,Confirmed,ASML,Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence,"Austin, TX",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-15,https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-20,"Introduction 
+ ASML US brings together the most creative minds in science and technology to develop lithography machines that are key to producing faster, cheaper, more energy-efficient microchips. We design, develop, integrate, market and service these advanced machines, which enable our customers - the world’s leading chipmakers - to reduce the size and increase the functionality of their microchips, which in turn leads to smaller, more powerful consumer electronics. Our headquarters are in Veldhoven, the Netherlands, and we have 18 office locations around the United States including main offices in Chandler, Arizona, San Jose and San Diego, California, Wilton, Connecticut, and Hillsboro, Oregon.
+
+ The Customer Support (CS) organization is responsible for the installation, qualification, repair and maintenance of the ASML systems at customer sites and the necessary transfer of know-how to the customer. This internship sits within our Diagnostics & Data Intelligence team that partners with the local Customer Support branches to provide solutions in the following areas: diagnostics, automation, AI/ML, and advanced analytics. 
+
+ Roles and responsibilities
+ • The goal of the internship is to work in a team environment alongside local experienced engineers, project managers, and leaders to gain insight on the ASML ways of working and our groundbreaking technology.
+• Specific projects will be tailored to match the education/experience level of the intern as well as the interns learning objectives for the summer.
+• Interns will typically be required to document and present their findings as well as making an end of summer presentation to the group about what they achieved during their internship.
+
+ Past projects have included:
+ • Identifying and documenting goals and targets (KPIs).
+• Evaluating current processes and updating documentation to adhere to continuous improvement methodologies (LEAN/6 Sigma).
+• Creating data visualizations to identify potential opportunities for automation (Tableau/Power BI/Python).
+• Collaborating with Engineers from other areas and shifts to identify Best Known Methods (BKMs).
+• Participating in projects to improve performance of the FAB such as equipment performance analyses, continuous improvement, fault detection, and predictive monitoring
+
+ Education and experience
+ • Pursuing Bachelor’s or Masters degree in an Engineering field and an expected graduation date December 2027 minimum.
+• Preferred Majors: Physics/Applied Physics, Electrical Engineering, Data Science, Computer Science, Computer Engineering, Mechanical Engineering, Material Science Engineering, Chemical Engineering, Robotics/Mechatronics
+• Knowledgeable in MS Office applications - Excel, OneNote, Teams, PowerPoint.
+
+ Skills
+ Working at the cutting edge of tech, you’ll always have new challenges and new problems to solve – and working together is the only way to do that. You won’t work in a silo. Instead, you’ll be part of a creative, dynamic work environment where you’ll collaborate with supportive colleagues. There is always space for creative and unique points of view. You’ll have the flexibility and trust to choose how best to tackle tasks and solve problems. 
+
+ To thrive in this job, you’ll need the following skills: 
+ • Can observe and respond to people and situations and interact with others encountered in the course of work. 
+• Can learn and apply new information or skills. 
+• Must be able to read and interpret data, information, and documents. 
+• Strong customer focus and commitment to customer satisfaction through prioritization, quality, efficiency and professionalism. 
+• Ability to complete assignments with attention to detail and high degree of accuracy. 
+• Proven ability to perform effectively in a demanding environment with changing workloads and deadlines. 
+• Result driven-demonstrate ownership and accountability. 
+• Identifies bottlenecks and drives improvements. 
+• Work independently or as part of a team and follow through on assignments with minimal supervision. 
+• Demonstrate open, clear, concise and professional communication. 
+• Ability to establish and maintain cooperative working relationships with manager, co-workers and customer. 
+• Work according to a strict set of procedures within the provided timelines. 
+ • Basic proficiency of Python for cleaning, organizing, and analyzing data.
+• Able to write basic SQL queries for retrieving, filtering, and summarizing data.
+• Basic understanding of descriptive statistics and how to identify trends and outliers in a dataset.
+• Familiarity with creating simple charts or dashboards using a tool such as Excel, Tableau, or Power BI.
+• Working knowledge of AI (machine learning, deep learning, generative AI, agentic AI, large language models, including concepts such as regression and classification). 
+• Introductory experience with analytical software such as JMP, SAS, or Minitab
+
+ Other information
+ • Will require domestic travel as part of program closeout and presentation
+• Specific vision abilities required by this job include close vision, color vision, peripheral vision, depth perception, and ability to adjust focus.
+ ALT Other Information
+ • Legal/export license control (see below)
+• Will require domestic travel as part of program closeout and presentation
+
+ Inclusion and diversity 
+ ASML is an Equal Opportunity Employer that values and respects the importance of a diverse and inclusive workforce. It is the policy of the company to recruit, hire, train and promote persons in all job titles without regard to race, color, religion, sex, age, national origin, veteran status, disability, sexual orientation, or gender identity. We recognize that inclusion and diversity is a driving force in the success of our company.
+
+ Need to know more about applying for a job at ASML? Read our frequently asked questions ."
 2026-12-15 20:00,Confirmed,WPS Health Solutions,Data Analyst Intern,"Madison, WI",United States,Internship,Internship,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-15,https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-16,
 2026-12-15 20:00,Other software,Tandem Diabetes Care,Embedded Software Engineer 1,United States,United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-15,https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-16,"GROW WITH US: 
 Tandem Diabetes Care creates new possibilities for people living with diabetes, their loved ones, and their healthcare providers through a positively different experience. We’d love for you to team up with us to “innovate every day,” put “people first,” and take the “no-shortcuts” approach that has propelled us to become a leader in the diabetes technology industry.
