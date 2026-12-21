@@ -162,6 +162,7 @@ class TempState(unittest.TestCase):
         for name, val in (("REPORTS", self.tmp / "reports"), ("LOG_CSV", self.tmp / "job_postings.csv"),
                           ("LOG_XLSX", self.tmp / "job_postings.xlsx")):
             p = mock.patch.object(job_log, name, val); p.start(); self.addCleanup(p.stop)
+        p = mock.patch.object(job_log, "DAILY_DIR", self.tmp / "daily_jds"); p.start(); self.addCleanup(p.stop)
         p = mock.patch.object(job_log, "FETCH_PER_RUN", 0); p.start(); self.addCleanup(p.stop)   # tests never fetch real pages
         for name, val in (("SEEN", self.tmp / "state/seen.json"), ("SRC_STATE", self.tmp / "state/src.json"), ("REPORTS", self.tmp / "reports")):
             p = mock.patch.object(c, name, val); p.start(); self.addCleanup(p.stop)
@@ -1408,6 +1409,22 @@ class TestJobLog(TempState):
                 jl.fetch_missing(limit=10)
         r = jl.load()[0]
         self.assertEqual((r["jd_status"], r["jd_attempts"]), ("not available", str(jl.MAX_ATTEMPTS)))
+
+    def test_daily_files_hold_that_days_saved_descriptions(self):
+        mk = lambda co, sent, st, jd: dict(jl.row_from(dict(company=co, title="Data Analyst", status="CONFIRMED",
+                                                            url=f"https://job-boards.greenhouse.io/x/jobs/{co}"), sent, jd), jd_status=st)
+        rows = [mk("Early", "2026-12-20 20:00", "saved", "old day"), mk("A", "2026-12-21 08:00", "saved", "jd a"),
+                mk("B", "2026-12-21 14:00", "pending", ""), mk("C", "2026-12-22 08:00", "saved", "jd c")]
+        with mock.patch.object(jl, "DAILY_START", "2026-12-21"):
+            self.assertEqual(jl.write_daily(rows), 2)
+            d = self.tmp / "daily_jds"
+            self.assertEqual(sorted(p.name for p in d.iterdir()), ["JDs_2026-12-21.csv", "JDs_2026-12-22.csv"])
+            got = list(csv.DictReader(open(d / "JDs_2026-12-21.csv", encoding="utf-8-sig")))
+            self.assertEqual([(r["company"], r["job_description"]) for r in got], [("A", "jd a")])   # pending B left out
+            rows[2].update(jd_status="saved", job_description="jd b")                                # filled in next day
+            jl.write_daily(rows)
+            got = list(csv.DictReader(open(d / "JDs_2026-12-21.csv", encoding="utf-8-sig")))
+            self.assertEqual([r["company"] for r in got], ["A", "B"])
 
     def test_xlsx_is_a_valid_workbook(self):
         import zipfile, xml.dom.minidom
