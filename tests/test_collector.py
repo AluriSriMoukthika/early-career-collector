@@ -1383,6 +1383,32 @@ class TestJobLog(TempState):
         got = {r["company"]: (r["jd_status"], r["job_description"]) for r in jl.load()}
         self.assertEqual(got, {"C0": ("saved", "JD 0"), "C1": ("pending", ""), "C2": ("saved", "JD 2")})
 
+    def test_catch_up_is_not_blocked_by_failing_workday_links(self):
+        """2026-12-17: the same failing Workday links were retried first every check; older roles never got a turn."""
+        wd = [jl.row_from(dict(company=f"W{i}", title="Analyst", status="CONFIRMED",
+                               url=f"https://w.wd1.myworkdayjobs.com/Ext/job/X/A_R{i}"), f"2026-12-1{i} 08:00") for i in range(5)]
+        gh = [jl.row_from(dict(company=f"G{i}", title="Analyst", status="CONFIRMED",
+                               url=f"https://job-boards.greenhouse.io/g/jobs/{i}"), f"2026-11-2{i} 08:00") for i in range(3)]
+        jl.save(wd + gh)
+        def hj(url, **k):
+            if "myworkdayjobs" in url: raise c.RateLimited("429")
+            return {"content": "JD"}
+        with mock.patch.object(c, "http_json", side_effect=hj) as m:
+            self.assertEqual(jl.fetch_missing(limit=10), 3)                       # older Greenhouse roles get done
+            self.assertEqual(sum("myworkdayjobs" in x[0][0] for x in m.call_args_list), 1)   # one Workday refusal, then stop
+        st = {r["company"]: (r["jd_status"], r["jd_attempts"]) for r in jl.load()}
+        self.assertEqual({k: v for k, v in st.items() if k.startswith("G")}, {f"G{i}": ("saved", "") for i in range(3)})
+        self.assertTrue(all(v == ("pending", "") for k, v in st.items() if k.startswith("W")))   # 429 is not the link's fault
+
+    def test_link_failing_three_checks_is_given_up(self):
+        jl.save([jl.row_from(dict(company="B", title="Analyst", status="CONFIRMED", url="https://job-boards.greenhouse.io/b/jobs/1"),
+                             "2026-12-01 08:00")])
+        with mock.patch.object(c, "http_json", side_effect=ValueError("bad JSON")):
+            for _ in range(jl.MAX_ATTEMPTS):
+                jl.fetch_missing(limit=10)
+        r = jl.load()[0]
+        self.assertEqual((r["jd_status"], r["jd_attempts"]), ("not available", str(jl.MAX_ATTEMPTS)))
+
     def test_xlsx_is_a_valid_workbook(self):
         import zipfile, xml.dom.minidom
         rows = [jl.row_from(dict(company="A&B <Co>", title="Data \x07Analyst", status="REVIEW", url="https://x.com/?a=1&b=2"),
