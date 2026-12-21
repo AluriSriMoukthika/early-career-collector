@@ -1,4 +1,5 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-21 08:00,Other software,Weekday AI,Associate Forward Deployed Engineer,Remote in USA,United States,Not stated,Entry-Level,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-21,https://apply.workable.com/weekday-1/j/F7299B70B0/apply,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-21,
 2026-12-20 20:00,Other software,AbbVie,"Business Technology Solutions Intern - Data & Software Engineering, Undergraduate","North Chicago, IL",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's accepted,Not stated in the list entry - check the posting,2026-12-20,https://jobs.smartrecruiters.com/AbbVie/3743990017553036,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-21,"About AbbVie 
  AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com . Follow @abbvie on LinkedIn, Facebook , Instagram , X and YouTube.
 
@@ -2549,7 +2550,36 @@ ADM > Intern
  $32-$37 hourly 
 
  We encourage candidates from all backgrounds to apply. If you're excited about warehouse robotics and meet some but not all of the qualifications listed above, we'd still love to hear from you."
-2026-12-18 17:00,Other software,Boston Dynamics,Software Engineer Intern - Multiple Teams,"Waltham, MA",United States,Internship,Internship,Software Engineering,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-18,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548,software role without AI/ML focus (via SimplifyJobs list),title,pending,,
+2026-12-18 17:00,Other software,Boston Dynamics,Software Engineer Intern - Multiple Teams,"Waltham, MA",United States,Internship,Internship,Software Engineering,Not stated,"Master's, PhD",Not stated in the list entry - check the posting,2026-12-18,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--General-Software---Logistics-Robotics--Stretch-Team_R3548,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-21,"Software Intern, General Software - Logistics Robotics, Stretch Team 
+ Location: Waltham, MA (Public transportation accessible from Boston/Alewife) Start Date: June 2027 
+
+ Are you a rising junior, rising senior, or graduate student in Robotics, Computer Science, or a related field, motivated and excited to create industry-transforming robotic systems for warehouse logistics? 
+ Boston Dynamics is a world leader in mobile robots, tackling some of the toughest robotics challenges. We are now a recognized leader in automation solutions for warehouse logistics. 
+
+ The Team 
+ Our team builds the software that powers Stretch, Boston Dynamics' robot for warehouse automation. In this role you will be paired with a senior developer who will mentor you as you collaborate on different projects. 
+ Your main role will be as a software developer building and improving the systems that support warehouse robotic operations. Depending on your skills, there are opportunities to contribute in many areas, such as: 
+ • Software infrastructure including APIs, services, and data pipelines 
+• Simulation tooling and development environments for robotic systems 
+• Integration testing and test automation for warehouse deployments 
+• Internal tools that support development, debugging, and operations workflows 
+ Day-to-Day Activities 
+ • Design, write, analyze, and debug code 
+• Work within a team to gather, refine, and document requirements 
+• Communicate designs and progress with the larger team 
+• Hands-on interaction with robotic hardware in active warehouse settings 
+ Desired Skills 
+ • Strong CS fundamentals for rising juniors, rising seniors, or graduate students (Master's or PhD) in Computer Science or a related field — data structures, algorithms, and software architecture 
+• Proficiency in Python, C++, or both; Full-stack, web, or backend development. 
+• Familiarity with Git and agentic coding tools (Copilot, Cursor, Claude Code). 
+• Prior internship or project experience in robotics or warehouse/logistics environments is a plus 
+ Physical Requirements 
+ • Must be able to lift up to 50 pounds 
+
+ Salary 
+ $32-$37 hourly
+
+ We encourage candidates from all backgrounds to apply. If you're excited about warehouse robotics and meet some but not all of the qualifications listed above, we'd still love to hear from you."
 2026-12-18 17:00,Other software,Boston Dynamics,Software Engineer Intern - Multiple Teams,"Waltham, MA",United States,Internship,Internship,Software Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-18,https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-19,"Software Intern, AI/ML — Logistics Robotics, Stretch Team 
 
  Location: Waltham, MA (Public transportation accessible from Boston/Alewife) Start Date: June 2027 
