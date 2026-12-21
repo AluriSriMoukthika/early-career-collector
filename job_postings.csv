@@ -1,6 +1,161 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,job_description
+2026-12-20 20:00,Other software,AbbVie,"Business Technology Solutions Intern - Data & Software Engineering, Undergraduate","North Chicago, IL",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's accepted,Not stated in the list entry - check the posting,2026-12-20,https://jobs.smartrecruiters.com/AbbVie/3743990017553036,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-21,"About AbbVie 
+ AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at www.abbvie.com . Follow @abbvie on LinkedIn, Facebook , Instagram , X and YouTube.
+
+2027 Business Technology Solutions (BTS) Internship 
+ Envision spending your summer working with energetic colleagues and inspirational leaders, all while gaining world-class experience in one of the most dynamic organizations in the pharmaceutical industry. This is a reality for participants in the Business Technology Solutions (BTS) Internship Program at AbbVie. 
+ The Intern will be aligned to either a Data Engineering or Software/Application Engineering track: 
+ Software/Application Engineering: 
+ The Software/Application Intern will help design, build, and maintain enterprise applications across the stack while applying technical and business knowledge, analytical thinking, and creative problem-solving. Responsibilities may include: 
+ • Front End: develop, test, and maintain highly interactive, responsive user interfaces 
+
+ • Back End: build backend services, APIs, and microservices in Java (Spring Boot); implement server-side logic, workflows, and data pipelines; optimize performance, scalability, and reliability 
+
+ • Full Stack: own both front-end and back-end components end to end 
+
+ Data Engineering: 
+ The Data Engineering Intern will help build, maintain, and optimize the data infrastructure, including databases and data pipelines. Responsibilities could include: 
+ • Support the design and development of data, software, or technology solutions to answer scientific or business questions 
+
+ • Leverage a range of technologies related to programming languages, data integration, data warehousing, and data visualization and analysis 
+
+ • Help build, maintain, and optimize data infrastructure 
+
+ • Ensure data is collected, processed, and stored efficiently and securely 
+
+ • Integrate different data sources and create the foundations on which analytics and data science can operate 
+
+ This is an 11-week onsite internship. The majority of BTS Interns will be placed in Lake County, IL, though there is a possibility of being placed within any U.S. AbbVie or Allergan Aesthetics location. While location preferences are considered, placements will ultimately be based on business need.
+
+Minimum Qualifications: 
+ • Pursuing a Bachelor's degree in Computer Science, Computer Engineering, AI or related majors with a minor or concentration in one of the above fields 
+
+ • Graduation date between December 2027 – June 2028 
+
+ • Must be enrolled in university the semester following your internship and graduate within 1-year post internship 
+
+ Preferred Qualifications: 
+ • Software/Application Engineering Track: school or work experience with the following: Front End — NodeJS, Vue.js, HTML; Back End — Java, JavaScript; Full Stack — Java, SQL, TypeScript; APEX or Python; ability to apply generative AI to custom software solutions. Public code portfolio (GitHub, GitLab, Bitbucket) highly preferred 
+
+ • Data Engineering Track: strong programming experience in Java, Python, R, and SQL. Experience using APIs to extract data and applying large language models or machine learning algorithms 
+
+ • Previous internship or related experience 
+
+ • Technical and business insight, strong analytical skills, and creative problem-solving abilities 
+
+ • Proven track record of teamwork, adaptability, innovation, initiative, and integrity 
+
+ • Excellent communication, leadership, and project management skills 
+
+ • Cumulative GPA of 3.00 or higher
+
+Benefits and Amenities: 
+ • Competitive pay
+• Relocation support for eligible students
+• Select wellness benefits and paid holiday / sick time
+ Applicable only to applicants applying to a position in any location with pay disclosure requirements under state or local law: ​
+
+​The compensation range described below is the range of possible base pay compensation that the Company believes in good faith it will pay for this role at the time of this posting based on the job grade for this position. Individual compensation paid within this range will depend on many factors including geographic location, and we may ultimately pay more or less than the posted range. This range may be modified in the future.​
+
+​
+
+Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, incentive, benefits, or any other form of compensation and benefits that are allocable to a particular employee remains in the Company's sole and absolute discretion unless and until paid and may be modified at the Company’s sole and absolute discretion, consistent with applicable law. ​
+
+ AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community.  Equal Opportunity Employer/Veterans/Disabled. 
+ US & Puerto Rico only - to learn more, visit https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html 
+ US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more:
+ https://www.abbvie.com/join-us/reasonable-accommodations.html"
 2026-12-20 17:00,Confirmed,FirstEnergy,Data Analyst 1/2 - Supply Chain Analytics,"Akron, OH",United States,Not stated,Entry-Level,Analytics,Not stated,"Bachelor's, Associate's",Not stated in the list entry - check the posting,2026-12-20,https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/106286,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-20,
-2026-12-20 11:00,Confirmed,Gartner,Associate Data Analyst,"Stamford, CT; Irving, TX",United States,Not stated,Entry-Level,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-20,https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-20 11:00,Confirmed,Gartner,Associate Data Analyst,"Stamford, CT; Irving, TX",United States,Not stated,Entry-Level,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-20,https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Associate-Data-Analyst_116838,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-21,"The Insights and Product Analytics (IPA) organization is responsible for analyzing the business performance of all products within Gartner’s Business and Technology Insights (BTI) business unit. This includes analyzing key client value drivers, including research content, client interactions, conferences, and events. 
+
+ IPA also supports the BTI and Gartner Product Management (GPM) organizations by delivering analytically derived business insights across areas including client retention, associate performance, budget and financial analysis (in partnership with the finance organization), and client demand sensing. 
+ We enable data-driven decision making by providing data, insights, and analytic tools to continuously improve our business—both operationally and strategically. 
+
+ We are seeking an Associate Data Analyst with a passion for analytical problem solving to join our growing team. This individual will support a wide range of projects related to content, client interaction, events, role and platform analytics, demand sensing, staffing models, cost reporting, automation, associate performance analytics, standard reporting, and ad-hoc analytics. In this role, you will work closely with IPA leadership to structure problems, identify data sources, perform analysis, and communicate findings. Strong performers will have the opportunity to independently own project workstreams and interact with stakeholders. Projects will include a mix of collaborative, team-based work and independent ownership, often involving automation and cross-functional collaboration with the Information Technology team. 
+
+ What You’ll Do 
+
+ Advanced Analytics: 
+ · Lead or support high-impact analytical projects to drive business insights across Gartner’s BTI and Product teams. 
+ · Develop skills in statistical analysis, executive-level communication and presentations, cross-team collaboration, and data visualization. 
+ · Gain hands-on experience and training with the latest LLM tools on a range of analytical and business problems. 
+
+ Data Science: 
+ · Apply modern machine learning and AI techniques to real business problems with measurable client impact (e.g., defining features of high-impact content and/or client conversations, identifying top areas of client demand). 
+ · Partner with analytics and project management teams for end-to-end visibility into how data science outputs influence business outcomes. 
+ · Receive structured mentorship and guidance from senior data science professionals. 
+
+ Project Management: 
+ · Manage project planning, execution, and delivery on cutting-edge analytical and business projects. 
+ · Collaborate with analytics, data science, and data engineering teams. 
+
+ Data Engineering: 
+ · Assist with the setup, management, and streamlining of data pipelines for multiple data science and analytics projects. 
+ · Partner with Gartner’s Chief Data Office (CDO) to help manage large volumes of client data. 
+
+ Core Responsibilities: 
+ · Partner  with colleagues to deliver actionable insights that drive decision-making within the BTI and GPM organizations. 
+ · Effectively communicate  findings to drive adoption and implementation; build dashboards and reporting as needed. 
+ · Own and deliver key projects , including rollout plans, success criteria, and metrics. 
+ · Develop domain expertise  on Gartner’s data, analytic tools, reports, and data infrastructure. Take initiative in problem solving, root cause analysis, and devising testing methodologies for validation, and clearly explain data sources to senior audiences. 
+ · Drive continuous improvement  initiatives related to IPA deliverables (e.g., new data sources, analytic insights, tools) as well as operational process improvements (e.g., enhancing IPA processes and communications). 
+ · Collaborate  with the Information Technology team and data scientists to ensure data quality, integrity, and consistency. 
+
+ Job Requirements 
+ · Experience:  Internship and/or academic experience involving analysis of large volumes of data, with hands-on experience using analytical tools. Ability to gather, analyze, restructure, and articulate insights from qualitative and quantitative data. 
+ · Education:  Bachelor’s degree, preferably in a quantitative field such as statistics, data science, mathematics, engineering, operations research, computer science, or economics. 
+ · Problem Solving:  Demonstrated ability to approach complex problems, think creatively, and communicate data-driven stories. Willingness to learn and develop these skills further. 
+ · Collaboration and Leadership Potential:  Ability to work effectively in teams, engage with stakeholders, and demonstrate initiative. Eagerness to learn and develop leadership and influencing skills. 
+ · Technical Competency:  Advanced skills in Excel and PowerPoint; intermediate SQL, Python or R, and Power BI is preferred. 
+ · Communication:  Strong verbal and written communication skills, as well as the ability to work independently. 
+ · Location:  Gartner offers a hybrid, flexible environment, with remote work that allows associates great flexibility to work from home, and opportunities to connect with colleagues for moments that matter on-site. Candidates must reside within a reasonable proximity to a Gartner Center of Excellence office location (Irving, TX; Stamford, CT). 
+ · Work Authorization:  This role requires U.S. work authorization. 
+
+#LI-DNI
+ Who are we? 
+
+ At Gartner, Inc. (NYSE:IT), we guide the leaders who shape the world.
+
+ Our mission relies on expert analysis and bold ideas to deliver actionable, objective business and technology insights, helping enterprise leaders and their teams succeed with their mission-critical priorities.
+
+ Since our founding in 1979, we’ve grown to 20,000 associates globally who support over 13,000 client enterprises in ~90 countries and territories. We do important, interesting and substantive work that matters. That’s why we hire associates with the intellectual curiosity, energy and drive to want to make a difference. The bar is unapologetically high. So is the impact you can have here.
+
+ What makes Gartner a great place to work? 
+
+ Our vast, virtually untapped market potential offers limitless opportunities – opportunities that may not even exist right now – for you to grow professionally and flourish personally. How far you go is driven by your passion and performance.
+
+ We hire remarkable people who collaborate and win as a team. Together, our singular, unifying goal is to deliver results for our clients.
+
+ Our teams are inclusive and composed of individuals from different geographies, cultures, religions, ethnicities, races, genders, sexual orientations, abilities and generations.
+
+ We invest in great leaders who bring out the best in you and the company, enabling us to multiply our impact and results. This is why, year after year, we are recognized worldwide as a great place to work.
+
+ Gartner is the world authority on AI 
+
+ At Gartner, you’ll join a company at the very center of the AI revolution. Gartner has proactive, objective guidance throughout clients’ AI journeys. We set the standard for how organizations leverage artificial intelligence to drive meaningful impact. You’ll have access to unmatched resources, expertise, and technology, and play a key role in helping Gartner and our clients innovate and grow as we leverage AI to transform business and technology landscapes.
+
+ It’s an exciting time to be at Gartner, with limitless opportunities to make a real impact, grow your skills, and build a lasting, meaningful career in a field that’s reshaping the way we operate. If you’re passionate about AI and want to be part of a team that’s guiding the leaders who shape the world, Gartner is the place for you.
+
+ What do we offer? 
+
+ Gartner offers world-class benefits, highly competitive compensation and disproportionate rewards for top performers.
+
+ In our hybrid work environment, we provide the flexibility and support for you to thrive — working virtually when it's productive to do so and getting together with colleagues in a vibrant community that is purposeful, engaging and inspiring.
+
+ Ready to grow your career with Gartner? Join us.
+
+Gartner believes in fair and equitable pay. A reasonable estimate of the base salary range for this role is 59,000 USD - 78,000 USD. Please note that actual salaries may vary within the range, or be above or below the range, based on factors including, but not limited to, education, training, experience, professional achievement, business need, and location. In addition to base salary, employees will participate in either an annual bonus plan based on company and individual performance, or a role-based, uncapped sales incentive plan. Our talent acquisition team will provide the specific opportunity on our bonus or incentive programs to eligible candidates. We also offer market leading benefit programs including generous PTO, a 401k match up to $7,200 per year, the opportunity to purchase company stock at a discount, and more. 
+The policy of Gartner is to provide equal employment opportunities to all applicants and employees without regard to race, color, creed, religion, sex, sexual orientation, gender identity, marital status, citizenship status, age, national origin, ancestry, disability, veteran status, or any other legally protected status and to seek to advance the principles of equal employment opportunity.
+
+ Gartner is committed to being an Equal Opportunity Employer and offers opportunities to all job seekers, including job seekers with disabilities. If you are a qualified individual with a disability or a disabled veteran, you may request a reasonable accommodation if you are unable or limited in your ability to use or access the Company’s career webpage as a result of your disability. You may request reasonable accommodations by calling Human Resources at +1 (203) 964-0096 or by sending an email to ApplicantAccommodations@gartner.com .
+
+Job Requisition ID:116838 
+
+ By submitting your information and application, you confirm that you have read and agree to the country or regional recruitment notice linked below applicable to your place of residence. 
+
+ Gartner Applicant Privacy Link: https://jobs.gartner.com/applicant-privacy-policy 
+
+ For efficient navigation through the application, please only use the back button within the application, not the back arrow within your browser."
 2026-12-19 17:00,Needs review,Cerebras,Physical Design Engineer,"Sunnyvale, CA",United States,FullTime,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-19,https://jobs.ashbyhq.com/cerebras/f6d08ff0-97f9-4400-b747-96c17c99523a,"title not specific, but the work is technical: Python, machine learning, agentic AI, Go/Rust/C#","relevant role, experience level not stated",saved,2026-12-19,"ABOUT CEREBRAS
 
 Cerebras Systems builds the world's largest AI chip, 56 times larger than GPUs. This architecture allows Cerebras to deliver industry-leading training and inference speeds.
@@ -2292,7 +2447,73 @@ LOCATION -- Cincinnati, Ohio 45202
 
  Fifth Third Bank, National Association is proud to have an engaged and inclusive culture and to promote and ensure equal employment opportunity in all employment decisions regardless of race, color, gender, national origin, religion, age, disability, sexual orientation, gender identity, military status, veteran status or any other legally protected status."
 2026-12-18 17:00,Confirmed,EPRI,Data Science Student Employee Intern - Multiple Teams,"Charlotte, NC",United States,Internship,Internship,Data Science,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-18,https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213,Data Science role; skills in posting: none listed (via SimplifyJobs list),,pending,,
-2026-12-18 17:00,Confirmed,Elevance Health,Data Analytics Intern,"Indianapolis, IN",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-18,https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,
+2026-12-18 17:00,Confirmed,Elevance Health,Data Analytics Intern,"Indianapolis, IN",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-18,https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-21,"Anticipated End Date: 
+2026-12-31 
+ Position Title: 
+Data Analytics Intern- Summer 2027 
+ Job Description: 
+ This role requires associates to be in-office 1-2 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace. Alternate locations may be considered if candidates reside within a commuting distance from an office.  
+
+ Locations: Indianapolis, IN 
+
+ Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless an accommodation is granted as required by law.   
+
+ The Data Analytics Summer Intern will support the Data Analytics & Reporting team by assisting with data analysis, dashboard development, reporting automation, and business insights. This role provides hands-on experience working with large datasets, developing visualizations, and supporting strategic reporting initiatives that help drive business decisions.
+ The ideal candidate has a strong interest in transforming data into actionable insights.
+
+ How you will make an impact 
+ • Assist in gathering, analyzing, and validating data from various business and operational data sources.
+• Develop and maintain dashboards and visualizations using Tableau.
+• Support data preparation, cleansing, and transformation activities.
+• Create and enhance recurring reports and scorecards used by leadership and operational teams.
+• Utilize Python and Excel to automate reporting processes and perform ad hoc analyses.
+• Identify trends, patterns, and opportunities within large datasets.
+• Document reporting processes, data definitions, and analytical methodologies.
+• Collaborate with business stakeholders to understand reporting and analytics needs.
+• Present findings and recommendations to team members and business partners.
+• Participate in team projects focused on process improvement, automation, and analytics modernization.
+
+ Minimum Requirements 
+ • Ability to work 40 hours per week for the duration of the internship program, May 17 through August 6, 2027.
+• Currently enrolled in an accredited undergrad or graduate degree program in Data Analytics, Business Analytics, Data Science, Statistics, Computer Science, Information Systems, or a related field of study.
+• Students must be authorized to work in the U.S. without future visa sponsorship requirements.
+
+ Preferred Skills, Capabilities and Experiences 
+ • Strong analytical and problem-solving skills.
+• Experience with Tableau or PowerBI for dashboard and data visualization development.
+• Experience using Python for data analysis, automation, or reporting.
+• Advanced proficiency with Microsoft Excel, including formulas, pivot tables, and data analysis techniques.
+• Familiarity with SQL and relational databases.
+• Curiosity and willingness to learn, paired with critical thinking and strong attention to detail.
+• Effective communication and team collaboration, demonstrated through initiative and an ownership mindset.
+• Ability to work independently and manage multiple priorities.
+• Snowflake (preferred but not required)
+
+ Job Level: 
+Non-Management Non-Exempt 
+ Workshift: 
+1st Shift (United States of America) 
+ Job Family: 
+ADM > Intern
+ Please be advised that Elevance Health only accepts resumes for compensation from agencies that have a signed agreement with Elevance Health. Any unsolicited resumes, including those submitted to hiring managers, are deemed to be the property of Elevance Health.
+
+ Who We Are 
+ Elevance Health is a health company dedicated to improving lives and communities – and making healthcare simpler. We are a Fortune 25 company with a longstanding history in the healthcare industry, looking for leaders at all levels of the organization who are passionate about making an impact on our members and the communities we serve.
+
+ How We Work 
+ At Elevance Health, we are creating a culture that is designed to advance our strategy but will also lead to personal and professional growth for our associates. Our values and behaviors are the root of our culture. They are how we achieve our strategy, power our business outcomes and drive our shared success - for our consumers, our associates, our communities and our business.
+
+ We offer a range of market-competitive total rewards that include merit increases, paid holidays, Paid Time Off, and incentive bonus programs (unless covered by a collective bargaining agreement), medical, dental, vision, short and long term disability benefits, 401(k) +match, stock purchase plan, life insurance, wellness programs and financial education resources, to name a few.
+
+ Elevance Health operates in a Hybrid Workforce Strategy. Unless specified as primarily virtual by the hiring manager, associates are required to work at an Elevance Health location at least once per week, and potentially several times per week. Specific requirements and expectations for time onsite will be discussed as part of the hiring process.
+
+ The health of our associates and communities is a top priority for Elevance Health. We require all new candidates in certain patient/member-facing roles to become vaccinated against COVID-19 and Influenza. If you are not vaccinated, your offer will be rescinded unless you provide an acceptable explanation. Elevance Health will also follow all relevant federal, state and local laws.
+
+ Elevance Health is an Equal Employment Opportunity employer, and all qualified applicants will receive consideration for employment without regard to age, citizenship status, color, creed, disability, ethnicity, genetic information, gender (including gender identity and gender expression), marital status, national origin, race, religion, sex, sexual orientation, veteran status or any other status or condition protected by applicable federal, state, or local laws. Applicants who require accommodation to participate in the job application process should submit the following form: Accessibility Accommodation Request Form and a member of the team will be in contact. Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state, and local laws, including, but not limited to, the Los Angeles County Fair Chance Ordinance and the California Fair Chance Act.
+
+ Prospective employees required to be screened under Florida law should review the education and awareness resources at HB531 | Florida Agency for Health Care Administration .
+
+ NOTE: Workday keeps job postings active through 11:59:59 PM on the day before the listed end date. Example: If the end date is 3/13, the posting will automatically come down on 3/12 at 11:59:59 PM. In other words — the job is posted until 3/13, not through 3/13."
 2026-12-18 17:00,Needs review,DoorDash,"Associate, Strategy and Operations Fraud",United States - Remote,United States,Full time,Entry-Level,Other technical,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-18,https://job-boards.greenhouse.io/doordashusa/jobs/8502135,"title not specific; some technical skills: SQL, data analysis, Go/Rust/C#",title; 2 yrs stated; relevance uncertain,saved,2026-12-18,"About the Team The Fraud team is looking for a Strategy &amp; Operations Associate to reduce the cost of fraud and build solutions to protect our platform from would-be fraudsters. You’ll specifically be focused on creating our strategy and executing against ambitious goals around reducing Dasher fraud, sitting at the intersection between understanding dasher behavior that suggests fraud and the appropriate enforcements and working with our growth teams on scaling new verticals safely. You'll investigate cases of fraud and brainstorm solutions to reduce fraud in the long-term. Most importantly, you'll help promote the delicate balance between providing our users the best experience possible while keeping bad actors at bay. About the Role You are a data-driven truth seeker and strategic operator. You combine business context and analytics to identify problem areas and implement tailored solutions, while aligning others, empowering teams, and driving collaboration across the company. Sound like you? Read on… You're excited about this opportunity because you will… Have a chance to define and implement DoorDash’s strategy in Dasher fraud and be responsible for delivering direct business impact to DoorDash Analyze fraud vectors across DoorDash's platform – complete end-to-end analysis that allows us to better identify the bad actors on our platform and improve the experience of good users Influence and engage across the company – partner with the product, engineering, analytics, and cross-functional teams to establish goals and build strategic programs Improve through experimentation – Use data-driven decision-making to run tests on everything to reduce fraud while accelerating growth We're excited about you because you have… Bachelor’s Degree 2+ years of experience in consulting, strategy, operations, technology, investment banking, analytics or related experience; high-growth experience preferred&nbsp;&nbsp; Interest operating in a fast-paced, ownership-driven environment Experience contributing to large projects, hitting goals, and succeeding in a team environment Proven problem solving and analytical skills; proficiency in SQL and expertise in Excel (can maintain complex spreadsheets/sheets) are required Ability to thoughtfully consider multiple perspectives and effectively communicate them to drive understanding and alignment We expect this position to be filled by 02/19/2027 Compensation Actual compensation within the pay range listed below will be decided based on factors including, but not limited to, skills, prior relevant experience, and specific work location. Base salary is localized according to employee work location.&nbsp; DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $74,800 &mdash; $110,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. Our Commitment to Diversity and Inclusion We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination. Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation. If you need any accommodations, please inform your recruiting contact upon initial connection. Notice Regarding Use of AI and Automated Tools: To streamline our hiring process, DoorDash utilizes an automated recruitment tool called Metaview. How it works:&nbsp; Metaview assists our recruiting team by evaluating job related qualifications and characteristics in connection with hiring. The tool is designed and used to support - rather than replace - human decision-making; trained personnel make final decisions with meaningful human review and oversight, and DoorDash does not use Metaview or other AI-enabled tool&nbsp; in a manner that has the effect of subjecting applicants or employees to discrimination based on any protected characteristic or proxy or for engaging in any protected activity under applicable law. Data Retention, Privacy &amp; Bias Audit: Data collected during this process is retained in accordance with our Candidate Privacy Policy https://help.doordash.com/en-us/legal/article/ax-privacy-notice and applicable state laws. In compliance with New York City Local Law 144, the independent bias audit summary for Metaview is publicly available for review at https://trust.warden-ai.com/metaview/application-review ."
 2026-12-18 17:00,Confirmed,Dell Technologies,Applied Data Scientist - User Insights,"Austin, TX",United States,Not stated,New Graduate,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-18,https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-18,
 2026-12-18 17:00,Confirmed,CVS Health,Data Engineer,CT - Hartford,United States,Full time,Entry-Level,Data Engineering,2+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-18,https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Data-Engineer_R1119744,"Data Engineering role; skills in posting: Python, SQL, machine learning, generative AI, LangChain/LangGraph, Spark",,saved,2026-12-18,"We’re reimagining health care, making it more affordable, accessible, and connected. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger — helping to simplify health care one person, one family and one community at a time. Position Summary We are seeking an experienced Data Engineer – GCP to support the development, modernization, and operation of the Commercial business data Platform. The role will design and maintain scalable data pipelines, integration solutions, and reporting capabilities using GCP, Python, PySpark, SQL, Kafka, MongoDB, and modern DevOps technologies . The position will focus on modernizing legacy data processes, improving data quality and automation, enabling batch and near real-time processing, and ensuring reliable, secure, and scalable production operations Work Environment and Flexibility This is a hybrid/remote position. The successful candidate must be able to commute to the primary office location in Hartford, CT with an expectancy of being in the office a minimum of four (4) days per week for team meetings, planning sessions, and operational oversight. Required Qualifications 2+ years of experience in Data Engineering, Data Integration, or Enterprise Data Platforms. Strong experience with Python, SQL, ETL/ELT, and data pipeline development . Experience with BigQuery, Composer, Dataflow, Dataproc, Pub/Sub, Cloud Storage, Cloud SQL, and GKE . Experience with GCP or another major cloud platform . Experience with Spark/PySpark and distributed data processing. Knowledge of relational and NoSQL databases, data modeling, and data warehousing. Experience with Git, CI/CD , testing, troubleshooting, and production support. Understanding of data quality, security, governance, and compliance . Strong analytical, communication, and cross-functional collaboration skills. Preferred Qualifications Experience with Kafka, CDC, MongoDB, APIs, and event-driven architectures . Experience modernizing legacy ETL/reporting systems to cloud-native solutions. Healthcare, insurance, financial, or regulatory reporting experience. Exposure to API, AI/ML, GenAI, RAG, LangChain, or vector search . Google Cloud certification such as Professional Data Engineer . Degree in Computer Science, Engineering, or a related field. Education Bachelor’s degree or equivalent experience (high school diploma/GED + 4 years of relevant experience). Anticipated Weekly Hours 40 Time Type Full time Pay Range The typical pay range for this role is: $79,310.00 - $158,620.00 This pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls. The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors. This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. This full‑time position is eligible for a comprehensive benefits package designed to support the physical, emotional, and financial well‑being of colleagues and their families. The benefits for this position include medical, dental, and vision coverage, paid time off, retirement savings options, wellness programs, and other resources, based on eligibility. We anticipate the application window for this opening will close on: 12/24/2026 Qualified applicants with arrest or conviction records will be considered for employment in accordance with all federal, state and local laws. Supporting our colleagues, at work and beyond At CVS Health, our greatest strength is our people. Our colleagues fuel our future, and we’re committed to fostering a workplace where everyone feels valued, respected and that they belong. We offer competitive wages and a range of benefits, programs and resources designed to support the physical, emotional, and financial wellness of our colleagues and their families. Benefits and eligibility may vary based on role, location, and employment status. For more information, visit Benefit Moments ."
