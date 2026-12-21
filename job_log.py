@@ -29,10 +29,12 @@ REPORTS = ROOT / "reports"
 FETCH_PER_RUN = 150         # missing descriptions fetched per check
 FETCH_MINUTES = 6           # ... or until this much time has passed
 XLSX_CELL_MAX = 32000
+WORKDAY_PER_RUN = 40        # Workday descriptions per check (Workday rate-limits); the rest wait for the next check
+MAX_ATTEMPTS = 3            # a link that fails this many checks in a row is marked 'not available' 
 
 COLUMNS = ["date_sent", "alert_section", "company", "title", "location", "region", "employment_type", "level",
            "category", "experience", "education", "work_authorization", "posted_date", "apply_url",
-           "why_it_matches", "review_reason", "jd_status", "jd_fetched", "job_description"]
+           "why_it_matches", "review_reason", "jd_status", "jd_fetched", "jd_attempts", "job_description"]
 SECTION = {"CONFIRMED": "Confirmed", "REVIEW": "Needs review", "OTHER_SOFTWARE": "Other software"}
 csv.field_size_limit(10 ** 8)
 
@@ -180,23 +182,39 @@ def fetch_jd(url, http_json):
     return "not available", ""
 
 def fetch_missing(limit=None, minutes=None):
-    """Fill in descriptions for logged postings that don't have one yet, newest first. Never raises."""
+    """Fill in descriptions for logged postings that don't have one yet. Never raises.
+
+    Order (2026-12-17 fix - the catch-up had stalled behind the same failing Workday links every check):
+    links tried fewer times first, then non-Workday links (fast, reliable), then newest first.
+    At most WORKDAY_PER_RUN Workday links per check, and none after Workday's first refusal.
+    A link that fails MAX_ATTEMPTS checks is marked 'not available' so it stops blocking the queue.
+    """
     limit = FETCH_PER_RUN if limit is None else limit
     minutes = FETCH_MINUTES if minutes is None else minutes
     from ats_collector import http_json, RateLimited
     rows = load()
     todo = [r for r in rows if r["jd_status"] in ("pending", "")]
-    todo.sort(key=lambda r: r["date_sent"], reverse=True)
-    t0, done = time.monotonic(), 0
-    for r in todo[:limit]:
-        if time.monotonic() - t0 > minutes * 60:
+    todo.sort(key=lambda r: r["date_sent"], reverse=True)                       # newest first ...
+    todo.sort(key=lambda r: (int(r.get("jd_attempts") or 0), "myworkdayjobs.com" in r["apply_url"]))   # ... within these
+    t0, done, wd_used, wd_blocked = time.monotonic(), 0, 0, False
+    for r in todo:
+        if done >= limit or time.monotonic() - t0 > minutes * 60:
             break
+        wd = "myworkdayjobs.com" in r["apply_url"]
+        if wd and (wd_blocked or wd_used >= WORKDAY_PER_RUN):
+            continue
+        wd_used += wd
         try:
             status, text = fetch_jd(r["apply_url"], http_json)
         except RateLimited:
-            continue                                       # leave pending; next check tries again
-        except Exception as e:                             # network trouble: leave pending
-            print(f"job_log: could not fetch {r['apply_url'][:80]}: {e}")
+            wd_blocked = wd_blocked or wd                  # site said slow down: not the link's fault, no attempt counted
+            continue
+        except Exception as e:                             # broken/unsupported link or network trouble
+            n = int(r.get("jd_attempts") or 0) + 1
+            r["jd_attempts"] = str(n)
+            if n >= MAX_ATTEMPTS:
+                r.update(jd_status="not available", jd_fetched=dt.date.today().isoformat())
+            print(f"job_log: could not fetch {r['apply_url'][:80]} (try {n}): {str(e)[:120]}")
             continue
         if status == "saved" and not text:
             status = "not available"

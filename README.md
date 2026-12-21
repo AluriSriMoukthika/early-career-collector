@@ -89,6 +89,7 @@ GitHub pauses scheduled workflows in repos with no activity for 60 days. The dai
 - **From 2026-12-02 on,** each check adds the roles it sends, with the description it already read. SimplifyJobs entries have no description, so theirs is fetched from the apply link (Greenhouse, Lever, Ashby, SmartRecruiters and Workday links).
 - **Earlier roles** (from 2026-11-15) were rebuilt from the alert reports. Their descriptions are fetched a batch per check (up to 150 or 6 minutes), newest first. A posting that has been taken down is marked `expired` and keeps what the alert showed. Links on sites with no public feed (iCIMS, company career pages) are marked `not available`.
 - **Updates:** `job_postings.csv` is updated by every check and opens directly in Excel. `job_postings.xlsx` (filters, frozen header, clickable links) is rebuilt by the 8 PM check, so the repo doesn't grow five times a day. Run `python job_log.py xlsx` to rebuild it any time.
+- **Catch-up order (fixed 2026-12-17):** links not yet tried first, non-Workday before Workday, newest first. At most 40 Workday links per check, none after Workday's first refusal. A link that fails on 3 checks is marked `not available` (column `jd_attempts`). Before this fix, the same failing Workday links were retried first on every check, so about 1,200 older roles never got a turn.
 - Logging never fails a check: a problem shows up as a warning in the run log.
 
 ## Workday rate limiting (2026-12-02)
