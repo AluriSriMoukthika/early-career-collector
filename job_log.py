@@ -17,6 +17,7 @@ what the alert showed (experience, education, work authorization, skills found).
 Usage:  python job_log.py rebuild     # build/refresh job_postings.csv from reports/*.csv (keeps saved JDs)
         python job_log.py fetch [N]   # fetch up to N missing descriptions (default 150)
         python job_log.py xlsx        # write job_postings.xlsx
+        python job_log.py daily       # write daily_jds/JDs_<date>.csv for every day since DAILY_START
 """
 import csv, datetime as dt, glob, html, json, re, sys, time, urllib.error, zipfile
 from pathlib import Path
@@ -25,6 +26,8 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parent
 LOG_CSV = ROOT / "job_postings.csv"
 LOG_XLSX = ROOT / "job_postings.xlsx"
+DAILY_DIR = ROOT / "daily_jds"          # daily_jds/JDs_YYYY-MM-DD.csv: roles sent that day whose description was saved
+DAILY_START = "2026-12-21"              # first day with a daily file (user request 2026-12-21)
 REPORTS = ROOT / "reports"
 FETCH_PER_RUN = 150         # missing descriptions fetched per check
 FETCH_MINUTES = 6           # ... or until this much time has passed
@@ -125,9 +128,30 @@ def record_run(res):
     added = len({url_key(r["apply_url"]) or (r["company"], r["title"]) for r in rows} - before)
     save(rows)
     filled = fetch_missing()
+    write_daily()
     if res["stamp"].endswith("_2000") or not LOG_XLSX.exists():
         write_xlsx()
     return added, filled
+
+
+def write_daily(rows=None):
+    """One CSV per day (date the alert was sent), holding that day's roles whose description was saved.
+    Rewritten each check, so a description filled in later also lands in its day's file. Returns files written."""
+    rows = load() if rows is None else rows
+    days = {}
+    for r in rows:
+        d = r["date_sent"][:10]
+        if d >= DAILY_START and r["jd_status"] == "saved":
+            days.setdefault(d, []).append(r)
+    DAILY_DIR.mkdir(parents=True, exist_ok=True)
+    for d, rs in days.items():
+        rs.sort(key=lambda r: (r["date_sent"], r["company"].lower(), r["title"].lower()))
+        path = DAILY_DIR / f"JDs_{d}.csv"
+        tmp = path.with_suffix(".tmp")
+        with open(tmp, "w", encoding="utf-8-sig", newline="") as f:      # utf-8-sig: Excel shows accents correctly
+            w = csv.DictWriter(f, fieldnames=COLUMNS, extrasaction="ignore"); w.writeheader(); w.writerows(rs)
+        tmp.replace(path)
+    return len(days)
 
 
 # ---------------------------------------------------------------- fetching a description from its apply link
@@ -319,6 +343,8 @@ if __name__ == "__main__":
         print("added %d, total %d" % rebuild()); write_xlsx()
     elif cmd == "fetch":
         print("descriptions fetched:", fetch_missing(int(sys.argv[2]) if len(sys.argv) > 2 else None, 40)); write_xlsx()
+    elif cmd == "daily":
+        print("daily files:", write_daily())
     elif cmd == "xlsx":
         print("rows:", write_xlsx())
     else:
