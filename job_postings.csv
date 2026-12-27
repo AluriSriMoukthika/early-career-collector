@@ -1,4 +1,9 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,jd_attempts,job_description
+2026-12-26 20:00,Confirmed,Liquid Technology,Computer Technician,"Bensenville, IL",United States,Not stated,New Graduate,IT / Technical Analyst,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-26,https://liquid8.clearcompany.com/careers/jobs/a30fc3b5-5b7e-abf1-c271-319bf03b1951/apply,IT / Technical Analyst role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-27,,
+2026-12-26 20:00,Confirmed,Kentucky Personnel Cabinet,"Team Kentucky Internship Program - Public Protection, Office of Information Technology","Frankfort, KY",United States,Internship,Internship,IT / Technical Analyst,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-26,https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet,IT / Technical Analyst role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-27,,
+2026-12-26 20:00,Confirmed,Kentucky Personnel Cabinet,"Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics","Frankfort, KY",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-26,https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-27,,
+2026-12-26 20:00,Other software,Data Device Corporation,Software Engineer Intern - Software,"Poway, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-26,https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-27,,
+2026-12-26 20:00,Other software,BOOST LLC,Software Developer,Maryland,United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-26,https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,not available,2026-12-27,,
 2026-12-26 17:00,Confirmed,Air Transport Services Group,ATG Intern Enterprise Data Analytics,"Wilmington, OH",United States,Internship,Internship,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-26,https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-26,,
 2026-12-26 14:00,Confirmed,Wayne State University,"Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences","Detroit, MI",United States,Not stated,New Graduate,Research,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-26,https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent,Research role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-26,,
 2026-12-26 14:00,Other software,TetraMem,Software Engineer 1 - Compiler & Runtime,"San Jose, CA",United States,Not stated,Entry-Level,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-26,https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply,software role without AI/ML focus (via SimplifyJobs list),title,not available,2026-12-26,,
@@ -4564,8 +4569,56 @@ Let’s build a healthier future, together.
  Roche is an equal opportunity employer. It is our policy and practice to employ, promote, and otherwise treat any and all employees and applicants on the basis of merit, qualifications, and competence. The company's policy prohibits unlawful discrimination, including but not limited to, discrimination on the basis of Protected Veteran status, individuals with disabilities status, and consistent with all federal, state, or local laws. 
 
  If you have a disability and need an accommodation in relation to the online application process, please contact us by completing this form Accommodations for Applicants ."
-2026-12-22 17:00,Confirmed,Rio Tinto,Data Engineer Intern,"Superior, AZ",United States,Internship,Internship,Data Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-22,https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,pending,,,
-2026-12-22 17:00,Other software,PNC Financial Services,Software Engineer Associate - Multiple Teams,"Pittsburgh, PA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-22,https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868,software role without AI/ML focus (via SimplifyJobs list),title,pending,,,
+2026-12-22 17:00,Confirmed,Rio Tinto,Data Engineer Intern,"Superior, AZ",United States,Internship,Internship,Data Engineering,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-22,https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Superior/Intern-Data-Engineer_R73032,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-27,,"If you want to drive real change, we have just the place to do it. Our Internship Program is an opportunity for you to shape Rio Tinto from the inside out. We want you to be part of our leading global company to help take us forward by solving the emerging challenges of our time. At Rio Tinto, we believe the best ideas come from bringing people together with different perspectives to work toward a common goal - to create a better tomorrow. 
+
+ About the role  
+ Finding better ways™ to provide the materials the world needs. 
+ We are offering a 3-month internship opportunity in Data Science in Rio Tinto’s Resolution Copper site in Superior, Arizona. 
+ You will join a friendly Digital team dedicated to your personal growth and success, while having the ability to choose your area of focus from a host of opportunities including data pipeline development, product design & development, collaborating with third party software vendors, helping users make data-driven decisions and working within a global supply chain driven by IOT devices & cloud services.  
+
+ We are an open, connected international team of technical specialists using some of the most exciting data and tools on the planet. We are the world leader in automation and smart mining. We have technical development programs that are industry-leading and recognize the unique nature of your role. These provide opportunities to grow your career through a dedicated technical path while being rewarded for your unique skills. 
+
+ What you’ll bring 
+ • Currently enrolled in a related field, Data Science, Computer Science, Information Technology, Computer Engineering, Data Analytics or similar field. 
+ • Leadership skills, eagerness to learn and ready for the challenge ahead 
+• Ability to work with supervision 
+ • Attention to detail 
+ • Good communication skills and ability to work in a team 
+ • Physical ability to hike in and out of steep canyons with a backpack 
+ • Physical ability to work 6,800 feet underground 
+ • Valid driving license 
+
+ *To be eligible, you must be a registered student at a recognized American university and have the right to work full-time in the United States. 
+
+ What we offer 
+ • A work environment where safety is always the number one priority 
+ • A competitive salary 
+ • A relocation lump-sum offered for students (for eligible students) 
+ • Reimburse 1-time travel to and from your work site (for eligible students) 
+ • Ambitious, exciting and rewarding experience 
+ • Opportunity to build relationships with the Rio Tinto team and community 
+ • A great chance to prepare yourself to join our  Graduate Development Program  
+
+ Where will you be working 
+ Resolution Copper has the potential to supply nearly 25% of the US copper demand and create several thousand direct and indirect jobs in the Pioneer Mining District of Arizona, with an economic value of several billion dollars over the estimated mine life. The project will rely on a technique called block caving to extract the deposit that lies more than 2,000 meters deep. This technique uses gravity to help remove the ore and is the most viable way to recover the resource. 
+
+ *Rio Tinto reserves the right to remove job postings as there are enough applicants, therefore, if you are interested in applying for this vacancy, please submit your application as soon as possible.  
+   #Graduate 
+
+ About Rio Tinto 
+
+ Rio Tinto is a leading global mining and materials company. We operate in 35 countries where we produce iron ore, copper, aluminium, critical minerals, and other materials needed for the global energy transition and for people, communities, and nations to thrive.
+
+ We have been mining for 150 years and operate with knowledge built up across generations and continents. Our purpose is finding better ways to provide the materials the world needs – striving for innovation and continuous improvement to produce materials with low emissions and to the right environmental, social and governance standards. But we can’t do it on our own, so we’re focused on creating partnerships to solve problems, create win-win situations and meet opportunities.
+
+ Respect and Inclusion 
+
+ Rio Tinto is committed to equal employment opportunity. All qualified applicants will be considered without regard to race, color, sex, age, religion, national origin, disability, or any other characteristic protected by federal, state, or local law.
+
+ We are committed to an inclusive environment where people feel safe, respected and valued. We want our people to feel that all voices are heard and that a variety of perspectives are not only welcome but are essential to our success. We treat all our people fairly and with dignity.
+
+ Rio Tinto participates in E- Verify to confirm work authorization. Please visit http://www.ucis.gov/ for more information."
+2026-12-22 17:00,Other software,PNC Financial Services,Software Engineer Associate - Multiple Teams,"Pittsburgh, PA",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-22,https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868,software role without AI/ML focus (via SimplifyJobs list),title,pending,,1,
 2026-12-22 17:00,Confirmed,Phoenix Contact,Business Intelligence Intern,"Harrisburg, PA",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-22,https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-22,,"Internship Summary 
 
  Love finding the story behind the numbers? Join our Enterprise PMO and Strategy team and turn complex information into insights that help leaders make decisions. This is an opportunity to contribute to real work, learn from colleagues, and build experience you can talk about in your next interview.
