@@ -110,6 +110,226 @@ Shift 1 (United States Of America)
 2026-12-28 14:00,Confirmed,Verkada,Backend Engineer - Intercom,"San Mateo, CA United States",United States,Full-Time,Early-Career Full-Time,Software Engineering,1+ yrs required,Bachelor's accepted,Not stated (unverified),2026-12-28,https://job-boards.greenhouse.io/verkada/jobs/5328023007,"Software Engineering role; skills in posting: Python, SQL, computer vision, agentic AI, Docker/Kubernetes, Go/Rust/C#",,saved,2026-12-28,,"Who We Are Verkada is transforming how organizations protect their people and places with an integrated, privacy-sensitive AI-powered platform that includes solutions for video security, access control, air quality sensors, alarms, intercoms, and visitor management.&nbsp; We’ve got serious momentum in the market: more than 30,000 customers (including 100+ of the Fortune 500), a $5.8B valuation , more than $1 billion in annualized bookings, and backing from CapitalG, Sequoia Capital, General Catalyst, Felicis Ventures, Next47 and more. Physical AI is one of the most consequential technology shifts of our time, and Verkada is at the center of it. You can look at all kinds of communities to see our platform’s impact in the world. It's the retailer that uses our agentic AI to deter theft before it happens. The warehouse that uses AI-powered alerts to make sure its team is protected on the floor with proper PPE. The school that’s alerted to a threat in real-time and triggers a lockdown in seconds, not minutes. We’re rapidly scaling this impact: today, more than 2 million Verkada devices are deployed across 170+ countries.&nbsp; About the Team We are a small, dynamic team focused on building intelligent cloud-managed Intercom systems. Intercom is our second newest major product line and is off to the best start of any product in Verkada’s history. Our Intercom allows customers to receive calls from anywhere - at their desk or on their phone - with rich video and 2-way audio.&nbsp; And we have a lot more to build. We consider our team a startup within a startup, with a large amount of ownership and autonomy. We're looking for a strong engineering manager to come lead our growing team. What You'll Do Build scalable distributed systems capable of handling high traffic from 100s of thousands of devices deployed around the world Work with high concurrency key-value storage systems (Redis, DynamoDB) Work with Postgres relational databases Work with logging and message passing technologies like Kafka and SQS Deploy services via Terraform and Kubernetes Develop large scale systems to interact with and configure products remotely Define and improve low-latency, high-throughput, high-reliability microservice architectures Design and develop features incorporating cutting edge computer vision Design clean APIs and implement them using Python and/or Go What You Bring 1+ years backend engineering experience in a production environment BS/MS in Computer Science or similar technical field of study Experience developing and launching products Working knowledge of Python and/or Go Comfortable working in an agile team software development environment Familiarity with REST APIs, ability to read python server code a plus Must be willing and able to work onsite five days per week. Culture and Values Self-motivated problem solver: At Verkada, you will tackle large, complex problems with no clear answers.&nbsp; Teach and learn: You will learn new technologies while being entrusted with the technical ownership of major systems, and we hope to learn something from you in turn.&nbsp; Growth mindset: As a small, fast-growing startup, every day brings new challenges and opportunities for growth, and we want you to grow with us! US Employee Benefits Verkada is committed to fostering a workplace environment that prioritizes the holistic health and wellbeing of our employees and their families by offering comprehensive wellness perks, benefits, and resources. Our benefits and perks programs include, but are not limited to: Healthcare programs that can be tailored to meet the personal health and financial well-being needs - Premiums are 100% covered for the employee under at least one plan and 80% for family premiums under all plans Nationwide medical, vision and dental coverage Starting January 2027, Verkada will match a portion of an employee’s 401(k) contributions based on eligible earnings. Match vests on 2 year anniversary Health Saving Account (HSA) with annual employer contributions and Flexible Spending Account (FSA) with tax saving options Expanded mental health support Paid parental leave policy &amp; fertility benefits Time off to relax and recharge through our paid holidays, firmwide extended holidays, flexible PTO and personal sick time Professional development stipend Wellness/fitness benefits Healthy lunches provided daily Commuter benefits Additional Information:&nbsp; We do sponsor and take over sponsorship of employment visas for this role. If we make you an offer, we will make every reasonable effort to get you a visa. At Verkada, we want to attract and retain the best employees, and compensate them in a way that appropriately and fairly values their individual contribution to the company. With that in mind, we carefully consider a number of factors to determine the appropriate starting pay for an employee, including their primary work location and an assessment of a candidate's skills and experience, as well as market demands and internal parity. A Verkada employee may be eligible for additional forms of compensation, depending on their role, including discretionary bonuses, and/or equity in the company in the form of Restricted Stock Units (RSUs). Below is the annual base salary range for full-time employees for this position. Estimated Annual Pay Range $125,000 &mdash; $160,000 USD Verkada Is An Equal Opportunity Employer As an equal opportunity employer, Verkada is committed to providing employment opportunities to all individuals. All applicants for positions at Verkada will be treated without regard to race, color, ethnicity, religion, sex, gender, gender identity and expression, sexual orientation, national origin, disability, age, marital status, veteran status, pregnancy, or any other basis prohibited by applicable law. Your application will be handled in accordance with our Candidate Privacy Policy .&nbsp;"
 2026-12-28 14:00,Needs review,Western Union,Associate Product Manager,USA - CO - Denver,United States,Not stated,Graduate Program,Other technical,Not stated,Bachelor's accepted,Included — No Sponsorship (does not offer visa sponsorship),2026-12-28,https://job-boards.greenhouse.io/westernunion/jobs/4564654009,"title not specific; some technical skills: data analysis, Go/Rust/C#",title; relevance uncertain,saved,2026-12-28,,"Overview At Western Union, we're more than a trusted name in global payments. We’re moving beyond remittances, beyond cash, and beyond the expectations of our customers. Our talented teams enable us to transform into a digital-first company, built on the strength of our retail foundation and powered by next-generation payments. All this with the goal of helping people prosper. Our customers inspire us to push boundaries and create services that make life easier and communities stronger. Wherever you are in the world, we’re committed to shaping the next generation of financial experiences. Join us as we go beyond and be part of a team that’s redefining what’s possible. IMPORTANT NOTE: Candidates must be authorized to work in the United States on a full-time basis; visa sponsorship is not available for this role. This position requires candidates to be based in Denver with an expectation to work from the office at least three days per week.&nbsp; Please note that relocation assistance is not provided. &nbsp; Associate Product Manager – Denver, CO Are you passionate about Product Management in FinTech? Do you have experience delivering digital products that delight consumers and add business value? If you have a track record of driving product success, you apply user-center design practices to the creative process of ideating on new products that solve customer needs and have a robust level of alternative financial service offerings. Then it’s time to join Western Union’s Retail Product team as Associate Product Manager. In this role you will work as a member of the Global Retail Product team. You will ensure that Western Union has best-in-class retail solutions, which provides the best possible agent and customer experience, while achieving the success metrics. Role Responsibilities &nbsp; Be experienced in both upstream product and service definition, and downstream product development and execution.&nbsp; Generate product ideas that are focused on driving sales, acquiring new customers, retaining existing customers, building brand loyalty, and providing self-service tools to customers. &nbsp; Assess opportunities by identifying ROI, define key performance indicators and partner with analytics team to measure success. &nbsp; Understand product alternatives and work with multi-disciplined team to understand trade-offs and put value on alternatives. You will define and document product requirements, features, and functionality. &nbsp; Work with UI/UX teams to bring engaging user experiences to life. &nbsp; Manage products through the product development lifecycle ensuring that proper alignment and approvals are obtained from Legal, Compliance, Privacy and Infosec so that development timelines are not jeopardized. &nbsp; Act as product owner in agile process. &nbsp; Lead in-house teams using agile scrum methodology drafting business requirements, prioritizing features, authoring user stories and acceptance criteria, and collaborating with scrum team members to ensure product features are delivered according to specifications. &nbsp; Provide ongoing analysis on product effectiveness using a data driven approach. &nbsp; Coordinate with our global operations and marketing teams to ensure a successful GTM execution.&nbsp; &nbsp; Basic Requirements &nbsp; Undergraduate or graduate degree in business, engineering Previous working experience as an Associate Product Manager 2+ years Financial Services, preferably with both software and hardware product management experience. Technical background, with experience partnering with engineers.&nbsp; Strong business writing, numerical analysis, presentation, and verbal communication skills. &nbsp; Ability to break down complex experiences into simple documents, stories, and flows. Experience in developing user flows and collaboration Diagrams. &nbsp; Experience with customer research and usability testing methodologies. &nbsp; Experience working with multiple stakeholders/teams in different countries with different cultural backgrounds. &nbsp; Previous experience of lean and agile working methodologies.&nbsp; WORKPLACE OPTION HYBRID - Western Union values in-person collaboration, problem solving, and ideation whenever possible. We believe this fosters common ways of working and supports how we execute initiatives for our customers. The expectation is to work from the office a minimum of three days a week. Western Union is committed to fair and equitable pay practices. The annual base salary range for this role is shown below. Actual compensation will be determined based on factors such as qualifications, skills, competencies, experience, and location, where applicable. This role is eligible to participate in an annual incentive program and other incentive/equity compensation, if applicable, subject to the terms and conditions of the applicable plans. Benefits include medical, dental and vision coverage, life and disability insurance, retirement benefits, paid time off, and other benefits, subject to applicable eligibility requirements and plan terms. United States pay range $89,300 &mdash; $119,050 USD"
 2026-12-28 14:00,Needs review,Western Union,Associate Product Manager,USA - GA - Atlanta,Atlanta metro,Not stated,Graduate Program,Other technical,3+ yrs required,Bachelor's accepted,Included — No Sponsorship (does not offer visa sponsorship),2026-12-28,https://job-boards.greenhouse.io/westernunion/jobs/4564613009,"title not specific; some technical skills: data analysis, Go/Rust/C#",title; relevance uncertain,saved,2026-12-28,,"Overview At Western Union, we're more than a trusted name in global payments. We’re moving beyond remittances, beyond cash, and beyond the expectations of our customers. Our talented teams enable us to transform into a digital-first company, built on the strength of our retail foundation and powered by next-generation payments. All this with the goal of helping people prosper. Our customers inspire us to push boundaries and create services that make life easier and communities stronger. Wherever you are in the world, we’re committed to shaping the next generation of financial experiences. Join us as we go beyond and be part of a team that’s redefining what’s possible. IMPORTANT NOTE: Candidates must be authorized to work in the United States on a full-time basis; visa sponsorship is not available for this role. This position requires candidates to be based in Atlanta with an expectation to work from the office at least three days per week.&nbsp; Please note that relocation assistance is not provided. &nbsp; Associate Product Manager We are seeking an Associate Product Manager to support the strategy, development, and modernization of our Funds Out Platform. This role will contribute to defining product capabilities, translating business needs into actionable requirements, and supporting the delivery of scalable, cloud-based payment solutions. The Associate Product Manager will collaborate closely with Regional Product, Technology, Operations, and channel teams to support the transition from legacy to a modern cloud-based platform. The ideal candidate brings strong analytical, organizational, and product management skills, along with an understanding of Agile methodologies and the product development lifecycle. Role Responsibilities &nbsp; Support the end-to-end product development lifecycle, including discovery, solution design, development, testing, launch, and ongoing optimization. Assist in defining product capabilities, business requirements, and success measures for the future Funds Out Platform. Translate legacy platform use cases, business requirements, operational controls, and technical constraints into actionable product requirements and a prioritized modernization roadmap. Support product readiness, validation, testing, and acceptance activities throughout the Legacy-to-cloud migration. Collaborate with Technology teams to break down solution requirements into epics, features, and user stories, ensuring alignment with Agile development practices. Maintain and prioritize the product backlog, coordinate dependencies, and support release planning to ensure timely delivery of product capabilities. Contribute to the development of reusable, configurable platform capabilities that support existing and future payout models. Partner with Regional Product, Technology, Operations, and channel teams to align on product priorities, requirements, dependencies, and trade-offs. Leverage customer insights, operational data, and performance analytics to identify opportunities for product improvements and process optimization. Support root cause analysis, issue resolution, defect prioritization, and continuous improvement initiatives. Define acceptance criteria, support test planning, and coordinate product validation activities to ensure solutions meet business and operational requirements. Assist with go-to-market planning, change management, stakeholder communications, and product adoption initiatives. Support the definition and monitoring of key performance indicators (KPIs) and objectives and key results (OKRs) to measure product performance and business outcomes. Prepare product updates, progress reports, and recommendations to support stakeholder alignment and informed decision-making. Identify and proactively escalate product risks, dependencies, and delivery challenges. Basic Requirements &nbsp; Bachelor's degree in Business, Technology, Computer Science, Engineering, or a related field, or equivalent practical experience. 3+ years of relevant professional experience in product management. Demonstrated understanding of Agile methodologies, product development processes, and the end-to-end product lifecycle. Experience gathering business requirements, documenting user stories, defining acceptance criteria, and supporting product delivery. Strong written and verbal communication skills, including the ability to communicate technical and business concepts to different stakeholders. Ability to work in a dynamic environment, adapt to changing priorities, and proactively identify and address challenges. Preferred qualifications Experience in the financial services, payments, banking, or financial technology (FinTech) industry. Understanding of payment processing, payout platforms, or funds disbursement solutions. Experience supporting platform modernization, cloud migration, or technology transformation initiatives. Familiarity with integration platforms, or cloud-based architectures. Experience working with payment networks, payment APIs, or financial transaction processing systems. WORKPLACE OPTION HYBRID - Western Union values in-person collaboration, problem solving, and ideation whenever possible. We believe this fosters common ways of working and supports how we execute initiatives for our customers. The expectation is to work from the office a minimum of three days a week. &nbsp; Western Union is committed to fair and equitable pay practices. The annual base salary range for this role is shown below. Actual compensation will be determined based on factors such as qualifications, skills, competencies, experience, and location, where applicable. This role is eligible to participate in an annual incentive program and other incentive/equity compensation, if applicable, subject to the terms and conditions of the applicable plans. Benefits include medical, dental and vision coverage, life and disability insurance, retirement benefits, paid time off, and other benefits, subject to applicable eligibility requirements and plan terms. United States pay range $89,300 &mdash; $119,050 USD"
+2026-12-28 17:00,Confirmed,AriensCo,Data Scientist Intern,United States,United States,Internship,Internship,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-28,https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360,Data Science role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-29,,"At AriensCo, we build more than exceptional products – we create opportunities that impact careers. Our culture values innovative thinking, hard work and determination. We interact in teams, collaborate together and make decisions quickly.
+
+We see growth potential in every team member, and are committed to supporting our employees with continuous training and advancement opportunities. 
+
+Our environment? We’re corporate, without being “corporate.” Whether you work at our headquarters, manufacturing facilities, or one of our global distribution businesses, you’ll always have the freedom to create and contribute. Our company vision is “Passionate People, Astounded Customers.” Quite simply: it revolves around people 
+
+Speaking of people, you’re not just employee #1,762 to us. You’re family and your role is invaluable. Without exceptional people, we can’t continue to produce the amazing products we're known for around the world.
+
+Ready for the ride of your career? Then come join us. By joining our team, you'll have the opportunity to work in a rewarding workplace with a strong sense of community. 
+
+ Job Description: 
+
+ We are seeking a motivated Data Scientist Intern to join our business intelligence team for the summer of 2027. In this role, you will help support analytics, modeling, and data-driven decision-making initiatives. This internship provides hands-on experience working with real-world datasets, in sales, supply chain, operations and finance to apply advanced analytics and statistical modeling to solve business problems.
+
+ THE DAY TO DAY… 
+ • Gather requirements from business partners across different organizations within the company to understand problems they are currently facing
+• Assist in collecting, cleaning, and preprocessing of data from our data warehouse
+• Perform exploratory data analysis (EDA) to uncover trends, patterns, and anomalies
+• Develop and evaluate statistical models to solve enterprise problems
+• A heavy emphasis on programming in R and Python to create models and facilitate EDA
+• Create visualizations and dashboards in Power BI to communicate insights to technical and non-technical stakeholders
+• Suggest improvement opportunities where needed
+• Learning more about opportunities within your field of study
+
+ YOU WILL GAIN EXPERIENCE IN… 
+ • Working with real-world, production-scale datasets from multiple sources
+• Cleaning, transforming, and validating data for analysis and modeling
+• Applying statistical analysis and machine learning techniques to solve business problems
+• Collaborating with cross-functional teams including engineering, product, and business stakeholders
+• Using industry-standard tools and workflows (Python/R, SQL, Git, cloud platforms)
+• Understanding the full data science lifecycle from problem definition to insight delivery
+ • Learning more about opportunities within your field of study
+• Working with and building relationships with cross-functional teams in a fast-paced environment
+• Leading, developing, and presenting on a final project
+• Public speaking in front of executives
+
+ THE QUALIFICATIONS… 
+ • Must be enrolled as a student at an accredited university studying toward a Bachelor’s degree
+• Must have completed the sophomore year (or equivalent for Associate program candidates) in the major program of study
+• Be seeking a degree in a STEM related field. (Mathematics, Statistics, Computer Science, Economics, Engineering, etc.)
+• Completion of a programming course and a course in Regression Analysis
+
+ Applicants must be authorized to work in the U.S. without requiring sponsorship now or in the future. 
+
+ About AriensCo 
+
+ Since 1933, the AriensCo name has been associated with reliable, durably crafted, high-performance outdoor power equipment. Our core values – Be Honest, Be Fair, Respect the Individual, Keep our Commitments, and Encourage Intellectual Curiosity define our culture and inspire our team. We believe passionate people and astounded customers lead to unstoppable success.
+
+Our employees’ quality of life is important to us. When people feel appreciated, respected and supported, careers thrive and ideas come to fruition. AriensCo employees are provided various great benefit opportunities which may include: 
+ • Medical, Dental, Vision Insurance effective first day of employment
+
+• Dependent Care Flexible Spending Account (FSA) plan
+
+• 401(k) match and profit-sharing plans
+
+• Life Insurance
+
+• Health Savings Accounts (HSA)
+
+• Short Term Disability
+
+• Parental Leave
+
+• Onsite Marketplace Care Partners at all locations
+
+• Paid holidays 
+
+• Employee Assistance Program
+
+• Tuition Reimbursement and Apprenticeship Programs
+
+• Safety shoes and safety prescription glasses reimbursement
+
+• Employee Product Purchase Program
+
+• 50% Daycare discount **Brillion Early Learning Center
+
+• 10% tuition discount at KinderCare Learning Centers nationwide **Excludes Brillion Early Learning Center
+
+• Onsite health clinic with Bellin Health **Brillion Campus Only
+
+• Nearsite & Urgent Care Clinic Options **Brillion Campus Only
+
+ EEO Statement 
+
+ The concept of diversity is important to us at AriensCo. That’s why we’ve created a culture that is inclusive, accepting and understanding. We embrace diversity among our partners, suppliers and employees. We also strive for diversity in the quality of our ideas. Inclusion and acceptance means that, regardless of who you are, you will always be standing on our welcome mat. 
+
+ AriensCo is an Equal Employment Opportunity (EEO) employer and steadfastly committed to hiring and selecting the most qualified candidate for any open position. It is the policy of AriensCo to provide equal employment opportunities to all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, protected veteran or disabled status, or genetic information. 
+
+ Providing our employees with an environment free of discrimination and harassment is something we take very seriously. Embracing diversity enables us to attract the best qualified talent, foster productive teamwork, and expand our business opportunities."
+2026-12-28 17:00,Other software,Booz Allen Hamilton,Cyber Training Developer,"Fort Meade, MD",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-28,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Fort-Meade-MD/Cyber-Training-Developer_R0256004,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-29,,"Cyber Training Developer The Opportunity: 
+Drive a multi-year technical training and assessment program. Leverage instructional systems design strategies and computer network operations experience to help magnify clients’ cyber training capabilities. Collaborate with military leadership, technical experts, and operational colleagues. Build, validate, implement, and evaluate critical training programs for advanced learners who are motivated to grow their skillset. Be part of a collaborative multidisciplinary team producing highly sophisticated, technical, and hands-on training solutions to meet the mission and time-critical needs of our client. Be part of the instructional team providing classroom instruction that teaches assigned students in the manner described in the Program of Instruction. Utilize your operational experience to foster a team environment of learning, progress, and excellence, and help us build the next generation of cyber warriors.
+
+ Join us. The world can't wait.
+
+ You Have: 
+ • 3+ years of experience with Computer Network Exploitation (CNE) or Offensive Cyberspace Operations (OCO)
+• 2+ years of experience with the development, testing, management, operations, or training of networked hardware and software systems
+• Experience creating and configuring virtual hosts and networks using VMware in support of training content development or instructional scenarios
+• Experience with the development, deployment, operations, maintenance, training, or administration of Windows or Unix-based operating systems
+• Experience assessing student comprehension, skills, and abilities to gauge proficiency in the subject
+• Ability to translate complex concepts or data into graphically appealing and easy-to-understand presentations for a broad range of audiences
+• Ability to navigate in an ambiguous, matrixed environment with multiple stakeholders
+• TS/SCI clearance with a polygraph
+• Bachelor's degree
+
+ Nice If You Have: 
+ • 2+ years of experience teaching cyberspace operations in a formal classroom setting
+• Experience developing training evaluation metrics
+• Knowledge of commonly used software programming languages such as Python, PERL, or Shell scripting
+• Ability to build consensus and effective cross-functional relationships
+• Ability to adapt content development and delivery to a variety of audiences
+• Possession of excellent verbal and written communication skills
+• Possession of excellent organizational, project management, analytical, problem-solving, and client management skills
+
+ Clearance: 
+ Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; TS/SCI clearance with polygraph is required.
+
+ Compensation 
+ At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen’s benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
+
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual’s particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $86,900.00 to $198,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen’s total compensation package for employees. This posting will close within 90 days from the Posting Date. 
+ Identity Statement 
+ As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+ Candidate AI Usage Policy 
+ AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided . 
+
+ Work Model 
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+ • Remote : If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid : If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite : If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+ Commitment to Non-Discrimination 
+ All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
+2026-12-28 17:00,Needs review,Chewy,Control Systems Engineer,"Plantation, FL",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-28,https://chewy.wd5.myworkdayjobs.com/External/job/Plantation-FL/Control-Systems-Engineer_R31842,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-29,,"Job Description:
+
+ We are hiring awesome humans, and we hope that includes you! 
+ Are you looking for more than just a job? At Chewy, you’ll find yourself on a career path with other awesome humans, like yourself. You’ll be part of a culture that values everything that you do, who you are, and the goals you have set for your career. We want to give you the opportunity to grow, earn competitive pay, and be happy while you do it. Sounds simple, but we love it. 
+
+ Your Opportunity: 
+
+ Join Chewy Vet Care as a Building Systems Engineer and help roll out and support the Building Automation System (BAS/BMS) across our veterinary practices. You will bring existing and new locations onto the Chewy Vet Care building systems standard, commission systems at new practices, and troubleshoot HVAC and controls issues both remotely and in the field. The role works across facilities, practice teams, IT, contractors, and equipment partners to maintain dependable building operations.
+
+ What you will do: 
+ • Bring existing and new practices onto the Chewy Vet Care BMS standard, including point naming, alarms, trends, schedules, and graphics on the enterprise BMS supervisor.
+• Program and configure open-protocol building controllers and integrate packaged HVAC equipment controllers over BACnet IP, BACnet MS/TP, and Modbus.
+• Build and maintain operator graphics, equipment pages, and simple space-sensor pages used by practice teams.
+• Commission new practices by completing point-to-point checkout, verifying sequences of operation, and functionally testing rooftop units, heat pumps, dedicated outdoor air units, split and mini-split systems, and exhaust fans.
+• Verify installed equipment and controls against drawings, submittals, and the building systems standard; document and report deviations.
+• Troubleshoot comfort, humidity, airflow, communications, and controller-logic issues at existing practices remotely and on site; document the root cause and resolution.
+• Monitor, triage, and resolve BMS alarms. Dispatch and coordinate controls contractors, equipment manufacturers, and preventive-maintenance vendors when field work is needed.
+• Keep site records current, including points lists, network and device inventories, controller and station backups, as-built documentation, and HVAC asset data.
+• Work with IT on secure remote access and network setup for building systems.
+• Apply Chewy Vet Care building systems standards consistently across the practice network and help the Head of HVAC and Controls improve those standards based on field observations.
+• Perform other responsibilities as assigned by the Head of HVAC and Controls.
+
+ What you will need: 
+ • Degree in mechanical or electrical engineering or a related field, or equivalent hands-on experience.
+• At least five years of hands-on BAS/BMS programming, commissioning, and troubleshooting experience.
+• Experience with enterprise BMS supervisory platforms and open-protocol controllers from major manufacturers.
+• Solid understanding of BACnet IP and MS/TP, Modbus, and basic IP networking.
+• Working knowledge of packaged HVAC equipment and control sequences, including economizers, heat pumps, gas heat, dehumidification, and outdoor-air ventilation.
+• Ability to read mechanical and controls drawings, equipment submittals, and sequences of operation.
+• Safe electrical troubleshooting skills on low-voltage and line-voltage control circuits.
+• Clear written documentation habits and the ability to work independently while remote.
+• Ability to travel nationwide up to 50% and a valid driver’s license.
+
+ What You’ll Get: 
+
+ • A place where you can be your authentic self and grow your career. Our pet parents and partners are from everywhere--different places and different walks of life. It is what makes them unique. Likewise, Chewtopians are encouraged to bring their perspectives to deliver on our mission! 
+ • Work in a culture that cares, with managers who value you and your career journey. Be empowered to think big, thrive on delivering results, and to become your best.
+ • Development of meaningful connections with a diverse group of Chewtopians through Team Member Resource Groups and celebrate inclusivity with various company events, programs, and activities.​​​​​​​ 
+• Comprehensive medical, dental, vision benefits, in addition to wellness programs and resources, enabling you to be your best self in and outside of work. 
+
+ Chewy is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, gender, citizenship, marital status, religion, age, disability, gender identity, results of genetic testing, veteran status, as well as any other legally-protected characteristic. If you have a disability under the Americans with Disabilities Act or similar law, and you need an accommodation during the application process or to perform these job requirements, or if you need a religious accommodation, please contact CAAR@chewy.com .
+
+ To access Chewy's California CPRA Job Applicant Privacy Policy, please click here ."
+2026-12-28 17:00,Other software,CoxHealth,General Intern - IT Software Engineer,"Springfield, MO",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-28,https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-29,,"Facility: 
+West Campus (Chase): 303 E Republic Rd, Springfield, Missouri, United States of America, 65807
+
+ Department: 
+1706 IT Identity Management 
+ Scheduled Weekly Hours: 
+40 
+ Hours: 
+
+ Work Shift: 
+Day Shift (United States of America) 
+ CoxHealth is a leading healthcare system serving 25 counties across southwest Missouri and northern Arkansas. The organization includes six hospitals, 5 ERs, and over 80 clinics. CoxHealth has earned the following honors for workplace excellence:
+
+ • Named one of Modern Healthcare’s Best Places to work five times.
+
+• Named one of America’s Greatest Workplaces, Greatest Workplaces in Healthcare (2025, 2026), Greatest Workplaces for Women (2023, 2024), and Greatest Workplaces for Diversity (2024) by Newsweek and Plant-A Insights Group . 
+
+• Acknowledged by Forbes as one of the Best Employers for New Grads.
+
+• Healthcare Innovation's Top Companies to Work for in Healthcare (2025).
+
+ Benefits 
+ • Medical, Vision, Dental, Retirement with Employer Match and more (20+ hrs/week) 
+
+• For a comprehensive list of benefits, please click here: Benefits | CoxHealth 
+
+ Job Description: 
+In this role, Interns will have the opportunity to continue development and skills as it relates to their area of study through a robust ten week experience. The Internship program allows individuals to work on meaningful projects, hone their leadership skills, and gain relevant experience as it relates to business/support functions within a Healthcare setting. The Internship program allows for students to earn valuable knowledge by working alongside staff members through the completion projects and various industry tasks.
+
+The Summer Internship Program will be June 1st, 2027 - August 6th, 2027.Education:
+ ▪ Required: Currently enrolled in a program at an accredited university with degree credit study emphasis in a related field OR recently graduated from a university with a degree in a related field
+Experience:
+ ▪No prior experience required
+Skills:
+ ▪ Excellent verbal and written communication skills
+ ▪ Ability to creativity evaluate and address departmental gaps/needs
+ ▪ Able to work independently and collaboratively in teams
+ ▪ Excellent time management, interpersonal, presentation, organization, decision-making, and planning skills.
+ ▪ Proficient in technology
+Licensure/Certification/Registration:
+ ▪ N/A"
 2026-12-28 17:00,Other software,PayPal,Software Engineer,"Chicago, Illinois, United States of America",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-28,https://paypal.wd1.myworkdayjobs.com/jobs/job/Chicago-Illinois-United-States-of-America/Software-Engineer_R0139943,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-28,,"The Company 
 
  PayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy. 
@@ -556,6 +776,112 @@ Please visit our website at https://hr.wustl.edu/benefits/ to review our benefit
 
  EEO Statement 
 Washington University in St. Louis is committed to the principles and practices of equal employment opportunity. It is the University’s policy to provide equal opportunity and access to persons in all job titles without regard to race, ethnicity or shared ancestry, color, national origin, citizenship (where prohibited by federal law), age, religion, sex, sexual orientation, gender identity or expression, disability, protected veteran status, or genetic information. As a federal contractor, the university maintains affirmative action programs to implement its equal employment opportunity policy for individuals with disabilities and protected veterans, in accordance with Section 503 of the Rehabilitation Act of 1973, as amended, and the Vietnam Era Veterans’ Readjustment Assistance Act of 1974 (VEVRAA), as amended."
+2026-12-28 20:00,Confirmed,NVIDIA,AI Research Scientist - New College Grad 2027,"US, CA, Santa Clara",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),2026-12-28,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405,Machine Learning / AI role; skills in posting: none listed,,saved,2026-12-29,,"Our work at NVIDIA is dedicated towards a computing model focused on visual and AI computing. For two decades, NVIDIA has pioneered visual computing, the art and science of computer graphics, with our invention of the GPU. The GPU has also shown to be spectacularly effective at solving some of the most complex problems in computer science. Today, NVIDIA’s GPU simulates human intelligence, running deep learning algorithms and acting as the brain of computers, robots and self-driving cars that can perceive and understand the world. We are looking to grow our company and teams with the smartest people in the world and there has never been a more exciting time to join our team! 
+
+ What you'll be doing: 
+ • Develop post-training, reinforcement learning, and proof-search methods for neural theorem provers and reasoning LLMs. 
+• Build auto-formalization pipelines that translate informal mathematical statements and proofs into formal representations (and vice versa). 
+• Integrate LLMs with LEAN theorem provers 
+• Create new benchmarks and datasets for AI assisted theorem proving 
+• scale verifiable RL environments 
+• Collaborate with mathematician and formal methods specialists to define rubrics, debug failed proof trajectories. 
+
+ What we need to see: 
+ • Pursuing or recently completed a PhD in Deep Learning or Formal theorem proving or related field (or equivalent experience) 
+• Strong theoretical foundations in deep learning and formal verification. 
+• Hands-on experience with Lean-4 (Mathlib) proof assistant 
+• Practical ML engineering skills (Python, PyTorch, distributed training, evaluation harnesses, or agentic tooling).
+
+ Ways to stand out from the crowd: 
+ • Hands-on experience with verified code generation, program synthesis, or formal hardware/software specs.
+• Track record contributing to Mathlib or maintaining reproducible formalization environments. 
+• Strong publication record 
+
+ NVIDIA is widely considered to be one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. If you're creative and autonomous, we want to hear from you! 
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary range for this position is 165,000 USD – 312,000 USD. 
+ You will also be eligible for equity and benefits . 
+
+Applications for this job will be accepted at least until January 1, 2027. 
+ This posting is for an existing vacancy. 
+ NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
+2026-12-28 20:00,Confirmed,NVIDIA,Product Management MBA Intern  Gaming  Content Creation  and PC AI   Summer 2027,(not listed) [US? unverified],United States,Internship,Internship,Machine Learning / AI,Not stated,Not stated,Not stated (unverified),(no date),https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420,Machine Learning / AI role; skills in posting: none listed,,saved,2026-12-29,,"Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.
+
+ Do you want to be part of the team changing PC gaming, content creation, and everyday computing experiences with the power of Artificial Intelligence (AI)? We are looking for a Product Management Intern to join the NVIDIA GeForce team, focused on bringing GPU-accelerated AI technology to some of the world's most popular applications and games! You will work in NVIDIA's GeForce Product Team alongside other Product Managers. You'll join an outstanding group of colleagues who are the driving force behind NVIDIA GeForce, that crafting and building some of the most critically acclaimed gaming, creator, and PC AI products available anywhere in the world.
+
+ What you'll be doing: 
+ In this role you will define new products and technologies that drive growth for our GeForce business and help bring them to market, including:
+ • Conduct market research to understand use cases and workflows
+• Drive hardware and software product requirements and roadmap priorities for next generation graphics cards, laptops, and software products
+• Develop product strategy, go-to-market plans, and subject matter expertise on GeForce product use cases
+• Create product positioning, presentations, and sales tools
+• Develop partnerships, tools, and programs needed to support and engage the gaming, creator, and PC application developer ecosystem
+• Carry out competitive market analyses
+
+ What we need to see: 
+ • Pursuing an MBA in product management or an equivalent program (graduating in winter 2027 or summer 2028)
+• Passion for gaming, content creation and/or AI technology
+• Ability to multi-task and manage complex programs
+• Excellent communication, leadership, and presentation abilities
+
+ Ways to stand out from the crowd: 
+ • Experience driving complex projects or initiatives end-to-end
+• Background in engineering, computer science, or other technical field
+• Data analysis and programming skills
+• Familiarity with AI technology and techniques
+• Experience as a competitive gamer, livestreamer, content creator, or PC app developer
+
+ Widely considered to be one of the technology world’s most desirable employers, NVIDIA offers highly competitive salaries and a comprehensive benefits package. As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com
+
+Our internship hourly rates are a standard pay based on the position, your location, year in school, degree, and experience. The expected hourly rate for this position is 38 USD – 94 USD. 
+ You will also be eligible for Intern benefits . ​ 
+
+Applications for this job will be accepted at least until January 1, 2027. 
+ This posting is for an existing vacancy. 
+ NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
+2026-12-28 20:00,Other software,NVIDIA,System Software Engineer,"US, CA, Remote",United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-28,https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-29,,"NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world.
+
+ We are looking for a System Software Engineer to join our Linux kernel team and improve the performance, reliability, and scalability of GPU-accelerated computing. You will help develop kernel and operating system capabilities that support AI and high-performance computing workloads across large-scale infrastructure. Working alongside experienced engineers, you will gain hands-on experience with accelerated computing hardware and software and collaborate with specialists in operating systems, CPUs, networking, storage, and GPU computing.
+
+ What you'll be doing: 
+ • Develop and validate Linux kernel and OS features for GPU-accelerated infrastructure, with guidance from experienced engineers.
+• Build tools, tests, and microbenchmarks to identify performance bottlenecks, reproduce failures, and validate improvements.
+• Investigate issues across kernel, driver, and user-space boundaries and contribute fixes.
+• Participate in design discussions and code reviews, and prepare patches for internal or upstream projects.
+• Help develop tracing and monitoring capabilities for accelerated workloads.
+• Collaborate with software and hardware teams to improve at-scale systems.
+
+ What we need to see: 
+ • BS in Computer Science, Computer Engineering, or a related technical field, or equivalent experience.
+• 3+ years of relevant systems software experience, including Linux development, or equivalent experience through substantial projects, internships, or research.
+• Strong C programming skills and familiarity with Python or Bash.
+• A solid understanding of operating system fundamentals, including processes, threads, virtual memory, synchronization, and system calls.
+• Hands-on experience developing and debugging software on Linux.
+• Familiarity with one or more areas such as networking, filesystems, storage, memory management, or device drivers.
+• An understanding of performance measurement and the ability to design tests, interpret results, and validate changes.
+• Strong problem-solving skills, curiosity, and a willingness to learn unfamiliar systems.
+• Clear written and verbal communication and the ability to work effectively with a distributed engineering team.
+
+ Ways to stand out from the crowd: 
+ • Contributions to the Linux kernel or other open-source systems projects, and experience with Linux tracing and debugging tools such as perf, ftrace, or eBPF.
+• Familiarity with containers, namespaces, and cgroups.
+• Exposure to GPU computing, AI workloads, or software such as CUDA, NCCL, and PyTorch; familiarity with RDMA, DMA, IOMMUs, VFIO, or DMA-BUF.
+• Experience with HPC clusters or distributed systems through work, coursework, or research.
+• Experience using AI coding agents to support development and testing, with careful review and validation of their output.
+
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+112,500 USD – 227,500 USD for Level 2; and 138,750 USD – 266,500 USD for Level 3. 
+ You will also be eligible for equity and benefits . 
+
+Applications for this job will be accepted at least until January 1, 2027. 
+ This posting is for an existing vacancy. 
+ NVIDIA uses AI tools in its recruiting processes.
+
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law."
 2026-12-28 20:00,Other software,United Airlines,Junior Full Stack Developer,"Chicago, IL",United States,Not stated,Entry-Level,Software Engineering,Not stated,"Bachelor's, Associate's",Not stated in the list entry - check the posting,2026-12-28,https://united.wd108.myworkdayjobs.com/United_Airlines/job/WHQ---Corporate-Support-Center-Willis-Tower/Junior-Full-Stack-Developer_WHQ00027118-1,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-29,,"Achieving our goals starts with supporting yours. Grow your career, access top-tier health and wellness benefits, build lasting connections with your team and our customers, and travel the world using our extensive route network. Come join us to create what’s next. Let’s define tomorrow, together.
 
  Job Description Summary 
