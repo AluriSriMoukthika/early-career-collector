@@ -1,7 +1,199 @@
 date_sent,alert_section,company,title,location,region,employment_type,level,category,experience,education,work_authorization,posted_date,apply_url,why_it_matches,review_reason,jd_status,jd_fetched,jd_attempts,job_description
-2026-12-31 08:00,Needs review,Booz Allen Hamilton,Mission Security Engineer,"Lexington Park, MD",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-31,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-Park-MD/Mission-Security-Engineer_R0239061,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",pending,,,
-2026-12-31 08:00,Other software,Agiliti,Associate Software Engineer,"Eden Prairie, MN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226,software role without AI/ML focus (via SimplifyJobs list),title,pending,,,
-2026-12-31 08:00,Other software,Agiliti,Associate Software Engineer,"Eden Prairie, MN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://agiliti.wd5.myworkdayjobs.com/careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1,software role without AI/ML focus (via SimplifyJobs list),title,pending,,,
+2026-12-31 11:00,Confirmed,Shamrock Trading,Analytics Engineer Intern,"Overland Park, KS",United States,Internship,Internship,Data Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-31,https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664,Data Engineering role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-31,,
+2026-12-31 08:00,Needs review,Booz Allen Hamilton,Mission Security Engineer,"Lexington Park, MD",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-31,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lexington-Park-MD/Mission-Security-Engineer_R0239061,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-31,,"Mission Security Engineer The Opportunity : 
+ Everyone knows security needs to be “baked in” to a system architecture—you actually know how to bake it in. You can identify and implement ways to harden systems and reduce their attack surface. What if you could use your cyber engineering skills to design and develop secure systems for the Department of War ? We’re looking for a security engineer who can create solutions for the U.S. Navy that will withstand even the most advanced cyber threats.
+
+ As a solutions architect at Booz Allen, you’ll design secure systems to support critical operations. You’ll coordinate work with our team to identify the right mix of tools and techniques to translate your client’s IT needs and future goals into a plan that will enable secure and effective solutions. We need to come up with the best solutions, so you’ll investigate new techniques, break free from the legacy model, and go where the industry is going. You’ll lead the team through a critical approach to network design, providing alternatives and customizing solutions to maintain a balance of security and mission needs. 
+
+ Work with us as we protect and advance secure communications for our client's missions.
+
+ Join us. The world can’t wait.
+
+ You Have: 
+ • 3+ years of experience with mission security met hods, techniques, and systems
+
+• Experience analyzing engineering requirements, testing, and evaluation in lifecycle support of systems engineering and security disciplines, including Cybersecurity, Mission Security, Sof t war e Assurance, Supply Chain Risk Management, and Operations Security
+
+• Experience applying secure coding practices, securing operating systems, and virtualization
+
+• Ability to design security architectures based on requirements from the analysis of adversary threats and proposed countermeasures
+
+• Secret clearance 
+
+• Bachelor's degree in Engineering, Mathematics, or Physics
+
+ Nice If You Have: 
+ • Experience with Cross Domain Solutions ( CDS ) 
+
+• Experience analyzing and directing modeling on proposed architectures in Cameo or MagicDraw
+
+• Experience with cryptographic algorithm implementation
+
+• Experience implementing and testing security countermeasures
+
+• Experience working with Security State of the Art ( S-SOTA ) technologies
+
+• Knowledge of Commer cia l-of-the-Shelf ( COTS ) FPGA security features
+
+• Master’s degree in Engineering, Mathematics, or Physics
+
+ Clearance: 
+ Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information ; Secret clearance is required.   
+
+ Compensation 
+ At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen’s benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
+
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual’s particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $86,900.00 to $198,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen’s total compensation package for employees. This posting will close within 90 days from the Posting Date. 
+ Identity Statement 
+ As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+ Candidate AI Usage Policy 
+ AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided . 
+
+ Work Model 
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+ • Remote : If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid : If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite : If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+ Commitment to Non-Discrimination 
+ All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
+2026-12-31 08:00,Other software,Agiliti,Associate Software Engineer,"Eden Prairie, MN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-31,,"Software Engineer Job Responsibilities: 
+
+ Delivers IT solutions by designing, configuring, developing, installing and maintaining commercial off-the-shelf and/or custom developed applications.
+
+ Software Engineer Job Duties: 
+ • Determines operational feasibility by evaluating analysis, problem definition, requirements, solution development, and proposed solutions.
+• Documents and demonstrates solutions by developing documentation, flowcharts, layouts, diagrams, charts, code comments and clear code.
+• Prepares and installs solutions by determining and designing system specifications, standards, and programming.
+• Improves operations by conducting systems analysis; recommending changes in policies and procedures.
+• Obtains and licenses software by obtaining required information from vendors; recommending purchases; testing and approving products.
+• Updates job knowledge by studying state-of-the-art development tools, programming techniques, and computing equipment; participating in educational opportunities; reading professional publications; maintaining personal networks; participating in professional organizations.
+• Protects operations by keeping information confidential.
+• Provides information by collecting, analyzing, and summarizing development and service issues.
+• Accomplishes engineering and organization mission by completing related results as needed.
+• Develops software solutions by studying information needs; conferring with users; studying systems flow, data usage, and work processes; investigating problem areas; following the software development lifecycle.
+• May perform as a technical or functional lead in modifying or configuring software projects
+• Collaborates and adds value through participation in peer code reviews, providing comments and suggestions
+• Provides reliable solutions to a variety of problems using sound problem solving techniques
+• Performs technical root cause analysis and outlines corrective action for given problems
+• Perform other duties as necessary
+
+ Software Engineer Skills and Qualifications: 
+ Analyzing Information , General Programming Skills, Software Design, Software Debugging, Software Documentation, Software Testing, Problem Solving, Teamwork, Software Development Fundamentals, Software Development Process, Software Requirements, communication skills, ability to work to another’s design,
+
+ Software Engineer I (Junior) 
+
+ Designs, modifies, develops, writes and implements software applications. Supports and/or installs software applications and/or operating systems. Participates in the testing process through test review and analysis. Requires a bachelor's degree (or equivalent experience) and 0-2 years of related experience. Has knowledge of commonly-used concepts, practices, and procedures within a particular field or application. Relies on instructions and pre-established guidelines to perform the functions of the job. Works under immediate supervision. Primary job functions do not typically require exercising independent judgment. Typically reports to a senior engineer for work direction.
+
+ DISCLAIMER 
+ This job description in no way states or implies that these are the only duties to be performed by the employee in this position. It is not intended to give all details or a step-by-step account of the way each procedure or task is performed. The incumbent is expected to perform other duties necessary for the effective operation of the department and the company. 
+
+ It is the policy of Agiliti to provide equal employment opportunities to all employees and applicants for employment without regard to race, color, religion, gender identity, sex, sexual orientation, national origin, age, physical or mental disability, genetic information, marital status, status as a veteran, military service, or any other characteristic protected by applicable federal, state, or local civil rights laws. In addition, Agiliti will provide reasonable accommodations for qualified individuals with disabilities. Agiliti strictly prohibits any form of retaliation against individuals who make good faith reports of alleged violations of this policy or who cooperate in Agiliti’s investigation of such reports. Affirmative Action Policy Statements 
+
+ You may be required to obtain certain vaccinations, or provide proof of current vaccination status, based on customer and/or company requirements. If vaccination is required, Agiliti will provide specific directions and cover the expense at a participating clinic. Please note, this includes the COVID-19 vaccination. 
+
+ Agiliti offers a robust suite of benefits for regular, full-time, non-union employees including: health insurance options for Medical, Dental & Vision plans, Short- and Long-Term Disability plans, Flexible Spending Accounts, Health Savings Accounts, Life Insurance Options, Paid Time Off, 401K Saving Plan with employer match, Employee Discounts, Tuition Reimbursement, Daily Pay program, Employee Assistance Program, and wellness programs. 
+
+ Agiliti is an equal opportunity employer and provides reasonable accommodations to employees and applicants consistent with state and federal law. 
+
+ If you require assistance with your application, please contact recruiting@agilitihealth.com. 
+
+ Primary Job Location:
+
+Corporate MN 
+
+ Additional Locations (if applicable):
+
+ Job Title:
+
+Software Engineer I 
+
+ Company:
+
+ Agiliti
+
+ Location City:
+
+Eden Prairie 
+
+ Location State:
+
+Minnesota 
+
+ Pay Range for All Locations Listed: 
+
+$70,977.52 - $113,520.94 
+
+ This range represents the low and high ends of the Agiliti pay range for this position. This base pay range information is based on the market locations shown. For sales positions, this range combines the base salary and the target incentive pay. The actual pay offered may vary depending on several factors including geographic location, experience, job-related knowledge, skills, and related factors. Dependent on the position offered, short-term and/or long-term incentives may be provided as part of the compensation. Applicants should apply via Agiliti's internal or external career site."
+2026-12-31 08:00,Other software,Agiliti,Associate Software Engineer,"Eden Prairie, MN",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://agiliti.wd5.myworkdayjobs.com/careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-31,,"Software Engineer Job Responsibilities: 
+
+ Delivers IT solutions by designing, configuring, developing, installing and maintaining commercial off-the-shelf and/or custom developed applications.
+
+ Software Engineer Job Duties: 
+ • Determines operational feasibility by evaluating analysis, problem definition, requirements, solution development, and proposed solutions.
+• Documents and demonstrates solutions by developing documentation, flowcharts, layouts, diagrams, charts, code comments and clear code.
+• Prepares and installs solutions by determining and designing system specifications, standards, and programming.
+• Improves operations by conducting systems analysis; recommending changes in policies and procedures.
+• Obtains and licenses software by obtaining required information from vendors; recommending purchases; testing and approving products.
+• Updates job knowledge by studying state-of-the-art development tools, programming techniques, and computing equipment; participating in educational opportunities; reading professional publications; maintaining personal networks; participating in professional organizations.
+• Protects operations by keeping information confidential.
+• Provides information by collecting, analyzing, and summarizing development and service issues.
+• Accomplishes engineering and organization mission by completing related results as needed.
+• Develops software solutions by studying information needs; conferring with users; studying systems flow, data usage, and work processes; investigating problem areas; following the software development lifecycle.
+• May perform as a technical or functional lead in modifying or configuring software projects
+• Collaborates and adds value through participation in peer code reviews, providing comments and suggestions
+• Provides reliable solutions to a variety of problems using sound problem solving techniques
+• Performs technical root cause analysis and outlines corrective action for given problems
+• Perform other duties as necessary
+
+ Software Engineer Skills and Qualifications: 
+ Analyzing Information , General Programming Skills, Software Design, Software Debugging, Software Documentation, Software Testing, Problem Solving, Teamwork, Software Development Fundamentals, Software Development Process, Software Requirements, communication skills, ability to work to another’s design,
+
+ Software Engineer I (Junior) 
+
+ Designs, modifies, develops, writes and implements software applications. Supports and/or installs software applications and/or operating systems. Participates in the testing process through test review and analysis. Requires a bachelor's degree (or equivalent experience) and 0-2 years of related experience. Has knowledge of commonly-used concepts, practices, and procedures within a particular field or application. Relies on instructions and pre-established guidelines to perform the functions of the job. Works under immediate supervision. Primary job functions do not typically require exercising independent judgment. Typically reports to a senior engineer for work direction.
+
+ DISCLAIMER 
+ This job description in no way states or implies that these are the only duties to be performed by the employee in this position. It is not intended to give all details or a step-by-step account of the way each procedure or task is performed. The incumbent is expected to perform other duties necessary for the effective operation of the department and the company. 
+
+ It is the policy of Agiliti to provide equal employment opportunities to all employees and applicants for employment without regard to race, color, religion, gender identity, sex, sexual orientation, national origin, age, physical or mental disability, genetic information, marital status, status as a veteran, military service, or any other characteristic protected by applicable federal, state, or local civil rights laws. In addition, Agiliti will provide reasonable accommodations for qualified individuals with disabilities. Agiliti strictly prohibits any form of retaliation against individuals who make good faith reports of alleged violations of this policy or who cooperate in Agiliti’s investigation of such reports. Affirmative Action Policy Statements 
+
+ You may be required to obtain certain vaccinations, or provide proof of current vaccination status, based on customer and/or company requirements. If vaccination is required, Agiliti will provide specific directions and cover the expense at a participating clinic. Please note, this includes the COVID-19 vaccination. 
+
+ Agiliti offers a robust suite of benefits for regular, full-time, non-union employees including: health insurance options for Medical, Dental & Vision plans, Short- and Long-Term Disability plans, Flexible Spending Accounts, Health Savings Accounts, Life Insurance Options, Paid Time Off, 401K Saving Plan with employer match, Employee Discounts, Tuition Reimbursement, Daily Pay program, Employee Assistance Program, and wellness programs. 
+
+ Agiliti is an equal opportunity employer and provides reasonable accommodations to employees and applicants consistent with state and federal law. 
+
+ If you require assistance with your application, please contact recruiting@agilitihealth.com. 
+
+ Primary Job Location:
+
+Corporate MN 
+
+ Additional Locations (if applicable):
+
+ Job Title:
+
+Software Engineer I 
+
+ Company:
+
+ Agiliti
+
+ Location City:
+
+Eden Prairie 
+
+ Location State:
+
+Minnesota 
+
+ Pay Range for All Locations Listed: 
+
+$70,977.52 - $113,520.94 
+
+ This range represents the low and high ends of the Agiliti pay range for this position. This base pay range information is based on the market locations shown. For sales positions, this range combines the base salary and the target incentive pay. The actual pay offered may vary depending on several factors including geographic location, experience, job-related knowledge, skills, and related factors. Dependent on the position offered, short-term and/or long-term incentives may be provided as part of the compensation. Applicants should apply via Agiliti's internal or external career site."
 2026-12-30 20:00,Other software,Woven,Software Engineer Intern - Full Stack,"Ann Arbor, MI",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-30,https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd/apply,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-31,,"Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society.
  
 Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions empower these teams to execute, and together, we’re working toward one bold goal: a world with zero accidents and enhanced well-being for all.
@@ -272,9 +464,125 @@ Our Commitment
 2026-12-30 20:00,Confirmed,Brooks Running,Run Research Data Science Intern,"Seattle, WA",United States,Internship,Internship,Data Science,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://careers.brooksrunning.com/us/en/job/P-100095,Data Science role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-31,,
 2026-12-30 20:00,Confirmed,Brooks Running,AI and Data Innovation Intern,"Seattle, WA",United States,Internship,Internship,Machine Learning / AI,Not stated,Master's,Not stated in the list entry - check the posting,2026-12-30,https://careers.brooksrunning.com/us/en/job/P-100098,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-31,,
 2026-12-30 20:00,Confirmed,Brooks Running,AI & Data Innovation Intern,"Seattle, WA",United States,Internship,Internship,Machine Learning / AI,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://careers.brooksrunning.com/us/en/job/P-100099,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-31,,
-2026-12-30 17:00,Other software,Workday,Site Reliability Engineer (US Federal),USA.VA.Reston,United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-30,https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Site-Reliability-Engineer--US-Federal-_JR-0105507,software role without AI/ML focus,"relevant role, experience level not stated",pending,,,
-2026-12-30 17:00,Other software,Visa,Software Engineer,"Bellevue, WA",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,pending,,,
-2026-12-30 17:00,Other software,The Jackson Laboratory,Associate Scientific Software Engineer,"Bar Harbor, ME; Farmington, CT",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495,software role without AI/ML focus (via SimplifyJobs list),title,pending,,,
+2026-12-30 17:00,Other software,Workday,Site Reliability Engineer (US Federal),USA.VA.Reston,United States,Not stated,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-30,https://workday.wd5.myworkdayjobs.com/Workday/job/USAVAReston/Senior-Site-Reliability-Engineer--US-Federal-_JR-0105507,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-31,,"Your work days are brighter here. 
+
+ We’re obsessed with making hard work pay off, for our people, our customers, and the world around us. As a Fortune 500 company and a leading AI platform for managing people, money, and agents, we’re shaping the future of work so teams can reach their potential and focus on what matters most. The minute you join, you’ll feel it. Not just in the products we build, but in how we show up for each other. Our culture is rooted in integrity, empathy, and shared enthusiasm. We’re in this together, tackling big challenges with bold ideas and genuine care. We look for curious minds and courageous collaborators who bring sun-drenched optimism and drive. Whether you're building smarter solutions, supporting customers, or creating a space where everyone belongs, you’ll do meaningful work with Workmates who’ve got your back. In return, we’ll give you the trust to take risks, the tools to grow, the skills to develop and the support of a company invested in you for the long haul. So, if you want to inspire a brighter work day for everyone, including yourself, you’ve found a match in Workday, and we hope to be a match for you too.
+
+ About the Team 
+Your work matters here. At Workday Government, we focus on outcomes that serve a larger mission. Our work supports U.S. federal agencies as they modernize and transform the full employee lifecycle experience and finance operations—so they can operate with greater clarity, accountability, and trust. As a Fortune 500 company and a proven enterprise cloud platform, Workday brings modern technology, responsible AI, and secure infrastructure to some of the most complex environments in the world. The work isn’t theoretical. It’s operational. It’s high-impact. And it demands rigor, integrity, and long-term thinking.
+
+From day one, you’ll be part of a team that values collaboration, follow-through, and doing the right thing—especially when the stakes are high. Our culture is grounded in integrity, respect, and shared responsibility. We challenge each other to think clearly, act thoughtfully, and build solutions that stand up to real-world demands. Here, curiosity is matched with accountability. Ambition is paired with trust. You’ll have the space to do your best work, the support to keep growing, and the backing of a company committed to long-term investment in both its people and the federal mission.
+
+If you’re looking to apply your experience to meaningful, mission-driven work—alongside colleagues who take pride in building things that last—you’ll find that opportunity at Workday 
+ About the Role 
+
+ This role will support one or more direct or indirect contracts with the U.S. Federal Government which, due to federal government security requirements, mandates that all Workday personnel working on the contracts be United States citizens (naturalized or native). 
+
+ This role may require a security clearance at the TS/SCI w/CI Poly level. Applicants must have the ability to obtain and maintain a U.S. government issued security clearance. An active TS/SCI w/CI Poly is preferred. 
+
+ May be required to be on site at client locations in the DC, MD, and VA (DMV) area. 
+
+ We are looking for a highly motivated Site Reliability Engineer to join our growing Infrastructure and Platform Engineering team. You will play a critical role in operating, monitoring, automating, maintaining, and providing metrics and observability for our Kubernetes-based platform and enabling our engineering organization to deliver capabilities and incremental products quickly and reliably. You and the team will have the opportunity to work with cutting-edge technologies, solve complicated problems, and contribute to the foundation of our infrastructure. This role requires a strong technical background, a passion for automation, and a collaborative mindset.
+
+ You have a growth mindset and will be part of a team promoting a diverse and inclusive environment where you and your workmates are happy, energized and engaged, and who are excited to come to work every day.
+
+ Responsibilities: 
+ • Ensuring the Workday Kubernetes based platform is maintained, healthy, and ensures high availability for our customers through, infrastructure automation, CI/CD pipelines, reporting, incident handling and response, and observability tools.
+• Maintain the overall platform: maintain core platform components, ensuring high availability, scalability, and security.
+• Automate and optimize: Automate infrastructure provisioning, configuration management, and application deployments using tools like Terraform and Argo CD.
+• Troubleshooting and support: Provide support and solve for platform-related issues, working closely with development teams to resolve problems.
+• Security and compliance: Implement and maintain security standard methodologies for the platform, ensuring compliance with industry standards.
+• Documentation and knowledge sharing: Build and maintain comprehensive documentation for platform components and processes. Actively participate in knowledge sharing within the team.
+• Collaborate effectively with other engineers and development teams across multiple locations and time zones.
+• Stay up-to-date with the latest technologies and trends in the platform engineering space.
+
+ About You 
+
+ This role may require a security clearance at the TS/SCI w/CI Poly level. Applicants must have the ability to obtain and maintain a U.S. government issued security clearance. An active TS/SCI w/CI Poly is preferred. 
+
+ Basic Qualifications: 
+ • A minimum of 5 years of hands-on experience working with large scale cloud infrastructure, automation, and overall DevOps methodologies
+• Bachelor's degree in a computer related field or equivalent work experience
+
+ Other Qualifications: 
+ • Infrastructure as code: Proficiency in infrastructure automation tools like Terraform.
+• CI/CD: Experience with building, maintaining, and consuming CI/CD pipelines and tools like Argo CD.
+• Problem-solving: Strong analytical and problem-solving skills.
+• Communication: Excellent communication and collaboration skills.
+
+ Preferred: 
+ • Strong understanding of Kubernetes
+• Amazon Web Services proficiency working in a production environment
+• Proficiency in at least one programming language such as C#, Python, Ruby, Rust, or Go programming language proficiency
+• Experience with security auditing and compliance frameworks.
+• Experience working in air gapped cloud regions
+• Preferred DoD 8570/8140 compliant with at least IAT Level II certification, including a current Computing Environment (CE) credential and one approved specialty certification (e.g., CompTIA CySA+, GICSP, CASP+) 
+
+ Workday Pay Transparency Statement 
+
+ The annualized base salary ranges for the primary location and any additional locations are listed below. Workday pay ranges vary based on work location. As a part of the total compensation package, this role may be eligible for the Workday Bonus Plan or a role-specific commission/bonus, as well as annual refresh stock grants. Recruiters can share more detail during the hiring process. Each candidate’s compensation offer will be based on multiple factors including, but not limited to, geography, experience, skills, job duties, and business need, among other things. For more information regarding Workday’s comprehensive benefits, please click here . 
+
+Primary Location: USA.VA.Reston 
+
+Primary Location Base Pay Range: $123,300 USD - $184,900 USD 
+
+Additional US Location(s) Base Pay Range: $111,500 USD - $199,800 USD 
+
+ Our Approach to Flexible Work 
+
+ With Flex Work, we’re combining the best of both worlds: in-person time and remote. Our approach enables our teams to deepen connections, maintain a strong community, and do their best work. We know that flexibility can take shape in many ways, so rather than a number of required days in-office each week, we simply spend at least half (50%) of our time each quarter in the office or in the field with our customers, prospects, and partners (depending on role). This means you'll have the freedom to create a flexible schedule that caters to your business, team, and personal needs, while being intentional to make the most of time spent together. Those in our remote ""home office"" roles also have the opportunity to come together in our offices for important moments that matter. 
+
+ Pursuant to applicable Fair Chance law, Workday will consider for employment qualified applicants with arrest and conviction records. 
+
+ Workday is an Equal Opportunity Employer including individuals with disabilities and protected veterans. 
+
+ Workday is committed to providing reasonable accommodations for qualified individuals during our application process, in order to perform one or more essential functions of their job, as well as regarding the use of AI tools for employment decision-making to any degree. Please see below for more details including how to request an accommodation as a qualified veteran, due to a disability or for religious reasons, or as otherwise provided under applicable law. 
+
+ Workday prohibits taking adverse action against any candidate or employee for reporting a possible violation of this policy, requesting one or more work accommodations, exercising a privacy right, or cooperating in an investigation in accordance with applicable law. Any employee who retaliates against a candidate or employee for doing so may be subject to disciplinary action, up to and including termination of employment, to the fullest extent allowable under applicable law. 
+
+ If you require a reasonable accommodation, you may email accommodations@workday.com , as far in advance as possible. 
+
+ Are you being referred to one of our roles? If so, ask your connection at Workday about our Employee Referral process! 
+ At Workday, we value our candidates’ privacy and data security. Workday will never ask candidates to apply to jobs through websites that are not Workday Careers. 
+
+ Please be aware of sites that may ask for you to input your data in connection with a job posting that appears to be from Workday but is not.
+
+ In addition, Workday will never ask candidates to pay a recruiting fee, or pay for consulting or coaching services, in order to apply for a job at Workday."
+2026-12-30 17:00,Other software,Visa,Software Engineer,"Bellevue, WA",United States,Not stated,New Graduate,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2,software role without AI/ML focus (via SimplifyJobs list),listed on the SimplifyJobs New Graduate list,pending,,1,
+2026-12-30 17:00,Other software,The Jackson Laboratory,Associate Scientific Software Engineer,"Bar Harbor, ME; Farmington, CT",United States,Not stated,Entry-Level,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-31,,"The Associate Scientific Software Engineer collaborates closely with scientists across JAX to develop advanced scientific software applications and systems supporting research science. This role requires effective interaction with technical team leads for daily work assignments. The successful candidate will thrive in an agile software development environment, demonstrating proficiency in various technologies and frameworks, including Python, JavaScript, HTML5, JSON, Java, MySQL, PostgreSQL, Flask, web-services, JQuery, and D3. Familiarity with mobile application development for iOS and Android, as well as traditional desktop applications, is advantageous. Comfort in a Linux command-line environment and experience with biological tools' APIs (e.g., Biomart, Intermine, Galaxy) are valued.
+
+ Key Responsibilities: 
+
+ • Work collaboratively in an agile software development environment, engaging in daily communication and idea-sharing with peers and clients.
+• Contribute to the implementation of high-quality projects from conception to execution, under the guidance of project sponsors, PIs, and project leads.
+• Actively participate in courses and workshops conducted at The Jackson Laboratory (JAX).
+• Contribute to publications and stay updated with the latest literature and technologies in bioinformatics applications.
+
+ Knowledge, Skills, and Abilities: 
+ • 0-3 years of experience with a BS or higher degree in computer science or bioinformatics, or substantial prior work experience in writing programs for scientific research.
+• Excellent oral and written communication skills.
+• Background in genetics, genomics, and biology, or a strong eagerness to learn these sciences.
+• Proficiency in Python, JavaScript, HTML5, JSON, Java, MySQL, PostgreSQL, Flask, web-services.
+• Experience in specialized areas, including web and user interface design and development.
+• Broad knowledge of software engineering methodologies, technologies, and scientific applications.
+• Experience developing applications for hand-held and tablet devices (iOS and Android).
+• Familiarity with technologies such as JQuery and D3.
+• Comfortable working in a Linux command-line environment.
+• Experience interacting with APIs of biological tools like Biomart, Intermine, and Galaxy.
+• Interest in biology and genomics beyond what is strictly necessary for software development.
+• Successful completion of basic human genetics test and/or attendance of genetics I and II classes provided by The Jackson Laboratory.
+
+ Education: Bachelor's required
+ Experience: 0 years required/3 years preferred
+ Pay Range: $74772 - $125184
+
+ About JAX: 
+ The Jackson Laboratory is an independent, nonprofit biomedical research institution with a National Cancer Institute-designated Cancer Center and nearly 3,000 employees in locations across the United States (Maine, Connecticut, California, New York, Florida), Japan and China. Its mission is to discover precise genomic solutions for disease and empower the global biomedical community in the shared quest to improve human health.
+
+ Founded in 1929, JAX applies over nine decades of expertise in genetics to increase understanding of human disease, advancing treatments and cures for cancer, neurological and immune disorders, diabetes, aging and heart disease. It models and interprets genomic complexity, integrates basic research with clinical application, educates current and future scientists, and provides critical data, tools and services to the global biomedical community. For more information, please visit www.jax.org​​​​​​​ .
+
+ EEO Statement: 
+ The Jackson Laboratory provides equal employment opportunities to all employees and applicants for employment in all job classifications without regard to race, color, religion, age, mental disability, physical disability, medical condition, gender, sexual orientation, genetic information, ancestry, marital status, national origin, veteran status, and other classifications protected by applicable state and local non-discrimination laws."
 2026-12-30 17:00,Needs review,SpaceX,Hardware Reliability Engineer (Starmind),"Bastrop, TX",United States,Regular,Level not stated,Other technical,Not stated,Bachelor's accepted,Needs review — work-authorization wording: U.S. person / export control,2026-12-30,https://boards.greenhouse.io/spacex/jobs/9001010002?gh_jid=9001010002,"title not specific, but the work is technical: Python, SQL, statistics, data analysis, C++","relevant role, experience level not stated",saved,2026-12-30,,"SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. HARDWARE RELIABILITY ENGINEER (STARMIND) SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of enabling human life on Mars. SpaceX is leveraging its experience deploying and operating the world's largest satellite constellation to develop Starmind, a new constellation of satellites capturing solar energy in space to power low-cost, high-performance AI compute for Earth. Realizing this vision demands highly reliable, high-performance electrical compute hardware, solar power systems, thermal radiators, and more. These systems must operate in the extreme environment of space while delivering the connectivity, control, power distribution, and processing needed for orbital AI inference. The Starmind team designs, builds, and operates the orbital compute fabric of the future. We develop nearly every key piece of technology in house – from the satellites' flight computers and power systems to the fully custom compute electronics, memory, and networking that form the brain of our on-orbit data centers. As a Hardware Reliability Engineer on the Starmind team, you will be responsible for reliability efforts across both terrestrial compute systems and satellites. You will work to increase reliability, process consistency, and validation for ground-side data center production and will later apply those learnings to the Starmind satellite production line. To accomplish this, you will be responsible for solving systemic production issues, running root cause of failures from end to end, and working to drive process and design changes to continually improve production, hardware performance, and on-orbit product quality and reliability. Engineers in this role are expected to be hands-on with the hardware and become intimately familiar with the design, manufacturing processes, and test procedures for the sub-assemblies they support. They will be involved intimately in the bring-up of new production lines and should be willing to flex between data center and satellite hardware as needed. RESPONSIBILITIES: Perform hands-on failure analysis to drive root-cause and corrective action of production, test, and on-orbit failures to ultimately improve product reliability, quality, and factory throughput. Own the process by which hardware anomalies are investigated, root-caused, and corrected while maintaining high-rate production. Develop, validate, and implement production processes for existing and next-gen hardware with objective of maintaining consistent quality and high throughput; this team will lay the framework for Starmind production reliability. Create data analysis programs to identify production yield, failure rates, and implement statistical process controls. Conduct regular build quality reviews to ensure that design intent is achieved and well-communicated; identify opportunities for risk reduction, and removal of complexity in designs and processes to improve manufacturability. Proactively seek out potential hardware quality risks and implement robust solutions to prevent quality escapes. Determine the appropriate Quality Management System requirements around traceability, non-conformance, and configuration management for the program. Define ongoing reliability testing strategy to monitor the manufacturing process health, and screen for long-term reliability defects caused by process and component variability. BASIC QUALIFICATIONS: Bachelor's degree in an engineering discipline and 2+ years in a design or manufacturing engineering role (student project team or internship experience qualifies). PREFERRED SKILLS AND EXPERIENCE: Master's degree in electrical engineering, mechanical engineering, aerospace engineering, or materials engineering. Strong interpersonal and collaborative skills, enthusiasm for the team's spirit of innovation and mission of improving reliability in cutting-edge technology. Demonstrated capability to think creatively and solve complex problems. Prior ownership of a complex mechanical/structural component or assembly from initial design through high-volume production ramp. Experience with PCBA production processes (SMT, reflow, rework, inspection) and electronics failure analysis. Experience in mechatronics or other cross disciplinary combination of mechanical, electrical, and software skill sets. Proficiency with programming and automation/scripting languages (SQL, C++, C, Python). Knowledge of quality tools such as design of experiments, statistical process control, root cause analysis and corrective action, process failure mode and effects analysis (PFMEA), and various problem-solving approaches. Experience in a fast-paced, iterative design environment within the consumer electronics, data center/server hardware, mobile handset, medical devices, marine, aerospace, or automotive industries. ADDITIONAL REQUIREMENTS: Ability to work extended hours, weekends, and offsite as needed. Some travel (10% or less) to other domestic locations to support data center hardware integration. Must be willing to relocate to Bastrop, TX (Austin area) if not already local – remote or hybrid work not considered. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. § 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR here . &nbsp; SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status. Applicants wishing to view a copy of SpaceX’s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&nbsp; EEOCompliance@spacex.com .&nbsp;"
 2026-12-30 17:00,Other software,Skydio,Embedded Software Engineer Intern - Fall 2027,"San Mateo, California, United States",United States,Intern,Internship,Software Engineering,Not stated,BS/MS accepted (PhD also mentioned),Not stated (unverified),2026-12-30,https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260,software role without AI/ML focus,metadata employment type=Intern,saved,2026-12-30,,"Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware and software product development, operational excellence, and customer obsession to empower a broader, more diverse audience of drone users, from utility inspectors https://www.skydio.com/solutions/energy-and-utilities to first responders https://www.skydio.com/solutions/public-safety, soldiers in battlefield scenarios https://www.skydio.com/solutions/national-security/tactical-isr, and beyond https://www.skydio.com/solutions.
 
@@ -427,12 +735,206 @@ This role has a market-competitive salary with an anticipated base compensation 
 
  Our commitment to Diversity, Equity, and Inclusion 
  At NIQ, we are steadfast in our commitment to fostering an inclusive workplace that mirrors the rich diversity of the communities and markets we serve. We believe that embracing a wide range of perspectives drives innovation and excellence. All employment decisions at NIQ are made without regard to race, color, religion, sex (including pregnancy, sexual orientation, or gender identity), national origin, age, disability, genetic information, marital status, veteran status, or any other characteristic protected by applicable laws. We invite individuals who share our dedication to inclusivity and equity to join us in making a meaningful impact. To learn more about our ongoing efforts in diversity and inclusion, please visit the https://nielseniq.com/global/en/news-center/diversity-inclusion"
-2026-12-30 17:00,Other software,Moog,Software Engineer Intern,"Torrance, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-30,https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102,software role without AI/ML focus (via SimplifyJobs list),title,pending,,,
-2026-12-30 17:00,Confirmed,Lansing Board of Water & Light,Data Analyst 1 - Strategic Planning,"Lansing, MI",United States,Not stated,Entry-Level,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-30,https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,,
+2026-12-30 17:00,Other software,Moog,Software Engineer Intern,"Torrance, CA",United States,Internship,Internship,Software Engineering,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-30,https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-31,,"Moog is a performance culture that empowers people to achieve great things. Our people enjoy solving interesting technical challenges in a culture where everyone trusts each other to do the right thing. For you, working with us can mean deeper job satisfaction, better rewards, and a great quality of life inside and outside of work.
+
+ Job Title :
+Intern, Software Engineering 
+ Reporting To: 
+Mechanical Engineering Supervisor 
+ Work Schedule: 
+Onsite – Torrance, CA The Test Systems Engineering team within our Military Aircraft Group is seeking a summer block intern. The intern will have an onsite work schedule in Torrance, CA. 
+
+ To be considered for this role, here’s what you’ll need to bring with you: 
+ • Enrolled in a Computer Engineering, Computer Science or Electrical Engineering or other related Bachelor's or Master's Degree program, at an accredited university. 
+ • GPA of at least 3.0; exact GPA requirement will be specified by department. 
+ • Ability to relocate for the duration of the internship. 
+
+ Students within the Moog U.S. Internship Program are expected to have a professional disposition, effective communication skills, a strong desire to learn, a positive attitude, and the ability to work in a team environment. 
+
+ In this role you will: 
+ • Participate in the design and implementation of software used in embedded aircraft control systems. 
+ • Contribute to the preparation and execution of key engineering tasks at Moog. 
+ • Provide technical support to engineers, as needed. 
+ • Provide input on project processes, strategies, and execution. 
+ • Operate as a multidisciplinary member of a team of creative, independent individuals. 
+ • Represent Moog in a manner consistent with its technical and professional reputation. 
+ How we care for you: 
+ • Work/Life Balance: Flexible paid time off, holidays, and relocation assistance for full-time interns. 
+ • Collaborative and Welcoming Workplace: Inclusive culture rooted in our values, enhanced by Employee Resource Groups, and team-building activities. 
+ • Additional site-specific benefits may be offered. 
+
+ Salary Range Transparency: 
+Torrance, CA $28.79–$34.29 Hourly
+ Salary Range Disclaimer 
+ The base salary range represents the low and high end of the Moog salary range for this position in the given work location. Actual salaries will vary depending on factors including but not limited to location, experience, and performance. The range(s) listed is just one component of Moog's total compensation package for employees. Other rewards may include annual bonuses, employee stock purchase plan, an open paid time off policy, and many region-specific benefits. 
+
+ This position requires access to U.S. export-controlled information.
+
+ Moog offers an inclusive workplace, and, as such, affirms the right of every person to participate in all aspects of employment based on merit without regard to race, religion, color, national origin, citizenship, sex, sexual orientation, gender identity, age, veteran status, disability, genetic information, or any other protected characteristic. If you are interested in applying for employment and need special assistance or an accommodation to apply for a posted position, contact our Human Resources department via phone at 844-367-5787. 
+
+ No unsolicited agency submittals please. Agency partners must be invited to participate in a search by our Talent Acquisition Team and have signed terms in place prior to any submittal. Absent compliance with these pre-conditions resumes submitted directly to any Moog Inc. employee or affiliate will not qualify for fee payment, and therefore become the property of Moog Inc."
+2026-12-30 17:00,Confirmed,Lansing Board of Water & Light,Data Analyst 1 - Strategic Planning,"Lansing, MI",United States,Not stated,Entry-Level,Analytics,Not stated,Not stated,Not stated in the list entry - check the posting,2026-12-30,https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-31,,"Thank you for your interest in the BWL. We think you'll find it a rewarding and nurturing place to grow your career.
+
+Starting Salary Range: $63,300.00 - $74,700.00 
+
+ Position Summary: 
+ The Data Analyst I supports the Strategic Planning Department and reports to the Supervisor of Strategy and Planning. This position is responsible for collecting, organizing, validating, and analyzing data to support operational performance, strategic planning, and continuous improvement initiatives.
+
+ The Data Analyst I assists in developing reports, dashboards, and visualizations that transform enterprise data into meaningful information for departments and leadership. This position works under the guidance of senior analysts while developing technical expertise, business knowledge, and an understanding of enterprise systems, performance measurement, and analytics best practices.
+
+ Essential Functions: 
+ Business Analytics 
+ • Collect, organize, validate, and analyze data from multiple enterprise systems.
+ • Develop routine reports, dashboards, and visualizations that support the department
+ • Assist in developing and maintaining Key Performance Indicators (KPIs) and performance reports.
+ • Perform basic trend and variance analysis.
+ Data Management & Business Intelligence 
+ • Prepare, clean, and transform data for reporting and analysis.
+ • Perform data quality reviews to ensure accuracy, completeness, and consistency.
+ • Assist in developing reusable reports, dashboards, and data models.
+ • Document data sources, business rules, reporting processes, and analytical methodologies.
+ Business Support 
+ • Support analytical projects and initiatives.
+ • Assist departments with routine reporting and data requests.
+ • Learn business processes, enterprise systems, and organizational performance measures.
+ General 
+ • Follow established analytics standards, reporting practices, and documentation requirements.
+ • Develop technical expertise, business knowledge, and analytical skills through training, mentoring, project assignments, and professional development.
+ • Comply with all BWL policies and work rules.
+ • Maintain predictable and reliable attendance.
+ • Other duties as assigned.
+
+ Job Specifications: 
+ Required: 
+ • Entry-level experience in data analytics, business intelligence, engineering, finance, strategic planning, or a related field.
+ • Internships, cooperative education, academic projects, or professional experience involving data analysis, reporting, or business intelligence are desirable.
+ • Proficiency with Microsoft Excel.
+• Strong communication, organization, and attention to detail.
+ • Awareness and understanding of BWL’s strategic plan, mission, vision, and values.
+ Technical Expertise - Experience with one or more of the following enterprise analytics tools:
+ • Microsoft Excel
+ • Microsoft Power BI
+ • Microsoft Power Query
+ • Basic SQL
+ • Geographic Information Systems (GIS)
+ • Data visualization techniques
+ • Data validation and quality assurance
+ Preferred: 
+ • Exposure to GIS data and awareness of operational and enterprise sources (for example: SCADA, Operation Management Systems, Energy Management Systems, Plant Data Systems, Outage Management Systems).
+ • Exposure to public utilities, energy industry, or government operations.
+ • Exposure to basic business tools, methodologies, or processes, including data gathering and reporting.
+• Introductory use of Structured Query Language and Power Query Formula Language.
+ • Certifications (One or more of the following certifications is desirable): • Microsoft Office Specialist: Excel Associate or Excel Expert level
+• Microsoft Certified: Power BI Data Analyst Associate (or working toward certification)
+• Lean Six Sigma Yellow Belt
+
+ Physical Requirements / Working Conditions: 
+ Office environment with periodic visits to plants, construction sites, or field assets to coordinate with operational teams and validate data. May involve walking, standing, moderate stooping, crouching, and kneeling, and the ability to lift up to 30 pounds of equipment, materials, or tools. Requires travel to off ‑ site locations and meetings as needed and the ability to drive a vehicle. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. 
+
+ Disclaimer: 
+ The above statements are intended to describe the general nature and level of work being performed by employees assigned to this position. They are not to be construed as an exhaustive list of all duties, responsibilities and skills that may be required of the employee. Management reserves the right to add, remove, or otherwise alter these duties, responsibilities, and skills at any time. 
+
+ Why Should You Apply? 
+ Competitive wages, employee development, and opportunity for professional growth.
+
+Robust time off benefits including vacation, free choice, sick leave, parental leave and 11 paid holidays.
+
+Comprehensive benefits package offered including medical, prescription, dental, life insurance, long-term disability, employee assistance program.
+
+Voluntary benefits including vision, supplemental and dependent life insurance, flexible spending, AFLAC options, LifeLock anti-theft, long term care, tuition reimbursement, and BWL's Home Purchase Plan – Forgivable $5,000 loan for purchase of a home in Lansing.
+
+Retirement programs including 401(a) Defined Contribution Plan (DC) (100% company paid up to 9.5 % of base salary for BU positions and up to 13% of base salary for NBU positions), 457 Deferred Compensation matches up to $2,500 per year. 
+
+Post retirement benefits offered at the respective level of coverage, co-pays and health care premium, at the same level as active employees.
+
+Two fitness centers located on site open 24/7, work life balance program, employee assistance program, free parking and much more! 
+
+ About BWL: 
+The Board of Water & Light serves Lansing, Michigan, and surrounding areas with electricity, water, and steam. Lansing's city charter vests the BWL with full and exclusive management of water, steam, and electric services for or the city. The American Public Power Association has honored the Lansing Board of Water & Light as one of the country's best publicly-owned utilities.
+
+ The Location: 
+Lansing lies at the heart of the Great Lakes State and offers all the beauty and splendor of the four seasons. A haven for swimming, boating, fishing, snowmobiling, golf, and hunting, mid-Michigan is also just a couple hours from premier skiing and one of the most beautiful freshwater lakeshores in the world on our Lake Michigan Coast. Lansing itself is only minutes and miles away from two of the nation’s premier universities, Michigan State University and the University of Michigan, and boasts miles of walking, running, biking trails, Potter Park Zoo, professional sports, the arts, and fine dining.
+
+ THE BOARD OF WATER & LIGHT IS AN EQUAL OPPORTUNITY EMPLOYER"
 2026-12-30 17:00,Needs review,Klaviyo,Value Consultant,"Boston, MA; Denver, CO; San Francisco, CA",United States,Not stated,Level not stated,Other technical,Not stated,Not stated,Not stated (unverified),2026-12-30,https://www.klaviyo.com/careers/jobs/8215639003?gh_jid=8215639003,"title not specific, but the work is technical: SQL, agentic AI, data analysis, data visualization","relevant role, experience level not stated",saved,2026-12-30,,"At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job requirements. If you’re a close but not exact match with the description, we hope you’ll still consider applying. Want to learn more about life at Klaviyo? Visit klaviyo.com/careers &nbsp;to see how we empower creators to own their own destiny. About the role The best conversations with customers start with understanding how they think about their business, then showing how a platform can help them get where they want to go. As a Value Engineer on Klaviyo's Value Consulting team, you'll build the tooling, benchmarking data, and frameworks behind those conversations, so every team that talks to a customer can do it with more clarity and confidence. You'll translate complex platform capabilities into quantifiable value-led solutions, backed by scalable tooling and financial models that sellers and consultants can pick up and use: ROI and TCO calculators, AI-powered skills to support GTM workflow, KPI benchmarks built from product telemetry and customer performance, and a well-documented, maintained Value Architecture that links the business outcomes customers are seeking to the use cases, capabilities, and product features that deliver them. This role is perfect for a data-driven builder, someone who is as comfortable in the data as in the story it tells. You'll work closely with Value Consultants, Sales, Customer Success, Solution Engineering, Enablement, Marketing, and Product Analytics, and your work will show up in customer conversations across the organization. What makes someone successful in this role is defined by the ability to drive scalable adoption of value tooling across the organization. Teams apply a value-led sales process with confidence using models and AI tooling that are easy to customize, and your benchmarks and analytics show the value Klaviyo delivers through KPI uplift tracked over time. Where time is spent 35% AI-enabled tooling and financial models: ROI and TCO models, calculators, and AI tooling built for field adoption and value case creation 35% customer KPI benchmarking: Product telemetry analysis and customer marketing partnership to build and maintain benchmarks and proof points 20% Value Architecture and use case mapping: Keeping the link between business outcomes, use cases, capabilities, and product features current 10% GTM enablement: Working with Sales Enablement, Marketing, and Sales to train teams and drive adoption What you'll do Design and build ROI and TCO models that guide value strategy and that Value Consulting and sales teams bring into customer conversations Analyze product telemetry and customer data to develop and maintain KPI benchmarks by segment, vertical, and use case, and partner with Customer Marketing to turn customer stories into proof points Own and maintain Klaviyo's Value Architecture, keeping them current as the platform, the market, and customer needs evolve, so product, marketing, sales, and enablement teams build from the same foundation Build, test, and maintain AI agents, skills, and workflows that make it faster to research an account, shape a point of view, and build a value case Develop AI Tooling to support in building assets that can be tailored to each customer's goals and context Make complex models simple to use, and work with Sales Enablement, Marketing, and Sales to train teams, roll out new tools, and drive adoption Set up reporting that shows how value tools are used and how they influence the evaluation process, and use that feedback to keep improving About you 5+ years in data analytics, financial modeling, business value consulting, value engineering, or strategy and operations, ideally at a SaaS company A strong background in analytics, with experience turning product usage or customer data into benchmarks and insights, and SQL or a BI tool as part of your toolkit Advanced financial modeling skills, including ROI, TCO, and business-case models built in Value Management Platforms (Ecosystems, Mediafly) or Excel and Google Sheets A history of building scalable models and tools that other teams adopt, such as calculators, templates, dashboards, or automations A talent for taking complex concepts and turning them into models and frameworks that are easy for others to understand and apply Fluency and confidence working with AI tools as a builder, including hands-on experience creating, testing, and maintaining AI agents, skills, and workflows A creative, resourceful approach to building, with the ability to turn an idea into a working tool or presentation tailored to a specific customer Experience using AI to generate and customize calculators, presentations, and other customer-ready assets, with the judgment to check them for accuracy and quality Clear written and visual communication for executives, sellers, and non-technical teammates A collaborative style and comfort managing several projects across Sales, Solution Engineering, Enablement, Marketing, Product, and Analytics Familiarity with Salesforce reporting and sales process metrics Familiarity with marketing, CRM, or customer experience platforms and B2C commerce metrics is a plus Massachusetts Applicants: It is unlawful in Massachusetts to require or administer a lie detector test as a condition of employment or continued employment. An employer who violates this law shall be subject to criminal penalties and civil liability. Our salary range reflects the cost of labor across various U.S. geographic markets. The range displayed below reflects the minimum and maximum target salaries for the position across all our US locations. The base salary offered for this position is determined by several factors, including the applicant’s job-related skills, relevant experience, education or training, and work location. In addition to base salary, our total compensation package may include participation in the company’s annual cash bonus plan, variable compensation (OTE) for sales and customer success roles, equity, sign-on payments, and a comprehensive range of health, welfare, and wellbeing benefits based on eligibility.&nbsp; Your recruiter can provide more details about the specific salary/OTE range for your preferred location during the hiring process. Base Pay Range For US Locations: $172,800 &mdash; $259,200 USD This role may require up to 10% travel for purposes such as new hire onboarding, client or partner work if applicable, team meetings, and industry events. Travel is coordinated in advance. Get to Know Klaviyo We’re Klaviyo (pronounced clay-vee-oh). We empower creators to own their destiny by making first-party data accessible and actionable like never before. We see limitless potential for the technology we’re developing to nurture personalized experiences in ecommerce and beyond. To reach our goals, we need our own crew of remarkable creators—ambitious and collaborative teammates who stay focused on our north star: delighting our customers. If you’re ready to do the best work of your career, where you’ll be welcomed as your whole self from day one and supported with generous benefits, we hope you’ll join us. AI fluency at Klaviyo includes responsible use of AI (including privacy, security, bias awareness, and human-in-the-loop). We provide accommodations as needed.&nbsp; By participating in Klaviyo’s interview process, you acknowledge that you have read, understood, and will adhere to our&nbsp; Guidelines for using AI in the Klaviyo interview Process . For more information about how we process your personal data, see our&nbsp; Job Applicant Privacy Notice . Klaviyo is committed to a policy of equal opportunity and non-discrimination. We do not discriminate on the basis of race, ethnicity, citizenship, national origin, color, religion or religious creed, age, sex (including pregnancy), gender identity, sexual orientation, physical or mental disability, veteran or active military status, marital status, criminal record, genetics, retaliation, sexual harassment or any other characteristic protected by applicable law. IMPORTANT NOTICE: Our company takes the security and privacy of job applicants very seriously. We will never ask for payment, bank details, or personal financial information as part of the application process. All our legitimate job postings can be found on our official career site. Please be cautious of job offers that come from non-company email addresses (@klaviyo.com), instant messaging platforms, or unsolicited calls. &nbsp; By clicking ""Submit Application"" you consent to Klaviyo processing your Personal Data in accordance with our Job Applicant Privacy Notice.&nbsp; If you do not wish for Klaviyo to process your Personal Data, please do not submit an application. &nbsp; You can find our Job Applicant Privacy Notice&nbsp; here &nbsp;and here (FR). &nbsp;"
 2026-12-30 17:00,Confirmed,JB Harris Group,Junior Business & Data Analyst,"Newnan, GA",Atlanta metro,Not stated,Entry-Level,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://jbh.bamboohr.com/careers/265/,Analytics role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-30,,
-2026-12-30 17:00,Other software,Haemonetics,Software Development Intern - R&D,"Boston, MA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359,software role without AI/ML focus (via SimplifyJobs list),title,pending,,,
-2026-12-30 17:00,Confirmed,Haemonetics,Service Org Analytics Intern,"Boston, MA",United States,Internship,Internship,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354,Analytics role; skills in posting: none listed (via SimplifyJobs list),,pending,,,
+2026-12-30 17:00,Other software,Haemonetics,Software Development Intern - R&D,"Boston, MA",United States,Internship,Internship,Software Engineering,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359,software role without AI/ML focus (via SimplifyJobs list),title,saved,2026-12-31,,"We are constantly looking to add to our core talent. If you are seeking a career that is challenging and rewarding, a work environment that is diverse and dynamic, look no further — Haemonetics is your employer of choice.
+
+ Job Details:
+
+ Haemonetics interns are assigned to a meaningful project within the company to gain a variety of experiences, try different skills, and learn what a future career might offer, while contributing to our innovation agenda by completing business-critical projects. 
+
+ Program logistics: This is a 12-week program that requires a commitment to start on May 31, 2027 and stay through August 20, 2027. The internship is onsite 3 days per week at our Boston HQ, located at 125 Summer Street.
+ The software engineering intern will contribute to R&D AI proofs of concept (POCs) and feasibility prototypes.
+
+ What You Will Do This Summer 
+ • Develop and test software components for AI/ML POCs and prototypes.
+• Evaluate AI/ML technologies, models, and development tools.
+• Prepare and process data for prototype development and testing.
+• Integrate AI/ML capabilities into prototype applications.
+ Who You Are 
+ • Preferred degree: Artificial Intelligence, Computer Science, or Software Engineering.
+• Experience with a major development platform (e.g., Java, JavaScript, .NET).
+• Experience with GitHub, an IDE, and an AI code assistant.
+• Knowledge of Artificial Intelligence and Machine Learning.
+
+ Pay Transparency: 
+
+ The pay range for this role is:
+
+$21.15-$35.95/Hourly 
+
+ The base pay actually offered to the successful candidate will take into account, without limitation, the candidate’s location, education, job-knowledge, skills, and experience in prior relevant roles. 
+
+ Incentives may also be provided as part of Haemonetics’ employee compensation. For sales roles , employees will be eligible for sales incentive (i.e., commission) under the applicable plan terms. For non-sales roles , employees will be eligible for a discretionary annual bonus, the target amount of which varies based on the applicable role, to be governed by the applicable plan terms. Employees may also be eligible to participate in the Company’s long-term incentive plan, with eligibility and target amount dependent on the role. 
+
+ In addition to compensation, the Company offers a competitive suite of benefits to its employees, including without limitation, a 401(k) with up to a 6% employer match and no vesting period, an employee stock purchase plan, “flexible time off” for salaried employees and, for hourly employees, accrual of three to five weeks’ vacation annually (based on tenure), accrual of up to 64 hours (annually) of paid sick time, paid and/or floating holidays, parental leave, short- and long-term disability insurance, tuition reimbursement, and/or health and welfare benefits. 
+
+ Depending on your location, you may be eligible for more detailed information related to the compensation and benefits related to this job posting. If you believe you may be entitled to such information by law, you may contact 1-781-348-7777, Monday through Friday, 7:30 a.m. – 5 p.m. ET or email AskHR@Haemonetics.com . 
+
+ Applicants must be legally authorized to work in the United States. Haemonetics will not provide employment visa sponsorship for this position, either now or in the future.
+
+ EEO Policy Statement"
+2026-12-30 17:00,Confirmed,Haemonetics,Service Org Analytics Intern,"Boston, MA",United States,Internship,Internship,Analytics,Not stated,Bachelor's,Not stated in the list entry - check the posting,2026-12-30,https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-31,,"We are constantly looking to add to our core talent. If you are seeking a career that is challenging and rewarding, a work environment that is diverse and dynamic, look no further — Haemonetics is your employer of choice.
+
+ Job Details:
+
+ Haemonetics interns are assigned to a meaningful project within the company to gain a variety of experiences, try different skills, and learn what a future career might offer, while contributing to our innovation agenda by completing business-critical projects. The Summer 2027 Internship is a 12-week program.
+
+ Program logistics: This is a 12-week program that requires a commitment to start on May 31, 2027 and stay through August 20, 2027. The internship is onsite 3 days per week at our Boston HQ, located at 125 Summer Street.
+
+ Global Commercial Service Operations is developing and extending its analytics capabilities, supporting both internal reporting and customer-facing insights.
+
+ What You Will Do This Summer 
+ • Support development and improvement of operational analytics used for internal reporting and customer-facing insights.
+• Enhance data quality, data structure consistency, and reporting workflows across multiple internal data sources.
+• Refine existing business intelligence dashboards by standardizing metrics, validating underlying data, and improving usability.
+• Analyze current reporting processes and identify ways to streamline recurring tasks or reduce manual effort.
+• Document analytical processes, logic, and best practices to support long-term maintainability.
+• Present findings to cross-functional stakeholders and incorporate their feedback.
+ Who You Are 
+ • Education level: Undergraduate rising junior (required).
+• Preferred degrees: Data Analytics, Information Systems, Computer Science, Engineering, Business Analytics, or related quantitative fields. Mathematics, Economics, Statistics, or other majors with demonstrable analytical coursework are acceptable.
+• Required coursework (or equivalent experience): Introductory data analysis or business intelligence; database or data management fundamentals; statistics, quantitative methods, or applied analytics.
+• Preferred coursework: Data visualization or dashboard development; cloud computing or modern data systems; programming for data analysis (Python, R, or similar); applied project or case-based analytics.
+
+ Pay Transparency: 
+
+ The pay range for this role is:
+
+$21.15-$35.95/Hourly 
+
+ The base pay actually offered to the successful candidate will take into account, without limitation, the candidate’s location, education, job-knowledge, skills, and experience in prior relevant roles. 
+
+ Incentives may also be provided as part of Haemonetics’ employee compensation. For sales roles , employees will be eligible for sales incentive (i.e., commission) under the applicable plan terms. For non-sales roles , employees will be eligible for a discretionary annual bonus, the target amount of which varies based on the applicable role, to be governed by the applicable plan terms. Employees may also be eligible to participate in the Company’s long-term incentive plan, with eligibility and target amount dependent on the role. 
+
+ In addition to compensation, the Company offers a competitive suite of benefits to its employees, including without limitation, a 401(k) with up to a 6% employer match and no vesting period, an employee stock purchase plan, “flexible time off” for salaried employees and, for hourly employees, accrual of three to five weeks’ vacation annually (based on tenure), accrual of up to 64 hours (annually) of paid sick time, paid and/or floating holidays, parental leave, short- and long-term disability insurance, tuition reimbursement, and/or health and welfare benefits. 
+
+ Depending on your location, you may be eligible for more detailed information related to the compensation and benefits related to this job posting. If you believe you may be entitled to such information by law, you may contact 1-781-348-7777, Monday through Friday, 7:30 a.m. – 5 p.m. ET or email AskHR@Haemonetics.com . 
+
+ Applicants must be legally authorized to work in the United States. Haemonetics will not provide employment visa sponsorship for this position, either now or in the future.
+
+ EEO Policy Statement"
 2026-12-30 17:00,Confirmed,Astera Labs,MRP Data Analyst Intern,"San Jose, CA",United States,Internship,Internship,Analytics,Not stated,"Bachelor's, Master's",Not stated in the list entry - check the posting,2026-12-30,https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005,Analytics role; skills in posting: none listed (via SimplifyJobs list),,saved,2026-12-30,,"MRP Data Analyst Intern
 
  Location: San Jose, California
@@ -663,8 +1165,59 @@ Our people-first culture prioritizes the benefits of collaboration. To support e
 
  Commitment to Non-Discrimination 
  All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
-2026-12-30 14:00,Needs review,Booz Allen Hamilton,Cyber Threat Specialist,"Lorton, VA",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-30,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lorton-VA/Cyber-Threat-Specialist_R0255890,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",pending,,,
-2026-12-30 14:00,Needs review,American Electric Power,SC Analytics & Performance Management: Analyst/Consultant,"Columbus, OH",United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-30,https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/SC-Analytics---Performance-Management--Analyst-Consultant_R21621,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,,
+2026-12-30 14:00,Needs review,Booz Allen Hamilton,Cyber Threat Specialist,"Lorton, VA",United States,Not stated,Level not stated,IT / Technical Analyst,Not stated,Not stated,Not stated (unverified),2026-12-30,https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Lorton-VA/Cyber-Threat-Specialist_R0255890,IT / Technical Analyst role; skills in posting: none listed,"relevant role, experience level not stated",saved,2026-12-31,,"Cyber Threat Specialist The Opportunity: 
+ As a cyber professional, you know that understanding adversary tactics, techniques, and procedures is vital to producing the intel that enables the success of our customers. At Booz Allen, you can apply your skills and broad knowledge to inform strategies and mitigate the most pressing vulnerabilities. Here, you aren’t just deciphering reports. You’re telling the story to inform of our nation’s defense and commercial customers most far-reaching cybersecurity decisions.
+
+ As a Cyber Threat Specialist on our team, you’ll help customers solve problems using the latest software like Vellox navigator, eMASS, Tenable, Splunk, Crowd Strike, BigFix. Using penetration testing, vulnerability assessments, risk assessments, and threat monitoring, you’ll work alongside multiple stakeholders to evaluate risk and make meaningful recommendations. You’ll monitor security environments and identify security gaps through the eyes of an adversary.
+
+ In this role, you’ll impact our customers who include all branches of the U.S. military and commercial customers by providing security. You will assist and create a body of evidence that we provide to the government such as Site Security Plan, Plan of Action and Milestones, and developing STIGs and SCAP Results to provide guidance to these customers via a help desk feature unique to our team.
+
+ You’ll collaborate directly with system administrators and network engineers and develop to remediate technical findings and validate fixes before formal assessments. You will execute ongoing authorization tasks, including periodic audit log reviews, hardware and software inventory reconciliation in eMASS Asset Manager, and user privilege reviews.
+
+ Booz Allen is committed to creating an environment where you can expand your cyber career through mentoring, the opportunity to leverage new resources, and the ability to gain in-demand certifications to sharpen your skill set. With opportunities supporting both the private and public sectors across multiple geographies, your career is only limited by your own appetite for exploration.
+
+ Work with us to secure our systems, networks, and crucial infrastructures.
+
+ Join us. The world can’t wait.
+
+ You Have: 
+ • 3+ years of experience managing packages and uploading artifacts in eMASS, System Security Plans, or Security Assessment Reports
+• 3+ years of experience reviewing and remediating ACAS vulnerability scans, SCAP results, and STIG checklist
+• Experience patching, hardening, and upgrading Linux and Windows OS
+• Ability to draft clear, accurate control implementation statements mapped to NIST SP 800-53, NIST SP 800-53A, and CNSSI 1253
+• Secret clearance
+• HS diploma or GED
+• DoD 8140 Certification such as CompTIA Security+ CE, CASP+, or CISM Certification
+
+ Nice If You Have:  
+ • 6+ years of experience managing packages and uploading artifacts in eMASS, System Security Plans, or Security Assessment Reports
+• Knowledge of previous engineering of hardware accreditation, cross-domain solutions, and cloud engineering
+• Top Secret clearance
+• Bachelor’s degree
+• CISSP or CISA Certification
+
+ Clearance: 
+Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; Secret clearance is required.
+
+ Compensation 
+ At Booz Allen, we celebrate your contributions, provide you with opportunities and choices, and support your total well-being. Our offerings include health, life, disability, financial, and retirement benefits, as well as paid leave, professional development, tuition assistance, work-life programs, and dependent care. Our recognition awards program acknowledges employees for exceptional performance and superior demonstration of our values. Full-time and part-time employees working at least 20 hours a week on a regular basis are eligible to participate in Booz Allen’s benefit programs. Individuals that do not meet the threshold are only eligible for select offerings, not inclusive of health benefits. We encourage you to learn more about our total benefits by visiting the Resource page on our Careers site and reviewing Our Employee Benefits page.
+
+Salary at Booz Allen is determined by various factors, including but not limited to location, the individual’s particular combination of education, knowledge, skills, competencies, and experience, as well as contract-specific affordability and organizational requirements. The projected compensation range for this position is $62,000.00 to $141,000.00 (annualized USD). The estimate displayed represents the typical salary range for this position and is just one component of Booz Allen’s total compensation package for employees. This posting will close within 90 days from the Posting Date. 
+ Identity Statement 
+ As part of the hiring process, we will ask you to complete an identity verification process that leverages advanced biometrics and artificial intelligence to ensure authenticity and protect against identity fraud. You are expected to be on camera during interviews and assessments. We reserve the right to take your picture to verify your identity and prevent fraud.
+
+ Candidate AI Usage Policy 
+ AI is a part of our daily work at Booz Allen, and we are committed to the responsible and ethical use of AI tools. However, we want to ensure a fair candidate process based on your own skills and knowledge. As part of this commitment, the use of artificial intelligence (AI) or other tools to assist with responses during interviews (whether in-person or virtual) is prohibited unless permission is explicitly provided . 
+
+ Work Model 
+Our people-first culture prioritizes the benefits of collaboration. To support engagement and effective communication, employees working virtually are generally expected to have their cameras on during meetings.
+ • Remote : If this position is listed as remote, there may still be occasions when you are required to work in person at a Booz Allen or customer facility.
+• Hybrid : If this position is listed as hybrid, you will be expected to work from a Booz Allen or customer facility, in alignment with your leadership's expectations and the needs of the role.
+• Onsite : If this position is listed as onsite, work will primarily be performed full-time at a customer facility, where employees will collaborate directly with colleagues and customers as required by the role.
+
+ Commitment to Non-Discrimination 
+ All qualified applicants will receive consideration for employment without regard to disability, status as a protected veteran or any other status protected by applicable federal, state, local, or international law."
+2026-12-30 14:00,Needs review,American Electric Power,SC Analytics & Performance Management: Analyst/Consultant,"Columbus, OH",United States,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-30,https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/SC-Analytics---Performance-Management--Analyst-Consultant_R21621,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,1,
 2026-12-30 11:00,Needs review,The Home Depot,IDM Data Analyst,"STORE SUPPORT CENTER, ATLANTA - 9090",Atlanta metro,Not stated,Level not stated,Analytics,Not stated,Not stated,Not stated (unverified),2026-12-30,https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/IDM-Data-Analyst_Req201933,Analytics role; skills in posting: none listed,"relevant role, experience level not stated",pending,,,
 2026-12-30 11:00,Other software,Roblox,"Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",Remote [US? unverified],United States,Contractor,Level not stated,Software Engineering,Not stated,Not stated,Not stated (unverified),2026-12-30,https://careers.roblox.com/jobs/8493017?gh_jid=8493017,software role without AI/ML focus,"relevant role, experience level not stated",saved,2026-12-30,,"Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.&nbsp; At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.&nbsp; A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. About the role As a Technical Developer Support Specialist on Roblox Jumpstart, you’ll provide hands-on technical support to developers participating in the program. You’ll help them troubleshoot and improve their projects as they build on Roblox, bringing practical development experience and sound technical judgment to diagnose issues and guide them toward useful solutions. You’ll test Jumpstart participants’ projects, investigate development problems, and partner with engineering and internal teams when an issue needs deeper follow-up. You’ll also create and improve technical documentation, examples, and best practices that help Jumpstart developers work effectively with Roblox Studio, Luau, game mechanics, and other development tools. This role is a good fit for a mid-level Roblox developer who can take ownership of common technical problems, communicate clearly, and share practical knowledge with Jumpstart participants. You’ll continue building familiarity with new technologies and help improve the technical support and developer experience within the Jumpstart program. This is a part-time, and 1-year contract position with an expected commitment of 20 hours per week. What you’ll do Test projects in beta and identify potential issues or areas for improvement. Help debug technical issues and identify potential solutions. Provide technical guidance, documentation, examples, and best practices. Collaborate with engineering and other internal teams when issues require deeper investigation. Identify recurring questions or problems and help improve documentation, examples, and developer resources. Learn new technologies and develop increasing familiarity with the Roblox ecosystem. &nbsp; What you’ll bring Roblox Studio: Advanced proficiency with Roblox Studio, including core building tools, asset management, and game structure. Troubleshooting: Ability to diagnose and resolve common Roblox Studio, building, and development issues. Scripting &amp; Mechanics: Strong proficiency in Lua/Luau scripting and implementing advanced game mechanics. Specialized Skills: Expertise in areas such as 3D modeling, UI design, and other game development disciplines. Experience: Typically 4+ years of active development on Roblox or similar interactive 3D platforms. Communication: Excellent communication skills, with the ability to break down complex technical concepts and ideas into simple, clear, and easy-to-understand explanations. Reporting: able to clearly communicate progress, challenges, findings, and recommendations in a concise and easy-to-follow manner. &nbsp; For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the&nbsp;actual hourly rate&nbsp;could fall outside of this expected range. This pay range is subject to change and may be modified in the future.&nbsp; Please note that not all benefits on this page are applicable to this hourly position. Hourly Pay Range $50 &mdash; $55 USD Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted). Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process. For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time."
 2026-12-30 11:00,Confirmed,Loop,AI Software Engineer New Grad,"Chicago, IL",United States,Not stated,New Graduate,Machine Learning / AI,Not stated,"Bachelor's, Master's, PhD",Not stated in the list entry - check the posting,2026-12-30,https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16,Machine Learning / AI role; skills in posting: none listed (via SimplifyJobs list),,not available,2026-12-30,,
